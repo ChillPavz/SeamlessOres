@@ -40,7 +40,7 @@ public abstract class NoiseBasedChunkGeneratorMixin {
                                                               Operation<BlockState> original,
                                                               @Local(argsOnly = true) ChunkAccess chunk) {
         if (SulfurCaves.keepsVeinOut(chunk, state, x, y, z)) {
-            state = self.generatorSettings().value().defaultBlock();
+            state = SulfurCaves.defaultBlock(self, state);
         }
         return original.call(self, noise, x, y, z, state);
     }

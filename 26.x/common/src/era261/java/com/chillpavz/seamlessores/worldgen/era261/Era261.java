@@ -232,4 +232,17 @@ public final class Era261 implements WorldgenEra {
             rebind(holder, feature, new OreConfiguration(List.copyOf(merged), size, current.discardChanceOnAirExposure));
         }
     }
+
+    @Override
+    public net.minecraft.core.Holder<net.minecraft.world.level.biome.Biome> chunkBiome(
+            net.minecraft.world.level.chunk.ChunkAccess chunk, int quartX, int quartY, int quartZ) {
+        return chunk.getNoiseBiome(quartX, quartY, quartZ);
+    }
+
+    @Override
+    public net.minecraft.world.level.block.state.BlockState defaultBlock(
+            net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator generator,
+            net.minecraft.world.level.block.state.BlockState fallback) {
+        return generator.generatorSettings().value().defaultBlock();
+    }
 }

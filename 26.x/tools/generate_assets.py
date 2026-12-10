@@ -67,10 +67,29 @@ THRESHOLD = 60
 # <project>/seamlessores-monolith/26.x/tools/generate_assets.py.
 REFS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__))))), "references", "jars") + os.sep
+# Jars are picked from the jar library by mod id, Minecraft version and loader, not by file name: the library keeps
+# the newest build of each, so a new upstream build is read on the next run (its changes show in the diff of what
+# this script writes). references/jars is a link into the library's hidden index, so the library is its parent.
+import jarpick  # noqa: E402
+LIBRARY = os.path.dirname(os.path.realpath(REFS.rstrip(os.sep)))
+_LIBRARY_INDEX = None
+
+
+def pick(mod, mc, loaders):
+    """The library jar for `mod` on Minecraft `mc` (exact, else newest older, else oldest newer), `loaders` in order."""
+    global _LIBRARY_INDEX
+    _LIBRARY_INDEX = _LIBRARY_INDEX or jarpick.Library(LIBRARY)
+    path = _LIBRARY_INDEX.pick(mod, mc, tuple(loaders.split(",")))
+    if not path:
+        raise SystemExit(f"no {mod} jar for Minecraft {mc} ({loaders}) in the jar library at {LIBRARY}")
+    return path
+
+
 CLIENT_JARS = {
     "26.1": "~/.gradle/caches/neoformruntime/artifacts/minecraft_26.1.2_client.jar",
     "26.2": "~/.gradle/caches/neoformruntime/artifacts/minecraft_26.2_client.jar",
     "26.3": "~/.gradle/caches/neoformruntime/artifacts/minecraft_26.3_client.jar",
+    "26.4": "~/.gradle/caches/neoformruntime/artifacts/minecraft_26.4_client.jar",
 }
 
 # Jars that are the same for every version: mods with no 26.x build at all (densemekanism, tfmg, things,
@@ -83,15 +102,15 @@ CLIENT_JARS = {
 # incorrect_for_<tool> lists. Read from the old jar, our variants would be minable a tier or more too
 # cheaply next to the mod's own ore.
 COMMON_JARS = {
-    "densemekanism": REFS + "densemekanism-1.21.1-1.2.jar",
-    "tfmg": REFS + "tfmg-1.2.2.jar",
-    "things": REFS + "things-0.4.2+1.21.jar",
-    "create_new_age": REFS + "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
-    "silentgems": REFS + "silentgems-26.1.2-neoforge-5.1.4.jar",
-    "silentgear": REFS + "silent-gear-26.1.2-neoforge-4.2.2.jar",
-    "powah": REFS + "26.1.2-Powah-7.0.4-alpha.jar",
-    "mysticalagriculture": REFS + "MysticalAgriculture-26.1.2-9.0.9.jar",
-    "mythicmetals": REFS + "26.1.2-mythicmetals-0.26.0+26.1.2.jar",
+    "densemekanism": pick("densemekanism", "1.21.1", "neoforge"),
+    "tfmg": pick("tfmg", "1.21.1", "neoforge"),
+    "things": pick("things", "1.21.1", "fabric,quilt"),
+    "create_new_age": pick("create_new_age", "1.21.1", "neoforge"),
+    "silentgems": pick("silentgems", "26.1.2", "neoforge"),
+    "silentgear": pick("silentgear", "26.1.2", "neoforge"),
+    "powah": pick("powah", "26.1.2", "neoforge"),
+    "mysticalagriculture": pick("mysticalagriculture", "26.1.2", "neoforge"),
+    "mythicmetals": pick("mythicmetals", "26.1.2", "fabric"),
 }
 
 PROFILES = {
@@ -102,25 +121,25 @@ PROFILES = {
         "overlay": "mc26.1",
         "formats": (15, 106),
         "jars": {
-            "create": REFS + "26.1.2-create-fly-26.1.2-6.0.9-4.jar",
-            "mythicupgrades": REFS + "mythicupgrades-fabric-26.2-5.1.1.jar",
-            "energizedpower": REFS + "26.1.2-energizedpower-3.0.0+26.1.x-neoforge.jar",
-            "techreborn": REFS + "26.1.x-TechReborn-6.0.5.jar",
-            "occultism": REFS + "occultism-26.1.2-neoforge-1.251.0.jar",
+            "create": pick("create", "26.1.2", "fabric"),
+            "mythicupgrades": pick("mythicupgrades", "26.2", "fabric"),
+            "energizedpower": pick("energizedpower", "26.1.2", "neoforge"),
+            "techreborn": pick("techreborn", "26.1.2", "fabric"),
+            "occultism": pick("occultism", "26.1.2", "neoforge"),
             # Ice and Fire Community Edition 2.2-beta.4, its only 26.x build (a beta, owner 17 Oct 2026).
-            "iceandfire": REFS + "26.1.2-iceandfire-ce-2.2-beta.4.jar",
-            "theurgy": REFS + "theurgy-26.1.2-neoforge-1.116.0.jar",
-            "evilcraft": REFS + "evilcraft-26.1.2-neoforge-1.2.108-1172.jar",
-            "betternether": REFS + "better-nether-26.101.2.jar",
-            "denseores": REFS + "denseores-neoforge-1.4.1.jar",
-            "railcraft": REFS + "railcraft-reborn-26.1.2-1.4.9.jar",
-            "bronze": REFS + "bronze-neoforge-2.3.0+26.1.jar",
-            "oritech": REFS + "oritech-2.0.0-exp12.jar",
-            "thesilverage": REFS + "thesilverage-neoforge-26.1.2-1.4.0.jar",
-            "theleadage": REFS + "theleadage-neoforge-26.1.2-1.2.1.jar",
-            "gemsandcrystals": REFS + "gemsandcrystals-1.6.0-neoforge+26.1.2.jar",
-            "stellaris": REFS + "stellaris-26.1.2-neoforge-2.0.10.jar",
-            "simpleores": REFS + "simpleores-2.2.5-26.1-neoforge.jar",
+            "iceandfire": pick("iceandfire", "26.1.2", "neoforge"),
+            "theurgy": pick("theurgy", "26.1.2", "neoforge"),
+            "evilcraft": pick("evilcraft", "26.1.2", "neoforge"),
+            "betternether": pick("betternether", "26.1.2", "fabric"),
+            "denseores": pick("denseores", "26.1.2", "neoforge"),
+            "railcraft": pick("railcraft", "26.1.2", "neoforge"),
+            "bronze": pick("bronze", "26.1.2", "neoforge"),
+            "oritech": pick("oritech", "26.1.2", "neoforge"),
+            "thesilverage": pick("thesilverage", "26.1.2", "neoforge"),
+            "theleadage": pick("theleadage", "26.1.2", "neoforge"),
+            "gemsandcrystals": pick("gemsandcrystals", "26.1.2", "neoforge"),
+            "stellaris": pick("stellaris", "26.1.2", "neoforge"),
+            "simpleores": pick("simpleores", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -161,31 +180,31 @@ PROFILES = {
         "overlay": "mc26.2",
         "formats": (107, 120),
         "jars": {
-            "create": REFS + "26.2-create-fly-26.2-rc-2-6.0.9-1.jar",
-            "mythicupgrades": REFS + "mythicupgrades-fabric-26.2-5.1.1.jar",
-            "energizedpower": REFS + "energizedpower-3.0.0+26.2.x-neoforge.jar",
-            "techreborn": REFS + "26.2-TechReborn-6.1.1.jar",
-            "occultism": REFS + "occultism-26.2-neoforge-1.253.1.jar",
-            "iceandfire": REFS + "26.1.2-iceandfire-ce-2.2-beta.4.jar",   # no 26.2 build: stands in, inert
-            "railcraft": REFS + "railcraft-reborn-26.1.2-1.4.9.jar",   # no 26.2 build: stands in, inert
+            "create": pick("create", "26.2", "fabric"),
+            "mythicupgrades": pick("mythicupgrades", "26.2", "fabric"),
+            "energizedpower": pick("energizedpower", "26.2", "neoforge"),
+            "techreborn": pick("techreborn", "26.2", "fabric"),
+            "occultism": pick("occultism", "26.2", "neoforge"),
+            "iceandfire": pick("iceandfire", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "railcraft": pick("railcraft", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             # Silent's Gems 5.2.0 and Silent Gear 4.3.0 (NeoForge, 20 Oct 2026; Silent Lib 12.0.0): the same
             # ore blocks, worldgen and tool tags as their 26.1.2 builds; the loot only drops bonus_rolls.
-            "silentgems": REFS + "silentgems-26.2-neoforge-5.2.0.jar",
-            "silentgear": REFS + "silent-gear-26.2-neoforge-4.3.0.jar",
-            "theurgy": REFS + "theurgy-26.2-neoforge-1.118.1.jar",
-            "evilcraft": REFS + "evilcraft-26.2-neoforge-1.2.98-1108.jar",
-            "betternether": REFS + "better-nether-26.201.4.jar",
-            "denseores": REFS + "denseores-neoforge-26.2-1.4.1.jar",
-            "bronze": REFS + "bronze-neoforge-2.3.0+26.1.jar",   # no 26.2 build: stands in, inert
-            "oritech": REFS + "oritech-2.0.0-exp12.jar",   # no 26.2 build: stands in, inert
+            "silentgems": pick("silentgems", "26.2", "neoforge"),
+            "silentgear": pick("silentgear", "26.2", "neoforge"),
+            "theurgy": pick("theurgy", "26.2", "neoforge"),
+            "evilcraft": pick("evilcraft", "26.2", "neoforge"),
+            "betternether": pick("betternether", "26.2", "fabric"),
+            "denseores": pick("denseores", "26.2", "neoforge"),
+            "bronze": pick("bronze", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "oritech": pick("oritech", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             # Powah 8.0.1-alpha (NeoForge, 10 Nov 2026): the same ore blocks, worldgen and tags as 7.0.4 on
             # 26.1.2; the loot only drops bonus_rolls and a count of 1.
-            "powah": REFS + "26.2-Powah-8.0.1-alpha.jar",
-            "thesilverage": REFS + "thesilverage-neoforge-26.2-1.4.0.jar",
-            "theleadage": REFS + "theleadage-neoforge-26.2-1.2.1.jar",
-            "gemsandcrystals": REFS + "gemsandcrystals-1.6.0-neoforge+26.2.jar",
-            "stellaris": REFS + "stellaris-26.1.2-neoforge-2.0.10.jar",   # no 26.2 build: stands in, inert
-            "simpleores": REFS + "simpleores-2.2.5-26.2-neoforge.jar",
+            "powah": pick("powah", "26.2", "neoforge"),
+            "thesilverage": pick("thesilverage", "26.2", "neoforge"),
+            "theleadage": pick("theleadage", "26.2", "neoforge"),
+            "gemsandcrystals": pick("gemsandcrystals", "26.2", "neoforge"),
+            "stellaris": pick("stellaris", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "simpleores": pick("simpleores", "26.2", "neoforge"),
         },
         "available": {
             "create": ("fabric",),
@@ -224,27 +243,27 @@ PROFILES = {
         "overlay": "mc26.3",
         "formats": (121, 999),
         "jars": {
-            "create": REFS + "26.2-create-fly-26.2-rc-2-6.0.9-1.jar",
-            "mythicupgrades": REFS + "mythicupgrades-fabric-26.3-5.1.1.jar",
-            "energizedpower": REFS + "energizedpower-3.0.1+26.3.x-fabric.jar",
-            "techreborn": REFS + "26.3-TechReborn-6.2.0.jar",
-            "occultism": REFS + "occultism-26.3-neoforge-1.256.0.jar",
-            "iceandfire": REFS + "26.1.2-iceandfire-ce-2.2-beta.4.jar",   # no 26.3 build: stands in, inert
-            "railcraft": REFS + "railcraft-reborn-26.1.2-1.4.9.jar",   # no 26.3 build: stands in, inert
-            "denseores": REFS + "denseores-neoforge-26.2-1.4.1.jar",       # no 26.3 build: stands in, inert
-            "theurgy": REFS + "theurgy-26.3-neoforge-1.120.0.jar",
-            "evilcraft": REFS + "evilcraft-26.3-neoforge-1.2.98-1170.jar",
-            "betternether": REFS + "better-nether-26.301.2.jar",
-            "bronze": REFS + "bronze-neoforge-2.3.0+26.1.jar",   # no 26.3 build: stands in, inert
-            "oritech": REFS + "oritech-2.0.0-exp12.jar",   # no 26.3 build: stands in, inert
+            "create": pick("create", "26.2", "fabric"),
+            "mythicupgrades": pick("mythicupgrades", "26.3", "fabric"),
+            "energizedpower": pick("energizedpower", "26.3", "fabric"),
+            "techreborn": pick("techreborn", "26.3", "fabric"),
+            "occultism": pick("occultism", "26.3", "neoforge"),
+            "iceandfire": pick("iceandfire", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "railcraft": pick("railcraft", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "denseores": pick("denseores", "26.2", "neoforge"),       # no 26.3 build: stands in, inert
+            "theurgy": pick("theurgy", "26.3", "neoforge"),
+            "evilcraft": pick("evilcraft", "26.3", "neoforge"),
+            "betternether": pick("betternether", "26.3", "fabric"),
+            "bronze": pick("bronze", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "oritech": pick("oritech", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             # Powah 9.0.0-alpha (NeoForge, 11 Nov 2026): the same ore blocks, tags and features as 7.0.4 (26.3 writes
             # features flat under worldgen/feature); the loot only drops default fields.
-            "powah": REFS + "26.3-Powah-9.0.0-alpha.jar",
-            "thesilverage": REFS + "thesilverage-neoforge-26.3-1.4.0.jar",
-            "theleadage": REFS + "theleadage-neoforge-26.3-1.2.1.jar",
-            "gemsandcrystals": REFS + "gemsandcrystals-1.6.0-neoforge+26.3.jar",
-            "stellaris": REFS + "stellaris-26.1.2-neoforge-2.0.10.jar",   # no 26.3 build: stands in, inert
-            "simpleores": REFS + "simpleores-2.2.5-26.3-neoforge.jar",
+            "powah": pick("powah", "26.3", "neoforge"),
+            "thesilverage": pick("thesilverage", "26.3", "neoforge"),
+            "theleadage": pick("theleadage", "26.3", "neoforge"),
+            "gemsandcrystals": pick("gemsandcrystals", "26.3", "neoforge"),
+            "stellaris": pick("stellaris", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "simpleores": pick("simpleores", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -261,6 +280,28 @@ PROFILES = {
             "simpleores": ('fabric', 'neoforge'),
         },
     },
+    # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
+    # recipe or worldgen format, so this profile writes into mc26.3, and route_data / generate_cinnabar_worldgen
+    # stop the run if anything it writes differs from what 26.3 wrote there: then give it its own overlay
+    # (formats 129 up) and narrow mc26.3 to 121 to 128. Mods with a 26.4 build (9 Dec 2026): Energized Power
+    # 3.0.13 (both loaders), Tech Reborn 6.3.0 (Fabric). The rest stand in with their newest older build, inert.
+    "26.4": {
+        "overlay": "mc26.3",
+        "formats": (121, 999),
+        # Filled in below PROFILES: 26.3's jars, with the mods that have a 26.4 build swapped in.
+        "jars": {},
+        "available": {
+            "energizedpower": ("fabric", "neoforge"),
+            "techreborn": ("fabric",),
+        },
+    },
+}
+# A mod without a 26.4 build reads exactly the jar the 26.3 profile reads (Create Fly's 26.2 file, for one), so
+# 26.4 can only differ from 26.3 where a mod really shipped a 26.4 build.
+PROFILES["26.4"]["jars"] = {
+    **PROFILES["26.3"]["jars"],
+    "energizedpower": pick("energizedpower", "26.4", "fabric"),
+    "techreborn": pick("techreborn", "26.4", "fabric"),
 }
 
 CLIENT_JAR = None
@@ -367,7 +408,7 @@ HOST_SINCE = {"minecraft:cinnabar": "26.2"}
 STONE_MODS = {
     # Deep blackstone: the game's rock, laid by Terralith's caves (the mod or its datapack).
     "minecraft": {"display": "Terralith", "bands": "its mod or datapack, every 26.x version, both loaders"},
-    "blockus": {"display": "Blockus", "bands": "Fabric, 26.1.x to 26.3"},
+    "blockus": {"display": "Blockus", "bands": "Fabric, 26.1.x to 26.4"},
     "create": {"display": "Create", "bands": "Create Fly, Fabric, 26.1.2 and 26.2"},
     "forbidden_arcanus": {"display": "Forbidden and Arcanus", "bands": "NeoForge, 26.1.2"},
     "mythicupgrades": {"display": "Mythic Upgrades", "bands": "Fabric and NeoForge, 26.2 and 26.3"},
@@ -409,6 +450,14 @@ CINNABAR_FALLBACK = {"size": 5, "discard": 0.0, "count": 3,
                      "height": {"type": "minecraft:uniform", "min_inclusive": {"above_bottom": 0},
                                 "max_inclusive": {"absolute": 96}}}
 CINNABAR_SLIDER_FACTOR = 3
+# Placement modifiers a source feature carries that our mirrored veins leave out. Occultism's newer builds gate
+# silver behind its own config ("occultism:config_enabled"); older builds lack that type, and a feature naming a
+# type the game does not know fails to load. Owner, 9 Dec 2026: strip it, so our cinnabar silver loads on every
+# Occultism build (it then ignores Occultism's silver switch). Any OTHER non-vanilla type stops the run.
+STRIPPED_PLACEMENTS = {"occultism:config_enabled"}
+# Non-vanilla placement types kept as they are: Create's config filter, in every Create build that places zinc
+# (Create Fly 26.x included) and already shipped in 6.1.0's cinnabar zinc.
+KEPT_PLACEMENTS = {"create:config_filter"}
 
 # Ore definitions. KEEP IN SYNC WITH OreType.java.
 #   name    - id suffix, so <host>_<name>_ore
@@ -2015,7 +2064,7 @@ def _loader_counts():
     ]
     # Spelled out rather than capitalize()d: that would give "Neoforge".
     display = {"fabric": "Fabric", "neoforge": "NeoForge", "forge": "Forge"}
-    label = {"26.1": "26.1 to 26.1.2", "26.2": "26.2", "26.3": "26.3"}
+    label = {"26.1": "26.1 to 26.1.2", "26.2": "26.2", "26.3": "26.3", "26.4": "26.4"}
     for version, profile in PROFILES.items():
         per_mod = dict(per_version[version])
         vanilla = per_mod.pop(None, 0)
@@ -2166,7 +2215,10 @@ def generate_cinnabar_worldgen():
     """
     common = os.path.join(repo_root(), "common", "src", "main", "resources")
     neoforge = os.path.join(repo_root(), "neoforge", "src", "main", "resources")
-    overlays = {"mc26.2": ("26.2", "configured_feature"), "mc26.3": ("26.3", "feature")}
+    # (overlay, version, feature folder). 26.4 shares mc26.3 and must come out identical (see PROFILES).
+    runs = [("mc26.2", "26.2", "configured_feature"), ("mc26.3", "26.3", "feature"), ("mc26.3", "26.4", "feature")]
+    overlays = sorted({overlay for overlay, _v, _k in runs})
+    written_by = {}
     for overlay in overlays:
         for root, sub in ((common, "worldgen"), (neoforge, "neoforge")):
             folder = os.path.join(root, overlay, "data", MOD_ID, sub)
@@ -2191,7 +2243,7 @@ def generate_cinnabar_worldgen():
             }
         target = {"predicate_type": "minecraft:block_match", "block": "minecraft:cinnabar"}
         namespace, sources = CINNABAR_SOURCES[ore["name"]]
-        for overlay, (version, kind) in overlays.items():
+        for overlay, version, kind in runs:
             for source in sources:
                 key = f"cinnabar_{ore['name']}_{source}"
                 found = read_source(version, namespace, source)
@@ -2206,7 +2258,12 @@ def generate_cinnabar_worldgen():
                                  {"type": "minecraft:biome"}]
                 else:
                     size, discard, placement = found
-                placement = [dict(p) for p in placement]
+                placement = [dict(p) for p in placement if p.get("type") not in STRIPPED_PLACEMENTS]
+                foreign = [p["type"] for p in placement
+                           if not p.get("type", "").startswith("minecraft:") and p.get("type") not in KEPT_PLACEMENTS]
+                if foreign:
+                    sys.exit(f"  !! {namespace}:{source} ({version}) has placement {foreign}: a type another build of"
+                             f" that mod may lack. Strip it (STRIPPED_PLACEMENTS) or decide otherwise.")
                 counted = False
                 for p in placement:
                     if p.get("type") == "minecraft:count":
@@ -2216,7 +2273,7 @@ def generate_cinnabar_worldgen():
                     sys.exit(f"  !! {namespace}:{source} has no count modifier to scale")
                 if not any(p.get("type") == "minecraft:biome" for p in placement):
                     placement.append({"type": "minecraft:biome"})
-                if overlay == "mc26.3":
+                if version == "26.3":
                     report.append(f"{key}: size {size}, discard {discard}, "
                                   + ", ".join(json.dumps(p.get("count", p.get("height")))
                                               for p in placement if p["type"] in ("minecraft:count", "minecraft:height_range")))
@@ -2228,17 +2285,28 @@ def generate_cinnabar_worldgen():
                             "discard_chance_on_air_exposure": discard,
                             "targets": [{"target": target, "state": block}]})
                 data = os.path.join(common, overlay, "data", MOD_ID, "worldgen")
-                write_json(os.path.join(data, kind, f"{key}.json"), {**feature, **conditions})
-                write_json(os.path.join(data, "placed_feature", f"{key}.json"),
-                           {"feature": f"{MOD_ID}:{key}", "placement": placement, **conditions})
                 modifier = {"type": "neoforge:add_features", "biomes": "minecraft:sulfur_caves",
                             "features": f"{MOD_ID}:{key}", "step": "underground_ores"}
                 if mod:
                     modifier["neoforge:conditions"] = conditions["neoforge:conditions"]
-                write_json(os.path.join(neoforge, overlay, "data", MOD_ID, "neoforge", "biome_modifier",
-                                        f"{key}.json"), modifier)
-                count += 1
-    print(f"  cinnabar: {count} mirrored veins over mc26.2 and mc26.3, Sulfur Caves only")
+                files = {
+                    os.path.join(data, kind, f"{key}.json"): {**feature, **conditions},
+                    os.path.join(data, "placed_feature", f"{key}.json"):
+                        {"feature": f"{MOD_ID}:{key}", "placement": placement, **conditions},
+                    os.path.join(neoforge, overlay, "data", MOD_ID, "neoforge", "biome_modifier", f"{key}.json"): modifier,
+                }
+                for path, content in files.items():
+                    if path in written_by:
+                        first, before = written_by[path]
+                        if before != content:
+                            sys.exit(f"  !! {os.path.relpath(path, repo_root())}: {version} differs from {first}, which"
+                                     f" share {overlay}. Give {version} its own overlay.")
+                        continue
+                    written_by[path] = (version, content)
+                    write_json(path, content)
+                if version != "26.4":
+                    count += 1
+    print(f"  cinnabar: {count} mirrored veins over mc26.2 and mc26.3 (26.4 identical, shares mc26.3), Sulfur Caves only")
     for line in report:
         print("    " + line)
 
@@ -2283,11 +2351,22 @@ def generate_versioned_data():
 
     for path, (_version, data) in base.items():
         write_json(path, data)
+    # Two versions may share an overlay (26.3 and 26.4) only while they write exactly the same tables.
+    shared = {}
     for version, written in runs.items():
         overlay = PROFILES[version]["overlay"]
-        tables = [p for p in written if is_loot(p)]
-        for path in tables:
-            write_json(overlay_path(path, overlay), written[path])
+        tables = {p: written[p] for p in written if is_loot(p)}
+        if overlay in shared:
+            first, theirs = shared[overlay]
+            differ = sorted(set(theirs) ^ set(tables)) + sorted(p for p in tables if p in theirs and theirs[p] != tables[p])
+            if differ:
+                sys.exit(f"  !! {version} and {first} share {overlay} but write different loot, first: "
+                         f"{os.path.relpath(differ[0], repo_root())}. Give {version} its own overlay.")
+            print(f"  [{version}] {len(tables)} loot tables, identical to {first}'s -> {overlay}/")
+            continue
+        shared[overlay] = (version, tables)
+        for path, data in tables.items():
+            write_json(overlay_path(path, overlay), data)
         print(f"  [{version}] {len(tables)} loot tables -> {overlay}/")
     check_overlay_formats()
 

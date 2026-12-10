@@ -331,6 +331,8 @@ your loader at your Minecraft version:
 | 26.2 | NeoForge | 166 | Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
 | 26.3 | Fabric | 125 | BetterNether, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
 | 26.3 | NeoForge | 109 | Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, SimpleOres, The Lead Age, The Silver Age, Theurgy |
+| 26.4 | Fabric | 84 | Energized Power, Tech Reborn |
+| 26.4 | NeoForge | 48 | Energized Power |
 
 The registered block set is derived from which mods are loaded rather than from config, so
 a client and a server running the same mods always agree and nobody is kicked on join.
@@ -408,7 +410,7 @@ Stones: Deep Blackstone `minecraft_blackstone`
 | Sulfur | `railcraft_sulfur` | Railcraft Reborn `railcraft` | Deep Blackstone |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Deep Blackstone |
 
-**Blockus, requires `blockus`** (Fabric, 26.1.x to 26.3)
+**Blockus, requires `blockus`** (Fabric, 26.1.x to 26.4)
 
 Stones: Limestone `blockus_limestone`, Marble `blockus_marble`, Bluestone `blockus_bluestone`, Viridite `blockus_viridite`
 

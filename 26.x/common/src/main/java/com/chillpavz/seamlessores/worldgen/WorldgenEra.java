@@ -1,11 +1,16 @@
 package com.chillpavz.seamlessores.worldgen;
 
 import com.google.gson.JsonObject;
+import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.chunk.ChunkAccess;
+import net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator;
 import net.minecraft.world.level.levelgen.placement.CountPlacement;
 import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
 
@@ -58,4 +63,13 @@ public interface WorldgenEra {
      * returns null to leave the feature as it is. False when the feature is absent or unchanged.
      */
     boolean rewriteFeature(RegistryAccess registries, Identifier id, UnaryOperator<JsonObject> edit);
+
+    /** The biome a chunk holds at a quart position: {@code getNoiseBiome} up to 26.3, {@code getBiome} from 26.4. */
+    Holder<Biome> chunkBiome(ChunkAccess chunk, int quartX, int quartY, int quartZ);
+
+    /**
+     * The noise settings' default block, for the up-to-26.2 vein hook. Gone from 26.4, where that hook never
+     * runs; {@code fallback} is returned there.
+     */
+    BlockState defaultBlock(NoiseBasedChunkGenerator generator, BlockState fallback);
 }

@@ -22,9 +22,10 @@ import java.util.function.UnaryOperator;
 /**
  * Picks the {@link WorldgenEra} for the running game, once.
  *
- * <p>The probe is the field that 26.3 removed: {@code Registries.CONFIGURED_FEATURE} exists on 26.1,
- * 26.1.1, 26.1.2 and 26.2 and not on 26.3. The era class is then loaded by NAME, so neither era is
- * named in shared code and the other one is never linked.
+ * <p>The probes: {@code Registries.CONFIGURED_FEATURE} exists on 26.1, 26.1.1, 26.1.2 and 26.2 and not
+ * from 26.3; {@code BlockSoundSets} exists from 26.4 (block sounds became data). The era class is then
+ * loaded by NAME, so no era is named in shared code and the others are never linked. A jar carries only
+ * the eras it was built with: the 26.x jar 261 and 263, the 26.4 jar 264.
  */
 public final class Worldgen {
 
@@ -39,7 +40,8 @@ public final class Worldgen {
 
     public static synchronized WorldgenEra era() {
         if (era == null) {
-            final String name = hasConfiguredFeatures() ? "era261.Era261" : "era263.Era263";
+            final String name = hasConfiguredFeatures() ? "era261.Era261"
+                    : hasBlockSoundSets() ? "era264.Era264" : "era263.Era263";
             try {
                 era = (WorldgenEra) Class.forName(PACKAGE + name).getDeclaredConstructor().newInstance();
             } catch (ReflectiveOperationException | LinkageError | ClassCastException e) {
@@ -112,8 +114,31 @@ public final class Worldgen {
         }
     }
 
+    private static boolean hasBlockSoundSets() {
+        try {
+            Class.forName("net.minecraft.world.level.block.sounds.BlockSoundSets", false,
+                    Worldgen.class.getClassLoader());
+            return true;
+        } catch (ClassNotFoundException | LinkageError e) {
+            return false;
+        }
+    }
+
     /** No worldgen at all: nothing registered, nothing injected, copper left at vanilla's count. */
     private static final class Disabled implements WorldgenEra {
+
+        @Override
+        public net.minecraft.core.Holder<net.minecraft.world.level.biome.Biome> chunkBiome(
+                net.minecraft.world.level.chunk.ChunkAccess chunk, int quartX, int quartY, int quartZ) {
+            throw new IllegalStateException("No worldgen era");
+        }
+
+        @Override
+        public net.minecraft.world.level.block.state.BlockState defaultBlock(
+                net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator generator,
+                net.minecraft.world.level.block.state.BlockState fallback) {
+            return fallback;
+        }
 
         @Override
         public String name() {

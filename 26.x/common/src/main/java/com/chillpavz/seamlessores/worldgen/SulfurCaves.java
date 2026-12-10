@@ -74,6 +74,8 @@ public final class SulfurCaves {
     private static final Direction[] DIRECTIONS = Direction.values();
 
     private static volatile boolean active;
+    /** Read once in prepare(): Worldgen.era() is synchronized, and the vein hook runs per block. */
+    private static volatile WorldgenEra era;
 
     /** Every block the large veins place (ore, raw block, filler): the 26.2 noise fill hook. */
     private static volatile Set<Block> veinBlocks = Set.of();
@@ -149,6 +151,7 @@ public final class SulfurCaves {
     public static void prepare(RegistryAccess registries) {
         final boolean biome = registries.lookupOrThrow(Registries.BIOME).get(BIOME).isPresent();
         active = SeamlessOresConfig.sulfurCaves && biome;
+        era = Worldgen.era();
         veinBlocks = Set.of();
         veinFiller = Map.of();
         oreHost = active ? hosts() : Map.of();
@@ -263,6 +266,21 @@ public final class SulfurCaves {
         return touches(level, pos);
     }
 
+    /**
+     * The same, where the hook does not see the replaced block (26.4's air check, which runs only after the
+     * target matched): it is read from the level, and only when the biome is in play.
+     */
+    public static boolean keepsOreOut(Function<BlockPos, BlockState> level, BlockPos pos) {
+        return active && keepsOreOut(level.apply(pos), level, pos);
+    }
+
+    /** The default block the up-to-26.2 vein hook writes in place of a kept-out vein block. */
+    public static BlockState defaultBlock(net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator generator,
+                                          BlockState fallback) {
+        final WorldgenEra current = era;
+        return current == null ? fallback : current.defaultBlock(generator, fallback);
+    }
+
     private static boolean touches(Function<BlockPos, BlockState> level, BlockPos pos) {
         final BlockPos.MutableBlockPos neighbour = new BlockPos.MutableBlockPos();
         for (Direction direction : DIRECTIONS) {
@@ -345,7 +363,7 @@ public final class SulfurCaves {
                 for (int dz = 0; dz <= 1; dz++) {
                     final int cx = Math.clamp(qx + dx, minQx, minQx + 3);
                     final int cz = Math.clamp(qz + dz, minQz, minQz + 3);
-                    if (chunk.getNoiseBiome(cx, qy + dy, cz).is(BIOME)) {
+                    if (era.chunkBiome(chunk, cx, qy + dy, cz).is(BIOME)) {
                         if (VEIN_ANNOUNCED.compareAndSet(false, true)) {
                             Constants.LOG.info("Worldgen: first vein block kept out of the Sulfur Caves at {} {} {}",
                                     x, y, z);
