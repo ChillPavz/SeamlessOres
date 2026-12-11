@@ -806,6 +806,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean overworldNetherite = true;
 
+    // --- Buddycards ----------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("buddycards")
+    @ConfigEntry.Gui.Tooltip
+    public boolean buddycards = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -993,6 +999,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.clutter = clutter;
         values.simpleOres = simpleOres;
         values.overworldNetherite = overworldNetherite;
+        values.buddycards = buddycards;
 
         SeamlessOresConfig.apply(values);
     }

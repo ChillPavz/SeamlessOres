@@ -213,6 +213,13 @@
     "bronze:deepslate_tin_ore_block"
    ]
   },
+  "buddycards_luminis": {
+   "mod": "buddycards",
+   "forms": [
+    "buddycards:luminis_ore",
+    "buddycards:deepslate_luminis_ore"
+   ]
+  },
   "carmot": {
    "mod": "mythicmetals",
    "forms": [
@@ -5574,6 +5581,12 @@
     ],
     "rate": 105.21
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.25
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -6277,6 +6290,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 74.19
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.88
    },
    "cgs_lead": {
     "where": [
@@ -7036,6 +7055,12 @@
     ],
     "rate": 94.86
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.64
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -7794,6 +7819,12 @@
     ],
     "rate": 98.57
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.13
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -8551,6 +8582,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 64.3
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.57
    },
    "cgs_lead": {
     "where": [
@@ -9456,6 +9493,12 @@
     ],
     "rate": 85.19
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.35
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -10328,6 +10371,12 @@
     ],
     "rate": 70.15
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.35
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -11086,6 +11135,12 @@
     ],
     "rate": 4.75
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.32
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -11783,6 +11838,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 289.9
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 141.68
    },
    "cgs_lead": {
     "where": [
@@ -12512,6 +12573,12 @@
     ],
     "rate": 19.01
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.29
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -13233,6 +13300,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 44.79
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.48
    },
    "cgs_lead": {
     "where": [
@@ -16382,6 +16455,12 @@
     ],
     "rate": 25.22
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.02
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -17331,6 +17410,12 @@
     ],
     "rate": 25.22
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.02
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -18279,6 +18364,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 25.22
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.02
    },
    "carmot": {
     "where": [
@@ -20040,6 +20131,12 @@
     ],
     "rate": 3.87
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.91
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -20939,6 +21036,12 @@
     ],
     "rate": 43.46
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.79
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -21696,6 +21799,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 73.49
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.79
    },
    "cgs_lead": {
     "where": [
@@ -22466,6 +22575,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 68.48
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.12
    },
    "cgs_lead": {
     "where": [
@@ -25166,6 +25281,12 @@
     ],
     "rate": 102.99
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.09
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -26072,6 +26193,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 103.67
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.09
    },
    "carmot": {
     "where": [
@@ -28996,6 +29123,12 @@
     ],
     "rate": 0.92
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.21
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -30966,6 +31099,12 @@
     ],
     "rate": 91.86
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.24
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -31724,6 +31863,12 @@
     ],
     "rate": 91.86
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.24
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -32481,6 +32626,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 91.86
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.24
    },
    "cgs_lead": {
     "where": [
@@ -33542,6 +33693,12 @@
     ],
     "rate": 73.3
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.55
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -34429,6 +34586,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.99
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.08
    },
    "carmot": {
     "where": [
@@ -36554,6 +36717,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 109.51
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.78
    },
    "carmot": {
     "where": [

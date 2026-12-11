@@ -1550,6 +1550,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(5.0F, 100.0F, 6.0F, 100.0F);
 
+    // --- Buddycards (mod id buddycards, All Rights Reserved, used with permission, Dec 2026): luminis, a copy of gold ore with 2 to 5 XP, drawn apart in deepslate. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    public static final OreType BDC_LUMINIS = ore(
+            "buddycards_luminis", "buddycards_luminis", "buddycards_luminis_deepslate", "buddycards",
+            of("buddycards", "luminis_ore"), of("buddycards", "deepslate_luminis_ore"), null,
+            UniformInt.of(2, 5), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1620,7 +1627,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
                     TDV_BISMUTH, TDV_LAVENDITE, TDV_ONYX, TDV_SULFUR, TDV_VOIDRIUM,
                     VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
-                    SON_ANCIENT_DEBRIS);
+                    SON_ANCIENT_DEBRIS,
+                    BDC_LUMINIS);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

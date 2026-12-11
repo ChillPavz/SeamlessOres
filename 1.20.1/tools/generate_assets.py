@@ -213,7 +213,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "simpleores": pick("simpleores", "1.20.1", "fabric"),
             "the_deep_void": pick("the_deep_void", "1.20.1", "forge"),
             "valoria": pick("valoria", "1.20.1", "forge"),
-            "overworld_netherite_ore": pick("overworld_netherite_ore", "1.20.1", "forge")}
+            "overworld_netherite_ore": pick("overworld_netherite_ore", "1.20.1", "forge"),
+            "buddycards": pick("buddycards", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -559,6 +560,8 @@ MODS = {
                        "licence": "Code GPL-3.0, assets CC BY-NC 4.0, used with permission", "author": "IriDark"},
     "overworld_netherite_ore": {"display": "Sky's Overworld Netherite", "category": "overworldnetherite",
                        "licence": "CC BY-NC 3.0, used with permission", "author": "SkyMods"},
+    "buddycards": {"display": "Buddycards", "category": "buddycards",
+                       "licence": "All Rights Reserved, used with permission", "author": "Wildcard"},
 }
 
 ORE_DEFS = [
@@ -1626,6 +1629,10 @@ ORE_DEFS = [
     {"name": "overworld_netherite_ore_ancient_debris", "overlay": "overworld_netherite_ore_ancient_debris", "end_overlay": "overworld_netherite_ore_ancient_debris_top", "source": "ancient_debris_ore", "base": "stone",
      "mod": "overworld_netherite_ore",
      "tiers": {"stone": "ancient_debris_ore", "deepslate": "deepslate_ancient_debris_ore"}},
+    # --- Buddycards (mod id buddycards, All Rights Reserved, used with permission, Dec 2026): luminis, a copy of gold ore with 2 to 5 XP, drawn apart in deepslate. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "buddycards_luminis", "overlay": "buddycards_luminis", "deepslate_overlay": "buddycards_luminis_deepslate", "source": "luminis_ore", "base": "stone",
+     "mod": "buddycards",
+     "tiers": {"stone": "luminis_ore", "deepslate": "deepslate_luminis_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1806,6 +1813,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "the_deep_void": ('forge',),
     "valoria": ('forge',),
     "overworld_netherite_ore": ('forge',),
+    "buddycards": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -1952,6 +1960,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.buddycards": "Buddycards",
         f"text.autoconfig.{MOD_ID}.category.overworldnetherite": "Sky's Overworld Netherite",
         f"text.autoconfig.{MOD_ID}.category.valoria": "Valoria",
         f"text.autoconfig.{MOD_ID}.category.thedeepvoid": "The Deep Void",
@@ -2017,6 +2026,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.buddycards": "Buddycards: variants",
+        f"text.autoconfig.{MOD_ID}.option.buddycards.@Tooltip":
+            "Generate host-matched luminis ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.overworldNetherite": "Sky's Overworld Netherite: variants",
         f"text.autoconfig.{MOD_ID}.option.overworldNetherite.@Tooltip":

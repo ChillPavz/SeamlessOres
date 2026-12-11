@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_buddycards_luminis_ore",
+      "required": false
+    }
+  ]
+}

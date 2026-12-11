@@ -17,6 +17,9 @@ Bigger Reactors by RogueLogix, gizmocodes, Ridanisaurus, LGPL-2.1:
 Bronze by Khazoda, GPL-3.0:
   assets/seamlessores/textures/block/bronze_tin_overlay.png
 
+Buddycards by Wildcard, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/buddycards_luminis_overlay.png
+
 Clutter by EmilSG, MIT:
   assets/seamlessores/textures/block/clutter_silver_overlay.png
 

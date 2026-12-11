@@ -119,6 +119,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("clutter", "clutter");
         MOD_CATEGORIES.put("simpleores", "simpleores");
         MOD_CATEGORIES.put("overworld_netherite_ore", "overworldnetherite");
+        MOD_CATEGORIES.put("buddycards", "buddycards");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

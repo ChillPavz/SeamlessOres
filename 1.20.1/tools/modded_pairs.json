@@ -211,6 +211,13 @@
     "bronze:deepslate_tin_ore_block"
    ]
   },
+  "buddycards_luminis": {
+   "mod": "buddycards",
+   "forms": [
+    "buddycards:luminis_ore",
+    "buddycards:deepslate_luminis_ore"
+   ]
+  },
   "carmot": {
    "mod": "mythicmetals",
    "forms": [
@@ -6387,6 +6394,12 @@
     ],
     "rate": 16.39
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.25
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -7140,6 +7153,12 @@
      "1.20.1 fabric"
     ],
     "rate": 74.19
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.88
    },
    "carmot": {
     "where": [
@@ -8196,6 +8215,12 @@
     ],
     "rate": 74.19
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.64
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -9251,6 +9276,12 @@
     ],
     "rate": 98.57
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.13
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -10305,6 +10336,12 @@
      "1.20.1 fabric"
     ],
     "rate": 64.3
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.57
    },
    "carmot": {
     "where": [
@@ -11689,6 +11726,12 @@
     ],
     "rate": 62.23
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.35
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -12897,6 +12940,12 @@
     ],
     "rate": 70.15
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.35
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -13920,6 +13969,12 @@
     ],
     "rate": 1.14
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.32
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -14659,6 +14714,12 @@
      "1.20.1 forge"
     ],
     "rate": 69.75
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 141.68
    },
    "cgs_lead": {
     "where": [
@@ -15412,6 +15473,12 @@
     ],
     "rate": 4.57
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.29
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -16163,6 +16230,12 @@
      "1.20.1 forge"
     ],
     "rate": 48.67
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 87.41
    },
    "cgs_lead": {
     "where": [
@@ -19858,6 +19931,12 @@
     ],
     "rate": 25.22
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.02
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -20913,6 +20992,12 @@
     ],
     "rate": 25.22
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.02
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -21967,6 +22052,12 @@
      "1.20.1 fabric"
     ],
     "rate": 25.22
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.02
    },
    "carmot": {
     "where": [
@@ -23181,6 +23272,12 @@
     ],
     "rate": 61.54
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.53
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -24168,6 +24265,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.87
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.91
    },
    "carmot": {
     "where": [
@@ -25205,6 +25308,12 @@
      "1.20.1 fabric"
     ],
     "rate": 43.46
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.79
    },
    "carmot": {
     "where": [
@@ -26260,6 +26369,12 @@
      "1.20.1 fabric"
     ],
     "rate": 27.56
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.79
    },
    "carmot": {
     "where": [
@@ -27371,6 +27486,12 @@
      "1.20.1 fabric"
     ],
     "rate": 22.55
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.12
    },
    "carmot": {
     "where": [
@@ -35144,6 +35265,12 @@
     ],
     "rate": 10.53
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.24
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -35920,6 +36047,12 @@
     ],
     "rate": 10.53
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.24
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -36695,6 +36828,12 @@
      "1.20.1 forge"
     ],
     "rate": 10.53
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.24
    },
    "cgs_lead": {
     "where": [
@@ -37717,6 +37856,12 @@
     ],
     "rate": 73.3
    },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.55
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -38715,6 +38860,12 @@
      "1.20.1 fabric"
     ],
     "rate": 10.99
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.08
    },
    "carmot": {
     "where": [
@@ -40626,6 +40777,12 @@
      "1.20.1 fabric"
     ],
     "rate": 109.51
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.78
    },
    "carmot": {
     "where": [
