@@ -212,6 +212,9 @@ public final class SeamlessOresConfig {
     /** Whether SimpleOres variants generate. Pure restyle. */
     public static boolean simpleOres = true;
 
+    /** Whether Butchery variants generate. Pure restyle. */
+    public static boolean butchery = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -257,6 +260,7 @@ public final class SeamlessOresConfig {
             case "gemsandcrystals" -> gemsAndCrystals;
             case "stellaris" -> stellaris;
             case "simpleores" -> simpleOres;
+            case "butchery" -> butchery;
             default -> true;
         };
     }
@@ -456,6 +460,7 @@ public final class SeamlessOresConfig {
         public boolean gemsAndCrystals = true;
         public boolean stellaris = true;
         public boolean simpleOres = true;
+        public boolean butchery = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -523,6 +528,7 @@ public final class SeamlessOresConfig {
         gemsAndCrystals = values.gemsAndCrystals;
         stellaris = values.stellaris;
         simpleOres = values.simpleOres;
+        butchery = values.butchery;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

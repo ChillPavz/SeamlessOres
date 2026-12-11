@@ -218,6 +218,13 @@
     "buddycards:deepslate_luminis_ore"
    ]
   },
+  "butchery_sulfur": {
+   "mod": "butchery",
+   "forms": [
+    "butchery:sulfur_ore",
+    "butchery:deepslate_sulfur_ore"
+   ]
+  },
   "carmot": {
    "mod": "mythicmetals",
    "forms": [
@@ -1620,6 +1627,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.15
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.16
    },
    "cgs_lead": {
     "where": [
@@ -6400,6 +6413,12 @@
     ],
     "rate": 17.25
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.19
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -7159,6 +7178,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.88
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.2
    },
    "carmot": {
     "where": [
@@ -8221,6 +8246,12 @@
     ],
     "rate": 12.64
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.93
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -9282,6 +9313,12 @@
     ],
     "rate": 13.13
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.24
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -10342,6 +10379,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.57
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.38
    },
    "carmot": {
     "where": [
@@ -11732,6 +11775,12 @@
     ],
     "rate": 11.35
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.12
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -12946,6 +12995,12 @@
     ],
     "rate": 9.35
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.87
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -13975,6 +14030,12 @@
     ],
     "rate": 2.32
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.55
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -14720,6 +14781,12 @@
      "1.20.1 forge"
     ],
     "rate": 141.68
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.35
    },
    "cgs_lead": {
     "where": [
@@ -15479,6 +15546,12 @@
     ],
     "rate": 9.29
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.19
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -16237,6 +16310,12 @@
     ],
     "rate": 87.41
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.93
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -16964,6 +17043,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.16
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.58
    },
    "cgs_lead": {
     "where": [
@@ -17743,6 +17828,12 @@
     ],
     "rate": 0.51
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.17
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -18370,6 +18461,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.36
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.87
    },
    "cgs_lead": {
     "where": [
@@ -19405,6 +19502,12 @@
     ],
     "rate": 21.24
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.42
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -19936,6 +20039,12 @@
      "1.20.1 forge"
     ],
     "rate": 5.02
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.3
    },
    "carmot": {
     "where": [
@@ -20998,6 +21107,12 @@
     ],
     "rate": 5.02
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.3
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -22058,6 +22173,12 @@
      "1.20.1 forge"
     ],
     "rate": 5.02
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.3
    },
    "carmot": {
     "where": [
@@ -23278,6 +23399,12 @@
     ],
     "rate": 0.53
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.22
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -24271,6 +24398,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.91
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.37
    },
    "carmot": {
     "where": [
@@ -25314,6 +25447,12 @@
      "1.20.1 forge"
     ],
     "rate": 5.79
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.63
    },
    "carmot": {
     "where": [
@@ -26375,6 +26514,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.79
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.15
    },
    "carmot": {
     "where": [
@@ -27492,6 +27637,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.12
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.73
    },
    "carmot": {
     "where": [
@@ -28744,6 +28895,12 @@
      "1.20.1 fabric"
     ],
     "rate": 59.65
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.65
    },
    "cgs_lead": {
     "where": [
@@ -32300,6 +32457,12 @@
     ],
     "rate": 22.55
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.08
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -32986,6 +33149,12 @@
     ],
     "rate": 65.78
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.91
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -33671,6 +33840,12 @@
      "1.20.1 forge"
     ],
     "rate": 22.55
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.08
    },
    "cgs_lead": {
     "where": [
@@ -34377,6 +34552,12 @@
      "1.20.1 fabric"
     ],
     "rate": 61.17
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.11
    },
    "carmot": {
     "where": [
@@ -35271,6 +35452,12 @@
     ],
     "rate": 12.24
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.68
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -36053,6 +36240,12 @@
     ],
     "rate": 12.24
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.68
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -36834,6 +37027,12 @@
      "1.20.1 forge"
     ],
     "rate": 12.24
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.68
    },
    "cgs_lead": {
     "where": [
@@ -37862,6 +38061,12 @@
     ],
     "rate": 22.55
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.57
+   },
    "carmot": {
     "where": [
      "1.20.1 fabric"
@@ -38866,6 +39071,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.08
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.96
    },
    "carmot": {
     "where": [
@@ -40783,6 +40994,12 @@
      "1.20.1 forge"
     ],
     "rate": 18.78
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.69
    },
    "carmot": {
     "where": [

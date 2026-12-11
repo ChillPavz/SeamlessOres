@@ -1,5 +1,9 @@
 {
   "values": [
+    {
+      "id": "seamlessores:andesite_butchery_sulfur_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_copper_ore",
     {
@@ -2918,6 +2922,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_techreborn_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_butchery_sulfur_ore",
       "required": false
     },
     "seamlessores:tuff_coal_ore",

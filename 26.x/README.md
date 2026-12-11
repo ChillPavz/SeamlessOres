@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**858 blocks** in the `seamlessores` namespace.
+**860 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -319,6 +319,12 @@ touching ore of the same type across different host stones.
 |---|---|
 | Onyx | `blackstone_simpleores_onyx_ore` |
 
+**Butchery, Overworld, requires `butchery`**
+
+| | andesite | tuff |
+|---|---|---|
+| Sulfur | `andesite_butchery_sulfur_ore` | `tuff_butchery_sulfur_ore` |
+
 A variant is registered only when the mod that owns its ore is installed, so how many of
 these (in the game's own rock) you can actually see depends on which mods have a build for
 your loader at your Minecraft version:
@@ -326,7 +332,7 @@ your loader at your Minecraft version:
 | Minecraft | Loader | Blocks | Supported mods available here |
 |---|---|---|---|
 | 26.1 to 26.1.2 | Fabric | 181 | BetterNether, Bronze, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Metals, SimpleOres, Stellaris, Tech Reborn, The Lead Age, The Silver Age |
-| 26.1 to 26.1.2 | NeoForge | 176 | Bronze, Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Ice and Fire, Mystical Agriculture, Occultism, Powah, Railcraft Reborn, Silent Gear, Silent's Gems, SimpleOres, Stellaris, The Lead Age, The Silver Age, Theurgy |
+| 26.1 to 26.1.2 | NeoForge | 178 | Bronze, Butchery, Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Ice and Fire, Mystical Agriculture, Occultism, Powah, Railcraft Reborn, Silent Gear, Silent's Gems, SimpleOres, Stellaris, The Lead Age, The Silver Age, Theurgy |
 | 26.2 | Fabric | 161 | BetterNether, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
 | 26.2 | NeoForge | 166 | Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
 | 26.3 | Fabric | 125 | BetterNether, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
@@ -766,7 +772,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 858 blocks takes **127 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 860 blocks takes **128 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -774,7 +780,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `kyber` `lapis` `lead` `lithium` `manganese` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `white_diamond` `zinc`
+`adamantite` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `kyber` `lapis` `lead` `lithium` `manganese` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `white_diamond` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its
@@ -886,6 +892,7 @@ is theirs and is used under the licence shown:
 | Gems and Crystals | Coliwogg | MIT |
 | Stellaris | Exodus Studio | MIT |
 | SimpleOres | AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem | LGPL-3.0 |
+| Butchery | Jmods | All Rights Reserved, used with permission |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.

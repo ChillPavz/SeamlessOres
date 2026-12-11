@@ -300,6 +300,9 @@ public final class SeamlessOresConfig {
     /** Whether Buddycards variants generate. Pure restyle. */
     public static boolean buddycards = true;
 
+    /** Whether Butchery variants generate. Pure restyle. */
+    public static boolean butchery = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -371,6 +374,7 @@ public final class SeamlessOresConfig {
             case "simpleores" -> simpleOres;
             case "overworld_netherite_ore" -> overworldNetherite;
             case "buddycards" -> buddycards;
+            case "butchery" -> butchery;
             default -> true;
         };
     }
@@ -596,6 +600,7 @@ public final class SeamlessOresConfig {
         public boolean simpleOres = true;
         public boolean overworldNetherite = true;
         public boolean buddycards = true;
+        public boolean butchery = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -689,6 +694,7 @@ public final class SeamlessOresConfig {
         simpleOres = values.simpleOres;
         overworldNetherite = values.overworldNetherite;
         buddycards = values.buddycards;
+        butchery = values.butchery;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

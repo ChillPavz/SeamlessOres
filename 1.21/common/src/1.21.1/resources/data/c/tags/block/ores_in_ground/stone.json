@@ -1064,6 +1064,10 @@
       "id": "seamlessores:andesite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_butchery_sulfur_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
@@ -1896,6 +1900,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -2145,6 +2153,10 @@
     },
     {
       "id": "seamlessores:create_scoria_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_butchery_sulfur_ore",
       "required": false
     },
     {
@@ -2588,6 +2600,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -2845,6 +2861,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_butchery_sulfur_ore",
       "required": false
     },
     {
@@ -3345,6 +3365,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_butchery_sulfur_ore",
       "required": false
     },
     {
@@ -3941,6 +3965,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_butchery_sulfur_ore",
       "required": false
     },
     {
@@ -4921,6 +4949,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_butchery_sulfur_ore",
       "required": false
     },
     {
@@ -6828,6 +6860,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_mythicmetals_osmium_ore",
       "required": false
     },
@@ -7196,6 +7232,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_mythicmetals_aquarium_ore",
       "required": false
     },
@@ -7244,6 +7284,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_mythicmetals_aquarium_ore",
       "required": false
     },
@@ -7289,6 +7333,10 @@
     },
     {
       "id": "seamlessores:galosphere_pastel_pink_salt_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_butchery_sulfur_ore",
       "required": false
     },
     {

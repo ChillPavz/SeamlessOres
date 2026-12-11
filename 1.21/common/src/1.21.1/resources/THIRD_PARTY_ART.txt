@@ -24,6 +24,9 @@ Bronze by Khazoda, GPL-3.0:
 Buddycards by Wildcard, All Rights Reserved, used with permission:
   assets/seamlessores/textures/block/buddycards_luminis_overlay.png
 
+Butchery by Jmods, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/butchery_sulfur_overlay.png
+
 Clutter by EmilSG, MIT:
   assets/seamlessores/textures/block/clutter_silver_overlay.png
 

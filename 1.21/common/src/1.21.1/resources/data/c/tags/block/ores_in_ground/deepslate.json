@@ -373,6 +373,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -630,6 +634,10 @@
     },
     {
       "id": "seamlessores:blackstone_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_butchery_sulfur_ore",
       "required": false
     },
     {
@@ -1346,6 +1354,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_butchery_sulfur_ore",
       "required": false
     },
     {

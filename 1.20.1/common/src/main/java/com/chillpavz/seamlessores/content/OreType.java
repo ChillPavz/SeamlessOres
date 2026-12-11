@@ -1557,6 +1557,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(2, 5), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
+    // --- Butchery (mod id butchery, All Rights Reserved, used with permission, 20 Nov 2026): sulfur, from a feature of its own on the ore configuration. Forge at 1.20.1, NeoForge at 1.21.1 and 26.1 ---
+    public static final OreType BTC_SULFUR = ore(
+            "butchery_sulfur", "butchery_sulfur", null, "butchery",
+            of("butchery", "sulfur_ore"), of("butchery", "deepslate_sulfur_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1628,7 +1635,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     TDV_BISMUTH, TDV_LAVENDITE, TDV_ONYX, TDV_SULFUR, TDV_VOIDRIUM,
                     VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
                     SON_ANCIENT_DEBRIS,
-                    BDC_LUMINIS);
+                    BDC_LUMINIS,
+                    BTC_SULFUR);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

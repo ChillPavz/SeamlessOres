@@ -140,6 +140,7 @@ PROFILES = {
             "gemsandcrystals": pick("gemsandcrystals", "26.1.2", "neoforge"),
             "stellaris": pick("stellaris", "26.1.2", "neoforge"),
             "simpleores": pick("simpleores", "26.1.2", "neoforge"),
+            "butchery": pick("butchery", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -171,6 +172,7 @@ PROFILES = {
             "gemsandcrystals": ('fabric', 'neoforge'),
             "stellaris": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
+            "butchery": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -205,6 +207,7 @@ PROFILES = {
             "gemsandcrystals": pick("gemsandcrystals", "26.2", "neoforge"),
             "stellaris": pick("stellaris", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "simpleores": pick("simpleores", "26.2", "neoforge"),
+            "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -264,6 +267,7 @@ PROFILES = {
             "gemsandcrystals": pick("gemsandcrystals", "26.3", "neoforge"),
             "stellaris": pick("stellaris", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "simpleores": pick("simpleores", "26.3", "neoforge"),
+            "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
         },
         "available": {
             "powah": ("neoforge",),
@@ -551,6 +555,8 @@ MODS = {
                        "licence": "MIT", "author": "Exodus Studio"},
     "simpleores": {"display": "SimpleOres", "category": "simpleores",
                        "licence": "LGPL-3.0", "author": "AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem"},
+    "butchery": {"display": "Butchery", "category": "butchery",
+                       "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
 }
 
 ORE_DEFS = [
@@ -1068,6 +1074,10 @@ ORE_DEFS = [
     {"name": "simpleores_onyx", "overlay": "simpleores_onyx", "skip_hosts": ["basalt"], "source": "onyx_ore", "base": "netherrack",
      "mod": "simpleores",
      "tiers": {"nether": "onyx_ore"}},
+    # --- Butchery (mod id butchery, All Rights Reserved, used with permission, 20 Nov 2026): sulfur, from a feature of its own on the ore configuration. Forge at 1.20.1, NeoForge at 1.21.1 and 26.1 ---
+    {"name": "butchery_sulfur", "overlay": "butchery_sulfur", "source": "sulfur_ore", "base": "stone",
+     "mod": "butchery",
+     "tiers": {"stone": "sulfur_ore", "deepslate": "deepslate_sulfur_ore"}},
 ]
 
 # A translucent ore takes the colour of the rock behind it: a host with no hand-made overlay of its own gets
@@ -1165,6 +1175,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "gemsandcrystals": ('fabric', 'neoforge'),
     "stellaris": ('fabric', 'neoforge'),
     "simpleores": ('fabric', 'neoforge'),
+    "butchery": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1331,6 +1342,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
         f"text.autoconfig.{MOD_ID}.category.stellaris": "Stellaris",
         f"text.autoconfig.{MOD_ID}.category.gemsandcrystals": "Gems and Crystals",
@@ -1362,6 +1374,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.butchery": "Butchery: variants",
+        f"text.autoconfig.{MOD_ID}.option.butchery.@Tooltip":
+            "Generate host-matched sulfur ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.simpleOres": "SimpleOres: variants",
         f"text.autoconfig.{MOD_ID}.option.simpleOres.@Tooltip":

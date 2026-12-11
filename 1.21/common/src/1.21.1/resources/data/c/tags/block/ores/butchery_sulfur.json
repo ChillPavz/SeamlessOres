@@ -1,0 +1,64 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:andesite_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_butchery_sulfur_ore",
+      "required": false
+    }
+  ]
+}

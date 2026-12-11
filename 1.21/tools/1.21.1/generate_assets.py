@@ -170,7 +170,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "clutter": jar("clutter-1.21.1-0.6.7.jar"),
             "simpleores": pick("simpleores", "1.21.1", "neoforge"),
             "overworld_netherite_ore": pick("overworld_netherite_ore", "1.21.1", "neoforge"),
-            "buddycards": pick("buddycards", "1.21.1", "neoforge")}
+            "buddycards": pick("buddycards", "1.21.1", "neoforge"),
+            "butchery": pick("butchery", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -489,6 +490,8 @@ MODS = {
                        "licence": "CC BY-NC 3.0, used with permission", "author": "SkyMods"},
     "buddycards": {"display": "Buddycards", "category": "buddycards",
                        "licence": "All Rights Reserved, used with permission", "author": "Wildcard"},
+    "butchery": {"display": "Butchery", "category": "butchery",
+                       "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
 }
 
 ORE_DEFS = [
@@ -1427,6 +1430,10 @@ ORE_DEFS = [
     {"name": "buddycards_luminis", "overlay": "buddycards_luminis", "deepslate_overlay": "buddycards_luminis_deepslate", "source": "luminis_ore", "base": "stone",
      "mod": "buddycards",
      "tiers": {"stone": "luminis_ore", "deepslate": "deepslate_luminis_ore"}},
+    # --- Butchery (mod id butchery, All Rights Reserved, used with permission, 20 Nov 2026): sulfur, from a feature of its own on the ore configuration. Forge at 1.20.1, NeoForge at 1.21.1 and 26.1 ---
+    {"name": "butchery_sulfur", "overlay": "butchery_sulfur", "source": "sulfur_ore", "base": "stone",
+     "mod": "butchery",
+     "tiers": {"stone": "sulfur_ore", "deepslate": "deepslate_sulfur_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1583,6 +1590,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "simpleores": ('fabric', 'neoforge'),
     "overworld_netherite_ore": ('neoforge',),
     "buddycards": ('neoforge',),
+    "butchery": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1694,6 +1702,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.buddycards": "Buddycards",
         f"text.autoconfig.{MOD_ID}.category.overworldnetherite": "Sky's Overworld Netherite",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
@@ -1749,6 +1758,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.butchery": "Butchery: variants",
+        f"text.autoconfig.{MOD_ID}.option.butchery.@Tooltip":
+            "Generate host-matched sulfur ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.buddycards": "Buddycards: variants",
         f"text.autoconfig.{MOD_ID}.option.buddycards.@Tooltip":

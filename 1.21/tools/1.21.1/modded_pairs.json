@@ -220,6 +220,13 @@
     "buddycards:deepslate_luminis_ore"
    ]
   },
+  "butchery_sulfur": {
+   "mod": "butchery",
+   "forms": [
+    "butchery:sulfur_ore",
+    "butchery:deepslate_sulfur_ore"
+   ]
+  },
   "carmot": {
    "mod": "mythicmetals",
    "forms": [
@@ -1584,6 +1591,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.88
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
    },
    "cgs_lead": {
     "where": [
@@ -5587,6 +5600,12 @@
     ],
     "rate": 17.25
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.19
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -6296,6 +6315,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.88
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.2
    },
    "cgs_lead": {
     "where": [
@@ -7061,6 +7086,12 @@
     ],
     "rate": 12.64
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.93
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -7825,6 +7856,12 @@
     ],
     "rate": 13.13
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.24
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -8588,6 +8625,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.57
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
    },
    "cgs_lead": {
     "where": [
@@ -9499,6 +9542,12 @@
     ],
     "rate": 11.35
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.12
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -10377,6 +10426,12 @@
     ],
     "rate": 9.35
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.87
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -11141,6 +11196,12 @@
     ],
     "rate": 2.32
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.55
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -11844,6 +11905,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 141.68
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.35
    },
    "cgs_lead": {
     "where": [
@@ -12579,6 +12646,12 @@
     ],
     "rate": 9.29
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.19
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -13307,6 +13380,12 @@
     ],
     "rate": 17.48
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.99
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -14022,6 +14101,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 41.74
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.69
    },
    "cgs_lead": {
     "where": [
@@ -14855,6 +14940,12 @@
     ],
     "rate": 5.16
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -15417,6 +15508,12 @@
     ],
     "rate": 11.59
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.44
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -15904,6 +16001,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 151.7
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.42
    },
    "cgs_lead": {
     "where": [
@@ -16460,6 +16563,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.02
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.3
    },
    "carmot": {
     "where": [
@@ -17416,6 +17525,12 @@
     ],
     "rate": 5.02
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.3
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -18370,6 +18485,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.02
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.3
    },
    "carmot": {
     "where": [
@@ -20137,6 +20258,12 @@
     ],
     "rate": 0.91
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -21042,6 +21169,12 @@
     ],
     "rate": 5.79
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.63
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -21805,6 +21938,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.79
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.15
    },
    "cgs_lead": {
     "where": [
@@ -22581,6 +22720,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.12
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.73
    },
    "cgs_lead": {
     "where": [
@@ -23523,6 +23668,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 59.65
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.65
    },
    "cgs_lead": {
     "where": [
@@ -25287,6 +25438,12 @@
     ],
     "rate": 1.09
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.5
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -26200,6 +26357,12 @@
     ],
     "rate": 1.09
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.5
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -27093,6 +27256,12 @@
     ],
     "rate": 469.5
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.08
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -27767,6 +27936,12 @@
     ],
     "rate": 1369.38
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.91
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -28440,6 +28615,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 782.5
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.81
    },
    "cgs_lead": {
     "where": [
@@ -30437,6 +30618,12 @@
     ],
     "rate": 61.17
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.11
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -31104,6 +31291,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.24
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.68
    },
    "cgs_lead": {
     "where": [
@@ -31869,6 +32062,12 @@
     ],
     "rate": 12.24
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.68
+   },
    "cgs_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -32632,6 +32831,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.24
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.68
    },
    "cgs_lead": {
     "where": [
@@ -33699,6 +33904,12 @@
     ],
     "rate": 22.55
    },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.57
+   },
    "carmot": {
     "where": [
      "1.21.1 fabric"
@@ -34592,6 +34803,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.08
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.96
    },
    "carmot": {
     "where": [
@@ -36723,6 +36940,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.78
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.69
    },
    "carmot": {
     "where": [

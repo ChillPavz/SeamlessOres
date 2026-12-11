@@ -12,6 +12,9 @@ BetterNether by quiqueck, paulevs, MIT:
 Bronze by Khazoda, GPL-3.0:
   assets/seamlessores/textures/block/bronze_tin_overlay.png
 
+Butchery by Jmods, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/butchery_sulfur_overlay.png
+
 Create, MIT:
   assets/seamlessores/textures/block/zinc_overlay.png
 
