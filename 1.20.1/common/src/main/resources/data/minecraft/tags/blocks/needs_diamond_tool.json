@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_things_gleaming_ore",
       "required": false
     },
@@ -46,6 +50,10 @@
     },
     {
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_terramity_dimlite_ore",
       "required": false
     },
     {
@@ -105,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_terramity_dimlite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_electrodynamics_uranium_ore",
       "required": false
     },
@@ -137,6 +149,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_terramity_daemonium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_carnelian_nether_ore",
       "required": false
     },
@@ -162,6 +182,14 @@
     },
     {
       "id": "seamlessores:blackstone_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_daemonium_ore",
       "required": false
     },
     {
@@ -218,6 +246,10 @@
     },
     {
       "id": "seamlessores:create_scorchia_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_terramity_daemonium_ore",
       "required": false
     },
     {
@@ -330,6 +362,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_terramity_daemonium_ore",
       "required": false
     },
     {
@@ -510,6 +546,18 @@
     },
     {
       "id": "seamlessores:betterend_virid_jadestone_techreborn_sodalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:enlightened_end_palerock_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_terramity_nether_iridium_ore",
       "required": false
     }
   ]

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 9,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "seamlessores:twigs_bloodstone_terramity_daemonium_ore"
+  },
+  "result": "terramity:daemonium"
+}

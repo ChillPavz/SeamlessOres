@@ -154,6 +154,18 @@
       "id": "seamlessores:basalt_divinerpg_bloodgem_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_terramity_daemonium_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -309,6 +321,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_nether_gold_ore",
       "required": false
     },
@@ -426,6 +450,14 @@
     },
     {
       "id": "seamlessores:create_scorchia_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_terramity_daemonium_ore",
       "required": false
     },
     {
@@ -549,6 +581,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_nether_gold_ore",
       "required": false
     },
@@ -666,6 +702,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_terramity_nether_ruby_ore",
       "required": false
     },
     {
@@ -793,7 +833,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_bloodstone_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_sapphire_schist_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:enlightened_end_palerock_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_terramity_nether_iridium_ore",
       "required": false
     }
   ]

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 5,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:legendary_monsters_enderstone_terramity_end_onyx_ore"
+  },
+  "result": "terramity:onyx"
+}

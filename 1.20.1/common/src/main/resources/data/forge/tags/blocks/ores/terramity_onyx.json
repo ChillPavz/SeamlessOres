@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:outer_end_violite_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_rose_tangled_violite_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_mint_tangled_violite_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_cobalt_tangled_violite_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_slipstone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_arkan_terramity_end_onyx_ore",
+      "required": false
+    }
+  ]
+}

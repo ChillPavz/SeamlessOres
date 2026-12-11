@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_terramity_nether_ruby_ore",
+      "required": false
+    }
+  ]
+}

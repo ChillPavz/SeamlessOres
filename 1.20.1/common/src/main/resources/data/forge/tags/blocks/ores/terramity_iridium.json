@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:enlightened_end_palerock_terramity_nether_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_terramity_nether_iridium_ore",
+      "required": false
+    }
+  ]
+}

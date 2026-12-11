@@ -5,7 +5,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_silentcompat_arcmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_terramity_dimlite_ore",
       "required": false
     },
     {
@@ -17,7 +25,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentcompat_voidmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_terramity_daemonium_ore",
       "required": false
     },
     {
@@ -26,6 +50,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_silentcompat_arcmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_terramity_daemonium_ore",
       "required": false
     },
     {

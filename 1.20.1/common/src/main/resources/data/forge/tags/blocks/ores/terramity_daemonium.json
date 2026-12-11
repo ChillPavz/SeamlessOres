@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_terramity_daemonium_ore",
+      "required": false
+    }
+  ]
+}

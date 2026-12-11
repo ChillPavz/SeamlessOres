@@ -260,6 +260,10 @@
       "id": "seamlessores:granite_samurai_dynasty_silver_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_terramity_topaz_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     "seamlessores:diorite_diamond_ore",
     "seamlessores:diorite_emerald_ore",
@@ -1084,6 +1088,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -1157,6 +1165,10 @@
     },
     {
       "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_nether_ruby_ore",
       "required": false
     },
     {
@@ -1832,6 +1844,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_gold_ore",
       "required": false
     },
@@ -2065,6 +2081,10 @@
     },
     {
       "id": "seamlessores:create_scoria_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_terramity_nether_ruby_ore",
       "required": false
     },
     {
@@ -2429,6 +2449,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_terramity_nether_ruby_ore",
       "required": false
     },
     {
@@ -3173,6 +3197,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_miningmaster_power_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_terramity_nether_ruby_ore",
       "required": false
     },
     {
@@ -5648,6 +5676,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:outer_end_violite_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:outer_end_rose_tangled_violite_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -5665,6 +5697,10 @@
     },
     {
       "id": "seamlessores:outer_end_rose_tangled_violite_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_rose_tangled_violite_terramity_end_onyx_ore",
       "required": false
     },
     {
@@ -5688,6 +5724,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:outer_end_mint_tangled_violite_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:outer_end_cobalt_tangled_violite_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -5705,6 +5745,10 @@
     },
     {
       "id": "seamlessores:outer_end_cobalt_tangled_violite_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_cobalt_tangled_violite_terramity_end_onyx_ore",
       "required": false
     },
     {
@@ -5733,6 +5777,10 @@
     },
     {
       "id": "seamlessores:outer_end_ancient_stone_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_terramity_end_onyx_ore",
       "required": false
     },
     {
@@ -5768,6 +5816,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:legendary_monsters_enderstone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopstone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -5793,6 +5845,10 @@
     },
     {
       "id": "seamlessores:unusualend_gloopstone_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_terramity_end_onyx_ore",
       "required": false
     },
     {
@@ -5824,6 +5880,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gloopslate_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_warped_stone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -5841,6 +5901,10 @@
     },
     {
       "id": "seamlessores:unusualend_warped_stone_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_terramity_end_onyx_ore",
       "required": false
     },
     {
@@ -5872,6 +5936,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gneiss_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_raw_purpur_block_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -5889,6 +5957,10 @@
     },
     {
       "id": "seamlessores:unusualend_raw_purpur_block_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_terramity_end_onyx_ore",
       "required": false
     },
     {
@@ -5920,6 +5992,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:endlessbiomes_slipstone_terramity_end_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:endlessbiomes_arkan_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -5945,6 +6021,10 @@
     },
     {
       "id": "seamlessores:endlessbiomes_arkan_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_arkan_terramity_end_onyx_ore",
       "required": false
     }
   ]

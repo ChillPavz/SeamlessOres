@@ -469,6 +469,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_terramity_dimlite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },

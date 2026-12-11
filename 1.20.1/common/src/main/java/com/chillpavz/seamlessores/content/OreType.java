@@ -1693,6 +1693,41 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(4.0F, 10.0F);
 
+    // --- Terramity (mod id terramity, All Rights Reserved, used with permission, 19 Nov 2026): sapphire and topaz in stone and deepslate, dimlite (one deepslate-looking block) in the game's rock, iridium in the Nether and the End, ruby and daemonium in netherrack, onyx in end stone. Its deepslate-only and bedrock ores take no variants. Forge at 1.20.1 ---
+    public static final OreType TRM_SAPPHIRE = ore(
+            "terramity_sapphire", "terramity_sapphire", null, "terramity",
+            of("terramity", "sapphire_ore"), of("terramity", "deepslate_sapphire_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.5F, 8.7F, 6.0F, 8.7F);
+    public static final OreType TRM_TOPAZ = ore(
+            "terramity_topaz", "terramity_topaz", null, "terramity",
+            of("terramity", "topaz_ore"), of("terramity", "deepslate_topaz_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.5F, 8.7F, 6.0F, 8.7F);
+    public static final OreType TRM_DIMLITE = ore(
+            "terramity_dimlite", "terramity_dimlite", null, "terramity",
+            of("terramity", "deepslate_dimlite_ore"), of("terramity", "deepslate_dimlite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(20.0F, 1200.0F, 20.0F, 1200.0F);
+    public static final OreType TRM_IRIDIUM = new OreType(
+            "terramity_iridium", "terramity_iridium", "terramity_iridium", null, "terramity", null, null, null,
+            NONE, null, false, Set.of(), null, of("terramity", "end_iridium_ore"))
+            .withStrength(35.0F, 1200.0F);
+    public static final OreType TRM_RUBY = ore(
+            "terramity_ruby", "terramity_ruby", null, "terramity",
+            null, null, of("terramity", "nether_ruby_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(4.5F, 8.7F);
+    public static final OreType TRM_DAEMONIUM = ore(
+            "terramity_daemonium", "terramity_daemonium", null, "terramity",
+            null, null, of("terramity", "daemonium_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(20.0F, 50.0F);
+    public static final OreType TRM_ONYX = new OreType(
+            "terramity_onyx", "terramity_onyx", "terramity_onyx", null, "terramity", null, null, null,
+            NONE, null, false, Set.of(), null, of("terramity", "end_onyx_ore"))
+            .withStrength(6.0F, 8.7F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1773,7 +1808,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     ENL_IRRADIUM, ENL_MALACHITE,
                     FOS_AMBER,
                     SMD_JADE, SMD_AQUAMARINE, SMD_ONYX, SMD_RUBY, SMD_SILVER,
-                    SVI_SULFUR, SVI_STEELLIUM);
+                    SVI_SULFUR, SVI_STEELLIUM,
+                    TRM_SAPPHIRE, TRM_TOPAZ, TRM_DIMLITE, TRM_IRIDIUM, TRM_RUBY, TRM_DAEMONIUM, TRM_ONYX);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

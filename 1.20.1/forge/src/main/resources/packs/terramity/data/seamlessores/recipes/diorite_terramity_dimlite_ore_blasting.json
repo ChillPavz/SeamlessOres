@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 7,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:diorite_terramity_dimlite_ore"
+  },
+  "result": "terramity:untapped_dimlite"
+}

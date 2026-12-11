@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 5,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:twigs_bloodstone_terramity_nether_ruby_ore"
+  },
+  "result": "terramity:ruby"
+}

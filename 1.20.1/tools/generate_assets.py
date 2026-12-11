@@ -222,7 +222,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "divinerpg": pick("divinerpg", "1.20.1", "forge"),
             "fossil": pick("fossil", "1.20.1", "forge"),
             "samurai_dynasty": pick("samurai_dynasty", "1.20.1", "forge"),
-            "survival_instinct": pick("survival_instinct", "1.20.1", "forge")}
+            "survival_instinct": pick("survival_instinct", "1.20.1", "forge"),
+            "terramity": pick("terramity", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -586,6 +587,8 @@ MODS = {
                        "licence": "LGPL-3.0, used with permission", "author": "VeroxUniverse"},
     "survival_instinct": {"display": "Survival Instinct", "category": "survivalinstinct",
                        "licence": "Academic Free License 3.0, used with permission", "author": "Tohirogosu"},
+    "terramity": {"display": "Terramity", "category": "terramity",
+                       "licence": "All Rights Reserved, used with permission", "author": "Aurukel"},
 }
 
 ORE_DEFS = [
@@ -1731,6 +1734,28 @@ ORE_DEFS = [
     {"name": "survival_instinct_steellium", "overlay": "survival_instinct_steellium", "source": "steellium_ore", "base": "stone",
      "mod": "survival_instinct",
      "tiers": {"stone": "steellium_ore"}},
+    # --- Terramity (mod id terramity, All Rights Reserved, used with permission, 19 Nov 2026): sapphire and topaz in stone and deepslate, dimlite (one deepslate-looking block) in the game's rock, iridium in the Nether and the End, ruby and daemonium in netherrack, onyx in end stone. Its deepslate-only and bedrock ores take no variants. Forge at 1.20.1 ---
+    {"name": "terramity_sapphire", "overlay": "terramity_sapphire", "source": "sapphire_ore", "base": "stone",
+     "mod": "terramity",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "deepslate_sapphire_ore"}},
+    {"name": "terramity_topaz", "overlay": "terramity_topaz", "source": "topaz_ore", "base": "stone",
+     "mod": "terramity",
+     "tiers": {"stone": "topaz_ore", "deepslate": "deepslate_topaz_ore"}},
+    {"name": "terramity_dimlite", "overlay": "terramity_dimlite", "source": "deepslate_dimlite_ore", "base": "stone",
+     "mod": "terramity",
+     "tiers": {"stone": "deepslate_dimlite_ore", "deepslate": "deepslate_dimlite_ore"}},
+    {"name": "terramity_iridium", "overlay": "terramity_iridium", "source": "nether_iridium_ore", "base": "netherrack",
+     "mod": "terramity",
+     "tiers": {"nether": "nether_iridium_ore", "end": "end_iridium_ore"}},
+    {"name": "terramity_ruby", "overlay": "terramity_ruby", "source": "nether_ruby_ore", "base": "netherrack",
+     "mod": "terramity",
+     "tiers": {"nether": "nether_ruby_ore"}},
+    {"name": "terramity_daemonium", "overlay": "terramity_daemonium", "source": "daemonium_ore", "base": "netherrack",
+     "mod": "terramity",
+     "tiers": {"nether": "daemonium_ore"}},
+    {"name": "terramity_onyx", "overlay": "terramity_onyx", "source": "end_onyx_ore", "base": "end_stone",
+     "mod": "terramity",
+     "tiers": {"end": "end_onyx_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1920,6 +1945,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "fossil": ('fabric', 'forge'),
     "samurai_dynasty": ('forge',),
     "survival_instinct": ('forge',),
+    "terramity": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2066,6 +2092,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.terramity": "Terramity",
         f"text.autoconfig.{MOD_ID}.category.survivalinstinct": "Survival Instinct",
         f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.fossil": "Fossils and Archeology: Revival",
@@ -2140,6 +2167,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.terramity": "Terramity: variants",
+        f"text.autoconfig.{MOD_ID}.option.terramity.@Tooltip":
+            "Generate host-matched sapphire, topaz, dimlite, iridium, ruby, daemonium and onyx ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.survivalInstinct": "Survival Instinct: variants",
         f"text.autoconfig.{MOD_ID}.option.survivalInstinct.@Tooltip":

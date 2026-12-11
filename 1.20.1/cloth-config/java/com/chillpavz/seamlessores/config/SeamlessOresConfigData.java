@@ -950,6 +950,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean survivalInstinct = true;
 
+    // --- Terramity -----------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("terramity")
+    @ConfigEntry.Gui.Tooltip
+    public boolean terramity = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1162,6 +1168,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.fossil = fossil;
         values.samuraiDynasty = samuraiDynasty;
         values.survivalInstinct = survivalInstinct;
+        values.terramity = terramity;
 
         SeamlessOresConfig.apply(values);
     }

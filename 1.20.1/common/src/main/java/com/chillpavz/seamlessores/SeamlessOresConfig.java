@@ -360,6 +360,9 @@ public final class SeamlessOresConfig {
     /** Whether Survival Instinct variants generate. Pure restyle. */
     public static boolean survivalInstinct = true;
 
+    /** Whether Terramity variants generate. Pure restyle. */
+    public static boolean terramity = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -451,6 +454,7 @@ public final class SeamlessOresConfig {
             case "fossil" -> fossil;
             case "samurai_dynasty" -> samuraiDynasty;
             case "survival_instinct" -> survivalInstinct;
+            case "terramity" -> terramity;
             default -> true;
         };
     }
@@ -696,6 +700,7 @@ public final class SeamlessOresConfig {
         public boolean fossil = true;
         public boolean samuraiDynasty = true;
         public boolean survivalInstinct = true;
+        public boolean terramity = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -809,6 +814,7 @@ public final class SeamlessOresConfig {
         fossil = values.fossil;
         samuraiDynasty = values.samuraiDynasty;
         survivalInstinct = values.survivalInstinct;
+        terramity = values.terramity;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

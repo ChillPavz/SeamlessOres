@@ -557,6 +557,14 @@ Tech Reborn by Team Reborn, modmuss50, drcrazy, MIT:
   assets/seamlessores/textures/block/techreborn_tin_overlay.png
   assets/seamlessores/textures/block/techreborn_tungsten_overlay.png
 
+Terramity by Aurukel, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/terramity_daemonium_overlay.png
+  assets/seamlessores/textures/block/terramity_dimlite_overlay.png
+  assets/seamlessores/textures/block/terramity_iridium_overlay.png
+  assets/seamlessores/textures/block/terramity_onyx_overlay.png
+  assets/seamlessores/textures/block/terramity_ruby_overlay.png
+  assets/seamlessores/textures/block/terramity_topaz_overlay.png
+
 The Deep Void by Sombrius, MIT:
   assets/seamlessores/textures/block/the_deep_void_bismuth_overlay.png
   assets/seamlessores/textures/block/the_deep_void_lavendite_overlay.png

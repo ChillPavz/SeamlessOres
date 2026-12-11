@@ -140,6 +140,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("fossil", "fossil");
         MOD_CATEGORIES.put("samurai_dynasty", "samuraidynasty");
         MOD_CATEGORIES.put("survival_instinct", "survivalinstinct");
+        MOD_CATEGORIES.put("terramity", "terramity");
     }
 
     /** The config screen to open, given whatever screen the player came from. */
