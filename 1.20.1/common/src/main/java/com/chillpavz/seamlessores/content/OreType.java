@@ -1722,7 +1722,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType BOH_SPINEL = ore(
             "boh_spinel", "boh_spinel", null, "boh",
             of("boh", "spinel_ore_ore"), null, null,
-            NONE, null, false, Set.of())
+            UniformInt.of(1, 3), null, false, Set.of())
             .withStrength(3.0F, 5.0F);
 
     // --- Armageddon (mod id armageddon_mod, AFL-3.0, its author's yes, 25 Nov 2026): voiderite in end stone. Its elvenite and blooderite match deepslate alone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---

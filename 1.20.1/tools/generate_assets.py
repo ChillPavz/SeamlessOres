@@ -1763,7 +1763,7 @@ ORE_DEFS = [
      "mod": "terramity",
      "tiers": {"end": "end_onyx_ore"}},
     # --- The Box of Horrors (mod id boh, CC BY-NC 3.0, its author's yes on condition of credit, 19 Nov 2026): spinel in the game's rock. Forge at 1.20.1 ---
-    {"name": "boh_spinel", "overlay": "boh_spinel", "source": "spinel_ore_ore", "base": "stone",
+    {"name": "boh_spinel", "overlay": "boh_spinel", "own_loot": "boh:spinel", "source": "spinel_ore_ore", "base": "stone",
      "mod": "boh",
      "tiers": {"stone": "spinel_ore_ore"}},
     # --- Armageddon (mod id armageddon_mod, AFL-3.0, its author's yes, 25 Nov 2026): voiderite in end stone. Its elvenite and blooderite match deepslate alone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---
@@ -2818,6 +2818,20 @@ def generate_data():
                     table = defer_to_source(table, vanilla_id, our_id, "name")
                     # No random_sequence: 1.20.1's own tables do not have that field yet
                     # (checked against data/minecraft/loot_tables/blocks/iron_ore.json).
+                elif ore.get("own_loot"):
+                    # The source ore's table drops nothing: its mod pays the drop from a break procedure in
+                    # code (The Box of Horrors' spinel), which never runs for our block. So the variant gets an
+                    # ore table of its own in the game's shape: Silk Touch drops the variant, anything else the
+                    # item the procedure gives, with the game's Fortune ore bonus. Its XP is on the OreType.
+                    table = {"type": "minecraft:block", "pools": [{"rolls": 1.0, "bonus_rolls": 0.0, "entries": [
+                        {"type": "minecraft:alternatives", "children": [
+                            {"type": "minecraft:item", "name": our_id, "conditions": [
+                                {"condition": "minecraft:match_tool", "predicate": {"enchantments": [
+                                    {"enchantment": "minecraft:silk_touch", "levels": {"min": 1}}]}}]},
+                            {"type": "minecraft:item", "name": ore["own_loot"], "functions": [
+                                {"function": "minecraft:apply_bonus", "enchantment": "minecraft:fortune",
+                                 "formula": "minecraft:ore_drops"},
+                                {"function": "minecraft:explosion_decay"}]}]}]}]}
                 else:
                     # Third-party ore: TRANSFORM THAT MOD'S OWN TABLE, exactly as we do for vanilla.
                     #
