@@ -348,8 +348,6 @@ public final class SeamlessOresConfig {
     /** Whether DivineRPG variants generate. Pure restyle. */
     public static boolean divineRpg = true;
 
-    /** Whether Enlightend variants generate. Pure restyle. */
-    public static boolean enlightend = true;
 
     /** Whether Fossils and Archeology: Revival variants generate. Pure restyle. */
     public static boolean fossil = true;
@@ -456,7 +454,6 @@ public final class SeamlessOresConfig {
             case "createnuclear" -> createNuclear;
             case "darkblades" -> darkBlades;
             case "divinerpg" -> divineRpg;
-            case "enlightened_end" -> enlightend;
             case "fossil" -> fossil;
             case "samurai_dynasty" -> samuraiDynasty;
             case "survival_instinct" -> survivalInstinct;
@@ -704,7 +701,6 @@ public final class SeamlessOresConfig {
         public boolean createNuclear = true;
         public boolean darkBlades = true;
         public boolean divineRpg = true;
-        public boolean enlightend = true;
         public boolean fossil = true;
         public boolean samuraiDynasty = true;
         public boolean survivalInstinct = true;
@@ -820,7 +816,6 @@ public final class SeamlessOresConfig {
         createNuclear = values.createNuclear;
         darkBlades = values.darkBlades;
         divineRpg = values.divineRpg;
-        enlightend = values.enlightend;
         fossil = values.fossil;
         samuraiDynasty = values.samuraiDynasty;
         survivalInstinct = values.survivalInstinct;

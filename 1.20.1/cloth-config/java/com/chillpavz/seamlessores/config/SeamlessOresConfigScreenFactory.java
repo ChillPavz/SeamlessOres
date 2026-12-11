@@ -136,7 +136,6 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("createnuclear", "createnuclear");
         MOD_CATEGORIES.put("darkblades", "darkblades");
         MOD_CATEGORIES.put("divinerpg", "divinerpg");
-        MOD_CATEGORIES.put("enlightened_end", "enlightend");
         MOD_CATEGORIES.put("fossil", "fossil");
         MOD_CATEGORIES.put("samurai_dynasty", "samuraidynasty");
         MOD_CATEGORIES.put("survival_instinct", "survivalinstinct");

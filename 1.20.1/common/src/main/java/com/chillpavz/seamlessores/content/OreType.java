@@ -1637,16 +1637,6 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(3, 7), null, false, Set.of())
             .withStrength(3.0F, 3.0F);
 
-    // --- Enlightend (mod id enlightened_end, All Rights Reserved, used with permission, 22 Nov 2026): irradium and malachite in the End's ore replaceables, from features of its own on the ore configuration; bismuth grows in patches of its own: no variants. Forge at 1.20.1 ---
-    public static final OreType ENL_IRRADIUM = new OreType(
-            "enlightend_irradium", "enlightend_irradium", "enlightend_irradium", null, "enlightened_end", null, null, null,
-            NONE, null, false, Set.of(), null, of("enlightened_end", "irradium_ore"))
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
-    public static final OreType ENL_MALACHITE = new OreType(
-            "enlightend_malachite", "enlightend_malachite", "enlightend_malachite", null, "enlightened_end", null, null, null,
-            NONE, null, false, Set.of(), null, of("enlightened_end", "malachite_ore"))
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
-
     // --- Fossils and Archeology: Revival (mod id fossil, code MIT, assets All Rights Reserved, used with permission on condition of a credit with a link, 18 Nov 2026): amber in stone only. Fabric and Forge at 1.20.1 ---
     public static final OreType FOS_AMBER = ore(
             "fossil_amber", "fossil_amber", null, "fossil",
@@ -1818,7 +1808,6 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM,
                     DKB_DARK,
                     DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM,
-                    ENL_IRRADIUM, ENL_MALACHITE,
                     FOS_AMBER,
                     SMD_JADE, SMD_AQUAMARINE, SMD_ONYX, SMD_RUBY, SMD_SILVER,
                     SVI_SULFUR, SVI_STEELLIUM,
