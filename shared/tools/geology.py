@@ -57,6 +57,19 @@ ALIASES.update({
     "gemsandcrystals_topaz": "silents_topaz", "stellaris_titanium": "electrodynamics_titanium",
     "simpleores_tin": "electrodynamics_tin", "simpleores_mythril": "mythril", "simpleores_adamantium": "adamantite",
     "the_deep_void_sulfur": "electrodynamics_sulfur"})
+# The December 2026 permission batch (10 Dec 2026, decided by me on the same pattern; the owner may overrule):
+# real minerals join their families. Cobalt (cobaltite, skutterudite) rides with nickel in mafic rock and
+# serpentinite; Create Nuclear's nitrate is saltpetre. Amber and spinel open families of their own below.
+ALIASES.update({
+    "butchery_sulfur": "electrodynamics_sulfur", "createloveandwar_sulphur": "electrodynamics_sulfur",
+    "createloveandwar_nether_sulphur": "electrodynamics_sulfur", "survival_instinct_sulfur": "electrodynamics_sulfur",
+    "createloveandwar_tungsten": "tungsten", "createnuclear_lead": "electrodynamics_lead",
+    "createnuclear_uranium": "uranium", "createnuclear_thorium": "thorium", "createnuclear_nitrate": "electrodynamics_niter",
+    "samurai_dynasty_jade": "sullysmod_jade", "samurai_dynasty_aquamarine": "silents_aquamarine",
+    "samurai_dynasty_ruby": "silents_ruby", "samurai_dynasty_silver": "electrodynamics_silver",
+    "terramity_sapphire": "silents_sapphire", "terramity_topaz": "silents_topaz", "terramity_ruby": "silents_ruby",
+    "terramity_iridium": "iridium", "valoria_ruby": "silents_ruby", "valoria_sapphire": "silents_sapphire",
+    "valoria_cobalt": "nickel", "valoria_amber": "fossil_amber"})
 
 
 def _with_aliases(keys):
@@ -224,6 +237,10 @@ FAMILIES = [
     (["electrodynamics_molybdenum"], _all_but("PLUT", "FELS", "MARB")),
     (["electrodynamics_niter"], _all_but("LIME", "SHAL", "RBED", "EVAP")),
     (["electrodynamics_vanadium"], _all_but("PLUT", "RBED", "SHAL", "VOLC")),
+    # The December 2026 batch. Amber is fossil resin, buried in sediment: shale, lignite and sands (the Baltic,
+    # the Dominican sandstones). Spinel: marble (Mogok), schist and the mafic rock it weathers out of.
+    (["fossil_amber"], _all_but("SHAL", "ASPH", "RBED", "LIME")),
+    (["boh_spinel"], _all_but("MARB", "SCH", "PLUT", "SERP")),
 ]
 
 FAMILIES = [(_with_aliases(keys), hosts) for keys, hosts in FAMILIES]
@@ -286,7 +303,12 @@ FICTION = set("redstone adamantite aquarium banglum carmot kyber midas_gold mork
               "denseores_redstone betternether_nether_redstone".split())
 FICTION |= {a for a, base in ALIASES.items() if base in FICTION}
 FICTION |= {"tconstruct_cobalt", "treasure2_onyx", "jeg_scrap", "elementalcraft_inert_crystal",
-            "simpleores_onyx", "the_deep_void_onyx", "the_deep_void_lavendite", "the_deep_void_voidrium"}
+            "simpleores_onyx", "the_deep_void_onyx", "the_deep_void_lavendite", "the_deep_void_voidrium",
+            # the December 2026 batch
+            "buddycards_luminis", "darkblades_dark", "divinerpg_arlemite", "divinerpg_realmite", "divinerpg_rupee",
+            "divinerpg_torridite", "divinerpg_bloodgem", "survival_instinct_steellium", "terramity_dimlite",
+            "terramity_daemonium", "terramity_onyx", "samurai_dynasty_onyx", "armageddon_voiderite",
+            "enlightend_irradium"}
 
 # Create's four invented stones each keep only the ore Create ties them to (owner), plus the invented ores
 # whose lore matches (FICTION_LORE).
@@ -404,6 +426,29 @@ FICTION_LORE.update({
     # The Deep Void's own: a lavender crystal of its deep caves, and the void's metal (as voidmetal)
     "the_deep_void_lavendite": ("PLUT SCH FELS", "T", ""),
     "the_deep_void_voidrium": ("PLUT VOLC SERP", "T", _DARK),
+    # The December 2026 batch (10 Dec 2026, decided by me; the owner may overrule).
+    # Buddycards' luminis: a light-giving crystal, grown in coarse crystalline rock (as inert crystal)
+    "buddycards_luminis": ("PLUT FELS SCH MARB CALC", "G D", ""),
+    # DarkBlades' dark ore: the end-game dark metal, in dark rock (as dark)
+    "darkblades_dark": ("PLUT VOLC SHAL ASPH", "A T", _DARK),
+    # DivineRPG: realmite its first metal (iron's rocks), arlemite and rupee its gems (crystalline rock),
+    # torridite and bloodgem Nether fire ores
+    "divinerpg_realmite": ("PLUT VOLC SCH SULF LATE", "G D A T", ""),
+    "divinerpg_arlemite": ("PLUT FELS SCH", "G D", ""),
+    "divinerpg_rupee": ("PLUT SCH MARB", "G D A", ""),
+    "divinerpg_torridite": _NETHER_FIRE,
+    "divinerpg_bloodgem": _NETHER_FIRE,
+    # Survival Instinct's steellium: a steel metal, iron's rocks
+    "survival_instinct_steellium": ("PLUT VOLC SCH SULF LATE", "G D A T", ""),
+    # Terramity: dimlite a deep dim crystal, daemonium a Nether fire metal, onyx (End) chalcedony
+    "terramity_dimlite": ("PLUT SCH FELS", "G D T", ""),
+    "terramity_daemonium": _NETHER_FIRE,
+    "terramity_onyx": ("VOLC FELS LIME", "A", ""),
+    # Samurai Dynasty's onyx is chalcedony (as Treasure2's)
+    "samurai_dynasty_onyx": ("VOLC FELS LIME", "A", ""),
+    # End-only ores: no Overworld rock (as enderite); the End's stones judge them below
+    "armageddon_voiderite": ("", "", ""),
+    "enlightend_irradium": ("", "", ""),
 })
 if set(FICTION) - set(FICTION_LORE) - set(COBBLEMON_KEEPS):
     raise SystemExit(f"geology.py: invented ores with no lore: {sorted(set(FICTION) - set(FICTION_LORE) - set(COBBLEMON_KEEPS))}")
@@ -441,9 +486,11 @@ _END_SG = ("alexandrite ammolite black_diamond carnelian silents_citrine heliodo
            "silents_aquamarine garnet opal pearl tanzanite").split()
 END_GEM_ORES = set(["end_" + g for g in _END_SG] + "techreborn_peridot sodalite epicpaladins_jade jade ametrine "
                    "end_amethyst end_black_opal beo_diamond beo_emerald beo_lapis end_starrite zenalite "
-                   "azure_silver".split())
+                   "azure_silver terramity_onyx".split())
 END_METAL_ORES = set(["beo_" + m for m in "coal iron copper gold redstone lead nickel osmium tin uranium zinc "
-                      "aluminum silver".split()] + "techreborn_tungsten sheldonite anglesite oritech_end_platinum".split())
+                      "aluminum silver".split()] + "techreborn_tungsten sheldonite anglesite oritech_end_platinum".split()
+                     # the December 2026 batch: void metal, irradiated uranium, malachite (copper), iridium
+                     + "armageddon_voiderite enlightend_irradium enlightend_malachite terramity_iridium".split())
 END_ORES = END_GEM_ORES | END_METAL_ORES | {"end_experience"}
 END_CRYSTAL = ["betterend_azure_jadestone", "betterend_sandy_jadestone", "betterend_virid_jadestone",
                "betterend_violecite", "outer_end_violite", "outer_end_rose_tangled_violite",
