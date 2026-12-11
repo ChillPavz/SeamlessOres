@@ -220,7 +220,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "createnuclear": pick("createnuclear", "1.20.1", "forge"),
             "darkblades": pick("darkblades", "1.20.1", "forge"),
             "divinerpg": pick("divinerpg", "1.20.1", "forge"),
-            "fossil": pick("fossil", "1.20.1", "forge")}
+            "fossil": pick("fossil", "1.20.1", "forge"),
+            "samurai_dynasty": pick("samurai_dynasty", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -580,6 +581,8 @@ MODS = {
                        "licence": "Custom licence, ore textures used with written permission", "author": "the DivineRPG team"},
     "fossil": {"display": "Fossils and Archeology: Revival", "category": "fossil",
                        "licence": "Code MIT, assets All Rights Reserved, used with permission", "author": "DDinoDan and the Fossils team"},
+    "samurai_dynasty": {"display": "Samurai Dynasty", "category": "samuraidynasty",
+                       "licence": "LGPL-3.0, used with permission", "author": "VeroxUniverse"},
 }
 
 ORE_DEFS = [
@@ -1702,6 +1705,22 @@ ORE_DEFS = [
     {"name": "fossil_amber", "overlay": "fossil_amber", "source": "amber_ore", "base": "stone",
      "mod": "fossil",
      "tiers": {"stone": "amber_ore"}},
+    # --- Samurai Dynasty (mod id samurai_dynasty, LGPL-3.0, its author's yes, 19 Nov 2026): jade, a copy of diamond ore with 3 to 7 XP, on every line; aquamarine, onyx, ruby and silver on its 1.20.1 line only. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    {"name": "samurai_dynasty_jade", "overlay": "samurai_dynasty_jade", "source": "jade_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "jade_ore", "deepslate": "deepslate_jade_ore"}},
+    {"name": "samurai_dynasty_aquamarine", "overlay": "samurai_dynasty_aquamarine", "source": "aquamarine_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "aquamarine_ore", "deepslate": "deepslate_aquamarine_ore"}},
+    {"name": "samurai_dynasty_onyx", "overlay": "samurai_dynasty_onyx", "source": "onyx_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "onyx_ore", "deepslate": "deepslate_onyx_ore"}},
+    {"name": "samurai_dynasty_ruby", "overlay": "samurai_dynasty_ruby", "source": "ruby_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "ruby_ore", "deepslate": "deepslate_ruby_ore"}},
+    {"name": "samurai_dynasty_silver", "overlay": "samurai_dynasty_silver", "source": "silver_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1889,6 +1908,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "darkblades": ('fabric', 'forge'),
     "divinerpg": ('forge',),
     "fossil": ('fabric', 'forge'),
+    "samurai_dynasty": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2035,6 +2055,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.fossil": "Fossils and Archeology: Revival",
         f"text.autoconfig.{MOD_ID}.category.divinerpg": "DivineRPG",
         f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
@@ -2107,6 +2128,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.samuraiDynasty": "Samurai Dynasty: variants",
+        f"text.autoconfig.{MOD_ID}.option.samuraiDynasty.@Tooltip":
+            "Generate host-matched jade, aquamarine, onyx, ruby and silver ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.fossil": "Fossils and Archeology: Revival: variants",
         f"text.autoconfig.{MOD_ID}.option.fossil.@Tooltip":

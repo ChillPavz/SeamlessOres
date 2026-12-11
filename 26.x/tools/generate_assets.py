@@ -142,6 +142,7 @@ PROFILES = {
             "simpleores": pick("simpleores", "26.1.2", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),
             "darkblades": pick("darkblades", "26.1.2", "neoforge"),
+            "samurai_dynasty": pick("samurai_dynasty", "26.3", "neoforge"),   # no 26.1 build: stands in, inert
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -211,6 +212,7 @@ PROFILES = {
             "simpleores": pick("simpleores", "26.2", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "darkblades": pick("darkblades", "26.2", "neoforge"),
+            "samurai_dynasty": pick("samurai_dynasty", "26.3", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -273,6 +275,7 @@ PROFILES = {
             "simpleores": pick("simpleores", "26.3", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "darkblades": pick("darkblades", "26.3", "neoforge"),
+            "samurai_dynasty": pick("samurai_dynasty", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -288,6 +291,7 @@ PROFILES = {
             "gemsandcrystals": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
             "darkblades": ('neoforge',),
+            "samurai_dynasty": ('neoforge',),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -565,6 +569,8 @@ MODS = {
                        "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
     "darkblades": {"display": "DarkBlades", "category": "darkblades",
                        "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
+    "samurai_dynasty": {"display": "Samurai Dynasty", "category": "samuraidynasty",
+                       "licence": "LGPL-3.0, used with permission", "author": "VeroxUniverse"},
 }
 
 ORE_DEFS = [
@@ -1090,6 +1096,10 @@ ORE_DEFS = [
     {"name": "darkblades_dark", "overlay": "darkblades_dark", "source": "dark_ore", "base": "stone",
      "mod": "darkblades",
      "tiers": {"stone": "dark_ore", "deepslate": "dark_ore"}},
+    # --- Samurai Dynasty (mod id samurai_dynasty, LGPL-3.0, its author's yes, 19 Nov 2026): jade, a copy of diamond ore with 3 to 7 XP, on every line; aquamarine, onyx, ruby and silver on its 1.20.1 line only. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    {"name": "samurai_dynasty_jade", "overlay": "samurai_dynasty_jade", "source": "jade_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "jade_ore", "deepslate": "deepslate_jade_ore"}},
 ]
 
 # A translucent ore takes the colour of the rock behind it: a host with no hand-made overlay of its own gets
@@ -1189,6 +1199,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "simpleores": ('fabric', 'neoforge'),
     "butchery": ('neoforge',),
     "darkblades": ('neoforge',),
+    "samurai_dynasty": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1355,6 +1366,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
@@ -1388,6 +1400,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.samuraiDynasty": "Samurai Dynasty: variants",
+        f"text.autoconfig.{MOD_ID}.option.samuraiDynasty.@Tooltip":
+            "Generate host-matched jade, aquamarine, onyx, ruby and silver ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.darkBlades": "DarkBlades: variants",
         f"text.autoconfig.{MOD_ID}.option.darkBlades.@Tooltip":

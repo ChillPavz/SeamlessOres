@@ -312,6 +312,9 @@ public final class SeamlessOresConfig {
     /** Whether DivineRPG variants generate. Pure restyle. */
     public static boolean divineRpg = true;
 
+    /** Whether Samurai Dynasty variants generate. Pure restyle. */
+    public static boolean samuraiDynasty = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -387,6 +390,7 @@ public final class SeamlessOresConfig {
             case "createnuclear" -> createNuclear;
             case "darkblades" -> darkBlades;
             case "divinerpg" -> divineRpg;
+            case "samurai_dynasty" -> samuraiDynasty;
             default -> true;
         };
     }
@@ -616,6 +620,7 @@ public final class SeamlessOresConfig {
         public boolean createNuclear = true;
         public boolean darkBlades = true;
         public boolean divineRpg = true;
+        public boolean samuraiDynasty = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -713,6 +718,7 @@ public final class SeamlessOresConfig {
         createNuclear = values.createNuclear;
         darkBlades = values.darkBlades;
         divineRpg = values.divineRpg;
+        samuraiDynasty = values.samuraiDynasty;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

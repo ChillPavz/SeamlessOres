@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:andesite_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_samurai_dynasty_onyx_ore",
+      "required": false
+    }
+  ]
+}

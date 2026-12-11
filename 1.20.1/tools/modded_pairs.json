@@ -1303,6 +1303,41 @@
     "modern_industrialization:deepslate_salt_ore"
    ]
   },
+  "samurai_dynasty_aquamarine": {
+   "mod": "samurai_dynasty",
+   "forms": [
+    "samurai_dynasty:aquamarine_ore",
+    "samurai_dynasty:deepslate_aquamarine_ore"
+   ]
+  },
+  "samurai_dynasty_jade": {
+   "mod": "samurai_dynasty",
+   "forms": [
+    "samurai_dynasty:jade_ore",
+    "samurai_dynasty:deepslate_jade_ore"
+   ]
+  },
+  "samurai_dynasty_onyx": {
+   "mod": "samurai_dynasty",
+   "forms": [
+    "samurai_dynasty:onyx_ore",
+    "samurai_dynasty:deepslate_onyx_ore"
+   ]
+  },
+  "samurai_dynasty_ruby": {
+   "mod": "samurai_dynasty",
+   "forms": [
+    "samurai_dynasty:ruby_ore",
+    "samurai_dynasty:deepslate_ruby_ore"
+   ]
+  },
+  "samurai_dynasty_silver": {
+   "mod": "samurai_dynasty",
+   "forms": [
+    "samurai_dynasty:silver_ore",
+    "samurai_dynasty:deepslate_silver_ore"
+   ]
+  },
   "sapphire": {
    "mod": "mythicupgrades",
    "forms": [
@@ -7276,6 +7311,36 @@
     ],
     "rate": 63.31
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.84
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.84
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.84
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.84
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.25
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -8321,6 +8386,36 @@
      "1.20.1 fabric"
     ],
     "rate": 47.81
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.82
    },
    "scguns_sulfur": {
     "where": [
@@ -9461,6 +9556,36 @@
     ],
     "rate": 47.81
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.03
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.03
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.03
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.03
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.95
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -10600,6 +10725,36 @@
     ],
     "rate": 63.53
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.35
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.35
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.35
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.35
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.69
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -11738,6 +11893,36 @@
      "1.20.1 fabric"
     ],
     "rate": 41.44
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.45
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.45
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.45
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.45
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.85
    },
    "scguns_sulfur": {
     "where": [
@@ -13327,6 +13512,36 @@
     ],
     "rate": 40.1
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.21
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.21
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.21
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.21
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.02
+   },
    "sapphire": {
     "where": [
      "1.20.1 fabric",
@@ -14510,6 +14725,36 @@
     ],
     "rate": 45.21
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.94
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.94
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.94
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.94
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.01
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -15397,6 +15642,36 @@
     ],
     "rate": 2.94
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.66
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -16227,6 +16502,36 @@
     ],
     "rate": 179.23
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.97
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.97
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.97
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.97
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.21
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -17050,6 +17355,36 @@
      "1.20.1 forge"
     ],
     "rate": 11.75
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.74
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.74
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.74
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.74
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.64
    },
    "scguns_sulfur": {
     "where": [
@@ -17881,6 +18216,36 @@
     ],
     "rate": 138.04
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.46
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.46
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.46
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.46
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.54
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -18554,6 +18919,36 @@
      "1.20.1 forge"
     ],
     "rate": 80.8
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.62
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.62
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.62
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.62
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.86
    },
    "scguns_sulfur": {
     "where": [
@@ -19242,6 +19637,12 @@
      "1.20.1 forge"
     ],
     "rate": 17.88
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.35
    },
    "scguns_sulfur": {
     "where": [
@@ -20032,6 +20433,36 @@
      "1.20.1 forge"
     ],
     "rate": 185.61
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.7
    },
    "scguns_sulfur": {
     "where": [
@@ -21036,6 +21467,36 @@
      "1.20.1 forge"
     ],
     "rate": 50.6
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.7
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.7
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.7
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.7
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 127.38
    },
    "scguns_sulfur": {
     "where": [
@@ -22064,6 +22525,36 @@
      "1.20.1 fabric"
     ],
     "rate": 18.42
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
    },
    "scguns_sulfur": {
     "where": [
@@ -23204,6 +23695,36 @@
     ],
     "rate": 18.42
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -24342,6 +24863,36 @@
      "1.20.1 fabric"
     ],
     "rate": 18.42
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.88
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
    },
    "scguns_sulfur": {
     "where": [
@@ -25591,6 +26142,36 @@
     ],
     "rate": 28.82
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.79
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.79
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.79
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.79
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.15
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -26687,6 +27268,36 @@
      "1.20.1 fabric"
     ],
     "rate": 2.88
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.57
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.57
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.57
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.57
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.04
    },
    "scguns_sulfur": {
     "where": [
@@ -27827,6 +28438,36 @@
     ],
     "rate": 28.01
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.68
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.68
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.68
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.68
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.68
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -28965,6 +29606,36 @@
      "1.20.1 fabric"
     ],
     "rate": 17.76
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.22
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.22
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.22
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.22
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.68
    },
    "scguns_sulfur": {
     "where": [
@@ -30276,6 +30947,36 @@
     ],
     "rate": 14.53
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.68
+   },
    "sapphire": {
     "where": [
      "1.20.1 fabric",
@@ -31282,6 +31983,36 @@
      "1.20.1 fabric"
     ],
     "rate": 38.11
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.16
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.16
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.16
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.16
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.93
    },
    "scguns_sulfur": {
     "where": [
@@ -34984,6 +35715,36 @@
     ],
     "rate": 812.89
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.84
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -35736,6 +36497,36 @@
     ],
     "rate": 2370.93
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.17
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.17
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.17
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.17
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 221.2
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -36481,6 +37272,36 @@
      "1.20.1 forge"
     ],
     "rate": 812.89
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.72
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.84
    },
    "scguns_sulfur": {
     "where": [
@@ -37381,6 +38202,36 @@
     ],
     "rate": 42.14
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.35
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.35
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.35
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.35
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.62
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -38273,6 +39124,36 @@
     ],
     "rate": 97.89
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.35
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -39127,6 +40008,36 @@
     ],
     "rate": 97.89
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.35
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -39980,6 +40891,36 @@
      "1.20.1 forge"
     ],
     "rate": 97.89
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.78
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.35
    },
    "scguns_sulfur": {
     "where": [
@@ -41227,6 +42168,36 @@
     ],
     "rate": 58.73
    },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.91
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.91
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.91
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.91
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.16
+   },
    "scguns_sulfur": {
     "where": [
      "1.20.1 forge"
@@ -42340,6 +43311,36 @@
      "1.20.1 fabric"
     ],
     "rate": 8.36
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.77
    },
    "scguns_sulfur": {
     "where": [
@@ -44335,6 +45336,36 @@
      "1.20.1 fabric"
     ],
     "rate": 73.67
+   },
+   "samurai_dynasty_aquamarine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.5
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.5
+   },
+   "samurai_dynasty_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.5
+   },
+   "samurai_dynasty_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.5
+   },
+   "samurai_dynasty_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.92
    },
    "scguns_sulfur": {
     "where": [

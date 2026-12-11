@@ -252,6 +252,14 @@
       "id": "seamlessores:granite_fossil_amber_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_samurai_dynasty_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_samurai_dynasty_silver_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     "seamlessores:diorite_diamond_ore",
     "seamlessores:diorite_emerald_ore",
@@ -456,6 +464,10 @@
       "id": "seamlessores:diorite_fossil_amber_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_samurai_dynasty_silver_ore",
+      "required": false
+    },
     "seamlessores:andesite_gold_ore",
     "seamlessores:andesite_diamond_ore",
     "seamlessores:andesite_emerald_ore",
@@ -626,6 +638,14 @@
     },
     {
       "id": "seamlessores:andesite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_samurai_dynasty_silver_ore",
       "required": false
     },
     "seamlessores:tuff_gold_ore",
@@ -850,6 +870,10 @@
     },
     {
       "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_samurai_dynasty_silver_ore",
       "required": false
     },
     "seamlessores:dripstone_gold_ore",
@@ -1296,6 +1320,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_gold_ore",
       "required": false
     },
@@ -1700,6 +1736,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -2012,6 +2056,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_expores_experience_ore",
       "required": false
     },
@@ -2133,6 +2189,10 @@
     },
     {
       "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -2360,6 +2420,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_gold_ore",
       "required": false
     },
@@ -2401,6 +2473,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -2489,6 +2565,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -2585,6 +2665,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -2749,6 +2833,14 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -3004,6 +3096,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -3184,6 +3292,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_gold_ore",
       "required": false
     },
@@ -3316,6 +3428,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_gold_ore",
       "required": false
     },
@@ -3433,6 +3557,22 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_samurai_dynasty_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_samurai_dynasty_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -3612,6 +3752,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_samurai_dynasty_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_gold_ore",
       "required": false
     },
@@ -3673,6 +3821,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -3780,6 +3932,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_gold_ore",
       "required": false
     },
@@ -3833,6 +3993,10 @@
     },
     {
       "id": "seamlessores:quark_jasper_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -3936,6 +4100,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
       "required": false
     },
@@ -4009,6 +4177,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -4137,6 +4309,14 @@
     },
     {
       "id": "seamlessores:meadow_limestone_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -4437,6 +4617,14 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_samurai_dynasty_silver_ore",
       "required": false
     },
     {
@@ -4800,6 +4988,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_gold_ore",
       "required": false
     },
@@ -4928,6 +5120,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_gold_ore",
       "required": false
     },
@@ -5036,6 +5240,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_gold_ore",
       "required": false
     },
@@ -5124,6 +5332,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_create_zinc_ore",
       "required": false
     },
@@ -5189,6 +5401,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_samurai_dynasty_silver_ore",
       "required": false
     },
     {

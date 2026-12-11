@@ -77,7 +77,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_jade_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_sullysmod_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_samurai_dynasty_jade_ore",
       "required": false
     },
     {

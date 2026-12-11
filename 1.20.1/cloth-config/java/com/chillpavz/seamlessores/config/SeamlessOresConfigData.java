@@ -938,6 +938,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean fossil = true;
 
+    // --- Samurai Dynasty -----------------------------------------------------------------------------
+
+    @ConfigEntry.Category("samuraidynasty")
+    @ConfigEntry.Gui.Tooltip
+    public boolean samuraiDynasty = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1148,6 +1154,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.divineRpg = divineRpg;
         values.enlightend = enlightend;
         values.fossil = fossil;
+        values.samuraiDynasty = samuraiDynasty;
 
         SeamlessOresConfig.apply(values);
     }

@@ -1401,6 +1401,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(3, 7), null, false, Set.of())
             .withStrength(3.0F, 3.0F);
 
+    // --- Samurai Dynasty (mod id samurai_dynasty, LGPL-3.0, its author's yes, 19 Nov 2026): jade, a copy of diamond ore with 3 to 7 XP, on every line; aquamarine, onyx, ruby and silver on its 1.20.1 line only. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    public static final OreType SMD_JADE = ore(
+            "samurai_dynasty_jade", "samurai_dynasty_jade", null, "samurai_dynasty",
+            of("samurai_dynasty", "jade_ore"), of("samurai_dynasty", "deepslate_jade_ore"), null,
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1468,7 +1475,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     BTC_SULFUR,
                     CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM,
                     DKB_DARK,
-                    DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM);
+                    DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM,
+                    SMD_JADE);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

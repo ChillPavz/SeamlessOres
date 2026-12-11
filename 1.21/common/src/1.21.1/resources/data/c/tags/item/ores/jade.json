@@ -1,6 +1,10 @@
 {
   "values": [
     {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_jade_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_flavolite_mythicupgrades_jade_ore",
       "required": false
     },

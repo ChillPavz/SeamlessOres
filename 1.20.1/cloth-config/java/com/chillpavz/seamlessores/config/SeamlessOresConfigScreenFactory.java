@@ -138,6 +138,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("divinerpg", "divinerpg");
         MOD_CATEGORIES.put("enlightened_end", "enlightend");
         MOD_CATEGORIES.put("fossil", "fossil");
+        MOD_CATEGORIES.put("samurai_dynasty", "samuraidynasty");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

@@ -464,6 +464,9 @@ Railcraft Reborn by Sm0keySa1m0n, Edivad99, Railcraft Reborn License:
 RFTools Base by McJty, MIT:
   assets/seamlessores/textures/block/dimensional_shard_overlay.png
 
+Samurai Dynasty by VeroxUniverse, LGPL-3.0, used with permission:
+  assets/seamlessores/textures/block/samurai_dynasty_jade_overlay.png
+
 Silent Gear by SilentChaos512, MIT:
   assets/seamlessores/textures/block/azure_silver_overlay.png
   assets/seamlessores/textures/block/bort_overlay.png

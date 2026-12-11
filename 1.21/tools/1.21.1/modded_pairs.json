@@ -1270,6 +1270,13 @@
     "modern_industrialization:deepslate_salt_ore"
    ]
   },
+  "samurai_dynasty_jade": {
+   "mod": "samurai_dynasty",
+   "forms": [
+    "samurai_dynasty:jade_ore",
+    "samurai_dynasty:deepslate_jade_ore"
+   ]
+  },
   "sapphire": {
    "mod": "mythicupgrades",
    "forms": [
@@ -6207,6 +6214,12 @@
     ],
     "rate": 53.42
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.2
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -7006,6 +7019,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 47.81
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.77
    },
    "shiny_stone": {
     "where": [
@@ -7819,6 +7838,12 @@
     ],
     "rate": 61.13
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.17
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -8631,6 +8656,12 @@
     ],
     "rate": 63.53
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.96
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -9442,6 +9473,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 41.44
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.67
    },
    "shiny_stone": {
     "where": [
@@ -10521,6 +10558,12 @@
     ],
     "rate": 54.9
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.11
+   },
    "sapphire": {
     "where": [
      "1.21.1 neoforge"
@@ -11351,6 +11394,12 @@
     ],
     "rate": 45.21
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.91
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -12102,6 +12151,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.6
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.34
    },
    "shiny_stone": {
     "where": [
@@ -12885,6 +12940,12 @@
     ],
     "rate": 280.88
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 143.03
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -13654,6 +13715,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.42
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.38
    },
    "shiny_stone": {
     "where": [
@@ -14437,6 +14504,12 @@
     ],
     "rate": 36.93
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.81
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -15122,6 +15195,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 30.94
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.93
    },
    "shiny_stone": {
     "where": [
@@ -16975,6 +17054,12 @@
     ],
     "rate": 353.5
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 180.01
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -17877,6 +17962,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.42
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
    },
    "shiny_stone": {
     "where": [
@@ -18881,6 +18972,12 @@
     ],
     "rate": 18.42
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 fabric",
@@ -19884,6 +19981,12 @@
     ],
     "rate": 18.42
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 fabric",
@@ -20785,6 +20888,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.84
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
    },
    "shiny_stone": {
     "where": [
@@ -21692,6 +21801,12 @@
     ],
     "rate": 2.88
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.44
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 fabric",
@@ -22574,6 +22689,12 @@
     ],
     "rate": 28.01
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.24
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -23385,6 +23506,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 47.36
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.62
    },
    "shiny_stone": {
     "where": [
@@ -24318,6 +24445,12 @@
     ],
     "rate": 44.13
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.56
+   },
    "sapphire": {
     "where": [
      "1.21.1 neoforge"
@@ -25149,6 +25282,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 38.11
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.91
    },
    "shiny_stone": {
     "where": [
@@ -27064,6 +27203,12 @@
     ],
     "rate": 63.45
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.38
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 fabric",
@@ -28019,6 +28164,12 @@
     ],
     "rate": 63.52
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.38
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 fabric",
@@ -28829,6 +28980,12 @@
     ],
     "rate": 275.95
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 59.54
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -29544,6 +29701,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 804.85
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 173.66
    },
    "shiny_stone": {
     "where": [
@@ -30261,6 +30424,12 @@
     ],
     "rate": 459.91
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 99.23
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -30959,6 +31128,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.61
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.28
    },
    "shiny_stone": {
     "where": [
@@ -32311,6 +32486,12 @@
     ],
     "rate": 42.14
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.41
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -33098,6 +33279,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 59.2
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.53
    },
    "shiny_stone": {
     "where": [
@@ -33911,6 +34098,12 @@
     ],
     "rate": 59.2
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.53
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -34722,6 +34915,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 59.2
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.53
    },
    "shiny_stone": {
     "where": [
@@ -35919,6 +36118,12 @@
     ],
     "rate": 58.73
    },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.91
+   },
    "shiny_stone": {
     "where": [
      "1.21.1 fabric",
@@ -36891,6 +37096,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.36
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.22
    },
    "shiny_stone": {
     "where": [
@@ -39070,6 +39281,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 73.67
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.37
    },
    "shiny_stone": {
     "where": [
