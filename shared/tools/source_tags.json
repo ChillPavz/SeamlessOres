@@ -1,5 +1,9 @@
 {
   "copy": {
+    "createloveandwar:sulphur": "Create: Love and War: every sulphur block, the ores included (as stellaris:titanium)",
+    "createloveandwar:tungsten": "Create: Love and War: every tungsten block, the ore included",
+    "divinerpg:ores/*": "DivineRPG: its own grouping of its ores",
+    "enlightened_end:end_biome_replace_valid": "Enlightend: End rock its biomes may replace, its ores included (a replace list, nothing is placed from it)",
     "minecraft:netheriteores": "Sky's Overworld Netherite's list of netherite ores (its own and the game's ancient debris); nothing reads it but packs",
     "minecraft:ores": "the game's ore tags (26.3 lists them all here)",
     "minecraft:coal_ores": "",

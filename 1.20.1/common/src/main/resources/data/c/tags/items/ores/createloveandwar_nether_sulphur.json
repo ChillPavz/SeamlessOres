@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    }
+  ]
+}

@@ -902,6 +902,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean butchery = true;
 
+    // --- Create: Love and War ------------------------------------------------------------------------
+
+    @ConfigEntry.Category("createloveandwar")
+    @ConfigEntry.Gui.Tooltip
+    public boolean createLoveAndWar = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1106,6 +1112,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.overworldNetherite = overworldNetherite;
         values.buddycards = buddycards;
         values.butchery = butchery;
+        values.createLoveAndWar = createLoveAndWar;
 
         SeamlessOresConfig.apply(values);
     }

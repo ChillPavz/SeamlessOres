@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:create_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createloveandwar_tungsten_ore",
+      "required": false
+    }
+  ]
+}

@@ -1564,6 +1564,23 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
+    // --- Create: Love and War (mod id createloveandwar, All Rights Reserved, used with permission, 25 Nov 2026): sulphur in stone and deepslate (drawn apart) and in netherrack (its own art), tungsten in deepslate only. Forge at 1.20.1 ---
+    public static final OreType CLW_SULPHUR = ore(
+            "createloveandwar_sulphur", "createloveandwar_sulphur", "createloveandwar_sulphur_deepslate", "createloveandwar",
+            of("createloveandwar", "sulphur_ore"), of("createloveandwar", "deepslate_sulphur_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType CLW_NETHER_SULPHUR = ore(
+            "createloveandwar_nether_sulphur", "createloveandwar_nether_sulphur", null, "createloveandwar",
+            null, null, of("createloveandwar", "nether_sulphur_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F);
+    public static final OreType CLW_TUNGSTEN = ore(
+            "createloveandwar_tungsten", "createloveandwar_tungsten", null, "createloveandwar",
+            null, of("createloveandwar", "deepslate_tungsten_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1636,7 +1653,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
                     SON_ANCIENT_DEBRIS,
                     BDC_LUMINIS,
-                    BTC_SULFUR);
+                    BTC_SULFUR,
+                    CLW_SULPHUR, CLW_NETHER_SULPHUR, CLW_TUNGSTEN);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

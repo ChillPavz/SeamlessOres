@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "sulphur",
+  "ingredient": {
+    "item": "seamlessores:atmospheric_ivory_travertine_createloveandwar_sulphur_ore"
+  },
+  "result": "createloveandwar:sulphur"
+}

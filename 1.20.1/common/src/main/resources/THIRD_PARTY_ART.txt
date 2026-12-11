@@ -213,6 +213,12 @@ Create: Gunsmithing by Jetug, Dayton, melox, GPL-3.0:
   assets/seamlessores/textures/block/cgs_lead_overlay.png
   assets/seamlessores/textures/block/cgs_sulfur_overlay.png
 
+Create: Love and War by slow_dreamer, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/createloveandwar_nether_sulphur_overlay.png
+  assets/seamlessores/textures/block/createloveandwar_sulphur_deepslate_overlay.png
+  assets/seamlessores/textures/block/createloveandwar_sulphur_overlay.png
+  assets/seamlessores/textures/block/createloveandwar_tungsten_overlay.png
+
 Create: New Age by Antarctic Gardens, BSD-3-Clause:
   assets/seamlessores/textures/block/thorium_overlay.png
 

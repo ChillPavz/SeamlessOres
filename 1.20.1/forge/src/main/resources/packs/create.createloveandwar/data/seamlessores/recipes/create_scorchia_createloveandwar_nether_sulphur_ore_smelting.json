@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "sulphur",
+  "ingredient": {
+    "item": "seamlessores:create_scorchia_createloveandwar_nether_sulphur_ore"
+  },
+  "result": "createloveandwar:sulphur"
+}

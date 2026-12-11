@@ -441,6 +441,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -737,6 +741,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_iron_ore",
       "required": false
     },
@@ -805,7 +813,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_silentcompat_plasteel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createloveandwar_tungsten_ore",
       "required": false
     },
     {
@@ -1017,6 +1033,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
@@ -1138,6 +1166,14 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createloveandwar_tungsten_ore",
       "required": false
     },
     {
@@ -1382,6 +1418,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_createloveandwar_sulphur_ore",
       "required": false
     },
     {

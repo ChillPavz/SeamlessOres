@@ -142,6 +142,10 @@
       "id": "seamlessores:basalt_miningmaster_power_pyrite_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -285,6 +289,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_nether_gold_ore",
       "required": false
     },
@@ -398,6 +406,10 @@
     },
     {
       "id": "seamlessores:create_scorchia_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {
@@ -517,6 +529,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_nether_gold_ore",
       "required": false
     },
@@ -630,6 +646,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {
@@ -750,6 +770,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {

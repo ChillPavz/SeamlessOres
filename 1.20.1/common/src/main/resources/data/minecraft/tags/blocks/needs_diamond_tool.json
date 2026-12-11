@@ -161,6 +161,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_scguns_vehement_coal_ore",
       "required": false
     },
@@ -249,6 +253,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_scguns_vehement_coal_ore",
       "required": false
     },
@@ -273,11 +281,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_thorium_ore",
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createloveandwar_tungsten_ore",
       "required": false
     },
     {
@@ -293,7 +313,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_techreborn_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createloveandwar_tungsten_ore",
       "required": false
     },
     {

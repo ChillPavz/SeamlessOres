@@ -265,6 +265,25 @@
     "clutter:deepslate_silver_ore"
    ]
   },
+  "createloveandwar_nether_sulphur": {
+   "mod": "createloveandwar",
+   "forms": [
+    "createloveandwar:nether_sulphur_ore"
+   ]
+  },
+  "createloveandwar_sulphur": {
+   "mod": "createloveandwar",
+   "forms": [
+    "createloveandwar:sulphur_ore",
+    "createloveandwar:deepslate_sulphur_ore"
+   ]
+  },
+  "createloveandwar_tungsten": {
+   "mod": "createloveandwar",
+   "forms": [
+    "createloveandwar:deepslate_tungsten_ore"
+   ]
+  },
   "cryorium": {
    "mod": "epicpaladins",
    "forms": [
@@ -1640,6 +1659,12 @@
     ],
     "rate": 29.05
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.82
+   },
    "dark": {
     "where": [
      "1.20.1 forge"
@@ -1936,6 +1961,12 @@
     ],
     "rate": 0.38
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -2142,6 +2173,12 @@
     ],
     "rate": 0.38
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -2347,6 +2384,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.38
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
    },
    "dawn_stone": {
     "where": [
@@ -2559,6 +2602,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.68
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.61
    },
    "dark": {
     "where": [
@@ -2849,6 +2898,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.38
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
    },
    "dawn_stone": {
     "where": [
@@ -3810,6 +3865,12 @@
     ],
     "rate": 5.71
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.06
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -4118,6 +4179,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.47
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.38
    },
    "dawn_stone": {
     "where": [
@@ -4438,6 +4505,12 @@
      "1.20.1 fabric"
     ],
     "rate": 5.0
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.01
    },
    "dark": {
     "where": [
@@ -6431,6 +6504,18 @@
     ],
     "rate": 1.38
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.37
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.2
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -7209,6 +7294,18 @@
      "1.20.1 fabric"
     ],
     "rate": 31.13
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.77
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.45
    },
    "cryorium": {
     "where": [
@@ -8277,6 +8374,18 @@
     ],
     "rate": 31.13
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 77.69
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.33
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -9343,6 +9452,18 @@
      "1.20.1 fabric"
     ],
     "rate": 41.36
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 80.73
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.1
    },
    "cryorium": {
     "where": [
@@ -10411,6 +10532,18 @@
     ],
     "rate": 26.98
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.66
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.73
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -11423,6 +11556,12 @@
     ],
     "rate": 43.69
    },
+   "createloveandwar_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 241.17
+   },
    "denseores_ancient_nether": {
     "where": [
      "1.20.1 forge"
@@ -11817,6 +11956,24 @@
      "1.20.1 fabric"
     ],
     "rate": 26.11
+   },
+   "createloveandwar_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 158.49
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.77
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.71
    },
    "cryorium": {
     "where": [
@@ -13026,6 +13183,18 @@
     ],
     "rate": 29.43
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 57.45
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.52
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -14048,6 +14217,18 @@
     ],
     "rate": 7.94
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.46
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.1
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -14799,6 +14980,18 @@
      "1.20.1 forge"
     ],
     "rate": 484.23
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 333.19
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 311.29
    },
    "cryorium": {
     "where": [
@@ -15564,6 +15757,18 @@
     ],
     "rate": 31.75
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.85
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.41
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -16328,6 +16533,18 @@
     ],
     "rate": 4.78
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 219.05
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 204.66
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -17062,6 +17279,18 @@
     ],
     "rate": 0.38
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.07
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.23
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -17616,6 +17845,12 @@
     ],
     "rate": 3.14
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.79
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -17839,6 +18074,12 @@
      "1.20.1 forge"
     ],
     "rate": 10.56
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.39
    },
    "dark": {
     "where": [
@@ -18172,6 +18413,12 @@
     ],
     "rate": 10.8
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.6
+   },
    "dark": {
     "where": [
      "1.20.1 forge"
@@ -18473,6 +18720,18 @@
      "1.20.1 forge"
     ],
     "rate": 64.02
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.91
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.81
    },
    "cryorium": {
     "where": [
@@ -19520,6 +19779,18 @@
     ],
     "rate": 9.14
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 419.33
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 391.77
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -20070,6 +20341,18 @@
      "1.20.1 fabric"
     ],
     "rate": 9.47
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.85
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.08
    },
    "cryorium": {
     "where": [
@@ -21138,6 +21421,18 @@
     ],
     "rate": 9.47
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.85
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.08
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -22204,6 +22499,18 @@
      "1.20.1 fabric"
     ],
     "rate": 9.47
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.85
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.08
    },
    "cryorium": {
     "where": [
@@ -23430,6 +23737,18 @@
     ],
     "rate": 49.6
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.61
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.22
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -24429,6 +24748,18 @@
      "1.20.1 fabric"
     ],
     "rate": 1.7
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.41
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.19
    },
    "cryorium": {
     "where": [
@@ -25478,6 +25809,18 @@
      "1.20.1 fabric"
     ],
     "rate": 18.23
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.59
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.77
    },
    "cryorium": {
     "where": [
@@ -26545,6 +26888,18 @@
      "1.20.1 fabric"
     ],
     "rate": 11.56
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.19
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.12
    },
    "cryorium": {
     "where": [
@@ -27680,6 +28035,24 @@
      "1.20.1 fabric"
     ],
     "rate": 9.46
+   },
+   "createloveandwar_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 70.92
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.08
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.72
    },
    "cryorium": {
     "where": [
@@ -28921,6 +29294,18 @@
     ],
     "rate": 29.12
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.28
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.45
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -29631,6 +30016,12 @@
     ],
     "rate": 4.19
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.36
+   },
    "dark": {
     "where": [
      "1.20.1 forge"
@@ -30006,6 +30397,12 @@
      "1.20.1 fabric"
     ],
     "rate": 13.34
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.7
    },
    "dark": {
     "where": [
@@ -30400,6 +30797,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.26
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.01
    },
    "dark": {
     "where": [
@@ -32475,6 +32878,18 @@
     ],
     "rate": 27.21
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 416.1
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 139.95
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -33167,6 +33582,18 @@
     ],
     "rate": 27.21
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1213.62
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 408.19
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -33858,6 +34285,18 @@
      "1.20.1 forge"
     ],
     "rate": 27.21
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 416.1
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 139.95
    },
    "cryorium": {
     "where": [
@@ -34583,6 +35022,18 @@
      "1.20.1 fabric"
     ],
     "rate": 13.36
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.38
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.05
    },
    "cryorium": {
     "where": [
@@ -35470,6 +35921,18 @@
     ],
     "rate": 1.02
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.23
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.9
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -36257,6 +36720,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.02
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.23
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.9
    },
    "cryorium": {
     "where": [
@@ -37046,6 +37521,18 @@
     ],
     "rate": 1.02
    },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.23
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.9
+   },
    "cryorium": {
     "where": [
      "1.20.1 forge"
@@ -37824,6 +38311,12 @@
     ],
     "rate": 5.55
    },
+   "createloveandwar_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.5
+   },
    "denseores_ancient_nether": {
     "where": [
      "1.20.1 forge"
@@ -38091,6 +38584,18 @@
      "1.20.1 fabric"
     ],
     "rate": 36.69
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.66
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.09
    },
    "cryorium": {
     "where": [
@@ -39102,6 +39607,18 @@
      "1.20.1 fabric"
     ],
     "rate": 4.27
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.12
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.16
    },
    "cryorium": {
     "where": [
@@ -41025,6 +41542,18 @@
      "1.20.1 fabric"
     ],
     "rate": 42.95
+   },
+   "createloveandwar_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 87.39
+   },
+   "createloveandwar_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.01
    },
    "cryorium": {
     "where": [

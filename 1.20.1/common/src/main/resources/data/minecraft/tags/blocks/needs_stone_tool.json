@@ -365,6 +365,10 @@
       "id": "seamlessores:andesite_theleadage_lead_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_createloveandwar_sulphur_ore",
+      "required": false
+    },
     "seamlessores:tuff_iron_ore",
     "seamlessores:tuff_copper_ore",
     "seamlessores:tuff_lapis_ore",
@@ -482,6 +486,10 @@
     },
     {
       "id": "seamlessores:tuff_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_createloveandwar_sulphur_ore",
       "required": false
     },
     "seamlessores:dripstone_iron_ore",
@@ -640,6 +648,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_scguns_nether_sulfur_ore",
       "required": false
     },
@@ -653,6 +665,10 @@
     },
     {
       "id": "seamlessores:blackstone_bno_nether_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {
@@ -725,6 +741,10 @@
     },
     {
       "id": "seamlessores:blackstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -1104,6 +1124,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_cobblemon_sun_stone_ore",
       "required": false
     },
@@ -1125,6 +1149,10 @@
     },
     {
       "id": "seamlessores:create_scorchia_bno_nether_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {
@@ -1221,6 +1249,14 @@
     },
     {
       "id": "seamlessores:create_scoria_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {
@@ -1428,6 +1464,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -1525,6 +1569,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -1732,6 +1780,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_iron_ore",
       "required": false
     },
@@ -1837,6 +1889,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_bno_nether_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_createloveandwar_nether_sulphur_ore",
       "required": false
     },
     {
@@ -1969,6 +2025,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -2404,6 +2464,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_iron_ore",
       "required": false
     },
@@ -2696,6 +2760,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_iron_ore",
       "required": false
     },
@@ -2956,6 +3024,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_iron_ore",
       "required": false
     },
@@ -3033,6 +3105,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_dacite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -3132,6 +3208,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_white_dacite_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_red_rock_iron_ore",
       "required": false
     },
@@ -3200,6 +3280,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -3232,6 +3316,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -3261,6 +3349,10 @@
     },
     {
       "id": "seamlessores:galosphere_pastel_pink_salt_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -3420,6 +3512,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_peach_travertine_iron_ore",
       "required": false
     },
@@ -3485,6 +3581,10 @@
     },
     {
       "id": "seamlessores:atmospheric_peach_travertine_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -3556,6 +3656,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_saffron_travertine_iron_ore",
       "required": false
     },
@@ -3621,6 +3725,10 @@
     },
     {
       "id": "seamlessores:atmospheric_saffron_travertine_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -3761,6 +3869,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_createloveandwar_sulphur_ore",
       "required": false
     },
     {
@@ -4036,6 +4148,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_iron_ore",
       "required": false
     },
@@ -4129,6 +4245,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_createloveandwar_sulphur_ore",
       "required": false
     },
     {

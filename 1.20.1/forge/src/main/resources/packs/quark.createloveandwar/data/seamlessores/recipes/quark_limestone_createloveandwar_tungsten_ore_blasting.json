@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.25,
+  "group": "tungsten",
+  "ingredient": {
+    "item": "seamlessores:quark_limestone_createloveandwar_tungsten_ore"
+  },
+  "result": "createloveandwar:tungsten"
+}
