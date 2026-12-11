@@ -1543,6 +1543,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(0, 2), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
+    // --- Sky's Overworld Netherite (mod id overworld_netherite_ore, CC BY-NC 3.0, its author's yes, 25 Nov 2026): ancient debris ore in stone and in deepslate and tuff, strength 5 (6 in deepslate). Forge at 1.20.1, NeoForge at 1.21.1 ---
+    public static final OreType SON_ANCIENT_DEBRIS = ore(
+            "overworld_netherite_ore_ancient_debris", "overworld_netherite_ore_ancient_debris", null, "overworld_netherite_ore",
+            of("overworld_netherite_ore", "ancient_debris_ore"), of("overworld_netherite_ore", "deepslate_ancient_debris_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 100.0F, 6.0F, 100.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1612,7 +1619,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     CLT_SILVER,
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
                     TDV_BISMUTH, TDV_LAVENDITE, TDV_ONYX, TDV_SULFUR, TDV_VOIDRIUM,
-                    VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE);
+                    VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
+                    SON_ANCIENT_DEBRIS);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

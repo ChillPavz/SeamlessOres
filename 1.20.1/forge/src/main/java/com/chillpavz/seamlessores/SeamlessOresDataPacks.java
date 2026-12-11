@@ -403,6 +403,7 @@ public final class SeamlessOresDataPacks {
             "outer_end.mythicupgrades",
             "outer_end.silentgear",
             "outer_end.silentgems",
+            "overworld_netherite_ore",
             "powah",
             "projectred_exploration",
             "quark",

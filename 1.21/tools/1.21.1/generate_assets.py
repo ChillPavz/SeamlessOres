@@ -168,7 +168,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "theleadage": jar("theleadage-neoforge-1.21.1-1.3.0.jar"),
             "gemsandcrystals": jar("gemsandcrystals-1.4.7-neoforge+1.21.1.jar"),
             "clutter": jar("clutter-1.21.1-0.6.7.jar"),
-            "simpleores": pick("simpleores", "1.21.1", "neoforge")}
+            "simpleores": pick("simpleores", "1.21.1", "neoforge"),
+            "overworld_netherite_ore": pick("overworld_netherite_ore", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -483,6 +484,8 @@ MODS = {
                        "licence": "MIT", "author": "EmilSG"},
     "simpleores": {"display": "SimpleOres", "category": "simpleores",
                        "licence": "LGPL-3.0", "author": "AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem"},
+    "overworld_netherite_ore": {"display": "Sky's Overworld Netherite", "category": "overworldnetherite",
+                       "licence": "CC BY-NC 3.0, used with permission", "author": "SkyMods"},
 }
 
 ORE_DEFS = [
@@ -1413,6 +1416,10 @@ ORE_DEFS = [
     {"name": "simpleores_onyx", "overlay": "simpleores_onyx", "skip_hosts": ["basalt"], "source": "onyx_ore", "base": "netherrack",
      "mod": "simpleores",
      "tiers": {"nether": "onyx_ore"}},
+    # --- Sky's Overworld Netherite (mod id overworld_netherite_ore, CC BY-NC 3.0, its author's yes, 25 Nov 2026): ancient debris ore in stone and in deepslate and tuff, strength 5 (6 in deepslate). Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "overworld_netherite_ore_ancient_debris", "overlay": "overworld_netherite_ore_ancient_debris", "end_overlay": "overworld_netherite_ore_ancient_debris_top", "source": "ancient_debris_ore", "base": "stone",
+     "mod": "overworld_netherite_ore",
+     "tiers": {"stone": "ancient_debris_ore", "deepslate": "deepslate_ancient_debris_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1567,6 +1574,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "gemsandcrystals": ('fabric', 'neoforge'),
     "clutter": ('fabric',),
     "simpleores": ('fabric', 'neoforge'),
+    "overworld_netherite_ore": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1678,6 +1686,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.overworldnetherite": "Sky's Overworld Netherite",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
         f"text.autoconfig.{MOD_ID}.category.clutter": "Clutter",
         f"text.autoconfig.{MOD_ID}.category.gemsandcrystals": "Gems and Crystals",
@@ -1731,6 +1740,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.overworldNetherite": "Sky's Overworld Netherite: variants",
+        f"text.autoconfig.{MOD_ID}.option.overworldNetherite.@Tooltip":
+            "Generate host-matched ancient debris ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.simpleOres": "SimpleOres: variants",
         f"text.autoconfig.{MOD_ID}.option.simpleOres.@Tooltip":

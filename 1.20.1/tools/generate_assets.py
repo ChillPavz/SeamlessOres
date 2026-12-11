@@ -212,7 +212,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "clutter": jar("clutter-1.20-0.6.2.jar"),
             "simpleores": pick("simpleores", "1.20.1", "fabric"),
             "the_deep_void": pick("the_deep_void", "1.20.1", "forge"),
-            "valoria": pick("valoria", "1.20.1", "forge")}
+            "valoria": pick("valoria", "1.20.1", "forge"),
+            "overworld_netherite_ore": pick("overworld_netherite_ore", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -556,6 +557,8 @@ MODS = {
                        "licence": "MIT", "author": "Sombrius"},
     "valoria": {"display": "Valoria", "category": "valoria",
                        "licence": "Code GPL-3.0, assets CC BY-NC 4.0, used with permission", "author": "IriDark"},
+    "overworld_netherite_ore": {"display": "Sky's Overworld Netherite", "category": "overworldnetherite",
+                       "licence": "CC BY-NC 3.0, used with permission", "author": "SkyMods"},
 }
 
 ORE_DEFS = [
@@ -1619,6 +1622,10 @@ ORE_DEFS = [
     {"name": "valoria_sapphire", "overlay": "valoria_sapphire", "source": "sapphire_ore", "base": "stone",
      "mod": "valoria",
      "tiers": {"stone": "sapphire_ore", "deepslate": "deepslate_sapphire_ore"}},
+    # --- Sky's Overworld Netherite (mod id overworld_netherite_ore, CC BY-NC 3.0, its author's yes, 25 Nov 2026): ancient debris ore in stone and in deepslate and tuff, strength 5 (6 in deepslate). Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "overworld_netherite_ore_ancient_debris", "overlay": "overworld_netherite_ore_ancient_debris", "end_overlay": "overworld_netherite_ore_ancient_debris_top", "source": "ancient_debris_ore", "base": "stone",
+     "mod": "overworld_netherite_ore",
+     "tiers": {"stone": "ancient_debris_ore", "deepslate": "deepslate_ancient_debris_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1798,6 +1805,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "simpleores": ('fabric', 'forge'),
     "the_deep_void": ('forge',),
     "valoria": ('forge',),
+    "overworld_netherite_ore": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -1944,6 +1952,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.overworldnetherite": "Sky's Overworld Netherite",
         f"text.autoconfig.{MOD_ID}.category.valoria": "Valoria",
         f"text.autoconfig.{MOD_ID}.category.thedeepvoid": "The Deep Void",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
@@ -2008,6 +2017,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.overworldNetherite": "Sky's Overworld Netherite: variants",
+        f"text.autoconfig.{MOD_ID}.option.overworldNetherite.@Tooltip":
+            "Generate host-matched ancient debris ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.valoria": "Valoria: variants",
         f"text.autoconfig.{MOD_ID}.option.valoria.@Tooltip":

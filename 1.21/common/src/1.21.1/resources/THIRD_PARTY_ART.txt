@@ -487,6 +487,10 @@ SimpleOres by AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem, LGPL-3.0:
   assets/seamlessores/textures/block/simpleores_onyx_overlay.png
   assets/seamlessores/textures/block/simpleores_tin_overlay.png
 
+Sky's Overworld Netherite by SkyMods, CC BY-NC 3.0, used with permission:
+  assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_overlay.png
+  assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_top_overlay.png
+
 Sulfur and Potassium by Branders, CC0-1.0:
   assets/seamlessores/textures/block/sulfurpotassiummod_potassium_overlay.png
   assets/seamlessores/textures/block/sulfurpotassiummod_sulfur_overlay.png

@@ -1,5 +1,6 @@
 {
   "copy": {
+    "minecraft:netheriteores": "Sky's Overworld Netherite's list of netherite ores (its own and the game's ancient debris); nothing reads it but packs",
     "minecraft:ores": "the game's ore tags (26.3 lists them all here)",
     "minecraft:coal_ores": "",
     "minecraft:copper_ores": "",

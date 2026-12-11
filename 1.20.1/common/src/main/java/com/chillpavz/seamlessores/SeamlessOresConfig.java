@@ -327,6 +327,9 @@ public final class SeamlessOresConfig {
     /** Whether Valoria variants generate. Pure restyle. */
     public static boolean valoria = true;
 
+    /** Whether Sky's Overworld Netherite variants generate. Pure restyle. */
+    public static boolean overworldNetherite = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -407,6 +410,7 @@ public final class SeamlessOresConfig {
             case "simpleores" -> simpleOres;
             case "the_deep_void" -> theDeepVoid;
             case "valoria" -> valoria;
+            case "overworld_netherite_ore" -> overworldNetherite;
             default -> true;
         };
     }
@@ -641,6 +645,7 @@ public final class SeamlessOresConfig {
         public boolean simpleOres = true;
         public boolean theDeepVoid = true;
         public boolean valoria = true;
+        public boolean overworldNetherite = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -743,6 +748,7 @@ public final class SeamlessOresConfig {
         simpleOres = values.simpleOres;
         theDeepVoid = values.theDeepVoid;
         valoria = values.valoria;
+        overworldNetherite = values.overworldNetherite;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

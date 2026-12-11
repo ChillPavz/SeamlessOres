@@ -192,6 +192,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_powah_uraninite_dense_ore",
       "required": false
     },
@@ -4244,6 +4248,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_powah_uraninite_dense_ore",
       "required": false
     },
@@ -6064,6 +6072,10 @@
     },
     {
       "id": "seamlessores:granite_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -9996,6 +10008,10 @@
     },
     {
       "id": "seamlessores:tuff_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {

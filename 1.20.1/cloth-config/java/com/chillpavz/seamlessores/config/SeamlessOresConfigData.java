@@ -884,6 +884,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean valoria = true;
 
+    // --- Sky's Overworld Netherite -------------------------------------------------------------------
+
+    @ConfigEntry.Category("overworldnetherite")
+    @ConfigEntry.Gui.Tooltip
+    public boolean overworldNetherite = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1085,6 +1091,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.simpleOres = simpleOres;
         values.theDeepVoid = theDeepVoid;
         values.valoria = valoria;
+        values.overworldNetherite = overworldNetherite;
 
         SeamlessOresConfig.apply(values);
     }

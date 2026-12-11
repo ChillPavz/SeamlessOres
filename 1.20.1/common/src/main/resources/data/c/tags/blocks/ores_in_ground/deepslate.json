@@ -433,6 +433,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
