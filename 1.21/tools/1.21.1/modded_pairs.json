@@ -54,6 +54,12 @@
     "epicpaladins:deepslate_arclight_ore"
    ]
   },
+  "armageddon_voiderite": {
+   "mod": "armageddon_mod",
+   "forms": [
+    "armageddon_mod:voiderite_ore"
+   ]
+  },
   "azure_silver": {
    "mod": "silentgear",
    "forms": [
@@ -20263,6 +20269,12 @@
     ],
     "rate": 93.4
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.11
+   },
    "azure_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -37385,6 +37397,12 @@
     ],
     "rate": 7.47
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.65
+   },
    "azure_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -37560,6 +37578,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.47
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.65
    },
    "azure_silver": {
     "where": [
@@ -37737,6 +37761,12 @@
     ],
     "rate": 3.74
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.33
+   },
    "azure_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -37913,6 +37943,12 @@
     ],
     "rate": 3.74
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.33
+   },
    "azure_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -38088,6 +38124,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.74
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.33
    },
    "azure_silver": {
     "where": [

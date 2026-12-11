@@ -1,5 +1,10 @@
 {
   "copy": {
+    "forge:diamond_blocks": "Armageddon: blocks it will not let a player break before the matching boss is beaten (the ores among them); a variant is gated as its ore",
+    "forge:emerald_blocks": "Armageddon's progression gate, as above",
+    "forge:gold_blocks": "Armageddon's progression gate, as above",
+    "forge:iron_blocks": "Armageddon's progression gate, as above",
+    "forge:voiderite_blocks": "Armageddon's progression gate, as above",
     "createloveandwar:sulphur": "Create: Love and War: every sulphur block, the ores included (as stellaris:titanium)",
     "createloveandwar:tungsten": "Create: Love and War: every tungsten block, the ore included",
     "divinerpg:ores/*": "DivineRPG: its own grouping of its ores",

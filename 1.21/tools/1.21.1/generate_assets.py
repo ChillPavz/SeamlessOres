@@ -175,7 +175,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "createnuclear": pick("createnuclear", "1.21.1", "neoforge"),
             "darkblades": pick("darkblades", "1.21.1", "neoforge"),
             "divinerpg": pick("divinerpg", "1.21.1", "neoforge"),
-            "samurai_dynasty": pick("samurai_dynasty", "1.21.1", "neoforge")}
+            "samurai_dynasty": pick("samurai_dynasty", "1.21.1", "neoforge"),
+            "armageddon_mod": pick("armageddon_mod", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -504,6 +505,8 @@ MODS = {
                        "licence": "Custom licence, ore textures used with written permission", "author": "the DivineRPG team"},
     "samurai_dynasty": {"display": "Samurai Dynasty", "category": "samuraidynasty",
                        "licence": "LGPL-3.0, used with permission", "author": "VeroxUniverse"},
+    "armageddon_mod": {"display": "Armageddon", "category": "armageddon",
+                       "licence": "Academic Free License 3.0, used with permission", "author": "choup"},
 }
 
 ORE_DEFS = [
@@ -1483,6 +1486,10 @@ ORE_DEFS = [
     {"name": "samurai_dynasty_jade", "overlay": "samurai_dynasty_jade", "source": "jade_ore", "base": "stone",
      "mod": "samurai_dynasty",
      "tiers": {"stone": "jade_ore", "deepslate": "deepslate_jade_ore"}},
+    # --- Armageddon (mod id armageddon_mod, AFL-3.0, its author's yes, 25 Nov 2026): voiderite in end stone. Its elvenite and blooderite match deepslate alone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "armageddon_voiderite", "overlay": "armageddon_voiderite", "source": "voiderite_ore", "base": "end_stone",
+     "mod": "armageddon_mod",
+     "tiers": {"end": "voiderite_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1644,6 +1651,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "darkblades": ('fabric', 'neoforge'),
     "divinerpg": ('neoforge',),
     "samurai_dynasty": ('neoforge',),
+    "armageddon_mod": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1755,6 +1763,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.armageddon": "Armageddon",
         f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.divinerpg": "DivineRPG",
         f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
@@ -1815,6 +1824,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.armageddon": "Armageddon: variants",
+        f"text.autoconfig.{MOD_ID}.option.armageddon.@Tooltip":
+            "Generate host-matched voiderite ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.samuraiDynasty": "Samurai Dynasty: variants",
         f"text.autoconfig.{MOD_ID}.option.samuraiDynasty.@Tooltip":

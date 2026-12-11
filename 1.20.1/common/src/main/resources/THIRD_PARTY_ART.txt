@@ -5,6 +5,9 @@ textures listed below are derived from other mods' own ore textures. Each stays 
 licence of the mod it comes from, shown with it; PolyForm Shield does not apply to them.
 The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.
 
+Armageddon by choup, Academic Free License 3.0, used with permission:
+  assets/seamlessores/textures/block/armageddon_voiderite_overlay.png
+
 Basic Nether Ores by cScotPlay, MIT:
   assets/seamlessores/textures/block/bno_aluminum_overlay.png
   assets/seamlessores/textures/block/bno_lead_overlay.png

@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:outer_end_ancient_stone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:enlightened_end_palerock_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_slipstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_arkan_armageddon_mod_voiderite_ore",
+      "required": false
+    }
+  ]
+}

@@ -11820,6 +11820,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:legendary_monsters_enderstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopstone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -11932,6 +11936,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gloopstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopslate_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -12041,6 +12049,10 @@
     },
     {
       "id": "seamlessores:unusualend_gloopslate_oritech_endstone_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_armageddon_mod_voiderite_ore",
       "required": false
     },
     {
@@ -12257,6 +12269,10 @@
     },
     {
       "id": "seamlessores:unusualend_gneiss_oritech_endstone_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_armageddon_mod_voiderite_ore",
       "required": false
     },
     {

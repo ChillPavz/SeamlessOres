@@ -142,6 +142,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("survival_instinct", "survivalinstinct");
         MOD_CATEGORIES.put("terramity", "terramity");
         MOD_CATEGORIES.put("boh", "boxofhorrors");
+        MOD_CATEGORIES.put("armageddon_mod", "armageddon");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

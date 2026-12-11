@@ -74,6 +74,12 @@
     "silentcompat:arcmetal_ore"
    ]
   },
+  "armageddon_voiderite": {
+   "mod": "armageddon_mod",
+   "forms": [
+    "armageddon_mod:voiderite_ore"
+   ]
+  },
   "azure_silver": {
    "mod": "silentgear",
    "forms": [
@@ -20834,6 +20840,12 @@
     ],
     "rate": 16.81
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.47
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -21010,6 +21022,12 @@
     ],
     "rate": 16.81
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.47
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -21185,6 +21203,12 @@
      "1.20.1 forge"
     ],
     "rate": 74.72
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.12
    },
    "azure_silver": {
     "where": [
@@ -25482,6 +25506,12 @@
      "1.20.1 forge"
     ],
     "rate": 93.4
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.11
    },
    "azure_silver": {
     "where": [
@@ -33765,6 +33795,12 @@
     ],
     "rate": 11.21
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.33
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -33946,6 +33982,12 @@
      "1.20.1 forge"
     ],
     "rate": 33.62
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.0
    },
    "azure_silver": {
     "where": [
@@ -34129,6 +34171,12 @@
     ],
     "rate": 33.62
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.0
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -34311,6 +34359,12 @@
     ],
     "rate": 33.62
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.0
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -34492,6 +34546,12 @@
      "1.20.1 forge"
     ],
     "rate": 33.62
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.0
    },
    "azure_silver": {
     "where": [
@@ -44213,6 +44273,12 @@
     ],
     "rate": 7.47
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.65
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -44388,6 +44454,12 @@
      "1.20.1 forge"
     ],
     "rate": 7.47
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.65
    },
    "azure_silver": {
     "where": [
@@ -44565,6 +44637,12 @@
     ],
     "rate": 3.74
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.33
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -44741,6 +44819,12 @@
     ],
     "rate": 3.74
    },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.33
+   },
    "azure_silver": {
     "where": [
      "1.20.1 forge"
@@ -44916,6 +45000,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.74
+   },
+   "armageddon_voiderite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.33
    },
    "azure_silver": {
     "where": [

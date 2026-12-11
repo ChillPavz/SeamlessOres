@@ -125,6 +125,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("darkblades", "darkblades");
         MOD_CATEGORIES.put("divinerpg", "divinerpg");
         MOD_CATEGORIES.put("samurai_dynasty", "samuraidynasty");
+        MOD_CATEGORIES.put("armageddon_mod", "armageddon");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

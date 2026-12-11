@@ -8,6 +8,9 @@ The overlays of the game's own ores are derived from Minecraft's textures and re
 Actually Additions by Ellpeck, MIT:
   assets/seamlessores/textures/block/black_quartz_overlay.png
 
+Armageddon by choup, Academic Free License 3.0, used with permission:
+  assets/seamlessores/textures/block/armageddon_voiderite_overlay.png
+
 Basic Nether Ores by cScotPlay, MIT:
   assets/seamlessores/textures/block/bno_aluminum_overlay.png
   assets/seamlessores/textures/block/bno_lead_overlay.png

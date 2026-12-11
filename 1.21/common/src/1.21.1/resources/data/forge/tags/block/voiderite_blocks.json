@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_armageddon_mod_voiderite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_armageddon_mod_voiderite_ore",
+      "required": false
+    }
+  ]
+}

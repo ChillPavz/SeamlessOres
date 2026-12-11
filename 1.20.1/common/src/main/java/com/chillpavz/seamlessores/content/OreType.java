@@ -1735,6 +1735,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 5.0F);
 
+    // --- Armageddon (mod id armageddon_mod, AFL-3.0, its author's yes, 25 Nov 2026): voiderite in end stone. Its elvenite and blooderite match deepslate alone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    public static final OreType ARM_VOIDERITE = new OreType(
+            "armageddon_voiderite", "armageddon_voiderite", "armageddon_voiderite", null, "armageddon_mod", null, null, null,
+            NONE, null, false, Set.of(), null, of("armageddon_mod", "voiderite_ore"))
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1817,7 +1823,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SMD_JADE, SMD_AQUAMARINE, SMD_ONYX, SMD_RUBY, SMD_SILVER,
                     SVI_SULFUR, SVI_STEELLIUM,
                     TRM_SAPPHIRE, TRM_TOPAZ, TRM_DIMLITE, TRM_IRIDIUM, TRM_RUBY, TRM_DAEMONIUM, TRM_ONYX,
-                    BOH_SPINEL);
+                    BOH_SPINEL,
+                    ARM_VOIDERITE);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 
