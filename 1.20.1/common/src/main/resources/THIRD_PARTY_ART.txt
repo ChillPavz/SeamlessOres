@@ -208,6 +208,12 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
 Create, MIT:
   assets/seamlessores/textures/block/zinc_overlay.png
 
+Create Nuclear by Create Nuclear team, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/createnuclear_lead_overlay.png
+  assets/seamlessores/textures/block/createnuclear_nitrate_overlay.png
+  assets/seamlessores/textures/block/createnuclear_thorium_overlay.png
+  assets/seamlessores/textures/block/createnuclear_uranium_overlay.png
+
 Create: Gunsmithing by Jetug, Dayton, melox, GPL-3.0:
   assets/seamlessores/textures/block/cgs_lead_deepslate_overlay.png
   assets/seamlessores/textures/block/cgs_lead_overlay.png

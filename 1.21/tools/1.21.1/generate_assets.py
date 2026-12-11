@@ -171,7 +171,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "simpleores": pick("simpleores", "1.21.1", "neoforge"),
             "overworld_netherite_ore": pick("overworld_netherite_ore", "1.21.1", "neoforge"),
             "buddycards": pick("buddycards", "1.21.1", "neoforge"),
-            "butchery": pick("butchery", "1.21.1", "neoforge")}
+            "butchery": pick("butchery", "1.21.1", "neoforge"),
+            "createnuclear": pick("createnuclear", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -492,6 +493,8 @@ MODS = {
                        "licence": "All Rights Reserved, used with permission", "author": "Wildcard"},
     "butchery": {"display": "Butchery", "category": "butchery",
                        "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
+    "createnuclear": {"display": "Create Nuclear", "category": "createnuclear",
+                       "licence": "All Rights Reserved, used with permission", "author": "Create Nuclear team"},
 }
 
 ORE_DEFS = [
@@ -1434,6 +1437,19 @@ ORE_DEFS = [
     {"name": "butchery_sulfur", "overlay": "butchery_sulfur", "source": "sulfur_ore", "base": "stone",
      "mod": "butchery",
      "tiers": {"stone": "sulfur_ore", "deepslate": "deepslate_sulfur_ore"}},
+    # --- Create Nuclear (mod id createnuclear, All Rights Reserved, used with permission, 19 Nov 2026): lead, nitrate, thorium and uranium. Fabric and Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "createnuclear_lead", "overlay": "createnuclear_lead", "source": "lead_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "lead_ore", "deepslate": "deepslate_lead_ore"}},
+    {"name": "createnuclear_nitrate", "overlay": "createnuclear_nitrate", "source": "nitrate_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "nitrate_ore", "deepslate": "deepslate_nitrate_ore"}},
+    {"name": "createnuclear_thorium", "overlay": "createnuclear_thorium", "source": "thorium_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "thorium_ore", "deepslate": "deepslate_thorium_ore"}},
+    {"name": "createnuclear_uranium", "overlay": "createnuclear_uranium", "source": "uranium_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "uranium_ore", "deepslate": "deepslate_uranium_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1591,6 +1607,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "overworld_netherite_ore": ('neoforge',),
     "buddycards": ('neoforge',),
     "butchery": ('neoforge',),
+    "createnuclear": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1702,6 +1719,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.createnuclear": "Create Nuclear",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.buddycards": "Buddycards",
         f"text.autoconfig.{MOD_ID}.category.overworldnetherite": "Sky's Overworld Netherite",
@@ -1758,6 +1776,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.createNuclear": "Create Nuclear: variants",
+        f"text.autoconfig.{MOD_ID}.option.createNuclear.@Tooltip":
+            "Generate host-matched lead, nitrate, thorium and uranium ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.butchery": "Butchery: variants",
         f"text.autoconfig.{MOD_ID}.option.butchery.@Tooltip":

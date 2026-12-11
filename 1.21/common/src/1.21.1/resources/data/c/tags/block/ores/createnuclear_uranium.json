@@ -1,0 +1,80 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_uranium_ore",
+      "required": false
+    }
+  ]
+}

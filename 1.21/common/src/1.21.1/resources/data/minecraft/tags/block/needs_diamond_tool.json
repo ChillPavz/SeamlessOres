@@ -13,6 +13,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_things_gleaming_ore",
       "required": false
     },
@@ -26,6 +34,10 @@
     },
     {
       "id": "seamlessores:diorite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -45,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_silentgems_chaos_ore",
       "required": false
     },
@@ -61,7 +77,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -126,6 +150,10 @@
     },
     {
       "id": "seamlessores:create_limestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -229,6 +257,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_silentgems_chaos_ore",
       "required": false
     },
@@ -289,11 +321,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_silentgems_chaos_ore",
       "required": false
     },
     {
       "id": "seamlessores:twigs_rhyolite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -310,6 +350,14 @@
     },
     {
       "id": "seamlessores:twigs_schist_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -361,6 +409,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_silentgems_chaos_ore",
       "required": false
     },
@@ -369,7 +421,31 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -378,6 +454,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_electrodynamics_chromium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -393,6 +473,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_silentgems_chaos_ore",
       "required": false
     },
@@ -405,11 +489,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_electrodynamics_titanium_ore",
       "required": false
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_uranium_ore",
       "required": false
     },
     {

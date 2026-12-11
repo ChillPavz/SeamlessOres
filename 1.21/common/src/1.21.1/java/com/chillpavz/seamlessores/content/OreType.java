@@ -1345,6 +1345,28 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
+    // --- Create Nuclear (mod id createnuclear, All Rights Reserved, used with permission, 19 Nov 2026): lead, nitrate, thorium and uranium. Fabric and Forge at 1.20.1, NeoForge at 1.21.1 ---
+    public static final OreType CNU_LEAD = ore(
+            "createnuclear_lead", "createnuclear_lead", null, "createnuclear",
+            of("createnuclear", "lead_ore"), of("createnuclear", "deepslate_lead_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.0F, 4.0F, 2.0F, 4.0F);
+    public static final OreType CNU_NITRATE = ore(
+            "createnuclear_nitrate", "createnuclear_nitrate", null, "createnuclear",
+            of("createnuclear", "nitrate_ore"), of("createnuclear", "deepslate_nitrate_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.0F, 4.0F, 2.0F, 4.0F);
+    public static final OreType CNU_THORIUM = ore(
+            "createnuclear_thorium", "createnuclear_thorium", null, "createnuclear",
+            of("createnuclear", "thorium_ore"), of("createnuclear", "deepslate_thorium_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.0F, 5.0F, 2.0F, 5.0F);
+    public static final OreType CNU_URANIUM = ore(
+            "createnuclear_uranium", "createnuclear_uranium", null, "createnuclear",
+            of("createnuclear", "uranium_ore"), of("createnuclear", "deepslate_uranium_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 4.0F, 3.0F, 4.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1409,7 +1431,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
                     SON_ANCIENT_DEBRIS,
                     BDC_LUMINIS,
-                    BTC_SULFUR);
+                    BTC_SULFUR,
+                    CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

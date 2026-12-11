@@ -818,6 +818,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean butchery = true;
 
+    // --- Create Nuclear ------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("createnuclear")
+    @ConfigEntry.Gui.Tooltip
+    public boolean createNuclear = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1007,6 +1013,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.overworldNetherite = overworldNetherite;
         values.buddycards = buddycards;
         values.butchery = butchery;
+        values.createNuclear = createNuclear;
 
         SeamlessOresConfig.apply(values);
     }

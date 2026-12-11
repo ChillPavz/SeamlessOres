@@ -1,0 +1,68 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:dripstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_nitrate_ore",
+      "required": false
+    }
+  ]
+}

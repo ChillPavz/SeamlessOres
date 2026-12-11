@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -94,6 +98,10 @@
     },
     {
       "id": "seamlessores:diorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -145,6 +153,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -193,6 +205,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -238,6 +254,10 @@
     },
     {
       "id": "seamlessores:dripstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -313,6 +333,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_techreborn_lead_ore",
       "required": false
     },
@@ -365,6 +389,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -398,6 +426,10 @@
     },
     {
       "id": "seamlessores:create_scoria_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -437,6 +469,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -470,6 +506,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -509,6 +549,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -542,6 +586,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -585,6 +633,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -625,6 +677,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_bno_nether_lead_ore",
       "required": false
     },
@@ -658,6 +714,10 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -697,6 +757,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -726,6 +790,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -777,6 +845,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_larvikite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -802,6 +874,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -841,6 +917,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -874,6 +954,10 @@
     },
     {
       "id": "seamlessores:quark_jasper_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -913,6 +997,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -946,6 +1034,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -1005,6 +1097,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_tfmg_lead_ore",
       "required": false
     },
@@ -1057,6 +1153,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1090,6 +1190,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -1177,6 +1281,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1202,6 +1310,10 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -1325,6 +1437,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1358,6 +1474,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -1397,6 +1517,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1430,6 +1554,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -1470,6 +1598,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_createnuclear_lead_ore",
       "required": false
     },
     {

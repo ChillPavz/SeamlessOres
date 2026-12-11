@@ -339,6 +339,9 @@ public final class SeamlessOresConfig {
     /** Whether Create: Love and War variants generate. Pure restyle. */
     public static boolean createLoveAndWar = true;
 
+    /** Whether Create Nuclear variants generate. Pure restyle. */
+    public static boolean createNuclear = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -423,6 +426,7 @@ public final class SeamlessOresConfig {
             case "buddycards" -> buddycards;
             case "butchery" -> butchery;
             case "createloveandwar" -> createLoveAndWar;
+            case "createnuclear" -> createNuclear;
             default -> true;
         };
     }
@@ -661,6 +665,7 @@ public final class SeamlessOresConfig {
         public boolean buddycards = true;
         public boolean butchery = true;
         public boolean createLoveAndWar = true;
+        public boolean createNuclear = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -767,6 +772,7 @@ public final class SeamlessOresConfig {
         buddycards = values.buddycards;
         butchery = values.butchery;
         createLoveAndWar = values.createLoveAndWar;
+        createNuclear = values.createNuclear;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

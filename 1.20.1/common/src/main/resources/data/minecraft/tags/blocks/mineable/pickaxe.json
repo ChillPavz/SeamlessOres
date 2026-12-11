@@ -488,6 +488,18 @@
       "id": "seamlessores:granite_buddycards_luminis_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_createnuclear_uranium_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -844,6 +856,14 @@
       "id": "seamlessores:diorite_buddycards_luminis_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_iron_ore",
     "seamlessores:andesite_copper_ore",
@@ -1186,6 +1206,14 @@
     },
     {
       "id": "seamlessores:andesite_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_createnuclear_uranium_ore",
       "required": false
     },
     "seamlessores:tuff_coal_ore",
@@ -1636,6 +1664,14 @@
       "id": "seamlessores:tuff_createloveandwar_sulphur_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
@@ -1845,6 +1881,18 @@
     },
     {
       "id": "seamlessores:dripstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -2548,6 +2596,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_coal_ore",
       "required": false
     },
@@ -2721,6 +2773,18 @@
     },
     {
       "id": "seamlessores:blockus_limestone_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -2901,6 +2965,14 @@
     },
     {
       "id": "seamlessores:blockus_marble_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -3520,6 +3592,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -4132,6 +4216,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_copper_ore",
       "required": false
     },
@@ -4405,6 +4493,14 @@
     },
     {
       "id": "seamlessores:calcite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -4856,6 +4952,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -5132,6 +5232,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_coal_ore",
       "required": false
     },
@@ -5321,6 +5425,14 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -5665,6 +5777,14 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -6088,6 +6208,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_nether_gold_ore",
       "required": false
     },
@@ -6424,6 +6556,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_iron_ore",
       "required": false
     },
@@ -6680,6 +6824,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_iron_ore",
       "required": false
     },
@@ -6881,6 +7029,14 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_createnuclear_thorium_ore",
       "required": false
     },
     {
@@ -7264,6 +7420,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_iron_ore",
       "required": false
     },
@@ -7413,6 +7577,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -7676,6 +7844,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_iron_ore",
       "required": false
     },
@@ -7785,6 +7965,10 @@
     },
     {
       "id": "seamlessores:quark_jasper_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_createnuclear_lead_ore",
       "required": false
     },
     {
@@ -7981,6 +8165,18 @@
     },
     {
       "id": "seamlessores:quark_shale_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -8448,6 +8644,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_iron_ore",
       "required": false
     },
@@ -8669,6 +8877,14 @@
     },
     {
       "id": "seamlessores:promenade_asphalt_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_createnuclear_uranium_ore",
       "required": false
     },
     {
@@ -9128,6 +9344,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_iron_ore",
       "required": false
     },
@@ -9520,6 +9748,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_mythicmetals_aquarium_ore",
       "required": false
     },
@@ -9584,6 +9816,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_mythicmetals_aquarium_ore",
       "required": false
     },
@@ -9645,6 +9881,10 @@
     },
     {
       "id": "seamlessores:galosphere_pastel_pink_salt_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_createnuclear_nitrate_ore",
       "required": false
     },
     {
@@ -9716,6 +9956,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_iron_ore",
       "required": false
     },
@@ -9781,6 +10029,14 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_createnuclear_nitrate_ore",
       "required": false
     },
     {
@@ -10436,6 +10692,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_iron_ore",
       "required": false
     },
@@ -10692,6 +10960,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_iron_ore",
       "required": false
     },
@@ -10892,6 +11164,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_iron_ore",
       "required": false
     },
@@ -11056,6 +11340,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_create_zinc_ore",
       "required": false
     },
@@ -11189,6 +11485,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_createnuclear_lead_ore",
       "required": false
     },
     {

@@ -216,7 +216,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "overworld_netherite_ore": pick("overworld_netherite_ore", "1.20.1", "forge"),
             "buddycards": pick("buddycards", "1.20.1", "forge"),
             "butchery": pick("butchery", "1.20.1", "forge"),
-            "createloveandwar": pick("createloveandwar", "1.20.1", "forge")}
+            "createloveandwar": pick("createloveandwar", "1.20.1", "forge"),
+            "createnuclear": pick("createnuclear", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -568,6 +569,8 @@ MODS = {
                        "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
     "createloveandwar": {"display": "Create: Love and War", "category": "createloveandwar",
                        "licence": "All Rights Reserved, used with permission", "author": "slow_dreamer"},
+    "createnuclear": {"display": "Create Nuclear", "category": "createnuclear",
+                       "licence": "All Rights Reserved, used with permission", "author": "Create Nuclear team"},
 }
 
 ORE_DEFS = [
@@ -1653,6 +1656,19 @@ ORE_DEFS = [
     {"name": "createloveandwar_tungsten", "overlay": "createloveandwar_tungsten", "source": "deepslate_tungsten_ore", "base": "deepslate",
      "mod": "createloveandwar",
      "tiers": {"deepslate": "deepslate_tungsten_ore"}},
+    # --- Create Nuclear (mod id createnuclear, All Rights Reserved, used with permission, 19 Nov 2026): lead, nitrate, thorium and uranium. Fabric and Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "createnuclear_lead", "overlay": "createnuclear_lead", "source": "lead_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "lead_ore", "deepslate": "deepslate_lead_ore"}},
+    {"name": "createnuclear_nitrate", "overlay": "createnuclear_nitrate", "source": "nitrate_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "nitrate_ore", "deepslate": "deepslate_nitrate_ore"}},
+    {"name": "createnuclear_thorium", "overlay": "createnuclear_thorium", "source": "thorium_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "thorium_ore", "deepslate": "deepslate_thorium_ore"}},
+    {"name": "createnuclear_uranium", "overlay": "createnuclear_uranium", "source": "uranium_ore", "base": "stone",
+     "mod": "createnuclear",
+     "tiers": {"stone": "uranium_ore", "deepslate": "deepslate_uranium_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1836,6 +1852,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "buddycards": ('forge',),
     "butchery": ('forge',),
     "createloveandwar": ('forge',),
+    "createnuclear": ('fabric', 'forge'),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -1982,6 +1999,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.createnuclear": "Create Nuclear",
         f"text.autoconfig.{MOD_ID}.category.createloveandwar": "Create: Love and War",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.buddycards": "Buddycards",
@@ -2050,6 +2068,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.createNuclear": "Create Nuclear: variants",
+        f"text.autoconfig.{MOD_ID}.option.createNuclear.@Tooltip":
+            "Generate host-matched lead, nitrate, thorium and uranium ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.createLoveAndWar": "Create: Love and War: variants",
         f"text.autoconfig.{MOD_ID}.option.createLoveAndWar.@Tooltip":
