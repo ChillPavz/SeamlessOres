@@ -420,7 +420,7 @@ STONE_MODS = {
     "minecraft": {"display": "Terralith", "bands": "its mod or datapack, every 26.x version, both loaders"},
     "blockus": {"display": "Blockus", "bands": "Fabric, 26.1.x to 26.4"},
     "create": {"display": "Create", "bands": "Create Fly, Fabric, 26.1.2 and 26.2"},
-    "forbidden_arcanus": {"display": "Forbidden and Arcanus", "bands": "NeoForge, 26.1.2"},
+    "forbidden_arcanus": {"display": "Forbidden and Arcanus", "bands": "NeoForge, 26.1.2 to 26.3"},
     "mythicupgrades": {"display": "Mythic Upgrades", "bands": "Fabric and NeoForge, 26.2 and 26.3"},
     "promenade": {"display": "Promenade", "bands": "Fabric on every 26.x version, NeoForge on 26.3"},
     "regions_unexplored": {"display": "Regions Unexplored", "bands": "Fabric and NeoForge, 26.1.x"},

@@ -133,7 +133,7 @@ public final class HostStone {
             MapColor.COLOR_BLACK,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC, NETHER_GOLD, QUARTZ).placedBy("create");
 
-    // Forbidden and Arcanus: NeoForge, 26.1.2 (beta). The bottom 13 blocks of the overworld. Hardness 4.5
+    // Forbidden and Arcanus: NeoForge, 26.1.2 to 26.3. The bottom 13 blocks of the overworld. Hardness 4.5
     // and map colour read back from the running 26.1.2 game.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
             OreTier.DEEPSLATE, MapColor.STONE,

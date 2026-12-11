@@ -530,7 +530,7 @@ Stones: Asurine `create_asurine`, Crimsite `create_crimsite`, Limestone `create_
 | Ancient Nether | `denseores_ancient_nether` | Dense Ores `denseores` | Scorchia, Scoria, Smooth Basalt |
 | Tin | `bronze_tin` | Bronze `bronze` | Limestone |
 
-**Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge, 26.1.2)
+**Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge, 26.1.2 to 26.3)
 
 Stones: Darkstone `forbidden_arcanus_darkstone`
 

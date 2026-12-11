@@ -1,7 +1,7 @@
 # Seamless Ores
 
 Ore variants matched to the stone around them. Iron in granite looks like iron in granite rather than
-iron in a grey stone block pasted into granite. For Minecraft **1.20** through **26.3** on **Fabric**,
+iron in a grey stone block pasted into granite. For Minecraft **1.20** through **26.4** on **Fabric**,
 **NeoForge** and **Forge**: see [Versions](#versions) for exactly which.
 
 ## How it works
@@ -9,7 +9,7 @@ iron in a grey stone block pasted into granite. For Minecraft **1.20** through *
 - **The ore stays where it was.** Veins are not added, moved or made more common. A block that becomes
   granite iron ore was already going to be iron ore; only its look changes.
 - **Vanilla stones**: granite, diorite, andesite, tuff and dripstone, plus basalt and blackstone in the
-  Nether, the Sulfur Caves' cinnabar (26.2 and 26.3, and with Vanilla Backport on 1.21.1 and 1.20.1),
+  Nether, the Sulfur Caves' cinnabar (26.2 to 26.4, and with Vanilla Backport on 1.21.1 and 1.20.1),
   and the deep blackstone Terralith lays in its caves.
 - **Other mods' stones**: Blockus, Born in Chaos, Create, Create: TFMG, Forbidden and Arcanus, Let's Do Meadow,
   Mythic Upgrades, Promenade, Spawn, Twigs and Wilder Wild, each with the ores that really form inside
@@ -37,7 +37,7 @@ both are installed, Seamless Ores leaves Matrix's stones to Matrix, so nothing g
 
 | Minecraft | Loaders | Source folder | Block list |
 |---|---|---|---|
-| 26.1, 26.2, 26.3 | Fabric, NeoForge | `26.x` | [26.x/README.md](26.x/README.md) |
+| 26.1, 26.2, 26.3, 26.4 | Fabric, NeoForge | `26.x` | [26.x/README.md](26.x/README.md) |
 | 1.21.11 | Fabric, NeoForge | `1.21` | [1.21/README-1.21.11.md](1.21/README-1.21.11.md) |
 | 1.21, 1.21.1 | Fabric, NeoForge | `1.21` | [1.21/README-1.21.1.md](1.21/README-1.21.1.md) |
 | 1.20, 1.20.1 | Fabric, Forge (also runs on NeoForge 47.1) | `1.20.1` | [1.20.1/README.md](1.20.1/README.md) |
@@ -55,7 +55,7 @@ tools and overlay art that every version shares live once, in `shared/`.
 
 | Folder | JDK to run Gradle | Command |
 |---|---|---|
-| `26.x` | 25 | `./gradlew build -Pmc=26.3`, `./gradlew build -Pmc=26.1.x`, then `python tools/merge_bands.py` |
+| `26.x` | 25 | `./gradlew build -Pmc=26.3`, `./gradlew build -Pmc=26.1.x`, then `python tools/merge_bands.py`; 26.4 is its own jar, `./gradlew build -Pmc=26.4` |
 | `1.21` | 24 | `./gradlew build -Pmc=1.21.1` (and `1.21.11`), or `py -3 tools/build_all.py` |
 | `1.20.1` | 22 | `./gradlew build` |
 
@@ -68,6 +68,8 @@ each folder's `tools/generate_assets.py`. Jars land in each loader's `build/libs
 
 PolyForm Shield 1.0.0, see `LICENSE`. The overlays derived from other mods' ore textures are credited,
 with their licences and permissions (Immersive Engineering, Oreganized and Malum are used with their
-authors' permission), in each version's README.
+authors' permission), in each version's README. The amber overlay of
+[Fossils and Archeology: Revival](https://modrinth.com/mod/fossils-and-archeology-revival) is used with the
+permission of DDinoDan and the Fossils team.
 
 An original mod, written from scratch. Not a fork or a port.

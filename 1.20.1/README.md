@@ -2694,7 +2694,7 @@ is theirs and is used under the licence shown:
 | Create Nuclear | Create Nuclear team | All Rights Reserved, used with permission |
 | DarkBlades | GamerPotion | All Rights Reserved, used with permission |
 | DivineRPG | the DivineRPG team | Custom licence, ore textures used with written permission |
-| Fossils and Archeology: Revival | DDinoDan and the Fossils team | Code MIT, assets All Rights Reserved, used with permission |
+| [Fossils and Archeology: Revival](https://modrinth.com/mod/fossils-and-archeology-revival) | DDinoDan and the Fossils team | Code MIT, assets All Rights Reserved, used with permission |
 | Samurai Dynasty | VeroxUniverse | LGPL-3.0, used with permission |
 | Survival Instinct | Tohirogosu | Academic Free License 3.0, used with permission |
 | Terramity | Aurukel | All Rights Reserved, used with permission |
