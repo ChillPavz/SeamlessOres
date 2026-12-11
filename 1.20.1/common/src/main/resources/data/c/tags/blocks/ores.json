@@ -137,6 +137,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_gemsandcrystals_amethyst_ore",
       "required": false
     },
@@ -394,6 +398,10 @@
     },
     {
       "id": "seamlessores:atmospheric_arid_sandstone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_fossil_amber_ore",
       "required": false
     },
     {
@@ -794,6 +802,10 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_fossil_amber_ore",
       "required": false
     },
     {
@@ -2337,6 +2349,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_limestone_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_gold_ore",
       "required": false
     },
@@ -2830,6 +2846,10 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_fossil_amber_ore",
       "required": false
     },
     {
@@ -3518,6 +3538,10 @@
     },
     {
       "id": "seamlessores:create_limestone_expores_experience_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_fossil_amber_ore",
       "required": false
     },
     {
@@ -4937,6 +4961,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_gold_ore",
       "required": false
     },
@@ -5194,6 +5222,10 @@
     },
     {
       "id": "seamlessores:diorite_epicpaladins_cryorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_fossil_amber_ore",
       "required": false
     },
     {
@@ -6056,6 +6088,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_gold_ore",
       "required": false
     },
@@ -6293,6 +6329,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_fossil_amber_ore",
       "required": false
     },
     {
@@ -7444,6 +7484,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_gemsandcrystals_amethyst_ore",
       "required": false
     },
@@ -8028,6 +8072,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_iceandfire_silver_ore",
       "required": false
     },
@@ -8508,6 +8556,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_pink_sandstone_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_gold_ore",
       "required": false
     },
@@ -8625,6 +8677,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_travertine_expores_experience_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_fossil_amber_ore",
       "required": false
     },
     {
@@ -8797,6 +8853,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_expores_experience_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_fossil_amber_ore",
       "required": false
     },
     {
@@ -9400,6 +9460,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_gold_ore",
       "required": false
     },
@@ -9876,6 +9940,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_gold_ore",
       "required": false
     },
@@ -10113,6 +10181,10 @@
     },
     {
       "id": "seamlessores:quark_shale_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_fossil_amber_ore",
       "required": false
     },
     {
@@ -10832,6 +10904,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_gold_ore",
       "required": false
     },
@@ -11413,6 +11489,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_fossil_amber_ore",
       "required": false
     },
     {
@@ -13537,6 +13617,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_expandeddelight_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_fossil_amber_ore",
       "required": false
     },
     {

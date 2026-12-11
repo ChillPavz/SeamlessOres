@@ -351,6 +351,9 @@ public final class SeamlessOresConfig {
     /** Whether Enlightend variants generate. Pure restyle. */
     public static boolean enlightend = true;
 
+    /** Whether Fossils and Archeology: Revival variants generate. Pure restyle. */
+    public static boolean fossil = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -439,6 +442,7 @@ public final class SeamlessOresConfig {
             case "darkblades" -> darkBlades;
             case "divinerpg" -> divineRpg;
             case "enlightened_end" -> enlightend;
+            case "fossil" -> fossil;
             default -> true;
         };
     }
@@ -681,6 +685,7 @@ public final class SeamlessOresConfig {
         public boolean darkBlades = true;
         public boolean divineRpg = true;
         public boolean enlightend = true;
+        public boolean fossil = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -791,6 +796,7 @@ public final class SeamlessOresConfig {
         darkBlades = values.darkBlades;
         divineRpg = values.divineRpg;
         enlightend = values.enlightend;
+        fossil = values.fossil;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

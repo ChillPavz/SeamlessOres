@@ -323,6 +323,9 @@ Extreme Reactors by ZeroNoRyouki, MIT:
   assets/seamlessores/textures/block/anglesite_overlay.png
   assets/seamlessores/textures/block/yellorite_overlay.png
 
+Fossils and Archeology: Revival by DDinoDan and the Fossils team, Code MIT, assets All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/fossil_amber_overlay.png
+
 Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_amethyst_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_quartz_overlay.png

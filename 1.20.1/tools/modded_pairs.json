@@ -766,6 +766,12 @@
     "cobblemon:nether_fire_stone_ore"
    ]
   },
+  "fossil_amber": {
+   "mod": "fossil",
+   "forms": [
+    "fossil:amber_ore"
+   ]
+  },
   "galena": {
    "mod": "techreborn",
    "forms": [
@@ -1829,6 +1835,12 @@
     ],
     "rate": 27.67
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.11
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -2784,6 +2796,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.22
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.37
    },
    "ice_stone": {
     "where": [
@@ -4027,6 +4045,13 @@
     ],
     "rate": 15.43
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.22
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -4680,6 +4705,13 @@
     ],
     "rate": 9.28
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.45
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -5033,6 +5065,12 @@
      "1.20.1 fabric"
     ],
     "rate": 10.81
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 1.29
    },
    "galena": {
     "where": [
@@ -5437,6 +5475,12 @@
      "1.20.1 fabric"
     ],
     "rate": 35.28
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 34.99
    },
    "galena": {
     "where": [
@@ -5907,6 +5951,12 @@
      "1.20.1 fabric"
     ],
     "rate": 31.73
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 34.75
    },
    "galena": {
     "where": [
@@ -6974,6 +7024,12 @@
     ],
     "rate": 13.46
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.68
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -7857,6 +7913,13 @@
      "1.20.1 forge"
     ],
     "rate": 16.82
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 14.44
    },
    "galena": {
     "where": [
@@ -8990,6 +9053,13 @@
     ],
     "rate": 21.51
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.46
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -10122,6 +10192,13 @@
     ],
     "rate": 22.35
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.18
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -11253,6 +11330,13 @@
      "1.20.1 forge"
     ],
     "rate": 14.58
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 12.51
    },
    "galena": {
     "where": [
@@ -12762,6 +12846,13 @@
     ],
     "rate": 23.42
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.58
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -14010,6 +14101,13 @@
      "1.20.1 forge"
     ],
     "rate": 15.9
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.65
    },
    "galena": {
     "where": [
@@ -15859,6 +15957,12 @@
     ],
     "rate": 38.1
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.25
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -16676,6 +16780,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.5
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.28
    },
    "gold": {
     "where": [
@@ -17501,6 +17611,12 @@
     ],
     "rate": 29.35
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.67
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -18271,6 +18387,12 @@
     ],
     "rate": 17.18
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.56
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -18693,6 +18815,12 @@
     ],
     "rate": 15.95
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.17
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -18982,6 +19110,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.8
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.32
    },
    "ice_stone": {
     "where": [
@@ -19290,6 +19424,12 @@
      "1.20.1 forge"
     ],
     "rate": 31.87
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.03
    },
    "ice_stone": {
     "where": [
@@ -19742,6 +19882,12 @@
      "1.20.1 forge"
     ],
     "rate": 45.72
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.55
    },
    "ice_stone": {
     "where": [
@@ -21511,6 +21657,13 @@
     ],
     "rate": 4.64
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.14
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -22643,6 +22796,13 @@
     ],
     "rate": 4.64
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.14
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -23774,6 +23934,13 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.14
    },
    "galena": {
     "where": [
@@ -25041,6 +25208,13 @@
     ],
     "rate": 113.84
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 12.74
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -26117,6 +26291,13 @@
      "1.20.1 forge"
     ],
     "rate": 0.55
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
    },
    "galena": {
     "where": [
@@ -27237,6 +27418,13 @@
      "1.20.1 forge"
     ],
     "rate": 9.85
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.46
    },
    "galena": {
     "where": [
@@ -28369,6 +28557,13 @@
      "1.20.1 forge"
     ],
     "rate": 16.66
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 14.3
    },
    "galena": {
     "where": [
@@ -29600,6 +29795,13 @@
     ],
     "rate": 17.36
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.33
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -30820,6 +31022,13 @@
     ],
     "rate": 52.66
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.78
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -31416,6 +31625,13 @@
     ],
     "rate": 6.19
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.38
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -31797,6 +32013,13 @@
      "1.20.1 forge"
     ],
     "rate": 24.74
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.2
    },
    "ice_stone": {
     "where": [
@@ -32197,6 +32420,13 @@
      "1.20.1 forge"
     ],
     "rate": 1.86
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.11
    },
    "ice_stone": {
     "where": [
@@ -33388,6 +33618,12 @@
     ],
     "rate": 13.53
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 14.06
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -33845,6 +34081,12 @@
      "1.20.1 fabric"
     ],
     "rate": 13.53
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 14.06
    },
    "galena": {
     "where": [
@@ -34507,6 +34749,12 @@
      "1.20.1 forge"
     ],
     "rate": 177.67
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 129.38
    },
    "ice_stone": {
     "where": [
@@ -35254,6 +35502,12 @@
     ],
     "rate": 518.22
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 377.36
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -35993,6 +36247,12 @@
      "1.20.1 forge"
     ],
     "rate": 177.67
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 129.38
    },
    "ice_stone": {
     "where": [
@@ -36775,6 +37035,13 @@
      "1.20.1 forge"
     ],
     "rate": 16.71
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.22
    },
    "galena": {
     "where": [
@@ -37736,6 +38003,12 @@
     ],
     "rate": 20.83
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.88
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -38584,6 +38857,12 @@
     ],
     "rate": 20.83
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.88
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -39431,6 +39710,12 @@
      "1.20.1 forge"
     ],
     "rate": 20.83
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.88
    },
    "gold": {
     "where": [
@@ -40546,6 +40831,13 @@
     ],
     "rate": 9.43
    },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.89
+   },
    "galena": {
     "where": [
      "1.20.1 fabric"
@@ -41640,6 +41932,13 @@
      "1.20.1 forge"
     ],
     "rate": 2.42
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.82
    },
    "galena": {
     "where": [
@@ -43628,6 +43927,13 @@
      "1.20.1 forge"
     ],
     "rate": 21.42
+   },
+   "fossil_amber": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.42
    },
    "galena": {
     "where": [

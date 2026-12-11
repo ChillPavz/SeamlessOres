@@ -1647,6 +1647,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("enlightened_end", "malachite_ore"))
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
+    // --- Fossils and Archeology: Revival (mod id fossil, code MIT, assets All Rights Reserved, used with permission on condition of a credit with a link, 18 Nov 2026): amber in stone only. Fabric and Forge at 1.20.1 ---
+    public static final OreType FOS_AMBER = ore(
+            "fossil_amber", "fossil_amber", null, "fossil",
+            of("fossil", "amber_ore"), null, null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1724,7 +1731,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM,
                     DKB_DARK,
                     DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM,
-                    ENL_IRRADIUM, ENL_MALACHITE);
+                    ENL_IRRADIUM, ENL_MALACHITE,
+                    FOS_AMBER);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

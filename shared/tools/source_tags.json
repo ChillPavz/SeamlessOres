@@ -76,6 +76,7 @@
     "the_deep_void:ores": "The Deep Void: its own list of its ores"
   },
   "skip": {
+    "fossil:filter_*": "Fossils and Archeology's creative tab filters, listing its own items: not an ore property",
     "cobblemon:habitat_mimics": "the blocks a disguising Pokemon can imitate (building blocks of every kind): not an ore property",
     "iceandfire:*dragon_cave*": "Ice and Fire PLACES blocks from these lists in dragon caves: our variants would appear there",
     "occultism:drop_from/*": "a mob's drop list: the possessed blaze would drop our variant",

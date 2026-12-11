@@ -932,6 +932,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean enlightend = true;
 
+    // --- Fossils and Archeology: Revival -------------------------------------------------------------
+
+    @ConfigEntry.Category("fossil")
+    @ConfigEntry.Gui.Tooltip
+    public boolean fossil = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1141,6 +1147,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.darkBlades = darkBlades;
         values.divineRpg = divineRpg;
         values.enlightend = enlightend;
+        values.fossil = fossil;
 
         SeamlessOresConfig.apply(values);
     }
