@@ -240,6 +240,14 @@
       "id": "seamlessores:granite_createnuclear_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_divinerpg_rupee_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     "seamlessores:diorite_diamond_ore",
     "seamlessores:diorite_emerald_ore",
@@ -432,6 +440,14 @@
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_divinerpg_rupee_ore",
+      "required": false
+    },
     "seamlessores:andesite_gold_ore",
     "seamlessores:andesite_diamond_ore",
     "seamlessores:andesite_emerald_ore",
@@ -594,6 +610,10 @@
     },
     {
       "id": "seamlessores:andesite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_divinerpg_rupee_ore",
       "required": false
     },
     "seamlessores:tuff_gold_ore",
@@ -1000,6 +1020,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -1049,6 +1073,10 @@
     },
     {
       "id": "seamlessores:blackstone_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
       "required": false
     },
     {
@@ -1620,6 +1648,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_gold_ore",
       "required": false
     },
@@ -1773,6 +1805,10 @@
     },
     {
       "id": "seamlessores:create_scoria_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_divinerpg_bloodgem_ore",
       "required": false
     },
     {
@@ -2049,6 +2085,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_divinerpg_bloodgem_ore",
       "required": false
     },
     {
@@ -2472,6 +2512,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_gold_ore",
       "required": false
     },
@@ -2716,6 +2760,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -2777,6 +2829,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_divinerpg_bloodgem_ore",
       "required": false
     },
     {
@@ -3788,6 +3844,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
@@ -4433,6 +4497,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_divinerpg_arlemite_ore",
       "required": false
     },
     {

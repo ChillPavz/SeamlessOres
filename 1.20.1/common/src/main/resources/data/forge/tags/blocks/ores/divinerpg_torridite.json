@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_torridite_ore",
+      "required": false
+    }
+  ]
+}

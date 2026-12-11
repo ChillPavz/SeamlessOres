@@ -456,6 +456,18 @@
       "id": "seamlessores:granite_createnuclear_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_divinerpg_rupee_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -784,6 +796,18 @@
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_divinerpg_rupee_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_iron_ore",
     "seamlessores:andesite_copper_ore",
@@ -1098,6 +1122,10 @@
     },
     {
       "id": "seamlessores:andesite_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_divinerpg_rupee_ore",
       "required": false
     },
     "seamlessores:dripstone_coal_ore",
@@ -2220,6 +2248,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_copper_ore",
       "required": false
     },
@@ -2676,6 +2708,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -2765,6 +2801,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -2941,6 +2981,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -3464,6 +3508,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_iron_ore",
       "required": false
     },
@@ -3844,6 +3892,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_cobblemon_fire_stone_ore",
       "required": false
     },
@@ -4080,6 +4140,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_iron_ore",
       "required": false
     },
@@ -4269,6 +4333,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -4665,6 +4733,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -6793,6 +6865,14 @@
     },
     {
       "id": "seamlessores:promenade_blunite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_divinerpg_realmite_ore",
       "required": false
     },
     {

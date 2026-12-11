@@ -1,0 +1,11 @@
+{
+  "result": {
+    "item": "divinerpg:bloodgem"
+  },
+  "ingredient": {
+    "item": "seamlessores:basalt_divinerpg_bloodgem_ore"
+  },
+  "type": "minecraft:smelting",
+  "experience": 1.2,
+  "cookingtime": 200
+}

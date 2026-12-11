@@ -146,6 +146,14 @@
       "id": "seamlessores:basalt_createloveandwar_nether_sulphur_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -290,6 +298,14 @@
     },
     {
       "id": "seamlessores:blackstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
       "required": false
     },
     {

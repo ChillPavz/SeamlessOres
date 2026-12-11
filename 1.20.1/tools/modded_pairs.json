@@ -455,6 +455,27 @@
     "rftoolsbase:dimensionalshard_overworld"
    ]
   },
+  "divinerpg_arlemite": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:arlemite_ore",
+    "divinerpg:arlemite_ore_deepslate"
+   ]
+  },
+  "divinerpg_realmite": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:realmite_ore",
+    "divinerpg:realmite_ore_deepslate"
+   ]
+  },
+  "divinerpg_rupee": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:rupee_ore",
+    "divinerpg:rupee_ore_deepslate"
+   ]
+  },
   "dusk_stone": {
    "mod": "cobblemon",
    "forms": [
@@ -6821,6 +6842,24 @@
     ],
     "rate": 64.46
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.1
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.36
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.07
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -7647,6 +7686,24 @@
      "1.20.1 forge"
     ],
     "rate": 36.39
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.73
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.82
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.09
    },
    "dusk_stone": {
     "where": [
@@ -8762,6 +8819,24 @@
     ],
     "rate": 46.53
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.85
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.67
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -9876,6 +9951,24 @@
     ],
     "rate": 48.35
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.94
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.29
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.78
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -10989,6 +11082,24 @@
      "1.20.1 forge"
     ],
     "rate": 31.54
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.83
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.98
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.81
    },
    "dusk_stone": {
     "where": [
@@ -12480,6 +12591,24 @@
     ],
     "rate": 41.79
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.73
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.1
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.4
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -13711,6 +13840,24 @@
     ],
     "rate": 34.41
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.36
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.98
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -14774,6 +14921,18 @@
     ],
     "rate": 1.55
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.65
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.13
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -15567,6 +15726,24 @@
      "1.20.1 forge"
     ],
     "rate": 94.29
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 100.39
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.9
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.68
    },
    "dusk_stone": {
     "where": [
@@ -16374,6 +16551,18 @@
     ],
     "rate": 6.18
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.58
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.5
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -17180,6 +17369,24 @@
     ],
     "rate": 87.26
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.57
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.97
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.12
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -17937,6 +18144,12 @@
      "1.20.1 forge"
     ],
     "rate": 27.56
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.74
    },
    "dusk_stone": {
     "where": [
@@ -19410,6 +19623,12 @@
     ],
     "rate": 11.28
    },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.75
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -20492,6 +20711,18 @@
     ],
     "rate": 569.37
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.03
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 162.14
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -21108,6 +21339,24 @@
      "1.20.1 forge"
     ],
     "rate": 11.68
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.13
    },
    "dusk_stone": {
     "where": [
@@ -22223,6 +22472,24 @@
     ],
     "rate": 11.68
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.13
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -23336,6 +23603,24 @@
      "1.20.1 forge"
     ],
     "rate": 11.68
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.13
    },
    "dusk_stone": {
     "where": [
@@ -24609,6 +24894,18 @@
     ],
     "rate": 23.27
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.89
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -25655,6 +25952,24 @@
      "1.20.1 forge"
     ],
     "rate": 1.82
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.66
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.68
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.5
    },
    "dusk_stone": {
     "where": [
@@ -26751,6 +27066,24 @@
      "1.20.1 forge"
     ],
     "rate": 21.32
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.94
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.88
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.22
    },
    "dusk_stone": {
     "where": [
@@ -27865,6 +28198,24 @@
      "1.20.1 forge"
     ],
     "rate": 36.05
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.66
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.55
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.07
    },
    "dusk_stone": {
     "where": [
@@ -29077,6 +29428,24 @@
      "1.20.1 forge"
     ],
     "rate": 33.59
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.21
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.6
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.93
    },
    "dusk_stone": {
     "where": [
@@ -30309,6 +30678,12 @@
      "1.20.1 forge"
     ],
     "rate": 19.51
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.74
    },
    "dusk_stone": {
     "where": [
@@ -34007,6 +34382,12 @@
     ],
     "rate": 209.49
    },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 246.18
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -34741,6 +35122,18 @@
     ],
     "rate": 611.03
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.27
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 718.03
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -35474,6 +35867,12 @@
      "1.20.1 forge"
     ],
     "rate": 209.49
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 246.18
    },
    "dusk_stone": {
     "where": [
@@ -36235,6 +36634,12 @@
      "1.20.1 forge"
     ],
     "rate": 31.2
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.84
    },
    "dusk_stone": {
     "where": [
@@ -37175,6 +37580,24 @@
     ],
     "rate": 45.06
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.33
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.69
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.59
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -38005,6 +38428,24 @@
     ],
     "rate": 45.06
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.33
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.69
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.59
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -38834,6 +39275,24 @@
      "1.20.1 forge"
     ],
     "rate": 45.06
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.33
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.69
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.59
    },
    "dusk_stone": {
     "where": [
@@ -39935,6 +40394,24 @@
     ],
     "rate": 30.01
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.9
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.08
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -40992,6 +41469,24 @@
      "1.20.1 forge"
     ],
     "rate": 4.84
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.5
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.83
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.1
    },
    "dusk_stone": {
     "where": [
@@ -42962,6 +43457,24 @@
      "1.20.1 forge"
     ],
     "rate": 52.28
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.46
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.4
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.95
    },
    "dusk_stone": {
     "where": [

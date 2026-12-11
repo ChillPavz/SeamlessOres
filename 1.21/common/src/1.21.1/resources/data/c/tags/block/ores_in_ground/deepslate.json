@@ -389,6 +389,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -654,6 +658,10 @@
     },
     {
       "id": "seamlessores:blackstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -1073,6 +1081,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_hazennstuff_dreadstone_ore",
       "required": false
     },
@@ -1390,6 +1406,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
       "required": false
     },
     {

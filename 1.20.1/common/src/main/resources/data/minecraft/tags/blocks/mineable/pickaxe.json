@@ -500,6 +500,18 @@
       "id": "seamlessores:granite_createnuclear_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_divinerpg_rupee_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -864,6 +876,18 @@
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_divinerpg_rupee_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_iron_ore",
     "seamlessores:andesite_copper_ore",
@@ -1218,6 +1242,10 @@
     },
     {
       "id": "seamlessores:andesite_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_divinerpg_rupee_ore",
       "required": false
     },
     "seamlessores:tuff_coal_ore",
@@ -1680,6 +1708,10 @@
       "id": "seamlessores:tuff_darkblades_dark_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_divinerpg_realmite_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
@@ -2137,6 +2169,14 @@
       "id": "seamlessores:basalt_createloveandwar_nether_sulphur_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -2281,6 +2321,14 @@
     },
     {
       "id": "seamlessores:blackstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
       "required": false
     },
     {
@@ -2609,6 +2657,10 @@
     },
     {
       "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -4240,6 +4292,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_copper_ore",
       "required": false
     },
@@ -4980,6 +5036,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -5069,6 +5129,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -5257,6 +5321,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -5816,6 +5884,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_iron_ore",
       "required": false
     },
@@ -6245,6 +6317,18 @@
     },
     {
       "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_divinerpg_rupee_ore",
       "required": false
     },
     {
@@ -6864,6 +6948,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_iron_ore",
       "required": false
     },
@@ -7073,6 +7161,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -7461,6 +7553,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -8345,6 +8441,14 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_rupee_ore",
       "required": false
     },
     {
@@ -11017,6 +11121,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
       "required": false
     },
     {

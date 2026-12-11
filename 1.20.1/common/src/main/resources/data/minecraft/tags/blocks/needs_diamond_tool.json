@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_carnelian_nether_ore",
       "required": false
     },
@@ -154,6 +158,10 @@
     },
     {
       "id": "seamlessores:blackstone_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_torridite_ore",
       "required": false
     },
     {

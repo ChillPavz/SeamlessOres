@@ -345,6 +345,9 @@ public final class SeamlessOresConfig {
     /** Whether DarkBlades variants generate. Pure restyle. */
     public static boolean darkBlades = true;
 
+    /** Whether DivineRPG variants generate. Pure restyle. */
+    public static boolean divineRpg = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -431,6 +434,7 @@ public final class SeamlessOresConfig {
             case "createloveandwar" -> createLoveAndWar;
             case "createnuclear" -> createNuclear;
             case "darkblades" -> darkBlades;
+            case "divinerpg" -> divineRpg;
             default -> true;
         };
     }
@@ -671,6 +675,7 @@ public final class SeamlessOresConfig {
         public boolean createLoveAndWar = true;
         public boolean createNuclear = true;
         public boolean darkBlades = true;
+        public boolean divineRpg = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -779,6 +784,7 @@ public final class SeamlessOresConfig {
         createLoveAndWar = values.createLoveAndWar;
         createNuclear = values.createNuclear;
         darkBlades = values.darkBlades;
+        divineRpg = values.divineRpg;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

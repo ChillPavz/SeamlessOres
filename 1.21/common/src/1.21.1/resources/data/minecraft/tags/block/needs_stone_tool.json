@@ -155,6 +155,10 @@
       "id": "seamlessores:granite_simpleores_tin_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_divinerpg_realmite_ore",
+      "required": false
+    },
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
     "seamlessores:diorite_lapis_ore",
@@ -240,6 +244,10 @@
     },
     {
       "id": "seamlessores:diorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_divinerpg_realmite_ore",
       "required": false
     },
     "seamlessores:andesite_iron_ore",
@@ -450,6 +458,10 @@
     },
     {
       "id": "seamlessores:tuff_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_divinerpg_realmite_ore",
       "required": false
     },
     "seamlessores:dripstone_iron_ore",
@@ -665,6 +677,10 @@
     },
     {
       "id": "seamlessores:blackstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -976,6 +992,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_copper_ore",
       "required": false
     },
@@ -1144,6 +1164,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -1173,6 +1197,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -1249,6 +1277,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -1544,6 +1576,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_bno_nether_copper_ore",
       "required": false
     },
@@ -1712,6 +1748,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_iron_ore",
       "required": false
     },
@@ -1773,6 +1813,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -1957,6 +2001,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -2917,6 +2965,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_oritech_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -3905,6 +3957,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
       "required": false
     },
     {

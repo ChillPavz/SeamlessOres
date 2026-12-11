@@ -288,6 +288,16 @@ Dense Ores by NewJumperr, AGPL-3.0 (art, as its Modrinth page):
   assets/seamlessores/textures/block/denseores_nether_quartz_overlay.png
   assets/seamlessores/textures/block/denseores_redstone_overlay.png
 
+DivineRPG by the DivineRPG team, Custom licence, ore textures used with written permission:
+  assets/seamlessores/textures/block/divinerpg_arlemite_deepslate_overlay.png
+  assets/seamlessores/textures/block/divinerpg_arlemite_overlay.png
+  assets/seamlessores/textures/block/divinerpg_bloodgem_overlay.png
+  assets/seamlessores/textures/block/divinerpg_realmite_deepslate_overlay.png
+  assets/seamlessores/textures/block/divinerpg_realmite_overlay.png
+  assets/seamlessores/textures/block/divinerpg_rupee_deepslate_overlay.png
+  assets/seamlessores/textures/block/divinerpg_rupee_overlay.png
+  assets/seamlessores/textures/block/divinerpg_torridite_overlay.png
+
 Electrodynamics by Sebastian Siljuholtet Johansen (aurilisdev), skip999, Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page:
   https://www.curseforge.com/minecraft/mc-mods/electrodynamics
   https://modrinth.com/mod/electrodynamics

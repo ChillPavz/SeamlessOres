@@ -457,6 +457,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -762,6 +766,10 @@
     },
     {
       "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_realmite_ore",
       "required": false
     },
     {
@@ -1209,6 +1217,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
       "required": false
     },
@@ -1470,6 +1486,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
       "required": false
     },
     {

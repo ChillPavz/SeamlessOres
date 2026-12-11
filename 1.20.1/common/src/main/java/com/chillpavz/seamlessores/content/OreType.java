@@ -1610,6 +1610,33 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(10.0F, 50.0F, 10.0F, 50.0F);
 
+    // --- DivineRPG (mod id divinerpg, its licence waived in writing for the ore textures, 18 Nov 2026): the overworld's arlemite, realmite and rupee (drawn apart in deepslate; realmite has its own andesite form) and the Nether's torridite and bloodgem. Its dimensions' ores lie in their own stone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    public static final OreType DRP_ARLEMITE = ore(
+            "divinerpg_arlemite", "divinerpg_arlemite", "divinerpg_arlemite_deepslate", "divinerpg",
+            of("divinerpg", "arlemite_ore"), of("divinerpg", "arlemite_ore_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType DRP_REALMITE = ore(
+            "divinerpg_realmite", "divinerpg_realmite", "divinerpg_realmite_deepslate", "divinerpg",
+            of("divinerpg", "realmite_ore"), of("divinerpg", "realmite_ore_deepslate"), null,
+            NONE, null, false, Set.of("andesite"))
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType DRP_RUPEE = ore(
+            "divinerpg_rupee", "divinerpg_rupee", "divinerpg_rupee_deepslate", "divinerpg",
+            of("divinerpg", "rupee_ore"), of("divinerpg", "rupee_ore_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType DRP_TORRIDITE = ore(
+            "divinerpg_torridite", "divinerpg_torridite", null, "divinerpg",
+            null, null, of("divinerpg", "torridite_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 1200.0F);
+    public static final OreType DRP_BLOODGEM = ore(
+            "divinerpg_bloodgem", "divinerpg_bloodgem", null, "divinerpg",
+            null, null, of("divinerpg", "bloodgem_ore"),
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(3.0F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1685,7 +1712,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     BTC_SULFUR,
                     CLW_SULPHUR, CLW_NETHER_SULPHUR, CLW_TUNGSTEN,
                     CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM,
-                    DKB_DARK);
+                    DKB_DARK,
+                    DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

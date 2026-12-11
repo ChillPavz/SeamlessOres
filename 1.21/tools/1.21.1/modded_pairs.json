@@ -451,6 +451,39 @@
     "rftoolsbase:dimensionalshard_overworld"
    ]
   },
+  "divinerpg_arlemite": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:arlemite_ore",
+    "divinerpg:arlemite_ore_deepslate"
+   ]
+  },
+  "divinerpg_bloodgem": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:bloodgem_ore"
+   ]
+  },
+  "divinerpg_realmite": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:realmite_ore",
+    "divinerpg:realmite_ore_deepslate"
+   ]
+  },
+  "divinerpg_rupee": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:rupee_ore",
+    "divinerpg:rupee_ore_deepslate"
+   ]
+  },
+  "divinerpg_torridite": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:torridite_ore"
+   ]
+  },
   "dreadstone": {
    "mod": "hazennstuff",
    "forms": [
@@ -5808,6 +5841,24 @@
     ],
     "rate": 64.46
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.1
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.36
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.07
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -6547,6 +6598,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 36.39
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.73
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.82
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.09
    },
    "dreadstone": {
     "where": [
@@ -7342,6 +7411,24 @@
     ],
     "rate": 46.53
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.85
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.67
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -8135,6 +8222,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 48.35
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.94
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.29
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.78
    },
    "dreadstone": {
     "where": [
@@ -8930,6 +9035,24 @@
     ],
     "rate": 31.54
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.83
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.98
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.81
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -9556,6 +9679,18 @@
     ],
     "rate": 130.79
    },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.25
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.25
+   },
    "fire_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -9899,6 +10034,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 41.79
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.73
+   },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.31
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.1
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.4
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.31
    },
    "dreadstone": {
     "where": [
@@ -10778,6 +10943,24 @@
     ],
     "rate": 34.41
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.36
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.98
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -11566,6 +11749,18 @@
     ],
     "rate": 1.55
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.65
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.13
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -12305,6 +12500,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 94.29
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.39
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.9
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.68
    },
    "dreadstone": {
     "where": [
@@ -13063,6 +13276,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.18
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.58
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.5
    },
    "dreadstone": {
     "where": [
@@ -13828,6 +14053,24 @@
     ],
     "rate": 17.45
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.51
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.39
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.42
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -14549,6 +14792,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.67
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.27
    },
    "dusk_stone": {
     "where": [
@@ -15962,6 +16211,12 @@
     ],
     "rate": 2.64
    },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
    "dusk_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -16491,6 +16746,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 569.37
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.03
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 162.14
    },
    "dreadstone": {
     "where": [
@@ -17115,6 +17382,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.68
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.13
    },
    "dreadstone": {
     "where": [
@@ -18101,6 +18386,24 @@
     ],
     "rate": 11.68
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.13
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -19085,6 +19388,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.68
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.6
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.25
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.13
    },
    "dreadstone": {
     "where": [
@@ -20163,6 +20484,12 @@
     ],
     "rate": 0.55
    },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
    "dusk_stone": {
     "where": [
      "1.21.1 fabric",
@@ -20899,6 +21226,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.82
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.66
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.68
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.5
    },
    "dreadstone": {
     "where": [
@@ -21821,6 +22166,24 @@
     ],
     "rate": 21.32
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.94
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.88
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -22614,6 +22977,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 36.05
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.66
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.55
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.07
    },
    "dreadstone": {
     "where": [
@@ -23450,6 +23831,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 33.59
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.21
+   },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.96
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.6
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.93
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.96
    },
    "dreadstone": {
     "where": [
@@ -24358,6 +24769,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 19.51
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.74
    },
    "dusk_stone": {
     "where": [
@@ -26194,6 +26611,18 @@
     ],
     "rate": 54.46
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.46
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -27137,6 +27566,18 @@
     ],
     "rate": 54.46
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.46
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -28046,6 +28487,12 @@
     ],
     "rate": 209.49
    },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 246.18
+   },
    "dusk_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -28750,6 +29197,18 @@
     ],
     "rate": 611.03
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 718.03
+   },
    "dusk_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -29453,6 +29912,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 349.16
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 410.3
    },
    "dusk_stone": {
     "where": [
@@ -30167,6 +30638,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.48
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
    },
    "dreadstone": {
     "where": [
@@ -31492,6 +31975,12 @@
     ],
     "rate": 31.2
    },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.84
+   },
    "dusk_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -32201,6 +32690,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 45.06
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.33
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.69
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.59
    },
    "dreadstone": {
     "where": [
@@ -32996,6 +33503,24 @@
     ],
     "rate": 45.06
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.33
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.69
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.59
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -33790,6 +34315,24 @@
     ],
     "rate": 45.06
    },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.33
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.69
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.59
+   },
    "dreadstone": {
     "where": [
      "1.21.1 neoforge"
@@ -34530,6 +35073,18 @@
     ],
     "rate": 25.29
    },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.94
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.94
+   },
    "fire_stone": {
     "where": [
      "1.21.1 fabric",
@@ -34899,6 +35454,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 30.01
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.28
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.9
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.08
    },
    "dreadstone": {
     "where": [
@@ -35823,6 +36396,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.84
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.83
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
    },
    "dreadstone": {
     "where": [
@@ -37984,6 +38575,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 52.28
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.46
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.4
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.95
    },
    "dreadstone": {
     "where": [

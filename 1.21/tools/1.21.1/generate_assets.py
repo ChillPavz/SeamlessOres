@@ -173,7 +173,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "buddycards": pick("buddycards", "1.21.1", "neoforge"),
             "butchery": pick("butchery", "1.21.1", "neoforge"),
             "createnuclear": pick("createnuclear", "1.21.1", "neoforge"),
-            "darkblades": pick("darkblades", "1.21.1", "neoforge")}
+            "darkblades": pick("darkblades", "1.21.1", "neoforge"),
+            "divinerpg": pick("divinerpg", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -498,6 +499,8 @@ MODS = {
                        "licence": "All Rights Reserved, used with permission", "author": "Create Nuclear team"},
     "darkblades": {"display": "DarkBlades", "category": "darkblades",
                        "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
+    "divinerpg": {"display": "DivineRPG", "category": "divinerpg",
+                       "licence": "Custom licence, ore textures used with written permission", "author": "the DivineRPG team"},
 }
 
 ORE_DEFS = [
@@ -1457,6 +1460,22 @@ ORE_DEFS = [
     {"name": "darkblades_dark", "overlay": "darkblades_dark", "source": "dark_ore", "base": "stone",
      "mod": "darkblades",
      "tiers": {"stone": "dark_ore", "deepslate": "dark_ore"}},
+    # --- DivineRPG (mod id divinerpg, its licence waived in writing for the ore textures, 18 Nov 2026): the overworld's arlemite, realmite and rupee (drawn apart in deepslate; realmite has its own andesite form) and the Nether's torridite and bloodgem. Its dimensions' ores lie in their own stone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "divinerpg_arlemite", "overlay": "divinerpg_arlemite", "deepslate_overlay": "divinerpg_arlemite_deepslate", "source": "arlemite_ore", "base": "stone",
+     "mod": "divinerpg",
+     "tiers": {"stone": "arlemite_ore", "deepslate": "arlemite_ore_deepslate"}},
+    {"name": "divinerpg_realmite", "overlay": "divinerpg_realmite", "deepslate_overlay": "divinerpg_realmite_deepslate", "skip_hosts": ["andesite"], "source": "realmite_ore", "base": "stone",
+     "mod": "divinerpg",
+     "tiers": {"stone": "realmite_ore", "deepslate": "realmite_ore_deepslate"}},
+    {"name": "divinerpg_rupee", "overlay": "divinerpg_rupee", "deepslate_overlay": "divinerpg_rupee_deepslate", "source": "rupee_ore", "base": "stone",
+     "mod": "divinerpg",
+     "tiers": {"stone": "rupee_ore", "deepslate": "rupee_ore_deepslate"}},
+    {"name": "divinerpg_torridite", "overlay": "divinerpg_torridite", "source": "torridite_ore", "base": "netherrack",
+     "mod": "divinerpg",
+     "tiers": {"nether": "torridite_ore"}},
+    {"name": "divinerpg_bloodgem", "overlay": "divinerpg_bloodgem", "source": "bloodgem_ore", "base": "netherrack",
+     "mod": "divinerpg",
+     "tiers": {"nether": "bloodgem_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1616,6 +1635,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "butchery": ('neoforge',),
     "createnuclear": ('neoforge',),
     "darkblades": ('fabric', 'neoforge'),
+    "divinerpg": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1727,6 +1747,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.divinerpg": "DivineRPG",
         f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
         f"text.autoconfig.{MOD_ID}.category.createnuclear": "Create Nuclear",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
@@ -1785,6 +1806,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.divineRpg": "DivineRPG: variants",
+        f"text.autoconfig.{MOD_ID}.option.divineRpg.@Tooltip":
+            "Generate host-matched arlemite, realmite, rupee, torridite and bloodgem ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.darkBlades": "DarkBlades: variants",
         f"text.autoconfig.{MOD_ID}.option.darkBlades.@Tooltip":
