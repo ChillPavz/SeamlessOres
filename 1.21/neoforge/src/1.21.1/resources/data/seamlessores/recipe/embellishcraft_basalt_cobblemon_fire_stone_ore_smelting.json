@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
   "group": "fire_stone",
   "ingredient": {
     "item": "seamlessores:embellishcraft_basalt_cobblemon_fire_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:fire_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 200
+  "type": "minecraft:smelting"
 }

@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_scguns_nether_sulfur_ore",
       "required": false
     },

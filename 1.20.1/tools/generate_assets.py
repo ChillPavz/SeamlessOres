@@ -35,7 +35,7 @@ import zipfile
 
 # The overlay art lives once, in the repository's shared/textures pool (shared/tools/assetgen.py).
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "shared", "tools"))
-from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags,  # noqa: E402
+from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags, pick,  # noqa: E402
                       look_models, read_mod_tags, defer_to_source, silk_touch_to, stone_name, texture_path, title,
                       write_json, write_texture_json)
 import assetgen  # noqa: E402
@@ -83,17 +83,17 @@ CLIENT_JAR = os.path.expanduser(
 # fine; keep the attribution line in the README. When the jar is missing, zinc JSON still generates
 # (the loot shape is baked below, verified identical to vanilla iron_ore's) but the texture step
 # skips zinc.
-CREATE_JAR = jar("1.20.1-create-1.20.1-6.0.8.jar", "CREATE_JAR")
+CREATE_JAR = pick("create", "1.20.1", "forge", "CREATE_JAR")
 
 # Mythic Upgrades (mod id 'mythicupgrades', MIT, 26.2 on all four loaders). Source of its ore
 # textures and the facts behind the entries below. Override with MYTHIC_UPGRADES_JAR.
-MYTHIC_UPGRADES_JAR = jar("1.20.1-mythicupgrades-forge-1.20.1-5.1.0.jar", "MYTHIC_UPGRADES_JAR")
+MYTHIC_UPGRADES_JAR = pick("mythicupgrades", "1.20.1", "forge", "MYTHIC_UPGRADES_JAR")
 
 # Mythic Metals (mod id 'mythicmetals', MIT). Fabric only on every version it has ever shipped, so
 # its variants only ever register there. Source of its ore textures, loot tables and tool tags.
-SILENT_GEMS_JAR = jar("1.20.1-silents-gems-1.20.1-4.7.0.jar", "SILENT_GEMS_JAR")
+SILENT_GEMS_JAR = pick("silentgems", "1.20.1", "forge", "SILENT_GEMS_JAR")
 
-MYTHIC_METALS_JAR = jar("1.20.1-mythicmetals-0.19.12+1.20.1.jar", "MYTHIC_METALS_JAR")
+MYTHIC_METALS_JAR = pick("mythicmetals", "1.20.1", "fabric", "MYTHIC_METALS_JAR")
 
 # EVERY jar above is the 1.20.1 build of that mod, not a newer one. That matters: the generator
 # TRANSFORMS each mod's own loot table, so reading a 1.21-era jar would bake a 1.21-shaped table
@@ -104,30 +104,30 @@ MYTHIC_METALS_JAR = jar("1.20.1-mythicmetals-0.19.12+1.20.1.jar", "MYTHIC_METALS
 # a warning rather than an error: the JSON still generates, only the texture step is skipped.
 
 # Dense Mekanism 1.1.0 is on CurseForge only (Modrinth stops at 1.19.2), fetched from its CDN.
-DENSEMEKANISM_JAR = jar("1.20.1-densemekanism-1.20.1-1.1.0.jar", "DENSEMEKANISM_JAR")
-POWAH_JAR = jar("1.20.1-Powah-5.0.11.jar", "POWAH_JAR")
+DENSEMEKANISM_JAR = pick("densemekanism", "1.20.1", "forge", "DENSEMEKANISM_JAR")
+POWAH_JAR = pick("powah", "1.20.1", "forge", "POWAH_JAR")
 
-TFMG_JAR = jar("1.20.1-tfmg-1.0.2f.jar", "TFMG_JAR")
+TFMG_JAR = pick("tfmg", "1.20.1", "forge", "TFMG_JAR")
 
-ENERGIZEDPOWER_JAR = jar("1.20.1-energizedpower-1.20.1-2.15.22-forge.jar", "ENERGIZEDPOWER_JAR")
+ENERGIZEDPOWER_JAR = pick("energizedpower", "1.20.1", "forge", "ENERGIZEDPOWER_JAR")
 
 # Ice and Fire Community Edition, the maintained fork (same mod id and ids), Forge and Fabric at 1.20.1.
-ICEANDFIRE_JAR = jar("IceAndFireCE-1.2.10-1.20.1-forge.jar", "ICEANDFIRE_JAR")
-EXPORES_JAR = jar("1.20.1-expores-1.0.0+mc1.20.1.jar", "EXPORES_JAR")
-THINGS_JAR = jar("1.20.1-things-0.3.3+1.20.jar", "THINGS_JAR")
+ICEANDFIRE_JAR = pick("iceandfire", "1.20.1", "forge", "ICEANDFIRE_JAR")
+EXPORES_JAR = pick("expores", "1.20.1", "fabric", "EXPORES_JAR")
+THINGS_JAR = pick("things", "1.20.1", "fabric", "THINGS_JAR")
 
-SILENTGEAR_JAR = jar("1.20.1-silent-gear-1.20.1-3.6.7.jar", "SILENTGEAR_JAR")
+SILENTGEAR_JAR = pick("silentgear", "1.20.1", "forge", "SILENTGEAR_JAR")
 
-CREATE_NEW_AGE_JAR = jar("1.20.1-create-new-age-1.2.0+forge-mc1.20.1.jar", "CREATE_NEW_AGE_JAR")
+CREATE_NEW_AGE_JAR = pick("create_new_age", "1.20.1", "forge", "CREATE_NEW_AGE_JAR")
 
 # Sept 2026 wave: every one of the six has a 1.20.1 build, each fetched for 1.20.1 and SHA-512 checked.
 # Cobblemon's Fabric and Forge 1.5.2 jars ship byte-identical loot tables, so either one serves.
-TECHREBORN_JAR = jar("1.20.1-TechReborn-5.8.15.jar", "TECHREBORN_JAR")
-MODERN_INDUSTRIALIZATION_JAR = jar("1.20.1-Modern-Industrialization-1.8.6.jar", "MODERN_INDUSTRIALIZATION_JAR")
-OCCULTISM_JAR = jar("1.20.1-occultism-1.20.1-1.158.0.jar", "OCCULTISM_JAR")
-EXTREME_REACTORS_JAR = jar("1.20.1-ExtremeReactors2-1.20.1-2.0.84.jar", "EXTREME_REACTORS_JAR")
-MYSTICAL_AGRICULTURE_JAR = jar("1.20.1-MysticalAgriculture-1.20.1-7.0.24.jar", "MYSTICAL_AGRICULTURE_JAR")
-COBBLEMON_JAR = jar("1.20.1-Cobblemon-forge-1.5.2+1.20.1.jar", "COBBLEMON_JAR")
+TECHREBORN_JAR = pick("techreborn", "1.20.1", "fabric", "TECHREBORN_JAR")
+MODERN_INDUSTRIALIZATION_JAR = pick("modern_industrialization", "1.20.1", "fabric", "MODERN_INDUSTRIALIZATION_JAR")
+OCCULTISM_JAR = pick("occultism", "1.20.1", "forge", "OCCULTISM_JAR")
+EXTREME_REACTORS_JAR = pick("bigreactors", "1.20.1", "forge", "EXTREME_REACTORS_JAR")
+MYSTICAL_AGRICULTURE_JAR = pick("mysticalagriculture", "1.20.1", "forge", "MYSTICAL_AGRICULTURE_JAR")
+COBBLEMON_JAR = pick("cobblemon", "1.20.1", "forge", "COBBLEMON_JAR")
 
 # Immersive Engineering. IE REDREW nickel and uranium after 1.20.1, so the overlays must come
 # from THIS band's own jar rather than the newest one; the two eras are different art.
@@ -139,21 +139,21 @@ IMMERSIVE_ENGINEERING_JAR = jar("ImmersiveEngineering-1.20.1-10.2.0-183.jar", "I
 # config is its own record, which is the second mod to need the ForeignOreTargets path.
 # Mekanism DRAWS TIN DIFFERENTLY on 1.20.1, so the overlay for that branch is the pack's
 # old_tin_overlay.png; every other overlay is the same drawing on both bands.
-MEKANISM_JAR = jar("1.20.1-Mekanism-1.20.1-10.4.16.80.jar", "MEKANISM_JAR")
+MEKANISM_JAR = pick("mekanism", "1.20.1", "forge", "MEKANISM_JAR")
 # Oreganized. Its code is MIT but its LICENSE keeps the assets All Rights Reserved; its ore art is
 # used with the permission of Binome (Team Galena), given 2 Oct 2026. Lead and silver, both plain
 # minecraft:ore on stone_ore_replaceables and deepslate_ore_replaceables, so a pure restyle.
-OREGANIZED_JAR = jar("1.20.1-Oreganized-4.3.2.jar", "OREGANIZED_JAR")
+OREGANIZED_JAR = pick("oreganized", "1.20.1", "forge", "OREGANIZED_JAR")
 # Its Fabric build tags the same ores c:lead_ores / c:silver_ores, where the Forge build uses
 # forge:ores/<x>. Read for tags only, so the variants join both shapes; loot is identical in the two.
-OREGANIZED_FABRIC_JAR = jar("1.20.1-Oreganized-fabric-2.0.3.jar", "OREGANIZED_FABRIC_JAR")
+OREGANIZED_FABRIC_JAR = pick("oreganized", "1.20.1", "fabric", "OREGANIZED_FABRIC_JAR")
 # Jars read for ore tags only, beside MOD_JARS: a mod whose two loader builds tag differently.
 MALUM_FABRIC_JAR = jar("malum-1.20.1-1.6.3.0b-fabric.jar", "MALUM_FABRIC_JAR")
 TAG_ONLY_JARS = [OREGANIZED_FABRIC_JAR, MALUM_FABRIC_JAR]
 # Malum (Sammy Semicolon). Its jar says All Rights Reserved; the ore art is used with SammySemicolon's
 # permission (8 Oct 2026), credited with a link as Immersive Engineering is.
 MALUM_JAR = jar("malum-1.20.1-1.6.7.jar", "MALUM_JAR")
-MOD_JARS = {"born_in_chaos_v1": jar("born_in_chaos_Forge1.20.1_1.7.5.jar"),
+MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "oreganized": OREGANIZED_JAR,
             "malum": MALUM_JAR,
             "create_new_age": CREATE_NEW_AGE_JAR,
@@ -178,7 +178,7 @@ MOD_JARS = {"born_in_chaos_v1": jar("born_in_chaos_Forge1.20.1_1.7.5.jar"),
             "mythicmetals": MYTHIC_METALS_JAR,
             "biggerreactors": jar("biggerreactors-1.20.1-0.6.0-beta.10.5.jar"),
             "embers": jar("embersrekindled-1.20.1-1.4.7.jar"),
-            "create_tank_defenses": jar("CreateTankDefenses-v0.80.jar"),
+            "create_tank_defenses": pick("create_tank_defenses", "1.20.1", "forge"),
             "oresabovediamonds": jar("oresabovediamonds-10.0.1b.jar"),
             "scalinghealth": jar("ScalingHealth-1.20.1-8.0.2+9.jar"),
             "scguns": jar("ScorchedGuns-0.5.5-1.20.1.jar"),
@@ -186,13 +186,13 @@ MOD_JARS = {"born_in_chaos_v1": jar("born_in_chaos_Forge1.20.1_1.7.5.jar"),
             "sullysmod": jar("sullysmod-3.3.1-beta-all.jar"),
             "superbwarfare": jar("superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"),
             "epicpaladins": jar("epicpaladins-1.0.2-1.20.1-forge.jar"),
-            "rftoolsbase": jar("rftoolsbase-1.20-5.0.7.jar"),
+            "rftoolsbase": pick("rftoolsbase", "1.20.1", "forge"),
             "expandeddelight": jar("expandeddelight-0.3.2.jar"),
-            "theurgy": jar("theurgy-1.20.1-1.30.0.jar"),
-            "evilcraft": jar("EvilCraft-1.20.1-1.3.4.jar"),
+            "theurgy": pick("theurgy", "1.20.1", "forge"),
+            "evilcraft": pick("evilcraft", "1.20.1", "forge"),
             "iter_rpg": jar("iter_rpg-0.7.9a-forge-1.20.1.jar"),
-            "electrodynamics": jar("Electrodynamics-1.20.1-1.0.14.jar"),
-            "denseores": jar("denseores-1.20.1-1.2.1.jar"),
+            "electrodynamics": pick("electrodynamics", "1.20.1", "forge"),
+            "denseores": jar("denseores-1.20.1-1.2.1.jar"),   # by name: the library adopts no 1.20.1 Forge file
             "beo": jar("BasicEndOres-forge-1.20.1-4.1.0.jar"),
             "bno": jar("BasicNetherOres-forge-1.20.1-9.1.1.jar"),
             "werewolves": jar("Werewolves-1.20.1-2.0.2.7.jar"),
@@ -210,8 +210,8 @@ MOD_JARS = {"born_in_chaos_v1": jar("born_in_chaos_Forge1.20.1_1.7.5.jar"),
             "theleadage": jar("theleadage-forge-1.20.1-1.3.1.jar"),
             "gemsandcrystals": jar("gemsandcrystals-1.4.6-forge+1.20.1.jar"),
             "clutter": jar("clutter-1.20-0.6.2.jar"),
-            "simpleores": jar("simpleores-2.2.5-1.20.1-fabric.jar"),
-            "the_deep_void": jar("the_deep_void-1.99.5-forge-1.20.1.jar")}
+            "simpleores": pick("simpleores", "1.20.1", "fabric"),
+            "the_deep_void": pick("the_deep_void", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -348,10 +348,10 @@ STONE_MODS = {
 }
 STONE_JARS = {"minecraft": CLIENT_JAR,
               "blockus": jar("blockus-2.7.22+1.20.1.jar"),
-              "create": jar("1.20.1-create-1.20.1-6.0.8.jar"),
-              "born_in_chaos_v1": jar("born_in_chaos_Forge1.20.1_1.7.5.jar"),
+              "create": pick("create", "1.20.1", "forge"),
+              "born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
               "embellishcraft": jar("embellishcraft-1.20.1-7.0.0.0.jar"),
-              "biomeswevegone": jar("Oh-The-Biomes-Weve-Gone-Forge-1.8.2.jar"),
+              "biomeswevegone": pick("biomeswevegone", "1.20.1", "forge"),
               "galosphere": jar("Galosphere-1.20.1-1.5.2-Forge.jar"),
               "atmospheric": jar("atmospheric-1.20.1-6.1.1.jar"),
               "yungscavebiomes": jar("YungsCaveBiomes-1.20.1-Forge-2.0.5.jar"),
@@ -360,17 +360,17 @@ STONE_JARS = {"minecraft": CLIENT_JAR,
               "quark": jar("Quark-4.0-462.jar"),
               "forbidden_arcanus": jar("forbidden_arcanus-1.20.1-2.2.6.jar"),
               "meadow": jar("letsdo-meadow-forge-1.3.25.jar"),
-              "mythicupgrades": jar("1.20.1-mythicupgrades-forge-1.20.1-5.1.0.jar"),
-              "promenade": jar("1.20.1-promenade-4.1.1.jar"),
+              "mythicupgrades": pick("mythicupgrades", "1.20.1", "forge"),
+              "promenade": pick("promenade", "1.20.1", "fabric"),
               "spawn": jar("spawn-4.0.8-1.20.1.jar"),
-              "tfmg": jar("1.20.1-tfmg-1.0.2f.jar"),
+              "tfmg": pick("tfmg", "1.20.1", "forge"),
               "twigs": jar("Twigs-1.20.1-3.1.1.jar"),
-              "betterend": jar("better-end-4.0.12.jar"),
+              "betterend": pick("betterend", "1.20.1", "fabric"),
               "outer_end": jar("TheOuterEnd-1.0.13.jar"),
               "enlightened_end": jar("enlightend-5.0.14-1.20.1.jar"),
               "legendary_monsters": jar("legendarymonsters-2.2.4 MC 1.20.1.jar"),
-              "unusualend": jar("unusualend-2.3.1.2.jar"),
-              "endlessbiomes": jar("EndlessBiomes-1.6.0---1.20.1.jar")}
+              "unusualend": pick("unusualend", "1.20.1", "forge"),
+              "endlessbiomes": pick("endlessbiomes", "1.20.1", "forge")}
 HOST_TABLE = era_file(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "common"),
                       "1.20.1", "java/com/chillpavz/seamlessores/content/HostStone.java")
 

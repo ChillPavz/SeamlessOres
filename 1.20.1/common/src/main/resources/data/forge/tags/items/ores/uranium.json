@@ -121,6 +121,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_immersiveengineering_uranium_ore",
       "required": false
     },
@@ -217,6 +221,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_biggerreactors_uranium_ore",
       "required": false
     },
@@ -281,11 +289,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_biggerreactors_uranium_ore",
       "required": false
     },
     {
       "id": "seamlessores:darkerdepths_grimestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_bigreactors_yellorite_ore",
       "required": false
     },
     {

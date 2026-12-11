@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
   "group": "sun_stone",
   "ingredient": {
     "item": "seamlessores:blackstone_cobblemon_sun_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:sun_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 200
+  "type": "minecraft:smelting"
 }

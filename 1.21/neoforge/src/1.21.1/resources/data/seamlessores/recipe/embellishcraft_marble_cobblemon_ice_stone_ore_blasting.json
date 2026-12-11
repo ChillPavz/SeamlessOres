@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
   "group": "ice_stone",
   "ingredient": {
     "item": "seamlessores:embellishcraft_marble_cobblemon_ice_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:ice_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 100
+  "type": "minecraft:blasting"
 }

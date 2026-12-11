@@ -14,7 +14,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
   "group": "water_stone",
   "ingredient": {
     "item": "seamlessores:dripstone_cobblemon_water_stone_ore"
@@ -22,6 +24,5 @@
   "result": {
     "id": "cobblemon:water_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 100
+  "type": "minecraft:blasting"
 }

@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
   "group": "dawn_stone",
   "ingredient": {
     "item": "seamlessores:regions_unexplored_mossy_stone_cobblemon_dawn_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:dawn_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 100
+  "type": "minecraft:blasting"
 }

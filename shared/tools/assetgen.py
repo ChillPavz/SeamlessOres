@@ -38,13 +38,32 @@ def library():
         for folder, dirs, files in os.walk(JARS):
             dirs[:] = [d for d in dirs if d != "env" and not d.startswith(".")]
             for name in files:
-                if name in found:
+                if name in found and name.endswith((".jar", ".zip")):
                     twice.add(name)
                 found[name] = os.path.join(folder, name)
         if twice:
             sys.exit(f"the jar library holds these names twice: {sorted(twice)}")
         _LIBRARY = found
     return _LIBRARY
+
+
+_PICKER = None
+
+
+def pick(mod, mc, loaders, env=None):
+    """The library jar for mod id `mod` on Minecraft `mc` (exact, else newest older, else oldest newer), one of
+    `loaders` ("fabric" or "neoforge,forge", in order). Scripts pick by mod, version and loader, never by file
+    name: the library keeps only current builds. `env` names an environment variable that overrides it."""
+    global _PICKER
+    override = os.environ.get(env) if env else None
+    if override:
+        return override
+    import jarpick
+    _PICKER = _PICKER or jarpick.Library(JARS)
+    path = _PICKER.pick(mod, mc, tuple(loaders.split(",")))
+    if not path:
+        raise SystemExit(f"no {mod} jar for Minecraft {mc} ({loaders}) in the jar library at {JARS}")
+    return path
 
 
 def jar(file_name, env=None):
@@ -168,7 +187,8 @@ def write_art_notice(path, ore_defs, mods):
                 todo += value
             else:
                 per_host.append(value)
-        for key in (ore["overlay"], ore.get("deepslate_overlay"), *per_host):
+        for key in (ore["overlay"], ore.get("deepslate_overlay"), ore.get("end_overlay"),
+                    ore.get("deepslate_end_overlay"), *ore.get("alt_overlays", ()), *per_host):
             if key and key not in vanilla and key in used:
                 by_mod.setdefault(mod, set()).add(f"assets/{MOD_ID}/textures/block/{key}_overlay.png")
     lines = ["Seamless Ores: third-party art", "",
@@ -258,7 +278,31 @@ LOOKS = ("single", "column", "bottom_top", "turned", "turned4", "weighted", "mir
          "moss_mirrored_turned")
 
 
-def look_models(name, look, side, end, overlay, overlay_end, render_type=None, overlays=None, moss=None, bottom=None):
+def look_models(name, look, side, end, overlay, overlay_end, render_type=None, overlays=None, moss=None, bottom=None,
+                alts=()):
+    """look_models_one, then once more per alternative overlay (alts): an ore the source mod draws two ways at
+    random (Valoria's amber), so ours picks among them too. Each model gets an "_alt<i>" twin wearing that
+    overlay on every face, and every blockstate entry a twin pointing at it."""
+    state, models = look_models_one(name, look, side, end, overlay, overlay_end, render_type, overlays, moss, bottom)
+    if not alts:
+        return state, models
+    for i, alt in enumerate(alts, 1):
+        for model_name, model in list(models.items()):
+            if model_name.endswith(tuple(f"_alt{j}" for j in range(1, i))):
+                continue
+            twin = json.loads(json.dumps(model))
+            for k in ("overlay", "overlay_end"):
+                if k in twin["textures"]:
+                    twin["textures"][k] = f"{MOD_ID}:block/{alt}_overlay"
+            models[f"{model_name}_alt{i}"] = twin
+    entries = state["variants"][""]
+    entries = entries if isinstance(entries, list) else [entries]
+    state = {"variants": {"": entries + [dict(e, model=e["model"] + f"_alt{i}") for i in range(1, len(alts) + 1)
+                                         for e in entries]}}
+    return state, models
+
+
+def look_models_one(name, look, side, end, overlay, overlay_end, render_type=None, overlays=None, moss=None, bottom=None):
     """(blockstate, {model file name: model}) for one variant in a host of the given look.
 
     single / column: one model (a column's end faces are just another texture).

@@ -14,7 +14,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
   "group": "dawn_stone",
   "ingredient": {
     "item": "seamlessores:dripstone_cobblemon_dawn_stone_ore"
@@ -22,6 +24,5 @@
   "result": {
     "id": "cobblemon:dawn_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 200
+  "type": "minecraft:smelting"
 }

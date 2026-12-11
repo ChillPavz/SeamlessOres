@@ -37,7 +37,7 @@ import zipfile
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "shared", "tools"))
 import assetgen  # noqa: E402
 import parity  # noqa: E402
-from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags,  # noqa: E402
+from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags, pick,  # noqa: E402
                       look_models, read_mod_tags, defer_to_source, silk_touch_to, stone_name, texture_path, title,
                       write_json, write_texture_json)
 import placed  # noqa: E402
@@ -83,24 +83,24 @@ POWAH_JAR = jar("Powah-7.0.4-alpha.jar", "POWAH_JAR")
 
 TFMG_JAR = jar("tfmg-1.2.2.jar", "TFMG_JAR")
 
-ENERGIZEDPOWER_JAR = jar("energizedpower-3.0.0+26.2.x-neoforge.jar", "ENERGIZEDPOWER_JAR")
+ENERGIZEDPOWER_JAR = pick("energizedpower", "26.2", "neoforge", "ENERGIZEDPOWER_JAR")
 
 THINGS_JAR = jar("things-0.4.2+1.21.jar", "THINGS_JAR")
 
-SILENTGEAR_JAR = jar("silent-gear-26.1.2-neoforge-4.2.2.jar", "SILENTGEAR_JAR")
+SILENTGEAR_JAR = pick("silentgear", "26.1.2", "neoforge", "SILENTGEAR_JAR")
 
 CREATE_NEW_AGE_JAR = jar("create-new-age-1.2.0+neoforge-mc1.21.1.jar", "CREATE_NEW_AGE_JAR")
 
-TECHREBORN_JAR = jar("1.21.1-TechReborn-5.11.19.jar", "TECHREBORN_JAR")
-MODERN_INDUSTRIALIZATION_JAR = jar("Modern-Industrialization-2.5.6.jar", "MODERN_INDUSTRIALIZATION_JAR")
-OCCULTISM_JAR = jar("occultism-1.21.1-neoforge-1.224.3.jar", "OCCULTISM_JAR")
+TECHREBORN_JAR = pick("techreborn", "1.21.1", "fabric", "TECHREBORN_JAR")
+MODERN_INDUSTRIALIZATION_JAR = pick("modern_industrialization", "1.21.1", "neoforge", "MODERN_INDUSTRIALIZATION_JAR")
+OCCULTISM_JAR = pick("occultism", "1.21.1", "neoforge", "OCCULTISM_JAR")
 # Ice and Fire Community Edition, the maintained fork (same mod id and ids); NeoForge only at 1.21.1.
-ICEANDFIRE_JAR = jar("1.21.1-iceandfire-ce-2.1.4.jar", "ICEANDFIRE_JAR")
-EXTREME_REACTORS_JAR = jar("ExtremeReactors2-1.21.1-2.4.9.jar", "EXTREME_REACTORS_JAR")
-MYSTICAL_AGRICULTURE_JAR = jar("1.21.1-MysticalAgriculture-1.21.1-8.0.28.jar", "MYSTICAL_AGRICULTURE_JAR")
+ICEANDFIRE_JAR = pick("iceandfire", "1.21.1", "neoforge", "ICEANDFIRE_JAR")
+EXTREME_REACTORS_JAR = pick("bigreactors", "1.21.1", "neoforge", "EXTREME_REACTORS_JAR")
+MYSTICAL_AGRICULTURE_JAR = pick("mysticalagriculture", "1.21.1", "neoforge", "MYSTICAL_AGRICULTURE_JAR")
 # Cobblemon 1.7.3 and 1.8.0 (both 1.21.1) ship identical ore features, loot tables and tags;
 # checked side by side, so either jar serves.
-COBBLEMON_JAR = jar("Cobblemon-neoforge-1.7.3+1.21.1.jar", "COBBLEMON_JAR")
+COBBLEMON_JAR = pick("cobblemon", "1.21.1", "neoforge", "COBBLEMON_JAR")
 # Immersive Engineering. IE REDREW nickel and uranium after 1.20.1, so the overlays must come
 # from THIS band's own jar rather than the newest one; the two eras are different art.
 # Its ore art is used with BluSunrize's permission (14 Sept 2026), on the stated condition that
@@ -115,11 +115,12 @@ MEKANISM_JAR = jar("Mekanism-1.21.1-10.7.19.85.jar", "MEKANISM_JAR")
 # Oreganized. Its code is MIT but its LICENSE keeps the assets All Rights Reserved; its ore art is
 # used with the permission of Binome (Team Galena), given 2 Oct 2026. Lead and silver, both plain
 # minecraft:ore on stone_ore_replaceables and deepslate_ore_replaceables, so a pure restyle.
+# By name: Oreganized 5.6.0 for 1.21.1 ships its content in nested jars, which this reads nothing from.
 OREGANIZED_JAR = jar("Oreganized-1.21.1-5.3.0.jar", "OREGANIZED_JAR")
 # Malum (Sammy Semicolon). Its jar says All Rights Reserved; the ore art is used with SammySemicolon's
 # permission (8 Oct 2026), credited with a link as Immersive Engineering is.
 MALUM_JAR = jar("malum-1.21.1-1.8.2.jar", "MALUM_JAR")
-MOD_JARS = {"born_in_chaos_v1": jar("born_in_chaos_Neoforge_1.21.1_1.7.6.jar"),
+MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "oreganized": OREGANIZED_JAR,
             "iceandfire": ICEANDFIRE_JAR,
             "malum": MALUM_JAR,
@@ -141,33 +142,33 @@ MOD_JARS = {"born_in_chaos_v1": jar("born_in_chaos_Neoforge_1.21.1_1.7.6.jar"),
             "create": CREATE_JAR, "mythicupgrades": MYTHIC_UPGRADES_JAR,
             "silentgems": SILENT_GEMS_JAR,
             "mythicmetals": MYTHIC_METALS_JAR,
-            "createpropulsion": jar("createpropulsion-1.1.5.jar"),
+            "createpropulsion": pick("createpropulsion", "1.21.1", "neoforge"),
             "hazennstuff": jar("hazennstuff-1.4.0.14.jar"),
             "actuallyadditions": jar("actuallyadditions-1.3.26+mc1.21.1.jar"),
-            "superbwarfare": jar("superbwarfare-0.8.9.2-mc1.21.1-c22d98c2.jar"),
+            "superbwarfare": pick("superbwarfare", "1.21.1", "neoforge"),
             "epicpaladins": jar("epicpaladins-1.4.3-1.21.1.jar"),
-            "rftoolsbase": jar("rftoolsbase-1.21-6.0.11.jar"),
+            "rftoolsbase": pick("rftoolsbase", "1.21.1", "neoforge"),
             "expandeddelight": jar("expandeddelight-0.1.4.jar"),
-            "theurgy": jar("theurgy-1.21.1-neoforge-1.78.0.jar"),
-            "evilcraft": jar("evilcraft-1.21.1-neoforge-1.2.99.jar"),
-            "electrodynamics": jar("electrodynamics-1.21.1-1.1.0.jar"),
+            "theurgy": pick("theurgy", "1.21.1", "neoforge"),
+            "evilcraft": pick("evilcraft", "1.21.1", "neoforge"),
+            "electrodynamics": pick("electrodynamics", "1.21.1", "neoforge"),
             "betternether": jar("better-nether-21.0.11.jar"),
             "denseores": jar("denseores-1.2.2.jar"),
             "bno": jar("BasicNetherOres-fabric-1.21.1-10.1.0.jar"),
             "werewolves": jar("Werewolves-1.21-2.0.3.4.jar"),
-            "elementalcraft": jar("1.21.1-elementalcraft-7.1.3-neoforge.jar"),
-            "treasure2": jar("treasure2-neoforge-1.21.1-5.1.0.jar"),
+            "elementalcraft": pick("elementalcraft", "1.21.1", "neoforge"),
+            "treasure2": pick("treasure2", "1.21.1", "neoforge"),
             "sulfurpotassiummod": jar("sulfurpotassiummod-1.21-2.0.0+Fabric.jar"),
-            "railcraft": jar("railcraft-reborn-1.21.1-1.2.16.jar"),
+            "railcraft": pick("railcraft", "1.21.1", "neoforge"),
             "projectred_exploration": jar("ProjectRed-1.21.1-4.23.0-exploration.jar"),
             "cgs": jar("create-gunsmithing-1.21.1-1.4.9.jar"),
             "bronze": jar("bronze-neoforge-1.21.1-2.0.6.jar"),
-            "oritech": jar("oritech-neoforge-1.21.1-1.2.13.jar"),
+            "oritech": pick("oritech", "1.21.1", "neoforge"),
             "thesilverage": jar("thesilverage-neoforge-1.21.1-1.4.0.jar"),
             "theleadage": jar("theleadage-neoforge-1.21.1-1.3.0.jar"),
             "gemsandcrystals": jar("gemsandcrystals-1.4.7-neoforge+1.21.1.jar"),
             "clutter": jar("clutter-1.21.1-0.6.7.jar"),
-            "simpleores": jar("simpleores-2.2.5-1.21-neoforge.jar")}
+            "simpleores": pick("simpleores", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -300,21 +301,21 @@ STONE_MODS = {
 STONE_JARS = {"minecraft": CLIENT_JAR,
               "blockus": jar("blockus-2.9.18+1.21.1.jar"),
               "create": jar("create-1.21.1-6.0.10.jar"),
-              "born_in_chaos_v1": jar("born_in_chaos_Neoforge_1.21.1_1.7.6.jar"),
+              "born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
               "embellishcraft": jar("embellishcraft-1.21.1-8.0.0.4.jar"),
-              "biomeswevegone": jar("Oh-The-Biomes-Weve-Gone-NeoForge-2.6.3.jar"),
+              "biomeswevegone": pick("biomeswevegone", "1.21.1", "neoforge"),
               "galosphere": jar("Galosphere-1.21.1-1.5.5-NeoForge.jar"),
               "atmospheric": jar("atmospheric-1.21.1-7.0.1.jar"),
               "yungscavebiomes": jar("YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar"),
               "darkerdepths": jar("darkerdepths-2.1.6.jar"),
-              "natures_spirit": jar("natures_spirit-2.3.1-1.21.1.jar"),
-              "quark": jar("Quark-4.1-487.jar"),
-              "forbidden_arcanus": jar("1.21.1-forbidden_arcanus-2.6.1.jar"),
-              "meadow": jar("letsdo-meadow-neoforge-1.4.8.jar"),
+              "natures_spirit": pick("natures_spirit", "1.21.1", "neoforge"),
+              "quark": pick("quark", "1.21.1", "neoforge"),
+              "forbidden_arcanus": pick("forbidden_arcanus", "1.21.1", "neoforge"),
+              "meadow": pick("meadow", "1.21.1", "neoforge"),
               "mythicupgrades": jar("mythicupgrades-neoforge-1.21.1-5.1.1.jar"),
-              "promenade": jar("1.21.1-promenade-neoforge-6.0.1.jar"),
-              "regions_unexplored": jar("1.21.1-regions-unexplored-0.6.3-neoforge-21.1.jar"),
-              "spawn": jar("spawn-4.0.7-1.21.1.jar"),
+              "promenade": pick("promenade", "1.21.1", "neoforge"),
+              "regions_unexplored": pick("regions_unexplored", "1.21.1", "neoforge"),
+              "spawn": jar("spawn-4.0.7-1.21.1.jar"),   # by name: the library adopts no 1.21.1 NeoForge file
               "tfmg": jar("tfmg-1.2.2.jar"),
               "twigs": jar("Twigs-1.21.1-3.1.2.jar"),
               "wilderwild": jar("WilderWild-4.2.1-mc1.21.1.jar"),

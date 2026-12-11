@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
   "group": "shiny_stone",
   "ingredient": {
     "item": "seamlessores:calcite_cobblemon_shiny_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:shiny_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 100
+  "type": "minecraft:blasting"
 }

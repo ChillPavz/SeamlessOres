@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
   "group": "moon_stone",
   "ingredient": {
     "item": "seamlessores:forbidden_arcanus_darkstone_cobblemon_moon_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:moon_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 200
+  "type": "minecraft:smelting"
 }

@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
   "group": "sun_stone",
   "ingredient": {
     "item": "seamlessores:regions_unexplored_mossy_stone_cobblemon_sun_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:sun_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 100
+  "type": "minecraft:blasting"
 }

@@ -37,7 +37,7 @@ import zipfile
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "shared", "tools"))
 import assetgen  # noqa: E402
 import parity  # noqa: E402
-from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags,  # noqa: E402
+from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags, pick,  # noqa: E402
                       look_models, read_mod_tags, defer_to_source, silk_touch_to, stone_name, texture_path, title,
                       write_json, write_texture_json)
 import placed  # noqa: E402
@@ -62,7 +62,7 @@ CLIENT_JAR = os.path.expanduser(
 # fine; keep the attribution line in the README. When the jar is missing, zinc JSON still generates
 # (the loot shape is baked below, verified identical to vanilla iron_ore's) but the texture step
 # skips zinc.
-CREATE_JAR = jar("1.21.11-create-fly-1.21.11-6.0.9-5.jar", "CREATE_JAR")
+CREATE_JAR = pick("create", "1.21.11", "fabric", "CREATE_JAR")
 
 # Mythic Upgrades (mod id 'mythicupgrades', MIT, 26.2 on all four loaders). Source of its ore
 # textures and the facts behind the entries below. Override with MYTHIC_UPGRADES_JAR.
@@ -70,7 +70,7 @@ MYTHIC_UPGRADES_JAR = jar("mythicupgrades-neoforge-1.21.1-5.1.1.jar", "MYTHIC_UP
 
 # Mythic Metals (mod id 'mythicmetals', MIT). Fabric only on every version it has ever shipped, so
 # its variants only ever register there. Source of its ore textures, loot tables and tool tags.
-SILENT_GEMS_JAR = jar("1.21.11-silentgems-1.21.11-neoforge-5.1.3.jar", "SILENT_GEMS_JAR")
+SILENT_GEMS_JAR = pick("silentgems", "1.21.11", "neoforge", "SILENT_GEMS_JAR")
 
 MYTHIC_METALS_JAR = jar("mythicmetals-0.24.6+1.21.jar", "MYTHIC_METALS_JAR")
 
@@ -80,13 +80,13 @@ DENSEMEKANISM_JAR = jar("densemekanism-1.21.1-1.2.jar", "DENSEMEKANISM_JAR")
 
 POWAH_JAR = jar("Powah-7.0.4-alpha.jar", "POWAH_JAR")
 
-TFMG_JAR = jar("1.21.11-tfmg-1.2.0.jar", "TFMG_JAR")
+TFMG_JAR = pick("tfmg", "1.21.11", "neoforge", "TFMG_JAR")
 
-ENERGIZEDPOWER_JAR = jar("1.21.11-energizedpower-1.21.11-2.15.14-neoforge.jar", "ENERGIZEDPOWER_JAR")
+ENERGIZEDPOWER_JAR = pick("energizedpower", "1.21.11", "neoforge", "ENERGIZEDPOWER_JAR")
 
 THINGS_JAR = jar("things-0.4.2+1.21.jar", "THINGS_JAR")
 
-SILENTGEAR_JAR = jar("1.21.11-silent-gear-1.21.11-neoforge-4.1.6.1.jar", "SILENTGEAR_JAR")
+SILENTGEAR_JAR = pick("silentgear", "1.21.11", "neoforge", "SILENTGEAR_JAR")
 
 CREATE_NEW_AGE_JAR = jar("create-new-age-1.2.0+neoforge-mc1.21.1.jar", "CREATE_NEW_AGE_JAR")
 
@@ -106,7 +106,7 @@ MOD_JARS = {"create_new_age": CREATE_NEW_AGE_JAR,
             "thesilverage": jar("thesilverage-neoforge-1.21.11-1.4.0.jar"),
             "theleadage": jar("theleadage-neoforge-1.21.11-1.2.1.jar"),
             "gemsandcrystals": jar("gemsandcrystals-1.6.0-neoforge+1.21.11-hotfix.1.jar"),
-            "simpleores": jar("simpleores-2.2.5-1.21.11-neoforge.jar")}
+            "simpleores": pick("simpleores", "1.21.11", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -158,10 +158,10 @@ STONE_MODS = {
 }
 STONE_JARS = {"minecraft": CLIENT_JAR,
               "blockus": jar("blockus-2.15.3+1.21.11.jar"),
-              "create": jar("1.21.11-create-fly-1.21.11-6.0.9-5.jar"),
-              "promenade": jar("1.21.11-promenade-5.4.0.jar"),
+              "create": pick("create", "1.21.11", "fabric"),
+              "promenade": pick("promenade", "1.21.11", "fabric"),
               "wilderwild": jar("WilderWild-4.2.4-mc1.21.11.jar"),
-              "biomeswevegone": jar("Oh-The-Biomes-Weve-Gone-NeoForge-4.4.2.jar")}
+              "biomeswevegone": pick("biomeswevegone", "1.21.11", "neoforge")}
 HOST_TABLE = era_file(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
                                    "common"), BAND, "java/com/chillpavz/seamlessores/content/HostStone.java")
 

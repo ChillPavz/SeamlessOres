@@ -231,7 +231,12 @@ class Hosts(dict):
             if isinstance(chosen, tuple):
                 return chosen[0] if face == "side" else chosen[1]
             return chosen
-        if host_cfg["tier"] == "deepslate" and ore.get("deepslate_overlay"):
+        deep = host_cfg["tier"] == "deepslate"
+        # end_overlay: an ore drawn as a column, its top and bottom another texture (Sky's Overworld
+        # Netherite); a host's end faces then take that one.
+        if face == "end" and (deep and ore.get("deepslate_end_overlay") or ore.get("end_overlay")):
+            return deep and ore.get("deepslate_end_overlay") or ore["end_overlay"]
+        if deep and ore.get("deepslate_overlay"):
             return ore["deepslate_overlay"]
         return ore["overlay"]
 
@@ -244,7 +249,8 @@ class Hosts(dict):
     def overlay_keys(self, cinnabar_family=None):
         """Every overlay texture key a model references, end faces and every look included."""
         return sorted({key for _h, c, o, _s, _t in self.variants(cinnabar_family)
-                       for pair in self.overlays_of(o, c).values() for key in pair})
+                       for pair in self.overlays_of(o, c).values() for key in pair}
+                      | {key for _h, _c, o, _s, _t in self.variants(cinnabar_family) for key in o.get("alt_overlays", ())})
 
 
 # The models a look writes, by suffix: what look_models names them.

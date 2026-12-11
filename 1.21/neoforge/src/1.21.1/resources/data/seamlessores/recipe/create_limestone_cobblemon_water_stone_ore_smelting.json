@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
   "group": "water_stone",
   "ingredient": {
     "item": "seamlessores:create_limestone_cobblemon_water_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:water_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 200
+  "type": "minecraft:smelting"
 }

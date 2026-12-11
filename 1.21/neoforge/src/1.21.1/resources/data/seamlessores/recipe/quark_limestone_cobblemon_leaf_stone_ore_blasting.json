@@ -18,7 +18,9 @@
       "modid": "cobblemon"
     }
   ],
-  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
   "group": "leaf_stone",
   "ingredient": {
     "item": "seamlessores:quark_limestone_cobblemon_leaf_stone_ore"
@@ -26,6 +28,5 @@
   "result": {
     "id": "cobblemon:leaf_stone"
   },
-  "experience": 0.2,
-  "cookingtime": 100
+  "type": "minecraft:blasting"
 }
