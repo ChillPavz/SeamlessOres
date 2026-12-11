@@ -167,6 +167,10 @@
       "id": "seamlessores:granite_divinerpg_realmite_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_survival_instinct_steellium_ore",
+      "required": false
+    },
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
     "seamlessores:diorite_lapis_ore",
@@ -264,6 +268,10 @@
     },
     {
       "id": "seamlessores:diorite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_survival_instinct_steellium_ore",
       "required": false
     },
     "seamlessores:andesite_iron_ore",
@@ -375,6 +383,14 @@
     },
     {
       "id": "seamlessores:andesite_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_survival_instinct_steellium_ore",
       "required": false
     },
     "seamlessores:tuff_iron_ore",
@@ -502,6 +518,10 @@
     },
     {
       "id": "seamlessores:tuff_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_survival_instinct_sulfur_ore",
       "required": false
     },
     "seamlessores:dripstone_iron_ore",
@@ -761,6 +781,14 @@
     },
     {
       "id": "seamlessores:blackstone_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -1144,6 +1172,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_cobblemon_sun_stone_ore",
       "required": false
     },
@@ -1277,6 +1309,14 @@
     },
     {
       "id": "seamlessores:create_scoria_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -1496,6 +1536,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -1525,6 +1573,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -1605,6 +1657,14 @@
     },
     {
       "id": "seamlessores:tfmg_galena_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -1816,6 +1876,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_iron_ore",
       "required": false
     },
@@ -1909,6 +1973,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -2072,6 +2140,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_iron_ore",
       "required": false
     },
@@ -2133,6 +2209,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -2309,6 +2389,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -2513,6 +2597,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -2812,6 +2900,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_iron_ore",
       "required": false
     },
@@ -3076,6 +3168,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_iron_ore",
       "required": false
     },
@@ -3332,6 +3428,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -3368,6 +3468,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -3401,6 +3505,10 @@
     },
     {
       "id": "seamlessores:galosphere_pastel_pink_salt_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -3925,6 +4033,14 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_survival_instinct_steellium_ore",
       "required": false
     },
     {

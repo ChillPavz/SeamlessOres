@@ -465,6 +465,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -786,6 +790,10 @@
     },
     {
       "id": "seamlessores:blackstone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -1526,6 +1534,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_survival_instinct_sulfur_ore",
       "required": false
     },
     {

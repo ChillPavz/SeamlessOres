@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 1,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:diorite_survival_instinct_steellium_ore"
+  },
+  "result": "survival_instinct:steellium"
+}

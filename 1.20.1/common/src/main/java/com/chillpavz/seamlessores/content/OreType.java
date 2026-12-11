@@ -1681,6 +1681,18 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(3, 7), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
+    // --- Survival Instinct (mod id survival_instinct, AFL-3.0, its author's yes, 22 Nov 2026): sulfur (its deepslate block too is placed in stone) and steellium. Forge at 1.20.1 ---
+    public static final OreType SVI_SULFUR = ore(
+            "survival_instinct_sulfur", "survival_instinct_sulfur", null, "survival_instinct",
+            of("survival_instinct", "sulfur_ore"), of("survival_instinct", "deepslate_sulfur_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 10.0F, 5.0F, 10.0F);
+    public static final OreType SVI_STEELLIUM = ore(
+            "survival_instinct_steellium", "survival_instinct_steellium", null, "survival_instinct",
+            of("survival_instinct", "steellium_ore"), null, null,
+            NONE, null, false, Set.of())
+            .withStrength(4.0F, 10.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1760,7 +1772,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM,
                     ENL_IRRADIUM, ENL_MALACHITE,
                     FOS_AMBER,
-                    SMD_JADE, SMD_AQUAMARINE, SMD_ONYX, SMD_RUBY, SMD_SILVER);
+                    SMD_JADE, SMD_AQUAMARINE, SMD_ONYX, SMD_RUBY, SMD_SILVER,
+                    SVI_SULFUR, SVI_STEELLIUM);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

@@ -1504,6 +1504,19 @@
     "superbwarfare:deepslate_silver_ore"
    ]
   },
+  "survival_instinct_steellium": {
+   "mod": "survival_instinct",
+   "forms": [
+    "survival_instinct:steellium_ore"
+   ]
+  },
+  "survival_instinct_sulfur": {
+   "mod": "survival_instinct",
+   "forms": [
+    "survival_instinct:sulfur_ore",
+    "survival_instinct:deepslate_sulfur_ore"
+   ]
+  },
   "tconstruct_cobalt": {
    "mod": "tconstruct",
    "forms": [
@@ -7437,6 +7450,18 @@
     ],
     "rate": 35.98
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 134.25
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 332.12
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -8524,6 +8549,18 @@
      "1.20.1 forge"
     ],
     "rate": 23.81
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.88
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 145.08
    },
    "techreborn_bauxite": {
     "where": [
@@ -9694,6 +9731,18 @@
     ],
     "rate": 30.44
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.69
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 185.5
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -10863,6 +10912,18 @@
     ],
     "rate": 31.63
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 108.79
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 192.76
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -12031,6 +12092,18 @@
      "1.20.1 forge"
     ],
     "rate": 20.63
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 70.97
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 125.74
    },
    "techreborn_bauxite": {
     "where": [
@@ -13682,6 +13755,18 @@
     ],
     "rate": 27.34
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 94.02
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 166.59
+   },
    "tconstruct_cobalt": {
     "where": [
      "1.20.1 forge"
@@ -14863,6 +14948,18 @@
     ],
     "rate": 22.51
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 77.42
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 137.17
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -15768,6 +15865,18 @@
     ],
     "rate": 4.57
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.37
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.06
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -16628,6 +16737,18 @@
     ],
     "rate": 278.72
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.5
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1101.89
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -17481,6 +17602,18 @@
      "1.20.1 forge"
     ],
     "rate": 18.28
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.48
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 72.25
    },
    "theleadage_lead": {
     "where": [
@@ -18342,6 +18475,18 @@
     ],
     "rate": 168.33
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 124.94
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 859.28
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -19045,6 +19190,18 @@
      "1.20.1 forge"
     ],
     "rate": 9.55
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.56
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.46
    },
    "theleadage_lead": {
     "where": [
@@ -20554,6 +20711,12 @@
     ],
     "rate": 5.59
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.97
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -21581,6 +21744,12 @@
      "1.20.1 forge"
     ],
     "rate": 350.78
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1351.17
    },
    "thesilverage_silver": {
     "where": [
@@ -22663,6 +22832,18 @@
      "1.20.1 forge"
     ],
     "rate": 11.85
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.28
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.77
    },
    "techreborn_bauxite": {
     "where": [
@@ -23833,6 +24014,18 @@
     ],
     "rate": 11.85
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.28
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.77
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -25001,6 +25194,18 @@
      "1.20.1 forge"
     ],
     "rate": 11.85
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.28
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.77
    },
    "techreborn_bauxite": {
     "where": [
@@ -26286,6 +26491,18 @@
     ],
     "rate": 7.86
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.55
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 72.13
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -27406,6 +27623,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.23
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.78
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.33
    },
    "techreborn_bauxite": {
     "where": [
@@ -28576,6 +28805,18 @@
     ],
     "rate": 13.95
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.96
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.98
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -29744,6 +29985,18 @@
      "1.20.1 forge"
     ],
     "rate": 23.58
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.1
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 143.7
    },
    "techreborn_bauxite": {
     "where": [
@@ -31117,6 +31370,18 @@
     ],
     "rate": 21.97
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.57
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 133.9
+   },
    "tconstruct_cobalt": {
     "where": [
      "1.20.1 forge"
@@ -32120,6 +32385,12 @@
      "1.20.1 forge"
     ],
     "rate": 7.68
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.24
    },
    "techreborn_lead": {
     "where": [
@@ -35841,6 +36112,18 @@
     ],
     "rate": 67.56
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 617.06
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 520.34
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -36623,6 +36906,18 @@
     ],
     "rate": 197.06
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1799.75
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1517.67
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -37398,6 +37693,18 @@
      "1.20.1 forge"
     ],
     "rate": 67.56
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 617.06
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 520.34
    },
    "theleadage_lead": {
     "where": [
@@ -38340,6 +38647,18 @@
     ],
     "rate": 10.3
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 88.4
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 57.44
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -39250,6 +39569,18 @@
     ],
     "rate": 29.48
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.38
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 179.63
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -40134,6 +40465,18 @@
     ],
     "rate": 29.48
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.38
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 179.63
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -41017,6 +41360,18 @@
      "1.20.1 forge"
     ],
     "rate": 29.48
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.38
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 179.63
    },
    "theleadage_lead": {
     "where": [
@@ -42300,6 +42655,18 @@
     ],
     "rate": 50.58
    },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.87
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 284.19
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -43449,6 +43816,18 @@
      "1.20.1 forge"
     ],
     "rate": 5.35
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.89
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.72
    },
    "techreborn_bauxite": {
     "where": [
@@ -45474,6 +45853,18 @@
      "1.20.1 forge"
     ],
     "rate": 41.44
+   },
+   "survival_instinct_steellium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 117.62
+   },
+   "survival_instinct_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.29
    },
    "techreborn_bauxite": {
     "where": [

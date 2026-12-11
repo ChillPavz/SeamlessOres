@@ -944,6 +944,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean samuraiDynasty = true;
 
+    // --- Survival Instinct ---------------------------------------------------------------------------
+
+    @ConfigEntry.Category("survivalinstinct")
+    @ConfigEntry.Gui.Tooltip
+    public boolean survivalInstinct = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1155,6 +1161,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.enlightend = enlightend;
         values.fossil = fossil;
         values.samuraiDynasty = samuraiDynasty;
+        values.survivalInstinct = survivalInstinct;
 
         SeamlessOresConfig.apply(values);
     }

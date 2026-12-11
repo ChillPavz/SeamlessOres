@@ -329,6 +329,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_techreborn_bauxite_ore",
       "required": false
     },
@@ -2125,6 +2133,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_tconstruct_cobalt_ore",
       "required": false
     },
@@ -3761,6 +3777,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_techreborn_bauxite_ore",
       "required": false
     },
@@ -4361,6 +4381,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_tconstruct_cobalt_ore",
       "required": false
     },
@@ -4886,6 +4914,14 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -5493,6 +5529,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_techreborn_bauxite_ore",
       "required": false
     },
@@ -6000,6 +6040,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_tfmg_lead_ore",
       "required": false
     },
@@ -6301,6 +6349,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -6824,6 +6876,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_tfmg_lead_ore",
       "required": false
     },
@@ -7280,6 +7336,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pastel_pink_salt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -7348,6 +7408,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -7413,6 +7477,10 @@
     },
     {
       "id": "seamlessores:galosphere_rose_pink_salt_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -7893,6 +7961,10 @@
     },
     {
       "id": "seamlessores:granite_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -8377,6 +8449,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -10208,6 +10284,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_tfmg_lead_ore",
       "required": false
     },
@@ -10844,6 +10924,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_tconstruct_cobalt_ore",
       "required": false
     },
@@ -11244,6 +11332,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_techreborn_bauxite_ore",
       "required": false
     },
@@ -11377,6 +11469,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_survival_instinct_steellium_ore",
       "required": false
     },
     {
@@ -11565,6 +11661,14 @@
     },
     {
       "id": "seamlessores:tfmg_galena_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_survival_instinct_sulfur_ore",
       "required": false
     },
     {
@@ -12188,6 +12292,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_techreborn_bauxite_ore",
       "required": false
     },
@@ -12708,6 +12816,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_techreborn_bauxite_ore",
       "required": false
     },
@@ -13149,6 +13261,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_survival_instinct_steellium_ore",
       "required": false
     },
     {

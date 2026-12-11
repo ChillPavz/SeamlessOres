@@ -221,7 +221,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "darkblades": pick("darkblades", "1.20.1", "forge"),
             "divinerpg": pick("divinerpg", "1.20.1", "forge"),
             "fossil": pick("fossil", "1.20.1", "forge"),
-            "samurai_dynasty": pick("samurai_dynasty", "1.20.1", "forge")}
+            "samurai_dynasty": pick("samurai_dynasty", "1.20.1", "forge"),
+            "survival_instinct": pick("survival_instinct", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -583,6 +584,8 @@ MODS = {
                        "licence": "Code MIT, assets All Rights Reserved, used with permission", "author": "DDinoDan and the Fossils team"},
     "samurai_dynasty": {"display": "Samurai Dynasty", "category": "samuraidynasty",
                        "licence": "LGPL-3.0, used with permission", "author": "VeroxUniverse"},
+    "survival_instinct": {"display": "Survival Instinct", "category": "survivalinstinct",
+                       "licence": "Academic Free License 3.0, used with permission", "author": "Tohirogosu"},
 }
 
 ORE_DEFS = [
@@ -1721,6 +1724,13 @@ ORE_DEFS = [
     {"name": "samurai_dynasty_silver", "overlay": "samurai_dynasty_silver", "source": "silver_ore", "base": "stone",
      "mod": "samurai_dynasty",
      "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
+    # --- Survival Instinct (mod id survival_instinct, AFL-3.0, its author's yes, 22 Nov 2026): sulfur (its deepslate block too is placed in stone) and steellium. Forge at 1.20.1 ---
+    {"name": "survival_instinct_sulfur", "overlay": "survival_instinct_sulfur", "source": "sulfur_ore", "base": "stone",
+     "mod": "survival_instinct",
+     "tiers": {"stone": "sulfur_ore", "deepslate": "deepslate_sulfur_ore"}},
+    {"name": "survival_instinct_steellium", "overlay": "survival_instinct_steellium", "source": "steellium_ore", "base": "stone",
+     "mod": "survival_instinct",
+     "tiers": {"stone": "steellium_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1909,6 +1919,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "divinerpg": ('forge',),
     "fossil": ('fabric', 'forge'),
     "samurai_dynasty": ('forge',),
+    "survival_instinct": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2055,6 +2066,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.survivalinstinct": "Survival Instinct",
         f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.fossil": "Fossils and Archeology: Revival",
         f"text.autoconfig.{MOD_ID}.category.divinerpg": "DivineRPG",
@@ -2128,6 +2140,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.survivalInstinct": "Survival Instinct: variants",
+        f"text.autoconfig.{MOD_ID}.option.survivalInstinct.@Tooltip":
+            "Generate host-matched sulfur and steellium ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.samuraiDynasty": "Samurai Dynasty: variants",
         f"text.autoconfig.{MOD_ID}.option.samuraiDynasty.@Tooltip":
