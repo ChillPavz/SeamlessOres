@@ -926,6 +926,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean divineRpg = true;
 
+    // --- Enlightend ----------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("enlightend")
+    @ConfigEntry.Gui.Tooltip
+    public boolean enlightend = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1134,6 +1140,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.createNuclear = createNuclear;
         values.darkBlades = darkBlades;
         values.divineRpg = divineRpg;
+        values.enlightend = enlightend;
 
         SeamlessOresConfig.apply(values);
     }
