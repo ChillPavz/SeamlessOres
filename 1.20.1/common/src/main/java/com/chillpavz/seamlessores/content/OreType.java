@@ -1728,6 +1728,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("terramity", "end_onyx_ore"))
             .withStrength(6.0F, 8.7F);
 
+    // --- The Box of Horrors (mod id boh, CC BY-NC 3.0, its author's yes on condition of credit, 19 Nov 2026): spinel in the game's rock. Forge at 1.20.1 ---
+    public static final OreType BOH_SPINEL = ore(
+            "boh_spinel", "boh_spinel", null, "boh",
+            of("boh", "spinel_ore_ore"), null, null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1809,7 +1816,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     FOS_AMBER,
                     SMD_JADE, SMD_AQUAMARINE, SMD_ONYX, SMD_RUBY, SMD_SILVER,
                     SVI_SULFUR, SVI_STEELLIUM,
-                    TRM_SAPPHIRE, TRM_TOPAZ, TRM_DIMLITE, TRM_IRIDIUM, TRM_RUBY, TRM_DAEMONIUM, TRM_ONYX);
+                    TRM_SAPPHIRE, TRM_TOPAZ, TRM_DIMLITE, TRM_IRIDIUM, TRM_RUBY, TRM_DAEMONIUM, TRM_ONYX,
+                    BOH_SPINEL);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

@@ -565,6 +565,9 @@ Terramity by Aurukel, All Rights Reserved, used with permission:
   assets/seamlessores/textures/block/terramity_ruby_overlay.png
   assets/seamlessores/textures/block/terramity_topaz_overlay.png
 
+The Box of Horrors by Kuro Modding, CC BY-NC 3.0, used with permission:
+  assets/seamlessores/textures/block/boh_spinel_overlay.png
+
 The Deep Void by Sombrius, MIT:
   assets/seamlessores/textures/block/the_deep_void_bismuth_overlay.png
   assets/seamlessores/textures/block/the_deep_void_lavendite_overlay.png

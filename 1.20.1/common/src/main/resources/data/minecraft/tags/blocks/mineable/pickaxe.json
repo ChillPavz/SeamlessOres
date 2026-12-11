@@ -536,6 +536,10 @@
       "id": "seamlessores:granite_terramity_dimlite_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_boh_spinel_ore_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -928,6 +932,10 @@
       "id": "seamlessores:diorite_terramity_dimlite_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_boh_spinel_ore_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_iron_ore",
     "seamlessores:andesite_copper_ore",
@@ -1306,6 +1314,10 @@
     },
     {
       "id": "seamlessores:andesite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_boh_spinel_ore_ore",
       "required": false
     },
     "seamlessores:tuff_coal_ore",

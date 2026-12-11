@@ -9,6 +9,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_boh_spinel_ore_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_butchery_sulfur_ore",
       "required": false
     },
@@ -5229,6 +5233,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_boh_spinel_ore_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_buddycards_luminis_ore",
       "required": false
     },
@@ -7545,6 +7553,10 @@
     },
     {
       "id": "seamlessores:granite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_boh_spinel_ore_ore",
       "required": false
     },
     {

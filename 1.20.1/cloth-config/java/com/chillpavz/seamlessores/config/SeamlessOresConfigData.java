@@ -956,6 +956,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean terramity = true;
 
+    // --- The Box of Horrors --------------------------------------------------------------------------
+
+    @ConfigEntry.Category("boxofhorrors")
+    @ConfigEntry.Gui.Tooltip
+    public boolean boxOfHorrors = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1169,6 +1175,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.samuraiDynasty = samuraiDynasty;
         values.survivalInstinct = survivalInstinct;
         values.terramity = terramity;
+        values.boxOfHorrors = boxOfHorrors;
 
         SeamlessOresConfig.apply(values);
     }

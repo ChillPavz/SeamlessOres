@@ -108,6 +108,7 @@ public final class SeamlessOresDataPacks {
             "biomeswevegone.theleadage",
             "biomeswevegone.theurgy",
             "bno",
+            "boh",
             "born_in_chaos_v1",
             "born_in_chaos_v1.biggerreactors",
             "born_in_chaos_v1.bigreactors",

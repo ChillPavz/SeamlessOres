@@ -223,7 +223,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "fossil": pick("fossil", "1.20.1", "forge"),
             "samurai_dynasty": pick("samurai_dynasty", "1.20.1", "forge"),
             "survival_instinct": pick("survival_instinct", "1.20.1", "forge"),
-            "terramity": pick("terramity", "1.20.1", "forge")}
+            "terramity": pick("terramity", "1.20.1", "forge"),
+            "boh": pick("boh", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -589,6 +590,8 @@ MODS = {
                        "licence": "Academic Free License 3.0, used with permission", "author": "Tohirogosu"},
     "terramity": {"display": "Terramity", "category": "terramity",
                        "licence": "All Rights Reserved, used with permission", "author": "Aurukel"},
+    "boh": {"display": "The Box of Horrors", "category": "boxofhorrors",
+                       "licence": "CC BY-NC 3.0, used with permission", "author": "Kuro Modding"},
 }
 
 ORE_DEFS = [
@@ -1756,6 +1759,10 @@ ORE_DEFS = [
     {"name": "terramity_onyx", "overlay": "terramity_onyx", "source": "end_onyx_ore", "base": "end_stone",
      "mod": "terramity",
      "tiers": {"end": "end_onyx_ore"}},
+    # --- The Box of Horrors (mod id boh, CC BY-NC 3.0, its author's yes on condition of credit, 19 Nov 2026): spinel in the game's rock. Forge at 1.20.1 ---
+    {"name": "boh_spinel", "overlay": "boh_spinel", "source": "spinel_ore_ore", "base": "stone",
+     "mod": "boh",
+     "tiers": {"stone": "spinel_ore_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1946,6 +1953,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "samurai_dynasty": ('forge',),
     "survival_instinct": ('forge',),
     "terramity": ('forge',),
+    "boh": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2092,6 +2100,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.boxofhorrors": "The Box of Horrors",
         f"text.autoconfig.{MOD_ID}.category.terramity": "Terramity",
         f"text.autoconfig.{MOD_ID}.category.survivalinstinct": "Survival Instinct",
         f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
@@ -2167,6 +2176,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.boxOfHorrors": "The Box of Horrors: variants",
+        f"text.autoconfig.{MOD_ID}.option.boxOfHorrors.@Tooltip":
+            "Generate host-matched spinel ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.terramity": "Terramity: variants",
         f"text.autoconfig.{MOD_ID}.option.terramity.@Tooltip":

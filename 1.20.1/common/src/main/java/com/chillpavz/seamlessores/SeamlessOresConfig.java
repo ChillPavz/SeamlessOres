@@ -363,6 +363,9 @@ public final class SeamlessOresConfig {
     /** Whether Terramity variants generate. Pure restyle. */
     public static boolean terramity = true;
 
+    /** Whether The Box of Horrors variants generate. Pure restyle. */
+    public static boolean boxOfHorrors = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -455,6 +458,7 @@ public final class SeamlessOresConfig {
             case "samurai_dynasty" -> samuraiDynasty;
             case "survival_instinct" -> survivalInstinct;
             case "terramity" -> terramity;
+            case "boh" -> boxOfHorrors;
             default -> true;
         };
     }
@@ -701,6 +705,7 @@ public final class SeamlessOresConfig {
         public boolean samuraiDynasty = true;
         public boolean survivalInstinct = true;
         public boolean terramity = true;
+        public boolean boxOfHorrors = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -815,6 +820,7 @@ public final class SeamlessOresConfig {
         samuraiDynasty = values.samuraiDynasty;
         survivalInstinct = values.survivalInstinct;
         terramity = values.terramity;
+        boxOfHorrors = values.boxOfHorrors;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "
