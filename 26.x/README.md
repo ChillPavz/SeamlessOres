@@ -900,7 +900,6 @@ is theirs and is used under the licence shown:
 | SimpleOres | AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem | LGPL-3.0 |
 | Butchery | Jmods | All Rights Reserved, used with permission |
 | DarkBlades | GamerPotion | All Rights Reserved, used with permission |
-| Samurai Dynasty | VeroxUniverse | LGPL-3.0, used with permission |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.
