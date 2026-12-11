@@ -141,6 +141,7 @@ PROFILES = {
             "stellaris": pick("stellaris", "26.1.2", "neoforge"),
             "simpleores": pick("simpleores", "26.1.2", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),
+            "darkblades": pick("darkblades", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -173,6 +174,7 @@ PROFILES = {
             "stellaris": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
             "butchery": ('neoforge',),
+            "darkblades": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -208,6 +210,7 @@ PROFILES = {
             "stellaris": pick("stellaris", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "simpleores": pick("simpleores", "26.2", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "darkblades": pick("darkblades", "26.2", "neoforge"),
         },
         "available": {
             "create": ("fabric",),
@@ -226,6 +229,7 @@ PROFILES = {
             "theleadage": ('fabric', 'neoforge'),
             "gemsandcrystals": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
+            "darkblades": ('neoforge',),
         },
     },
     # 26.3 (data formats 121 and up): a new loot format, silk touch as a single "condition" (see
@@ -268,6 +272,7 @@ PROFILES = {
             "stellaris": pick("stellaris", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "simpleores": pick("simpleores", "26.3", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "darkblades": pick("darkblades", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -282,6 +287,7 @@ PROFILES = {
             "theleadage": ('fabric', 'neoforge'),
             "gemsandcrystals": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
+            "darkblades": ('neoforge',),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -557,6 +563,8 @@ MODS = {
                        "licence": "LGPL-3.0", "author": "AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem"},
     "butchery": {"display": "Butchery", "category": "butchery",
                        "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
+    "darkblades": {"display": "DarkBlades", "category": "darkblades",
+                       "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
 }
 
 ORE_DEFS = [
@@ -1078,6 +1086,10 @@ ORE_DEFS = [
     {"name": "butchery_sulfur", "overlay": "butchery_sulfur", "source": "sulfur_ore", "base": "stone",
      "mod": "butchery",
      "tiers": {"stone": "sulfur_ore", "deepslate": "deepslate_sulfur_ore"}},
+    # --- DarkBlades (mod id darkblades, All Rights Reserved, used with permission, 18 Nov 2026): one dark ore block for stone and deepslate, strength 10. Fabric and Forge at 1.20.1, Fabric and NeoForge at 1.21.1, NeoForge on 26.x ---
+    {"name": "darkblades_dark", "overlay": "darkblades_dark", "source": "dark_ore", "base": "stone",
+     "mod": "darkblades",
+     "tiers": {"stone": "dark_ore", "deepslate": "dark_ore"}},
 ]
 
 # A translucent ore takes the colour of the rock behind it: a host with no hand-made overlay of its own gets
@@ -1176,6 +1188,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "stellaris": ('fabric', 'neoforge'),
     "simpleores": ('fabric', 'neoforge'),
     "butchery": ('neoforge',),
+    "darkblades": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1342,6 +1355,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
         f"text.autoconfig.{MOD_ID}.category.stellaris": "Stellaris",
@@ -1374,6 +1388,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.darkBlades": "DarkBlades: variants",
+        f"text.autoconfig.{MOD_ID}.option.darkBlades.@Tooltip":
+            "Generate host-matched dark ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.butchery": "Butchery: variants",
         f"text.autoconfig.{MOD_ID}.option.butchery.@Tooltip":

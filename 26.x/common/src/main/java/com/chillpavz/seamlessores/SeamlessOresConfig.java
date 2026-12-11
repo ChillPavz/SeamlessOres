@@ -215,6 +215,9 @@ public final class SeamlessOresConfig {
     /** Whether Butchery variants generate. Pure restyle. */
     public static boolean butchery = true;
 
+    /** Whether DarkBlades variants generate. Pure restyle. */
+    public static boolean darkBlades = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -261,6 +264,7 @@ public final class SeamlessOresConfig {
             case "stellaris" -> stellaris;
             case "simpleores" -> simpleOres;
             case "butchery" -> butchery;
+            case "darkblades" -> darkBlades;
             default -> true;
         };
     }
@@ -461,6 +465,7 @@ public final class SeamlessOresConfig {
         public boolean stellaris = true;
         public boolean simpleOres = true;
         public boolean butchery = true;
+        public boolean darkBlades = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -529,6 +534,7 @@ public final class SeamlessOresConfig {
         stellaris = values.stellaris;
         simpleOres = values.simpleOres;
         butchery = values.butchery;
+        darkBlades = values.darkBlades;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

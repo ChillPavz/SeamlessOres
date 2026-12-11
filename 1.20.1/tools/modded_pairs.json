@@ -326,6 +326,13 @@
     "evilcraft:dark_ore_deepslate"
    ]
   },
+  "darkblades_dark": {
+   "mod": "darkblades",
+   "forms": [
+    "darkblades:dark_ore",
+    "darkblades:dark_ore"
+   ]
+  },
   "dawn_stone": {
    "mod": "cobblemon",
    "forms": [
@@ -4970,6 +4977,12 @@
     ],
     "rate": 59.48
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 97.7
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric"
@@ -5361,6 +5374,12 @@
      "1.20.1 fabric"
     ],
     "rate": 6.28
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 50.66
    },
    "dawn_stone": {
     "where": [
@@ -5826,6 +5845,12 @@
     ],
     "rate": 6.28
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 50.66
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric"
@@ -6278,6 +6303,12 @@
     ],
     "rate": 16.22
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 27.21
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric"
@@ -6699,6 +6730,12 @@
      "1.20.1 forge"
     ],
     "rate": 35.07
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.15
    },
    "dawn_stone": {
     "where": [
@@ -7518,6 +7555,13 @@
      "1.20.1 forge"
     ],
     "rate": 32.09
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 37.82
    },
    "dawn_stone": {
     "where": [
@@ -8626,6 +8670,13 @@
     ],
     "rate": 41.02
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.35
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -9733,6 +9784,13 @@
     ],
     "rate": 42.63
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 50.24
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -10839,6 +10897,13 @@
      "1.20.1 forge"
     ],
     "rate": 27.81
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 32.78
    },
    "dawn_stone": {
     "where": [
@@ -12299,6 +12364,13 @@
     ],
     "rate": 36.84
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 43.42
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -13547,6 +13619,13 @@
     ],
     "rate": 30.34
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 35.76
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -14605,6 +14684,12 @@
     ],
     "rate": 4.32
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.44
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -15392,6 +15477,12 @@
      "1.20.1 forge"
     ],
     "rate": 263.49
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 332.04
    },
    "dawn_stone": {
     "where": [
@@ -16193,6 +16284,12 @@
     ],
     "rate": 17.28
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.77
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -16993,6 +17090,12 @@
     ],
     "rate": 158.06
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 218.3
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -17756,6 +17859,12 @@
      "1.20.1 forge"
     ],
     "rate": 27.63
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.31
    },
    "dawn_stone": {
     "where": [
@@ -19235,6 +19344,12 @@
     ],
     "rate": 22.5
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.93
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -20305,6 +20420,12 @@
     ],
     "rate": 597.07
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 417.89
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -20895,6 +21016,13 @@
      "1.20.1 forge"
     ],
     "rate": 14.18
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.15
    },
    "dawn_stone": {
     "where": [
@@ -22003,6 +22131,13 @@
     ],
     "rate": 14.18
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.15
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -23109,6 +23244,13 @@
      "1.20.1 forge"
     ],
     "rate": 14.18
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.15
    },
    "dawn_stone": {
     "where": [
@@ -24375,6 +24517,13 @@
     ],
     "rate": 19.5
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.3
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -25414,6 +25563,13 @@
      "1.20.1 forge"
     ],
     "rate": 2.55
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.4
    },
    "dawn_stone": {
     "where": [
@@ -26503,6 +26659,13 @@
      "1.20.1 forge"
     ],
     "rate": 18.79
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.15
    },
    "dawn_stone": {
     "where": [
@@ -27610,6 +27773,13 @@
      "1.20.1 forge"
     ],
     "rate": 31.78
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 37.46
    },
    "dawn_stone": {
     "where": [
@@ -28791,6 +28961,13 @@
      "1.20.1 forge"
     ],
     "rate": 29.61
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 34.9
    },
    "dawn_stone": {
     "where": [
@@ -30064,6 +30241,13 @@
      "1.20.1 forge"
     ],
     "rate": 26.27
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.01
    },
    "dawn_stone": {
     "where": [
@@ -32787,6 +32971,12 @@
     ],
     "rate": 2.55
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 21.09
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric"
@@ -33238,6 +33428,12 @@
      "1.20.1 fabric"
     ],
     "rate": 2.55
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 21.09
    },
    "dawn_stone": {
     "where": [
@@ -33720,6 +33916,12 @@
      "1.20.1 forge"
     ],
     "rate": 187.3
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 149.28
    },
    "dawn_stone": {
     "where": [
@@ -34449,6 +34651,12 @@
     ],
     "rate": 546.28
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 435.4
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -35176,6 +35384,12 @@
      "1.20.1 forge"
     ],
     "rate": 187.3
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 149.28
    },
    "dawn_stone": {
     "where": [
@@ -35941,6 +36155,13 @@
      "1.20.1 forge"
     ],
     "rate": 27.88
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.39
    },
    "dawn_stone": {
     "where": [
@@ -36864,6 +37085,12 @@
     ],
     "rate": 39.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.82
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -37688,6 +37915,12 @@
     ],
     "rate": 39.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.82
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 forge"
@@ -38511,6 +38744,12 @@
      "1.20.1 forge"
     ],
     "rate": 39.73
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.82
    },
    "dawn_stone": {
     "where": [
@@ -39604,6 +39843,13 @@
     ],
     "rate": 53.99
    },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 69.43
+   },
    "dawn_stone": {
     "where": [
      "1.20.1 fabric",
@@ -40654,6 +40900,13 @@
      "1.20.1 forge"
     ],
     "rate": 6.89
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.64
    },
    "dawn_stone": {
     "where": [
@@ -42617,6 +42870,13 @@
      "1.20.1 forge"
     ],
     "rate": 49.66
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 62.95
    },
    "dawn_stone": {
     "where": [

@@ -1603,6 +1603,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 4.0F, 3.0F, 4.0F);
 
+    // --- DarkBlades (mod id darkblades, All Rights Reserved, used with permission, 18 Nov 2026): one dark ore block for stone and deepslate, strength 10. Fabric and Forge at 1.20.1, Fabric and NeoForge at 1.21.1, NeoForge on 26.x ---
+    public static final OreType DKB_DARK = ore(
+            "darkblades_dark", "darkblades_dark", null, "darkblades",
+            of("darkblades", "dark_ore"), of("darkblades", "dark_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(10.0F, 50.0F, 10.0F, 50.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1677,7 +1684,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     BDC_LUMINIS,
                     BTC_SULFUR,
                     CLW_SULPHUR, CLW_NETHER_SULPHUR, CLW_TUNGSTEN,
-                    CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM);
+                    CNU_LEAD, CNU_NITRATE, CNU_THORIUM, CNU_URANIUM,
+                    DKB_DARK);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

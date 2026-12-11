@@ -264,6 +264,9 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
   assets/seamlessores/textures/block/lithium_overlay.png
   assets/seamlessores/textures/block/nickel_overlay.png
 
+DarkBlades by GamerPotion, All Rights Reserved, used with permission:
+  assets/seamlessores/textures/block/darkblades_dark_overlay.png
+
 Dense Mekanism, MIT:
   assets/seamlessores/textures/block/dense_fluorite_overlay.png
   assets/seamlessores/textures/block/dense_lead_overlay.png

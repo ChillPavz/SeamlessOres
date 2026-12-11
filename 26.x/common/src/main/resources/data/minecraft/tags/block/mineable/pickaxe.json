@@ -600,6 +600,10 @@
       "id": "seamlessores:andesite_butchery_sulfur_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_darkblades_dark_ore",
+      "required": false
+    },
     "seamlessores:tuff_coal_ore",
     "seamlessores:tuff_iron_ore",
     "seamlessores:tuff_copper_ore",
@@ -818,6 +822,10 @@
     },
     {
       "id": "seamlessores:tuff_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_darkblades_dark_ore",
       "required": false
     },
     "seamlessores:dripstone_coal_ore",

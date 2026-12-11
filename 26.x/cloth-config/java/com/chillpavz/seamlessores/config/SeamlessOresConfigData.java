@@ -514,6 +514,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean butchery = true;
 
+    // --- DarkBlades ----------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("darkblades")
+    @ConfigEntry.Gui.Tooltip
+    public boolean darkBlades = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -638,6 +644,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.stellaris = stellaris;
         values.simpleOres = simpleOres;
         values.butchery = butchery;
+        values.darkBlades = darkBlades;
 
         SeamlessOresConfig.apply(values);
     }

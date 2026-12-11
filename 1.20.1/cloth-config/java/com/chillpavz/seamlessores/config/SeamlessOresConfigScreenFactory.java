@@ -134,6 +134,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("butchery", "butchery");
         MOD_CATEGORIES.put("createloveandwar", "createloveandwar");
         MOD_CATEGORIES.put("createnuclear", "createnuclear");
+        MOD_CATEGORIES.put("darkblades", "darkblades");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

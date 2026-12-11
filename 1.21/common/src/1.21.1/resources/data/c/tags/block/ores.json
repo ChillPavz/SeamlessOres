@@ -43,6 +43,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -10139,6 +10143,10 @@
     },
     {
       "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_darkblades_dark_ore",
       "required": false
     },
     {

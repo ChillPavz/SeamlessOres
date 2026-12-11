@@ -453,6 +453,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -757,6 +761,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_iron_ore",
       "required": false
     },
@@ -1053,6 +1061,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_silentcompat_voidmetal_ore",
       "required": false
     },
@@ -1190,6 +1202,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -1453,6 +1469,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_iron_ore",
       "required": false
     },
@@ -1662,6 +1682,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_darkblades_dark_ore",
       "required": false
     },
     {

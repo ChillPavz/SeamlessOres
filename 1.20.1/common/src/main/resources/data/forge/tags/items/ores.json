@@ -59,6 +59,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1747,6 +1751,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -2154,6 +2162,10 @@
     },
     {
       "id": "seamlessores:blockus_bluestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -2730,6 +2742,10 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_darkblades_dark_ore",
       "required": false
     },
     {
@@ -3925,6 +3941,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -4557,6 +4577,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -4818,6 +4842,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -5613,6 +5641,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_darkblades_dark_ore",
       "required": false
     },
     {
@@ -6841,6 +6873,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_cobblemon_moon_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -9284,6 +9320,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_gold_ore",
       "required": false
     },
@@ -9401,6 +9441,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_darkblades_dark_ore",
       "required": false
     },
     {
@@ -9936,6 +9980,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -10157,6 +10205,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_darkblades_dark_ore",
       "required": false
     },
     {
@@ -11224,6 +11276,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -11439,6 +11495,10 @@
     },
     {
       "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_darkblades_dark_ore",
       "required": false
     },
     {

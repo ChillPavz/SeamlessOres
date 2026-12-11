@@ -172,7 +172,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "overworld_netherite_ore": pick("overworld_netherite_ore", "1.21.1", "neoforge"),
             "buddycards": pick("buddycards", "1.21.1", "neoforge"),
             "butchery": pick("butchery", "1.21.1", "neoforge"),
-            "createnuclear": pick("createnuclear", "1.21.1", "neoforge")}
+            "createnuclear": pick("createnuclear", "1.21.1", "neoforge"),
+            "darkblades": pick("darkblades", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -495,6 +496,8 @@ MODS = {
                        "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
     "createnuclear": {"display": "Create Nuclear", "category": "createnuclear",
                        "licence": "All Rights Reserved, used with permission", "author": "Create Nuclear team"},
+    "darkblades": {"display": "DarkBlades", "category": "darkblades",
+                       "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
 }
 
 ORE_DEFS = [
@@ -1450,6 +1453,10 @@ ORE_DEFS = [
     {"name": "createnuclear_uranium", "overlay": "createnuclear_uranium", "source": "uranium_ore", "base": "stone",
      "mod": "createnuclear",
      "tiers": {"stone": "uranium_ore", "deepslate": "deepslate_uranium_ore"}},
+    # --- DarkBlades (mod id darkblades, All Rights Reserved, used with permission, 18 Nov 2026): one dark ore block for stone and deepslate, strength 10. Fabric and Forge at 1.20.1, Fabric and NeoForge at 1.21.1, NeoForge on 26.x ---
+    {"name": "darkblades_dark", "overlay": "darkblades_dark", "source": "dark_ore", "base": "stone",
+     "mod": "darkblades",
+     "tiers": {"stone": "dark_ore", "deepslate": "dark_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1608,6 +1615,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "buddycards": ('neoforge',),
     "butchery": ('neoforge',),
     "createnuclear": ('neoforge',),
+    "darkblades": ('fabric', 'neoforge'),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1719,6 +1727,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
         f"text.autoconfig.{MOD_ID}.category.createnuclear": "Create Nuclear",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.buddycards": "Buddycards",
@@ -1776,6 +1785,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.darkBlades": "DarkBlades: variants",
+        f"text.autoconfig.{MOD_ID}.option.darkBlades.@Tooltip":
+            "Generate host-matched dark ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.createNuclear": "Create Nuclear: variants",
         f"text.autoconfig.{MOD_ID}.option.createNuclear.@Tooltip":
