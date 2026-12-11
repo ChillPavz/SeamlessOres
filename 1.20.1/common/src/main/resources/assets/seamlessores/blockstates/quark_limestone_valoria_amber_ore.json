@@ -1,7 +1,12 @@
 {
   "variants": {
-    "": {
-      "model": "seamlessores:block/quark_limestone_valoria_amber_ore"
-    }
+    "": [
+      {
+        "model": "seamlessores:block/quark_limestone_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/quark_limestone_valoria_amber_ore_alt1"
+      }
+    ]
   }
 }

@@ -1649,7 +1649,7 @@ def generate_json():
             state, block_models = look_models(name, host_cfg["look"], host_cfg["side"], host_cfg["end"],
                                               None, None, render_type="minecraft:cutout",
                                               overlays=HOSTS.overlays_of(ore, host_cfg), moss=host_cfg["moss"],
-                                              bottom=host_cfg["bottom"])
+                                              bottom=host_cfg["bottom"], alts=ore.get("alt_overlays", ()))
             for model_name, model in block_models.items():
                 write_json(os.path.join(root, "models", "block", f"{model_name}.json"), model)
             write_json(os.path.join(root, "blockstates", f"{name}.json"), state)

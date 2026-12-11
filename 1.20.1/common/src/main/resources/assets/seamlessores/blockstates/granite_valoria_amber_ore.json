@@ -1,7 +1,12 @@
 {
   "variants": {
-    "": {
-      "model": "seamlessores:block/granite_valoria_amber_ore"
-    }
+    "": [
+      {
+        "model": "seamlessores:block/granite_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/granite_valoria_amber_ore_alt1"
+      }
+    ]
   }
 }
