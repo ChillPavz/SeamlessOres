@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/meadow_limestone_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_valoria_amber_ore",
+        "y": 180
+      }
+    ]
+  }
+}

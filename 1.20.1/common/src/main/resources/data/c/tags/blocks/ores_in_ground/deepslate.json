@@ -429,6 +429,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -713,6 +717,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_iron_ore",
       "required": false
     },
@@ -985,6 +997,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_silentcompat_voidmetal_ore",
       "required": false
     },
@@ -1106,6 +1122,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
       "required": false
     },
     {
@@ -1341,6 +1361,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_iron_ore",
       "required": false
     },
@@ -1537,6 +1565,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_iron_ore",
       "required": false
     },
@@ -1694,6 +1726,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_valoria_amber_ore",
       "required": false
     }
   ]

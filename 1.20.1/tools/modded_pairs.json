@@ -1551,6 +1551,34 @@
     "modern_industrialization:deepslate_uranium_ore"
    ]
   },
+  "valoria_amber": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:amber_ore",
+    "valoria:deepslate_amber_ore"
+   ]
+  },
+  "valoria_cobalt": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:cobalt_ore",
+    "valoria:deepslate_cobalt_ore"
+   ]
+  },
+  "valoria_ruby": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:ruby_ore",
+    "valoria:deepslate_ruby_ore"
+   ]
+  },
+  "valoria_sapphire": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:sapphire_ore",
+    "valoria:deepslate_sapphire_ore"
+   ]
+  },
   "vehement_coal": {
    "mod": "scguns",
    "forms": [
@@ -6989,6 +7017,30 @@
     ],
     "rate": 29.68
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.84
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.58
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.79
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.69
+   },
    "water_stone": {
     "where": [
      "1.20.1 forge"
@@ -8018,6 +8070,30 @@
      "1.20.1 fabric"
     ],
     "rate": 42.23
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.09
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.17
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.89
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.33
    },
    "water_stone": {
     "where": [
@@ -9050,6 +9126,30 @@
     ],
     "rate": 42.23
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.07
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.4
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.97
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.1
+   },
    "water_stone": {
     "where": [
      "1.20.1 fabric",
@@ -10081,6 +10181,30 @@
     ],
     "rate": 56.11
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.42
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.16
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.17
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.42
+   },
    "water_stone": {
     "where": [
      "1.20.1 fabric",
@@ -11111,6 +11235,30 @@
      "1.20.1 fabric"
     ],
     "rate": 36.6
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.15
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.15
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.37
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.49
    },
    "water_stone": {
     "where": [
@@ -12618,6 +12766,30 @@
     ],
     "rate": 35.42
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.14
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.42
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.46
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.27
+   },
    "vehement_coal": {
     "where": [
      "1.20.1 forge"
@@ -13655,6 +13827,30 @@
     ],
     "rate": 39.93
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.7
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.34
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.68
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.99
+   },
    "water_stone": {
     "where": [
      "1.20.1 fabric",
@@ -14365,6 +14561,30 @@
      "1.20.1 forge"
     ],
     "rate": 2.56
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.02
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.72
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.9
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.22
    },
    "voidmetal": {
     "where": [
@@ -15094,6 +15314,30 @@
     ],
     "rate": 156.05
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.26
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 226.82
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.15
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 74.56
+   },
    "voidmetal": {
     "where": [
      "1.20.1 forge"
@@ -15821,6 +16065,30 @@
      "1.20.1 forge"
     ],
     "rate": 10.23
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.08
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.87
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.62
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.89
    },
    "voidmetal": {
     "where": [
@@ -16550,6 +16818,30 @@
     ],
     "rate": 102.59
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.93
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 143.77
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.64
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.02
+   },
    "voidmetal": {
     "where": [
      "1.20.1 forge"
@@ -17127,6 +17419,18 @@
      "1.20.1 forge"
     ],
     "rate": 23.04
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.25
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
    },
    "water_stone": {
     "where": [
@@ -18450,6 +18754,12 @@
     ],
     "rate": 17.95
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.36
+   },
    "water_stone": {
     "where": [
      "1.20.1 forge"
@@ -19417,6 +19727,30 @@
      "1.20.1 forge"
     ],
     "rate": 196.39
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 78.35
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 285.46
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.41
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 93.83
    },
    "voidmetal": {
     "where": [
@@ -20447,6 +20781,30 @@
      "1.20.1 fabric"
     ],
     "rate": 21.06
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.22
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.29
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.08
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.16
    },
    "voidmetal": {
     "where": [
@@ -21479,6 +21837,30 @@
     ],
     "rate": 21.06
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.22
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.29
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.08
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.16
+   },
    "voidmetal": {
     "where": [
      "1.20.1 forge"
@@ -22509,6 +22891,30 @@
      "1.20.1 fabric"
     ],
     "rate": 21.06
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.22
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.29
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.08
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.16
    },
    "voidmetal": {
     "where": [
@@ -23644,6 +24050,30 @@
     ],
     "rate": 13.34
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.24
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.51
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.78
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.0
+   },
    "water_stone": {
     "where": [
      "1.20.1 fabric",
@@ -24644,6 +25074,30 @@
      "1.20.1 fabric"
     ],
     "rate": 4.25
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.64
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.7
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.43
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.64
    },
    "voidmetal": {
     "where": [
@@ -25682,6 +26136,30 @@
     ],
     "rate": 24.74
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.15
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.89
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.28
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.71
+   },
    "water_stone": {
     "where": [
      "1.20.1 fabric",
@@ -26712,6 +27190,30 @@
      "1.20.1 fabric"
     ],
     "rate": 15.69
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.02
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.03
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.85
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.27
    },
    "water_stone": {
     "where": [
@@ -27947,6 +28449,30 @@
     ],
     "rate": 12.83
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.54
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.0
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.59
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.85
+   },
    "vehement_coal": {
     "where": [
      "1.20.1 forge"
@@ -28763,6 +29289,12 @@
      "1.20.1 forge"
     ],
     "rate": 21.17
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.69
    },
    "water_stone": {
     "where": [
@@ -32253,6 +32785,30 @@
     ],
     "rate": 153.3
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.99
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.78
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.75
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
+   },
    "water_stone": {
     "where": [
      "1.20.1 forge"
@@ -32915,6 +33471,30 @@
     ],
     "rate": 447.14
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.64
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.02
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.04
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.83
+   },
    "water_stone": {
     "where": [
      "1.20.1 forge"
@@ -33576,6 +34156,30 @@
      "1.20.1 forge"
     ],
     "rate": 153.3
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.99
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.78
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.75
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
    },
    "water_stone": {
     "where": [
@@ -34459,6 +35063,18 @@
     ],
     "rate": 9.74
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.01
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.46
+   },
    "water_stone": {
     "where": [
      "1.20.1 fabric",
@@ -35212,6 +35828,30 @@
     ],
     "rate": 32.89
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.78
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.78
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.81
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.84
+   },
    "water_stone": {
     "where": [
      "1.20.1 forge"
@@ -35964,6 +36604,30 @@
     ],
     "rate": 32.89
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.78
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.78
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.81
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.84
+   },
    "water_stone": {
     "where": [
      "1.20.1 forge"
@@ -36715,6 +37379,30 @@
      "1.20.1 forge"
     ],
     "rate": 32.89
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.78
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.78
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.81
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.84
    },
    "water_stone": {
     "where": [
@@ -37891,6 +38579,30 @@
     ],
     "rate": 102.81
    },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.02
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.51
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.38
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.42
+   },
    "voidmetal": {
     "where": [
      "1.20.1 forge"
@@ -38933,6 +39645,30 @@
      "1.20.1 fabric"
     ],
     "rate": 9.52
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.43
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.8
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.95
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.43
    },
    "voidmetal": {
     "where": [
@@ -40814,6 +41550,30 @@
      "1.20.1 fabric"
     ],
     "rate": 73.58
+   },
+   "valoria_amber": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.8
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.68
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.02
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.04
    },
    "voidmetal": {
     "where": [

@@ -1521,6 +1521,28 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(8, 11), null, false, Set.of())
             .withStrength(15.0F, 6.0F);
 
+    // --- Valoria (mod id valoria, assets CC BY-NC 4.0, its author's yes, 18 Nov 2026): amber, cobalt, ruby and sapphire in stone and deepslate, 0 to 2 XP. Its realm's ores lie in its own stone: no variants. Forge at 1.20.1 ---
+    public static final OreType VAL_AMBER = ore(
+            "valoria_amber", "valoria_amber", null, "valoria",
+            of("valoria", "amber_ore"), of("valoria", "deepslate_amber_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType VAL_COBALT = ore(
+            "valoria_cobalt", "valoria_cobalt", null, "valoria",
+            of("valoria", "cobalt_ore"), of("valoria", "deepslate_cobalt_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType VAL_RUBY = ore(
+            "valoria_ruby", "valoria_ruby", null, "valoria",
+            of("valoria", "ruby_ore"), of("valoria", "deepslate_ruby_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType VAL_SAPPHIRE = ore(
+            "valoria_sapphire", "valoria_sapphire", null, "valoria",
+            of("valoria", "sapphire_ore"), of("valoria", "deepslate_sapphire_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -1589,7 +1611,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     GAC_AMETHYST, GAC_QUARTZ, GAC_RUBY, GAC_SAPPHIRE, GAC_TOPAZ,
                     CLT_SILVER,
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
-                    TDV_BISMUTH, TDV_LAVENDITE, TDV_ONYX, TDV_SULFUR, TDV_VOIDRIUM);
+                    TDV_BISMUTH, TDV_LAVENDITE, TDV_ONYX, TDV_SULFUR, TDV_VOIDRIUM,
+                    VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

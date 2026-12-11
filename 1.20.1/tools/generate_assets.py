@@ -211,7 +211,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "gemsandcrystals": jar("gemsandcrystals-1.4.6-forge+1.20.1.jar"),
             "clutter": jar("clutter-1.20-0.6.2.jar"),
             "simpleores": pick("simpleores", "1.20.1", "fabric"),
-            "the_deep_void": pick("the_deep_void", "1.20.1", "forge")}
+            "the_deep_void": pick("the_deep_void", "1.20.1", "forge"),
+            "valoria": pick("valoria", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -553,6 +554,8 @@ MODS = {
                        "licence": "LGPL-3.0", "author": "AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem"},
     "the_deep_void": {"display": "The Deep Void", "category": "thedeepvoid",
                        "licence": "MIT", "author": "Sombrius"},
+    "valoria": {"display": "Valoria", "category": "valoria",
+                       "licence": "Code GPL-3.0, assets CC BY-NC 4.0, used with permission", "author": "IriDark"},
 }
 
 ORE_DEFS = [
@@ -1603,6 +1606,19 @@ ORE_DEFS = [
     {"name": "the_deep_void_voidrium", "overlay": "the_deep_void_voidrium", "source": "voidrium_ore", "base": "deepslate",
      "mod": "the_deep_void",
      "tiers": {"deepslate": "voidrium_ore"}},
+    # --- Valoria (mod id valoria, assets CC BY-NC 4.0, its author's yes, 18 Nov 2026): amber, cobalt, ruby and sapphire in stone and deepslate, 0 to 2 XP. Its realm's ores lie in its own stone: no variants. Forge at 1.20.1 ---
+    {"name": "valoria_amber", "overlay": "valoria_amber", "alt_overlays": ["valoria_amber_alt1"], "source": "amber_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "amber_ore", "deepslate": "deepslate_amber_ore"}},
+    {"name": "valoria_cobalt", "overlay": "valoria_cobalt", "source": "cobalt_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "cobalt_ore", "deepslate": "deepslate_cobalt_ore"}},
+    {"name": "valoria_ruby", "overlay": "valoria_ruby", "source": "ruby_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "ruby_ore", "deepslate": "deepslate_ruby_ore"}},
+    {"name": "valoria_sapphire", "overlay": "valoria_sapphire", "source": "sapphire_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "deepslate_sapphire_ore"}},
 ]
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
@@ -1781,6 +1797,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "clutter": ('fabric',),
     "simpleores": ('fabric', 'forge'),
     "the_deep_void": ('forge',),
+    "valoria": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -1927,6 +1944,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.valoria": "Valoria",
         f"text.autoconfig.{MOD_ID}.category.thedeepvoid": "The Deep Void",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
         f"text.autoconfig.{MOD_ID}.category.clutter": "Clutter",
@@ -1990,6 +2008,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.valoria": "Valoria: variants",
+        f"text.autoconfig.{MOD_ID}.option.valoria.@Tooltip":
+            "Generate host-matched amber, cobalt, ruby and sapphire ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.theDeepVoid": "The Deep Void: variants",
         f"text.autoconfig.{MOD_ID}.option.theDeepVoid.@Tooltip":

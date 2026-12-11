@@ -476,6 +476,10 @@
       "id": "seamlessores:granite_simpleores_adamantium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_valoria_amber_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -820,6 +824,10 @@
       "id": "seamlessores:diorite_simpleores_adamantium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_valoria_amber_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_iron_ore",
     "seamlessores:andesite_copper_ore",
@@ -1146,6 +1154,10 @@
     },
     {
       "id": "seamlessores:andesite_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_valoria_amber_ore",
       "required": false
     },
     "seamlessores:dripstone_coal_ore",
@@ -2268,6 +2280,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -2621,6 +2637,14 @@
     },
     {
       "id": "seamlessores:create_scoria_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_valoria_sapphire_ore",
       "required": false
     },
     {
@@ -3208,6 +3232,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -3657,6 +3689,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_valoria_amber_ore",
       "required": false
     },
     {
@@ -4396,6 +4432,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_cobblemon_fire_stone_ore",
       "required": false
     },
@@ -4637,6 +4681,14 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_valoria_sapphire_ore",
       "required": false
     },
     {
@@ -5212,6 +5264,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_iron_ore",
       "required": false
     },
@@ -5608,6 +5664,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_iron_ore",
       "required": false
     },
@@ -5909,6 +5969,10 @@
     },
     {
       "id": "seamlessores:quark_shale_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_valoria_amber_ore",
       "required": false
     },
     {
@@ -6233,6 +6297,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_valoria_amber_ore",
       "required": false
     },
     {
@@ -6889,6 +6957,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_valoria_amber_ore",
       "required": false
     },
     {
@@ -8145,6 +8217,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_valoria_amber_ore",
       "required": false
     },
     {

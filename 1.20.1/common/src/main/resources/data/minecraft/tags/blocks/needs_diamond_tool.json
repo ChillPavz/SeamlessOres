@@ -269,6 +269,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oresabovediamonds_amethyst_ore",
       "required": false
     },

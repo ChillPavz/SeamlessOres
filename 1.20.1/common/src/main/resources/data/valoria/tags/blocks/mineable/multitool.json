@@ -1,0 +1,116 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_valoria_amber_ore",
+      "required": false
+    }
+  ]
+}

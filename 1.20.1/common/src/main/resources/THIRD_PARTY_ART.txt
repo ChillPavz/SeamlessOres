@@ -537,6 +537,12 @@ Treasure2 by gottsch, OSL-3.0:
   assets/seamlessores/textures/block/treasure2_sapphire_overlay.png
   assets/seamlessores/textures/block/treasure2_topaz_overlay.png
 
+Valoria by IriDark, Code GPL-3.0, assets CC BY-NC 4.0, used with permission:
+  assets/seamlessores/textures/block/valoria_amber_overlay.png
+  assets/seamlessores/textures/block/valoria_cobalt_overlay.png
+  assets/seamlessores/textures/block/valoria_ruby_overlay.png
+  assets/seamlessores/textures/block/valoria_sapphire_overlay.png
+
 Werewolves: Become a Beast by Cheaterpaul, Maxanier, RebelT, LGPL-3.0:
   assets/seamlessores/textures/block/werewolves_silver_deepslate_overlay.png
   assets/seamlessores/textures/block/werewolves_silver_overlay.png
