@@ -150,7 +150,10 @@ MOD_PREFIXES = ("end_", "beo_", "bno_", "silents_", "techreborn_", "energized_",
                 "werewolves_", "treasure2_", "tconstruct_", "sulfurpotassiummod_", "rubinated_nether_", "railcraft_",
                 "projectred_exploration_", "jeg_", "cgs_", "bronze_", "oritech_", "miningmaster_",
                 "elementalcraft_", "betternether_", "electrodynamics_", "iter_rpg_", "thesilverage_", "theleadage_",
-                "gemsandcrystals_", "stellaris_", "clutter_", "simpleores_", "the_deep_void_")
+                "gemsandcrystals_", "stellaris_", "clutter_", "simpleores_", "the_deep_void_",
+                "buddycards_", "butchery_", "createloveandwar_", "createnuclear_", "darkblades_", "divinerpg_",
+                "enlightend_", "fossil_", "samurai_dynasty_", "survival_instinct_", "terramity_", "boh_", "valoria_",
+                "armageddon_", "overworld_netherite_ore_")
 # A prefix that becomes words of the name instead of vanishing, first match only: Dense Ores names its ores
 # "Dense Copper Ore", but its netherite one "Ancient Nether Ore" (its own lang file).
 MOD_RENAMES = (("denseores_ancient_", "ancient_"), ("denseores_", "dense_"))
