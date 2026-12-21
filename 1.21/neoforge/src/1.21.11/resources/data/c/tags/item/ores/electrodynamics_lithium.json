@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_lithium_ore",
+      "required": false
+    }
+  ]
+}

@@ -160,6 +160,118 @@
     "denseores:dense_deepslate_redstone_ore"
    ]
   },
+  "electrodynamics_aluminum": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orealuminum",
+    "electrodynamics:deepslateorealuminum"
+   ]
+  },
+  "electrodynamics_chromium": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orechromium",
+    "electrodynamics:deepslateorechromium"
+   ]
+  },
+  "electrodynamics_fluorite": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orefluorite",
+    "electrodynamics:deepslateorefluorite"
+   ]
+  },
+  "electrodynamics_lead": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orelead",
+    "electrodynamics:deepslateorelead"
+   ]
+  },
+  "electrodynamics_lithium": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orelithium",
+    "electrodynamics:deepslateorelithium"
+   ]
+  },
+  "electrodynamics_monazite": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oremonazite",
+    "electrodynamics:deepslateoremonazite"
+   ]
+  },
+  "electrodynamics_niter": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oreniter",
+    "electrodynamics:deepslateoreniter"
+   ]
+  },
+  "electrodynamics_salt": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oresalt",
+    "electrodynamics:deepslateoresalt"
+   ]
+  },
+  "electrodynamics_silver": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oresilver",
+    "electrodynamics:deepslateoresilver"
+   ]
+  },
+  "electrodynamics_sulfur": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oresulfur",
+    "electrodynamics:deepslateoresulfur"
+   ]
+  },
+  "electrodynamics_sylvite": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oresylvite",
+    "electrodynamics:deepslateoresylvite"
+   ]
+  },
+  "electrodynamics_thorium": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orethorium",
+    "electrodynamics:deepslateorethorium"
+   ]
+  },
+  "electrodynamics_tin": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oretin",
+    "electrodynamics:deepslateoretin"
+   ]
+  },
+  "electrodynamics_titanium": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oretitanium",
+    "electrodynamics:deepslateoretitanium"
+   ]
+  },
+  "electrodynamics_uranium": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:oreuranium",
+    "electrodynamics:deepslateoreuranium"
+   ]
+  },
+  "electrodynamics_vanadium": {
+   "mod": "electrodynamics",
+   "forms": [
+    "electrodynamics:orevanadium",
+    "electrodynamics:deepslateorevanadium"
+   ]
+  },
   "energized_tin": {
    "mod": "energizedpower",
    "forms": [
@@ -533,6 +645,12 @@
     ],
     "rate": 18.53
    },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 1.26
+   },
    "energized_tin": {
     "where": [
      "1.21.11 fabric",
@@ -641,6 +759,12 @@
     ],
     "rate": 1.41
    },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.11
+   },
    "energized_tin": {
     "where": [
      "1.21.11 fabric",
@@ -748,6 +872,18 @@
      "1.21.11 neoforge"
     ],
     "rate": 6.69
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 1.17
    },
    "energized_tin": {
     "where": [
@@ -2722,6 +2858,96 @@
      "1.21.11 neoforge"
     ],
     "rate": 1.16
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.14
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.21
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.32
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.69
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.69
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.16
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.43
    },
    "energized_tin": {
     "where": [

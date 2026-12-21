@@ -55,6 +55,18 @@
       "id": "seamlessores:granite_simpleores_tin_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_tin_ore",
+      "required": false
+    },
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
     "seamlessores:diorite_lapis_ore",
@@ -113,6 +125,14 @@
       "id": "seamlessores:andesite_theleadage_lead_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_sulfur_ore",
+      "required": false
+    },
     "seamlessores:tuff_iron_ore",
     "seamlessores:tuff_copper_ore",
     "seamlessores:tuff_lapis_ore",
@@ -148,6 +168,14 @@
       "id": "seamlessores:tuff_theleadage_lead_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_sulfur_ore",
+      "required": false
+    },
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
     "seamlessores:dripstone_lapis_ore",
@@ -180,6 +208,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_sylvite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -205,6 +249,10 @@
     },
     {
       "id": "seamlessores:blackstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_sulfur_ore",
       "required": false
     },
     {
@@ -416,6 +464,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_dacite_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_iron_ore",
       "required": false
     },
@@ -453,6 +505,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_white_dacite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_electrodynamics_tin_ore",
       "required": false
     },
     {

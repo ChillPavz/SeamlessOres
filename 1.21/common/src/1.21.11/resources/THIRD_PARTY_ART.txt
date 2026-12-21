@@ -37,6 +37,27 @@ Dense Ores by NewJumperr, AGPL-3.0 (art, as its Modrinth page):
   assets/seamlessores/textures/block/denseores_nether_quartz_overlay.png
   assets/seamlessores/textures/block/denseores_redstone_overlay.png
 
+Electrodynamics by aurilisdev, skip999, Aurilisdev licence (credit and link):
+  https://www.curseforge.com/minecraft/mc-mods/electrodynamics
+  https://modrinth.com/mod/electrodynamics
+  assets/seamlessores/textures/block/electrodynamics_aluminum_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_fluorite_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_lead_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_lithium_deepslate_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_lithium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_molybdenum_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_monazite_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_niter_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_salt_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_silver_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_sulfur_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_sylvite_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_thorium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_tin_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_titanium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_uranium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_vanadium_overlay.png
+
 Energized Power by JDDev0, MIT:
   assets/seamlessores/textures/block/energized_tin_overlay.png
 

@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -22,6 +26,10 @@
     },
     {
       "id": "seamlessores:diorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_lead_ore",
       "required": false
     },
     {
@@ -37,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -46,6 +58,10 @@
     },
     {
       "id": "seamlessores:tuff_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_lead_ore",
       "required": false
     },
     {
@@ -61,6 +77,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -70,6 +90,10 @@
     },
     {
       "id": "seamlessores:blackstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_lead_ore",
       "required": false
     },
     {

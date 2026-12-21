@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_mythicmetals_silver_ore",
       "required": false
     },
@@ -22,6 +26,10 @@
     },
     {
       "id": "seamlessores:diorite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_silver_ore",
       "required": false
     },
     {
@@ -37,11 +45,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_silentgems_silver_ore",
       "required": false
     },
     {
       "id": "seamlessores:tuff_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_silver_ore",
       "required": false
     },
     {
@@ -54,6 +70,10 @@
     },
     {
       "id": "seamlessores:blackstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_silver_ore",
       "required": false
     },
     {

@@ -31,7 +31,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**222 blocks** in the game's own rock, in the `seamlessores` namespace.
+**259 blocks** in the game's own rock, in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -244,6 +244,27 @@ touching ore of the same type across different host stones.
 |---|---|
 | Onyx | `blackstone_simpleores_onyx_ore` |
 
+**Electrodynamics, Overworld, requires `electrodynamics`**
+
+| | granite | diorite | andesite | tuff | dripstone |
+|---|---|---|---|---|---|
+| Aluminum | `granite_electrodynamics_aluminum_ore` | `diorite_electrodynamics_aluminum_ore` | `andesite_electrodynamics_aluminum_ore` | `tuff_electrodynamics_aluminum_ore` | `dripstone_electrodynamics_aluminum_ore` |
+| Fluorite | `granite_electrodynamics_fluorite_ore` |   |   | `tuff_electrodynamics_fluorite_ore` | `dripstone_electrodynamics_fluorite_ore` |
+| Lead | `granite_electrodynamics_lead_ore` | `diorite_electrodynamics_lead_ore` | `andesite_electrodynamics_lead_ore` | `tuff_electrodynamics_lead_ore` | `dripstone_electrodynamics_lead_ore` |
+| Lithium | `granite_electrodynamics_lithium_ore` |   |   | `tuff_electrodynamics_lithium_ore` |   |
+| Molybdenum | `granite_electrodynamics_molybdenum_ore` |   | `andesite_electrodynamics_molybdenum_ore` |   |   |
+| Monazite | `granite_electrodynamics_monazite_ore` |   |   |   |   |
+| Silver | `granite_electrodynamics_silver_ore` | `diorite_electrodynamics_silver_ore` | `andesite_electrodynamics_silver_ore` | `tuff_electrodynamics_silver_ore` |   |
+| Thorium | `granite_electrodynamics_thorium_ore` |   |   |   |   |
+| Tin | `granite_electrodynamics_tin_ore` |   |   |   |   |
+| Uranium | `granite_electrodynamics_uranium_ore` | `diorite_electrodynamics_uranium_ore` | `andesite_electrodynamics_uranium_ore` | `tuff_electrodynamics_uranium_ore` | `dripstone_electrodynamics_uranium_ore` |
+| Titanium |   | `diorite_electrodynamics_titanium_ore` | `andesite_electrodynamics_titanium_ore` |   |   |
+| Vanadium |   | `diorite_electrodynamics_vanadium_ore` |   |   |   |
+| Sulfur |   |   | `andesite_electrodynamics_sulfur_ore` | `tuff_electrodynamics_sulfur_ore` |   |
+| Niter |   |   |   |   | `dripstone_electrodynamics_niter_ore` |
+| Salt |   |   |   |   | `dripstone_electrodynamics_salt_ore` |
+| Sylvite |   |   |   |   | `dripstone_electrodynamics_sylvite_ore` |
+
 A variant is registered only when the mod that owns its ore is installed, so how many of
 these you can actually see depends on which mods have a build for your loader at this
 Minecraft version:
@@ -283,7 +304,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**266 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**274 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, Fabric and NeoForge)
 
@@ -316,6 +337,12 @@ Stones: Deep Blackstone `minecraft_blackstone`
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Deep Blackstone |
 | Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Deep Blackstone |
 | Lead | `theleadage_lead` | The Lead Age `theleadage` | Deep Blackstone |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Sulfur | `electrodynamics_sulfur` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Titanium | `electrodynamics_titanium` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Vanadium | `electrodynamics_vanadium` | Electrodynamics `electrodynamics` | Deep Blackstone |
 
 **Blockus, requires `blockus`** (Fabric)
 
@@ -471,6 +498,7 @@ Stones: Dacite `biomeswevegone_dacite`, White Dacite `biomeswevegone_white_dacit
 | Tin | `bronze_tin` | Bronze `bronze` | Dacite, White Dacite |
 | Lead | `theleadage_lead` | The Lead Age `theleadage` | every stone |
 | Tin | `simpleores_tin` | SimpleOres `simpleores` | Dacite, White Dacite |
+| Tin | `electrodynamics_tin` | Electrodynamics `electrodynamics` | Dacite, White Dacite |
 <!-- END GENERATED modded-stone-list -->
 
 </details>
@@ -491,7 +519,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 488 blocks takes **91 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 533 blocks takes **108 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -499,7 +527,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `aquamarine` `aquarium` `banglum` `black_diamond` `bort` `bronze_tin` `carmot` `carnelian` `chaos` `citrine` `coal` `copper` `dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `emerald` `energized_tin` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iron` `kyber` `lapis` `lead` `lithium` `manganese` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `opal_tuff` `orichalcum` `osmium` `palladium` `peridot` `platinum` `prometheum` `quadrillum` `quartz` `redstone` `ruby` `runite` `sapphire` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `starrite` `stormyx` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `white_diamond` `zinc`
+`adamantite` `aquamarine` `aquarium` `banglum` `black_diamond` `bort` `bronze_tin` `carmot` `carnelian` `chaos` `citrine` `coal` `copper` `dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `electrodynamics_aluminum` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iron` `kyber` `lapis` `lead` `lithium` `manganese` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `opal_tuff` `orichalcum` `osmium` `palladium` `peridot` `platinum` `prometheum` `quadrillum` `quartz` `redstone` `ruby` `runite` `sapphire` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `starrite` `stormyx` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `white_diamond` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its
@@ -583,6 +611,7 @@ is theirs and is used under the licence shown:
 | The Lead Age | PhantomWing | MIT |
 | Gems and Crystals | Coliwogg | MIT |
 | SimpleOres | AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem | LGPL-3.0 |
+| Electrodynamics | aurilisdev, skip999 | Aurilisdev licence (credit and link) |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.

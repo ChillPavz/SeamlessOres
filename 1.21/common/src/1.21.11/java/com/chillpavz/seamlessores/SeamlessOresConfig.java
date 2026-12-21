@@ -152,6 +152,9 @@ public final class SeamlessOresConfig {
     /** Whether SimpleOres variants generate. Pure restyle. */
     public static boolean simpleOres = true;
 
+    /** Whether Electrodynamics variants generate. Pure restyle. */
+    public static boolean electrodynamics = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -188,6 +191,7 @@ public final class SeamlessOresConfig {
             case "theleadage" -> theLeadAge;
             case "gemsandcrystals" -> gemsAndCrystals;
             case "simpleores" -> simpleOres;
+            case "electrodynamics" -> electrodynamics;
             default -> true;
         };
     }
@@ -370,6 +374,7 @@ public final class SeamlessOresConfig {
         public boolean theLeadAge = true;
         public boolean gemsAndCrystals = true;
         public boolean simpleOres = true;
+        public boolean electrodynamics = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -424,6 +429,7 @@ public final class SeamlessOresConfig {
         theLeadAge = values.theLeadAge;
         gemsAndCrystals = values.gemsAndCrystals;
         simpleOres = values.simpleOres;
+        electrodynamics = values.electrodynamics;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

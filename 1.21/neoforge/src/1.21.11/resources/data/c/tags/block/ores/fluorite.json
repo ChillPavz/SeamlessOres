@@ -5,11 +5,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_densemekanism_dense_fluorite_ore",
       "required": false
     },
     {
+      "id": "seamlessores:tuff_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_fluorite_ore",
       "required": false
     }
   ]

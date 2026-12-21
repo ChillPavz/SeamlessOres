@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_mythicmetals_tin_ore",
       "required": false
     },
@@ -89,6 +93,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_dacite_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_mythicmetals_tin_ore",
       "required": false
     },
@@ -106,6 +114,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_white_dacite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_electrodynamics_tin_ore",
       "required": false
     }
   ]
