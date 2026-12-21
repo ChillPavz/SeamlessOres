@@ -181,6 +181,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_treasure2_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_betternether_cincinnasite_ore",
       "required": false
     },
@@ -558,6 +562,18 @@
     },
     {
       "id": "seamlessores:blackstone_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_treasure2_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_treasure2_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_treasure2_sapphire_ore",
       "required": false
     },
     {
@@ -1930,6 +1946,10 @@
     },
     {
       "id": "seamlessores:granite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_treasure2_topaz_ore",
       "required": false
     },
     {

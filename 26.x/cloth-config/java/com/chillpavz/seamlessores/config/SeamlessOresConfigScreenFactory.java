@@ -99,6 +99,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("simpleores", "simpleores");
         MOD_CATEGORIES.put("butchery", "butchery");
         MOD_CATEGORIES.put("darkblades", "darkblades");
+        MOD_CATEGORIES.put("treasure2", "treasure2");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

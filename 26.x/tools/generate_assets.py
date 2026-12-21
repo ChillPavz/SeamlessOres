@@ -142,6 +142,7 @@ PROFILES = {
             "simpleores": pick("simpleores", "26.1.2", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),
             "darkblades": pick("darkblades", "26.1.2", "neoforge"),
+            "treasure2": pick("treasure2", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -175,6 +176,7 @@ PROFILES = {
             "simpleores": ('fabric', 'neoforge'),
             "butchery": ('neoforge',),
             "darkblades": ('neoforge',),
+            "treasure2": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -211,6 +213,7 @@ PROFILES = {
             "simpleores": pick("simpleores", "26.2", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "darkblades": pick("darkblades", "26.2", "neoforge"),
+            "treasure2": pick("treasure2", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -273,6 +276,7 @@ PROFILES = {
             "simpleores": pick("simpleores", "26.3", "neoforge"),
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "darkblades": pick("darkblades", "26.3", "neoforge"),
+            "treasure2": pick("treasure2", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
         },
         "available": {
             "powah": ("neoforge",),
@@ -565,6 +569,8 @@ MODS = {
                        "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
     "darkblades": {"display": "DarkBlades", "category": "darkblades",
                        "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
+    "treasure2": {"display": "Treasure2", "category": "treasure2",
+                       "licence": "OSL-3.0", "author": "gottsch"},
 }
 
 ORE_DEFS = [
@@ -1090,6 +1096,19 @@ ORE_DEFS = [
     {"name": "darkblades_dark", "overlay": "darkblades_dark", "source": "dark_ore", "base": "stone",
      "mod": "darkblades",
      "tiers": {"stone": "dark_ore", "deepslate": "dark_ore"}},
+    # --- Treasure2 (mod id treasure2, OSL-3.0): strength not read. NeoForge 26.1.2 only; its 26.1.2 jar stands in for 26.2 and 26.3 ---
+    {"name": "treasure2_onyx", "overlay": "treasure2_onyx", "source": "onyx_ore", "base": "stone",
+     "mod": "treasure2",
+     "tiers": {"stone": "onyx_ore", "deepslate": "deepslate_onyx_ore"}},
+    {"name": "treasure2_ruby", "overlay": "treasure2_ruby", "source": "ruby_ore", "base": "stone",
+     "mod": "treasure2",
+     "tiers": {"stone": "ruby_ore", "deepslate": "deepslate_ruby_ore"}},
+    {"name": "treasure2_sapphire", "overlay": "treasure2_sapphire", "source": "sapphire_ore", "base": "stone",
+     "mod": "treasure2",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "deepslate_sapphire_ore"}},
+    {"name": "treasure2_topaz", "overlay": "treasure2_topaz", "source": "topaz_ore", "base": "stone",
+     "mod": "treasure2",
+     "tiers": {"stone": "topaz_ore", "deepslate": "deepslate_topaz_ore"}},
 ]
 
 # A translucent ore takes the colour of the rock behind it: a host with no hand-made overlay of its own gets
@@ -1189,6 +1208,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "simpleores": ('fabric', 'neoforge'),
     "butchery": ('neoforge',),
     "darkblades": ('neoforge',),
+    "treasure2": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1355,6 +1375,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.treasure2": "Treasure2",
         f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
@@ -1388,6 +1409,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.treasure2": "Treasure2: variants",
+        f"text.autoconfig.{MOD_ID}.option.treasure2.@Tooltip":
+            "Generate host-matched onyx, ruby, sapphire and topaz ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.darkBlades": "DarkBlades: variants",
         f"text.autoconfig.{MOD_ID}.option.darkBlades.@Tooltip":
@@ -1727,11 +1752,16 @@ def in_profile_format(table, recipes, name, jar_path):
                      f"carries \"functions\", which 26.3 calls \"modifier\" with a new shape; not converted")
         if "conditions" in node:
             conditions = node.pop("conditions")
-            if not (len(conditions) == 1 and conditions[0].get("condition") == "minecraft:match_tool"
-                    and "silk_touch" in json.dumps(conditions[0])):
+            if len(conditions) == 1 and conditions[0] == {"condition": "minecraft:survives_explosion"}:
+                # A table copied whole (Treasure2's ores have no Silk Touch branch): vanilla 26.3 writes this
+                # test as an object, as in every block table that uses it.
+                node["condition"] = {"type": "minecraft:survives_explosion"}
+            elif not (len(conditions) == 1 and conditions[0].get("condition") == "minecraft:match_tool"
+                      and "silk_touch" in json.dumps(conditions[0])):
                 sys.exit(f"  !! {name} ({CURRENT_PROFILE}): loot conditions {conditions} from "
                          f"{os.path.basename(jar_path)} are not the one Silk Touch test; not converted")
-            node["condition"] = "minecraft:tool/can_silk_touch"
+            else:
+                node["condition"] = "minecraft:tool/can_silk_touch"
         for value in node.values():
             visit(value)
 

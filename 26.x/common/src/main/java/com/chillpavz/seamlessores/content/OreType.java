@@ -770,6 +770,24 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(10.0F, 50.0F, 10.0F, 50.0F);
 
+    // --- Treasure2 (mod id treasure2, OSL-3.0): strength not read. NeoForge 26.1.2 only; its 26.1.2 jar stands in for 26.2 and 26.3 ---
+    public static final OreType T2_ONYX = ore(
+            "treasure2_onyx", "treasure2_onyx", null, "treasure2",
+            of("treasure2", "onyx_ore"), of("treasure2", "deepslate_onyx_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType T2_RUBY = ore(
+            "treasure2_ruby", "treasure2_ruby", null, "treasure2",
+            of("treasure2", "ruby_ore"), of("treasure2", "deepslate_ruby_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType T2_SAPPHIRE = ore(
+            "treasure2_sapphire", "treasure2_sapphire", null, "treasure2",
+            of("treasure2", "sapphire_ore"), of("treasure2", "deepslate_sapphire_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType T2_TOPAZ = ore(
+            "treasure2_topaz", "treasure2_topaz", null, "treasure2",
+            of("treasure2", "topaz_ore"), of("treasure2", "deepslate_topaz_ore"), null,
+            NONE, null, false, Set.of());
+
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
@@ -806,7 +824,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     STL_TITANIUM,
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
                     BTC_SULFUR,
-                    DKB_DARK);
+                    DKB_DARK,
+                    T2_ONYX, T2_RUBY, T2_SAPPHIRE, T2_TOPAZ);
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

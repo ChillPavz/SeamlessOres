@@ -349,6 +349,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_treasure2_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_treasure2_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_treasure2_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_iron_ore",
       "required": false
     },

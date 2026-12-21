@@ -1683,6 +1683,70 @@
    "deepslate_xp": null,
    "strength": null,
    "deepslate_overlay": null
+  },
+  "treasure2_onyx": {
+   "mod": "treasure2",
+   "seamless_ores_name": "treasure2_onyx",
+   "forms": [
+    "treasure2:onyx_ore",
+    "treasure2:deepslate_onyx_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "treasure2_ruby": {
+   "mod": "treasure2",
+   "seamless_ores_name": "treasure2_ruby",
+   "forms": [
+    "treasure2:ruby_ore",
+    "treasure2:deepslate_ruby_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "treasure2_sapphire": {
+   "mod": "treasure2",
+   "seamless_ores_name": "treasure2_sapphire",
+   "forms": [
+    "treasure2:sapphire_ore",
+    "treasure2:deepslate_sapphire_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "treasure2_topaz": {
+   "mod": "treasure2",
+   "seamless_ores_name": "treasure2_topaz",
+   "forms": [
+    "treasure2:topaz_ore",
+    "treasure2:deepslate_topaz_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
   }
  },
  "hosts": {
@@ -4990,6 +5054,18 @@
      "26.1.x neoforge"
     ],
     "rate": 196.39
+   },
+   "treasure2_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.13
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.13
    }
   },
   "minecraft:blackstone": {
@@ -5460,6 +5536,30 @@
      "26.1.x neoforge"
     ],
     "rate": 1.6
+   },
+   "treasure2_onyx": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
+   "treasure2_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
+   "treasure2_topaz": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
    }
   },
   "minecraft:calcite": {
@@ -9028,6 +9128,30 @@
      "26.1.x neoforge"
     ],
     "rate": 40.93
+   },
+   "treasure2_onyx": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.92
+   },
+   "treasure2_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.66
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.66
+   },
+   "treasure2_topaz": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.92
    }
   }
  }
