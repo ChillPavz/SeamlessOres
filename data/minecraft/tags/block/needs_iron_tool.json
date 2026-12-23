@@ -19,6 +19,8 @@
     "seamlessores:dripstone_gold_ore",
     "seamlessores:dripstone_diamond_ore",
     "seamlessores:dripstone_emerald_ore",
-    "seamlessores:dripstone_redstone_ore"
+    "seamlessores:dripstone_redstone_ore",
+    "seamlessores:cinnabar_gold_ore",
+    "seamlessores:cinnabar_redstone_ore"
   ]
 }

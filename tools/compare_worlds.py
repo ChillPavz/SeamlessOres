@@ -6,6 +6,7 @@ def blocks(sock, cx, cz, y):
     r = subprocess.run([CTL, '--timeout', '60', '--socket', sock, 'blocks', *map(str, (cx*16, y, cz*16, cx*16+15, top, cz*16+15))], capture_output=True)
     d = json.loads(r.stdout or r.stderr)
     if 'error' in d: raise SystemExit(d['error'])
+    if y == LOW and not d['blocks']: raise SystemExit('chunk %d %d is not loaded in %s: go nearer' % (cx, cz, sock))
     return {(b[0], b[1], b[2]): b[3].split('[')[0] for b in d['blocks']}
 def ore(b):
     n = b.split(':')[1]
@@ -14,6 +15,7 @@ def ore(b):
         if n.endswith(o + '_ore'): return o
 def main():
     jobs = [(cx, cz, y) for cx in range(X, X+N) for cz in range(Z, Z+N) for y in range(LOW, HIGH, 128)]
+    chunks = collections.Counter()
     changed, other, count = collections.Counter(), collections.Counter(), [collections.Counter(), collections.Counter()]
     with cf.ThreadPoolExecutor(4) as pool:
         for a, b in pool.map(lambda j: (blocks(A, *j), blocks(B, *j)), jobs):
@@ -23,7 +25,8 @@ def main():
                     if ore(v): c[ore(v)] += 1
                 if x != y:
                     (changed if ore(x) and ore(x) == ore(y) else other)[y + ' -> ' + x] += 1
+                    if not (ore(x) and ore(x) == ore(y)): chunks[p[0] >> 4, p[2] >> 4] += 1
     print('ores with   ', dict(sorted(count[0].items()))); print('ores without', dict(sorted(count[1].items())))
     print('restyled'); [print('  %5d %s' % (n, k)) for k, n in changed.most_common(60)]
-    print('other differences', sum(other.values())); [print('  %5d %s' % (n, k)) for k, n in other.most_common(25)]
+    print('other differences', sum(other.values()), 'by chunk', dict(chunks.most_common(12))); [print('  %5d %s' % (n, k)) for k, n in other.most_common(25)]
 main()

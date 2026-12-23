@@ -199,15 +199,24 @@ def rules():
         for kind in ('smelting', 'blasting'):
             file = '%s_%s.json' % (name, kind)
             write('data/seamlessores/recipe/' + file, load(folder, 'recipe', file))
+    tagged = {}
     for space in ('minecraft', 'c'):
         for kind in ('block', 'item'):
             root = os.path.join(RESOURCES, 'data', space, 'tags', kind)
             for path, _, names in os.walk(root):
                 for file in names:
-                    values = [v for v in load(path, file)['values'] if isinstance(v, str) and v in IDS]
+                    # An entry the Java edition has on some game versions only is an object with the id in it.
+                    named = [v['id'] if isinstance(v, dict) else v for v in load(path, file)['values']]
+                    values = [v for v in named if v in IDS]
                     if values:
                         tag = os.path.relpath(os.path.join(path, file), root).replace(os.sep, '/')
+                        tagged.setdefault('%s:%s/%s' % (space, kind, tag[:-5]), set()).update(values)
                         write('data/%s/tags/%s/%s' % (space, kind, tag), {'values': values})
+    # Without the first, an ore drops nothing.
+    for tag in ('minecraft:block/mineable/pickaxe', 'c:block/ores', 'c:item/ores'):
+        missing = IDS - tagged.get(tag, set())
+        if missing:
+            raise SystemExit('not in %s: %s' % (tag, ', '.join(sorted(missing))))
 
 
 # The veins we add, each tried in one stone or two: the feature's name, the setting that decides how many
@@ -237,13 +246,14 @@ VEINS = [
      level('trapezoid', {'above_bottom': -32}, {'above_bottom': 32})),
 ]
 DELTAS = 'minecraft:basalt_deltas'
-# Where they are placed. No step here has a feature of the game's in those biomes, or its features are placed
-# first, so the game's own keep their places. In the Nether it is before the bastions are built: ore never
-# ends up in their walls.
+# Where they are placed: in steps that hold no feature of the game's in those biomes. Beside one, ours would change
+# the numbers the game's is placed with, and move it (the soul sand valley's basalt pillars, in
+# local_modifications). In the Nether it is before the bastions are built. Only a vein that reaches in from a
+# chunk made later can still put an ore in the plain blackstone of their walls.
 MODIFIERS = {
     'nether': ({'type': 'neoforge:and', 'values': ['#minecraft:is_nether', {'type': 'neoforge:not', 'value': DELTAS}]},
-               'local_modifications', ['nether_gold', 'nether_quartz']),
-    'nether_deltas': (DELTAS, 'local_modifications', ['nether_gold_deltas', 'nether_quartz_deltas']),
+               'lakes', ['nether_gold', 'nether_quartz']),
+    'nether_deltas': (DELTAS, 'lakes', ['nether_gold_deltas', 'nether_quartz_deltas']),
     'cinnabar': ('minecraft:sulfur_caves', 'strongholds', [vein[0] for vein in VEINS if vein[1] == 'cinnabar']),
     'restyle': ('#minecraft:is_overworld', 'top_layer_modification', ['restyle']),
 }

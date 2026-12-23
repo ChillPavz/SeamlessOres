@@ -15,6 +15,7 @@
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
-    "seamlessores:dripstone_emerald_ore"
+    "seamlessores:dripstone_emerald_ore",
+    "seamlessores:cinnabar_iron_ore"
   ]
 }

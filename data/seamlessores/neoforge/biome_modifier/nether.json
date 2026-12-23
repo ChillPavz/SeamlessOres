@@ -14,5 +14,5 @@
     "seamlessores:nether_gold",
     "seamlessores:nether_quartz"
   ],
-  "step": "local_modifications"
+  "step": "lakes"
 }

@@ -5,7 +5,10 @@ Start the game first, with a control socket and cheats, then:
 
 `drops` mines every ore with a plain pickaxe, with Silk Touch and with a stick, and counts items and
 experience. `looks` compares pictures of every ore with the game's ore and the bare stone (needs Pillow
-and a 1280x720 window). All when none is named. Parts can run at the same time in clients of their own.
+and a 1280x720 window). All when none is named. Parts can run at the same time in clients of their own;
+`drops:1/3` is the first third of the ores, `drops:cinnabar` those with that in their name.
+`settings:off` turns every setting off on the mod's page, `settings:most` moves the sliders and geology up, for
+chunks made after that (compare them with compare_worlds.py). Only when named, on a fresh game.
 """
 import json
 import os
@@ -13,9 +16,10 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 
 CTL, SOCKET = sys.argv[1:3]
-PARTS = sys.argv[3:] or ['drops', 'looks']
+PARTS = {part.split(':')[0]: part.partition(':')[2] or '1/1' for part in sys.argv[3:] or ['drops', 'looks']}
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import ORES, OURS, PAIRS, STONES  # noqa: E402
 
@@ -29,6 +33,14 @@ GIVES = {
 }
 ROUNDS = 5
 failed = []
+
+
+def share(part):
+    """The ores this run tests: all, one share of them, or those a word names."""
+    if '/' not in PARTS[part]:
+        return [pair for pair in PAIRS if PARTS[part] in pair[0]]
+    number, of = map(int, PARTS[part].split('/'))
+    return PAIRS[number - 1::of]
 
 
 def ctl(*words):
@@ -68,7 +80,7 @@ def mine(block, tool):
     if dug.get('block') not in (None, 'minecraft:air'):
         return None, dug
     run('tp @e[type=item,distance=..16] @s', 'tp @e[type=experience_orb,distance=..16] @s')
-    ctl('wait', 25)
+    ctl('wait', 6)  # 30 ticks: the game runs at five times its speed here.
     items = {name: count for name, count in ctl('inventory')['counts'].items() if name != 'minecraft:' + tool.split('[')[0]}
     return items, ctl('state')['player']['xp']
 
@@ -81,8 +93,8 @@ def points(xp):
 
 if 'drops' in PARTS:
     room()
-    run('gamemode survival', 'effect give @s haste infinite 255 true', 'effect give @s resistance infinite 4 true')
-    for name, _, ore, _ in PAIRS:
+    run('gamemode survival', 'effect give @s haste infinite 255 true', 'effect give @s resistance infinite 4 true', 'tick rate 100')
+    for name, _, ore, _ in share('drops'):
         ours, (item, most, low, high) = OURS + name, GIVES[ore]
         counts, gained = [], []
         for _ in range(ROUNDS if high else 2):
@@ -97,7 +109,7 @@ if 'drops' in PARTS:
         items, xp = mine(ours, 'stick')
         check(name + ': a stick gives nothing', items == {} and points(xp) == 0, (items, xp))
         print('     %s: %s, experience %s' % (name, counts, gained), flush=True)
-    run('effect clear @s', 'gamemode creative')
+    run('effect clear @s', 'gamemode creative', 'tick rate 20')
 
 
 # Where the camera stands to see one side of the block at 0, 202, 3 filling the middle of the picture.
@@ -138,14 +150,55 @@ if 'looks' in PARTS:
     run('fill -8 200 -8 8 200 8 air', 'setblock 0 200 0 barrier', 'item replace entity @s weapon.mainhand with air')
     ctl('options-set', 'tutorialStep', 'none')
     ctl('options-set', 'chatVisibility', 2)  # Messages would lie over the picture.
-    for name, stone, ore, _ in PAIRS:
+    seen = {}
+    for name, stone, ore, _ in share('looks'):
         for view in VIEWS:
-            mine_, usual, bare = (picture(b, view) for b in (OURS + name, 'minecraft:' + ORES[ore][1][0], STONES[stone][0]))
+            for block in ('minecraft:' + ORES[ore][1][0], STONES[stone][0]):
+                if (block, view) not in seen:
+                    seen[block, view] = picture(block, view)
+            mine_, usual, bare = picture(OURS + name, view), seen['minecraft:' + ORES[ore][1][0], view], seen[STONES[stone][0], view]
             specks = sum(near(mine_[y][x], usual[y][x]) and not near(mine_[y][x], bare[y][x]) for y in range(16) for x in range(16))
             rock = sum(near(mine_[y][x], bare[y][x]) for y in range(16) for x in range(16))
             print('     %s %s: %d specks, %d stone' % (name, view, specks, rock), flush=True)
             check('%s %s: ore on its stone' % (name, view), specks + rock == 256 and specks >= 30, (specks, rock))
     ctl('camera', 'off')
+
+# The settings' labels on the page start with these. All switches but the last start on.
+SWITCHES = ('Granite', 'Diorite', 'Andesite', 'Tuff', 'Dripstone', 'Lush Caves', 'Sulfur Caves', 'Geology')
+SLIDERS = ('Basalt and blackstone', 'Cinnabar')
+
+
+def widgets():
+    time.sleep(0.25)  # `wait` counts ticks, and there are none while the options are open.
+    return {w['id']: w for w in ctl('ui')['widgets'] if w['kind'] in ('slider', 'button') and w.get('label')}
+
+
+if 'settings' in PARTS:
+    most = PARTS['settings'] == 'most'
+    wanted = {**{name: None for name in (SWITCHES[-1:] if most else SWITCHES[:-1])}, **{name: int(most) for name in SLIDERS}}
+    for step in (('options', 'mods'), ('click', 'seamless-ores'), ('click', 'config')):
+        ctl(*step)
+        time.sleep(0.25)
+    labels = {}
+    for _ in range(20):
+        page = widgets()
+        labels.update({name: w['label'] for name, w in page.items() if ': ' in w['label']})
+        for name, w in page.items():
+            for want in [want for want in wanted if w['label'].startswith(want) and w['bounds'][1] < 190]:
+                value = wanted.pop(want)
+                ctl('click', name) if value is None else ctl('set', name, value)
+                labels[name] = widgets()[name]['label']
+        ctl('scroll-at', 200, 120, -3)
+        if widgets().keys() == page.keys():
+            break
+    ctl('click', 'done')
+    for _ in range(5):
+        if ctl('ui')['screen'] == 'playing':
+            break
+        ctl('key', 'esc', 'tap')
+        time.sleep(0.25)
+    print('     ' + '; '.join(labels.values()))
+    check('settings: ten, each with a text', len(labels) == 10 and not wanted and 'seamlessores' not in ''.join(labels.values()), wanted)
 
 print('FAILED: %d' % len(failed) if failed else 'every part passed')
 sys.exit(bool(failed))

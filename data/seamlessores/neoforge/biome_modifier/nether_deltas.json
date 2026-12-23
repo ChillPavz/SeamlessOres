@@ -5,5 +5,5 @@
     "seamlessores:nether_gold_deltas",
     "seamlessores:nether_quartz_deltas"
   ],
-  "step": "local_modifications"
+  "step": "lakes"
 }
