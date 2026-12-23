@@ -27,7 +27,7 @@ is on the `main` branch.
   sliders decide how much, down to none.
 - **Lush Caves and Sulfur Caves are tidied up:** ore left bare in clay or moss becomes clay or moss, and
   ore that touches sulfur or cinnabar becomes sulfur or cinnabar.
-- **The mod holds no pictures of ores.** Its models show parts of the ore textures the game is using, so
+- **Apart from its icon, the mod holds no pictures of ores.** Its models show parts of the ore textures the game is using, so
   they follow your resource pack.
 
 ## Settings
