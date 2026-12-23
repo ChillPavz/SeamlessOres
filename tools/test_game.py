@@ -7,6 +7,7 @@ Start the game first, with a control socket and cheats, then:
 experience. `looks` compares pictures of every ore with the game's ore and the bare stone (needs Pillow
 and a 1280x720 window). All when none is named. Parts can run at the same time in clients of their own;
 `drops:1/3` is the first third of the ores, `drops:cinnabar` those with that in their name.
+`redstone` steps on, clicks and hits the redstone ores and compares their light with the game's. Only when named.
 `settings:off` turns every setting off on the mod's page, `settings:most` moves the sliders and geology up, for
 chunks made after that (compare them with compare_worlds.py). Only when named, on a fresh game.
 """
@@ -162,6 +163,49 @@ if 'looks' in PARTS:
             print('     %s %s: %d specks, %d stone' % (name, view, specks, rock), flush=True)
             check('%s %s: ore on its stone' % (name, view), specks + rock == 256 and specks >= 30, (specks, rock))
     ctl('camera', 'off')
+
+if 'redstone' in PARTS:
+    room()
+    run('gamerule random_tick_speed 0', 'item replace entity @s weapon.mainhand with air')
+
+    def lit(at):
+        return 'lit=true' in ctl('block', *at)['state']
+
+    def light(at):
+        """The block light over it."""
+        above = at[0], at[1] + 1, at[2]
+        return int(ctl('light', *above, *above)['block'], 16)
+
+    seen = {}
+    for block in ['minecraft:redstone_ore'] + [OURS + name for name, _, ore, _ in PAIRS if ore == 'redstone']:
+        floor, wall, was = (0, 200, 1), (0, 202, 2), []
+        for touch in ('nothing', 'step', 'click', 'hit'):
+            run('tp @s 0.5 201 -1.5 0 0', 'setblock %d %d %d air' % wall, 'setblock %d %d %d %s' % (*floor, 'stone' if touch in ('click', 'hit') else block))
+            at = floor
+            if touch in ('click', 'hit'):
+                at = wall
+                run('setblock %d %d %d %s' % (*wall, block))
+            ctl('wait', 4)
+            if touch == 'step':
+                run('tp @s 0.5 201 1.2 0 0')
+                ctl('move', 'forward', 0.1)
+            elif touch == 'click':
+                ctl('interact', *at)
+            elif touch == 'hit':
+                run('gamemode survival')
+                ctl('look-at', 'block', *at)
+                ctl('attack')
+            ctl('wait', 4)
+            was.append((touch, lit(at), light(at)))
+            run('gamemode creative')
+        run('gamerule random_tick_speed 1000')
+        ctl('wait', 20)
+        was.append(('later', lit(at), light(at)))
+        run('gamerule random_tick_speed 0')
+        seen[block] = was
+        print('     %s: %s' % (block, was), flush=True)
+        check(block + ': lights as the game\'s', was == seen['minecraft:redstone_ore'], was)
+    check('redstone: lit by each touch, then out', [w[1] for w in was] == [False, True, True, True, False], was)
 
 # The settings' labels on the page start with these. All switches but the last start on.
 SWITCHES = ('Granite', 'Diorite', 'Andesite', 'Tuff', 'Dripstone', 'Lush Caves', 'Sulfur Caves', 'Geology')
