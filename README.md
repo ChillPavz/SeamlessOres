@@ -21,7 +21,7 @@ is on the `main` branch.
 | Cinnabar | Iron, gold, redstone |
 | Basalt, blackstone | Nether gold, nether quartz |
 
-- **In the Overworld no ore is added or moved.** An ore that the game places in one of the first five
+- **In the first five stones no ore is added or moved.** An ore that the game places in one of these
   stones takes the look of that stone. It drops the same items and experience.
 - **Cinnabar, basalt and blackstone get veins of their own**, because the game has no ore there. Two
   sliders decide how much, down to none.
