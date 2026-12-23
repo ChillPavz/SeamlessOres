@@ -17,7 +17,7 @@ import tempfile
 CTL, SOCKET = sys.argv[1:3]
 PARTS = sys.argv[3:] or ['drops', 'looks']
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build import ORES, OURS, PAIRS  # noqa: E402
+from build import ORES, OURS, PAIRS, STONES  # noqa: E402
 
 # What an ore gives: the item, how many at most without Fortune, the least and most experience of one, and
 # whether a stick is enough.
@@ -140,7 +140,7 @@ if 'looks' in PARTS:
     ctl('options-set', 'chatVisibility', 2)  # Messages would lie over the picture.
     for name, stone, ore, _ in PAIRS:
         for view in VIEWS:
-            mine_, usual, bare = (picture(b, view) for b in (OURS + name, 'minecraft:' + ORES[ore][1][0], stone))
+            mine_, usual, bare = (picture(b, view) for b in (OURS + name, 'minecraft:' + ORES[ore][1][0], STONES[stone][0]))
             specks = sum(near(mine_[y][x], usual[y][x]) and not near(mine_[y][x], bare[y][x]) for y in range(16) for x in range(16))
             rock = sum(near(mine_[y][x], bare[y][x]) for y in range(16) for x in range(16))
             print('     %s %s: %d specks, %d stone' % (name, view, specks, rock), flush=True)

@@ -14,6 +14,7 @@ Writing needs Pillow.
 """
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -24,22 +25,34 @@ RESOURCES = os.path.join(JAVA, '26.x', 'common', 'src', 'main', 'resources')
 GAME = 'mc26.3'
 OURS = 'seamlessores:'
 
-# Each stone: its block, the form of an ore whose strength, experience and drops a variant has, and its colour on
-# a map.
+# Each stone: its block, the form of an ore whose strength, experience and drops a variant has, its colour on
+# a map, and its ores.
+OVERWORLD = ('coal', 'iron', 'copper', 'gold', 'lapis', 'diamond', 'emerald', 'redstone')
+NETHER = ('nether_gold', 'nether_quartz')
 STONES = {
-    'granite': ('minecraft:granite', '%s_ore', 10),
+    'granite': ('minecraft:granite', '%s_ore', 10, OVERWORLD),
+    'diorite': ('minecraft:diorite', '%s_ore', 14, OVERWORLD),
+    'andesite': ('minecraft:andesite', '%s_ore', 11, OVERWORLD),
+    'tuff': ('minecraft:tuff', 'deepslate_%s_ore', 43, OVERWORLD),
+    'dripstone': ('minecraft:dripstone_block', '%s_ore', 48, OVERWORLD),
+    # The stones below have no ore without the mod.
+    'cinnabar': ('minecraft:cinnabar', '%s_ore', 28, ('iron', 'gold', 'redstone')),
+    'basalt': ('minecraft:basalt', '%s_ore', 29, NETHER),
+    'blackstone': ('minecraft:blackstone', '%s_ore', 29, NETHER),
 }
-# Each ore: its overlay, and the blocks the game has of it.
-ORES = {
-    'iron': ('iron', ['iron_ore', 'deepslate_iron_ore']),
-}
+# The stones that take the ore already in them.
+RESTYLED = ('granite', 'diorite', 'andesite', 'tuff', 'dripstone')
+# Each ore: its overlay, and the blocks the game has of it, the one its look comes from first.
+ORES = {ore: (ore, [ore + '_ore', 'deepslate_%s_ore' % ore]) for ore in OVERWORLD}
+ORES['nether_gold'] = ('nether_gold', ['nether_gold_ore'])
+ORES['nether_quartz'] = ('quartz', ['nether_quartz_ore'])
 
 
 def pairs():
     """Every ore we add: its name, its stone, the ore, and the block it stands in for."""
-    for stone, (block, source, _) in STONES.items():
-        for ore in ORES:
-            yield '%s_%s_ore' % (stone, ore), block, ore, 'minecraft:' + source % ore
+    for stone, (_, source, _, ores) in STONES.items():
+        for ore in ores:
+            yield '%s_%s_ore' % (stone, ore), stone, ore, 'minecraft:' + source % ore
 
 
 PAIRS = list(pairs())
@@ -134,23 +147,48 @@ def looks():
               {'parent': OURS + 'block/%s_ore_in_stone' % ore, 'textures': textures})
 
 
+# This edition's settings. The Java edition has more, for what this one does not have.
+SETTINGS = {
+    'granite': ('Granite', 'Ore in granite matches the granite.'),
+    'diorite': ('Diorite', 'Ore in diorite matches the diorite.'),
+    'andesite': ('Andesite', 'Ore in andesite matches the andesite.'),
+    'tuff': ('Tuff', 'Ore in tuff matches the tuff.'),
+    'dripstone': ('Dripstone', 'Ore in the walls of dripstone caves matches the dripstone.'),
+    'nether_percent': ('Basalt and blackstone ore (adds ore)',
+                       'How many of the gold and quartz veins tried in basalt and blackstone form, in percent. The game '
+                       'itself has none there. 0 turns them off.'),
+    'cinnabar_percent': ('Cinnabar ore (adds ore)',
+                         'How much iron, gold and redstone ore forms in the cinnabar of the Sulfur Caves, in percent of the '
+                         'usual amount. The game itself has none there. 0 turns it off.'),
+    'lush_caves': ('Lush Caves clay and moss (removes ore)',
+                   'Ore left bare in a clay floor or a moss carpet becomes clay or moss.'),
+    'sulfur_caves': ('Sulfur Caves stay bare (removes ore)',
+                     'Ore that touches sulfur or cinnabar becomes sulfur or cinnabar.'),
+    'geology': ('Geology (removes ore)',
+                'Ore stays out of rock it could never form in, such as coal in granite or diamond in diorite: that ore '
+                'becomes plain rock.'),
+}
+
+
 def language():
     java = load(RESOURCES, 'assets', 'seamlessores', 'lang', 'en_us.json')
     texts = {'itemGroup.seamlessores.ores': 'Seamless Ores'}
     for name, _, _, _ in PAIRS:
         key = 'block.seamlessores.' + name
         texts[key] = java[key]
+    for key, (label, tip) in SETTINGS.items():
+        texts['setting.seamlessores.' + key] = label
+        texts['setting.seamlessores.%s.tooltip' % key] = tip + ' Applies to new chunks.'
     write('assets/seamlessores/lang/en_us.json', texts)
 
 
 def blocks():
-    for stone, (block, _, colour) in STONES.items():
-        for name, on, _, source in PAIRS:
-            if on == block:
-                write('data/seamlessores/horizon/block/%s.json' % name,
-                      {'template': source, 'properties': {'sounds': block, 'map_color': colour}})
-    write('data/seamlessores/horizon/creative_tab/ores.json',
-          {'title': 'itemGroup.seamlessores.ores', 'icon': OURS + PAIRS[-1][0], 'items': [OURS + p[0] for p in PAIRS]})
+    for name, stone, _, source in PAIRS:
+        block, _, colour, _ = STONES[stone]
+        write('data/seamlessores/horizon/block/%s.json' % name,
+              {'template': source, 'properties': {'sounds': block, 'map_color': colour}})
+    write('data/seamlessores/horizon/creative_tab/ores.json', {
+        'title': 'itemGroup.seamlessores.ores', 'icon': OURS + 'basalt_nether_gold_ore', 'items': [OURS + p[0] for p in PAIRS]})
 
 
 def rules():
@@ -172,26 +210,97 @@ def rules():
                         write('data/%s/tags/%s/%s' % (space, kind, tag), {'values': values})
 
 
+# The veins we add, each tried in one stone or two: the feature's name, the setting that decides how many
+# form, the ore, the vein's size, how much of it hides from open air, how often it is tried in a chunk, and the
+# heights. Cinnabar's are three times the usual amount, so that its setting can go up to three.
+def level(shape, low, high):
+    return {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:' + shape, 'min_inclusive': low, 'max_inclusive': high}}
+
+
+def at(y):
+    return {'absolute': y}
+
+
+THROUGH = level('uniform', {'above_bottom': 10}, {'below_top': 10})
+VEINS = [
+    ('nether_gold', 'nether', 'nether_gold', 8, 0, 10, THROUGH),
+    ('nether_gold_deltas', 'nether', 'nether_gold', 8, 0, 20, THROUGH),
+    ('nether_quartz', 'nether', 'nether_quartz', 11, 0, 16, THROUGH),
+    ('nether_quartz_deltas', 'nether', 'nether_quartz', 11, 0, 32, THROUGH),
+    ('cinnabar_iron_middle', 'cinnabar', 'iron', 9, 0, 30, level('trapezoid', at(-24), at(56))),
+    ('cinnabar_iron_small', 'cinnabar', 'iron', 4, 0, 30, level('uniform', {'above_bottom': 0}, at(72))),
+    ('cinnabar_gold', 'cinnabar', 'gold', 9, 0.5, 12, level('trapezoid', at(-64), at(32))),
+    ('cinnabar_gold_lower', 'cinnabar', 'gold', 9, 0.5, {'type': 'minecraft:uniform', 'min_inclusive': 0, 'max_inclusive': 3},
+     level('uniform', at(-64), at(-48))),
+    ('cinnabar_redstone', 'cinnabar', 'redstone', 8, 0, 12, level('uniform', {'above_bottom': 0}, at(15))),
+    ('cinnabar_redstone_lower', 'cinnabar', 'redstone', 8, 0, 24,
+     level('trapezoid', {'above_bottom': -32}, {'above_bottom': 32})),
+]
+DELTAS = 'minecraft:basalt_deltas'
+# Where they are placed. No step here has a feature of the game's in those biomes, or its features are placed
+# first, so the game's own keep their places. In the Nether it is before the bastions are built: ore never
+# ends up in their walls.
+MODIFIERS = {
+    'nether': ({'type': 'neoforge:and', 'values': ['#minecraft:is_nether', {'type': 'neoforge:not', 'value': DELTAS}]},
+               'local_modifications', ['nether_gold', 'nether_quartz']),
+    'nether_deltas': (DELTAS, 'local_modifications', ['nether_gold_deltas', 'nether_quartz_deltas']),
+    'cinnabar': ('minecraft:sulfur_caves', 'strongholds', [vein[0] for vein in VEINS if vein[1] == 'cinnabar']),
+    'restyle': ('#minecraft:is_overworld', 'top_layer_modification', ['restyle']),
+}
+
+
 def worldgen():
-    """The feature that gives each ore the look of its stone, last in every chunk of the Overworld."""
-    write('data/seamlessores/worldgen/feature/restyle.json', {'type': OURS + 'restyle'})
-    write('data/seamlessores/worldgen/placed_feature/restyle.json', {'feature': OURS + 'restyle', 'placement': []})
-    write('data/seamlessores/neoforge/biome_modifier/restyle.json', {
-        'type': 'neoforge:add_features', 'biomes': '#minecraft:is_overworld', 'features': OURS + 'restyle',
-        'step': 'top_layer_modification'})
+    """The feature that gives each ore the look of its stone, last in every chunk of the Overworld, and the ore
+    we add."""
+    folder = 'data/seamlessores/worldgen/'
+    write(folder + 'feature/restyle.json', {'type': OURS + 'restyle'})
+    write(folder + 'placed_feature/restyle.json', {'feature': OURS + 'restyle', 'placement': []})
+    for name, setting, ore, size, hidden, count, heights in VEINS:
+        targets = [{'state': OURS + pair[0], 'target': {'predicate_type': 'minecraft:block_match', 'block': STONES[pair[1]][0]}}
+                   for pair in PAIRS if pair[2] == ore and pair[1] in {'nether': ('basalt', 'blackstone')}.get(setting, (setting,))]
+        # A sequence stops at the first feature that places nothing: the share decides before the vein is made.
+        write(folder + 'feature/%s.json' % name, {'type': 'minecraft:sequence', 'features': [
+            {'feature': {'type': OURS + 'share', 'setting': setting}, 'placement': []},
+            {'feature': {'type': 'minecraft:ore', 'size': size, 'discard_chance_on_air_exposure': hidden, 'targets': targets},
+             'placement': []}]})
+        write(folder + 'placed_feature/%s.json' % name, {'feature': OURS + name, 'placement': [
+            {'type': 'minecraft:count', 'count': count}, {'type': 'minecraft:in_square'}, heights, {'type': 'minecraft:biome'}]})
+    for name, (biomes, step, features) in MODIFIERS.items():
+        write('data/seamlessores/neoforge/biome_modifier/%s.json' % name, {
+            'type': 'neoforge:add_features', 'biomes': biomes, 'features': [OURS + f for f in features], 'step': step})
+
+
+def refused():
+    """The ores the Java edition's geology rule keeps out of each stone."""
+    java = read(JAVA, 'shared', 'java', 'com', 'chillpavz', 'seamlessores', 'content', 'OreGeology.java').decode()
+
+    def words(pattern):
+        found = re.search(pattern + r'Set\.of\(([^)]*)\)', java)
+        return re.findall(r'"([^"]*)"', found.group(1)) if found else None
+    kept = words(r'DRIPSTONE_KEEPS = ')
+    rock = {ore: words(r'Map\.entry\("%s", ' % ore) or [] for ore in OVERWORLD}
+    if not kept or not rock['coal']:
+        raise SystemExit('the Java geology rule is written in another way now')
+    return {(stone, ore) for stone in RESTYLED for ore in OVERWORLD
+            if (ore not in kept if stone == 'dripstone' else stone in rock[ore])}
 
 
 def code():
     def listed(ids):
         return ', '.join('"%s"' % i for i in ids)
-    out = ['// Generated by tools/build.py. Do not edit.', '', '/// The stones we have ores for.',
-           'pub const STONES: &[&str] = &[%s];' % listed(s[0] for s in STONES.values()), '',
+    never = refused()
+    out = ['// Generated by tools/build.py. Do not edit.', '', '/// The stones that take the ore already in them.',
+           '#[rustfmt::skip]', 'pub const STONES: &[&str] = &[%s];' % listed(STONES[s][0] for s in RESTYLED), '',
            '/// The blocks the game has of each ore.', '#[rustfmt::skip]', 'pub const ORES: &[&[&str]] = &[']
-    out += ['    &[%s],' % listed('minecraft:' + form for form in forms) for _, forms in ORES.values()]
-    out += ['];', '', '/// Each ore of ours: its id, and where its stone and its ore stand in the lists above.',
-            '#[rustfmt::skip]', 'pub const PAIRS: &[(&str, usize, usize)] = &[']
-    stones, ores = [s[0] for s in STONES.values()], list(ORES)
-    out += ['    ("%s", %d, %d),' % (OURS + name, stones.index(on), ores.index(ore)) for name, on, ore, _ in PAIRS]
+    out += ['    &[%s],' % listed('minecraft:' + form for form in ORES[ore][1]) for ore in OVERWORLD]
+    out += ['];', '', '/// Each ore of ours in those stones: its id, where its stone and its ore stand in the lists above, and',
+            '/// whether it could really form there.', '#[rustfmt::skip]', 'pub const PAIRS: &[(&str, usize, usize, bool)] = &[']
+    out += ['    ("%s", %d, %d, %s),' % (OURS + name, RESTYLED.index(stone), OVERWORLD.index(ore), str((stone, ore) not in never).lower())
+            for name, stone, ore, _ in PAIRS if stone in RESTYLED]
+    out += ['];', '', '/// Our ores in cinnabar, which have a place of their own.', '#[rustfmt::skip]',
+            'pub const CINNABAR: &[&str] = &[%s];' % listed(OURS + p[0] for p in PAIRS if p[1] == 'cinnabar'), '',
+            '/// Our redstone ores, which light up when touched.', '#[rustfmt::skip]', 'pub const REDSTONE: &[&str] = &[']
+    out += ['    "%s",' % (OURS + p[0]) for p in PAIRS if p[2] == 'redstone']
     write('src/pairs.rs', ('\n'.join(out + ['];']) + '\n').encode())
 
 
