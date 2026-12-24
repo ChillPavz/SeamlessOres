@@ -111,7 +111,7 @@ IMMERSIVE_ENGINEERING_JAR = jar("ImmersiveEngineering-1.21.1-12.4.2-194.jar", "I
 # config is its own record, which is the second mod to need the ForeignOreTargets path.
 # Mekanism DRAWS TIN DIFFERENTLY on 1.20.1, so the overlay for that branch is the pack's
 # old_tin_overlay.png; every other overlay is the same drawing on both bands.
-MEKANISM_JAR = jar("Mekanism-1.21.1-10.7.19.85.jar", "MEKANISM_JAR")
+MEKANISM_JAR = pick("mekanism", "1.21.1", "neoforge", "MEKANISM_JAR")
 # Oreganized. Its code is MIT but its LICENSE keeps the assets All Rights Reserved; its ore art is
 # used with the permission of Binome (Team Galena), given 2 Oct 2026. Lead and silver, both plain
 # minecraft:ore on stone_ore_replaceables and deepslate_ore_replaceables, so a pure restyle.
@@ -164,8 +164,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "cgs": jar("create-gunsmithing-1.21.1-1.4.9.jar"),
             "bronze": jar("bronze-neoforge-1.21.1-2.0.6.jar"),
             "oritech": pick("oritech", "1.21.1", "neoforge"),
-            "thesilverage": jar("thesilverage-neoforge-1.21.1-1.4.0.jar"),
-            "theleadage": jar("theleadage-neoforge-1.21.1-1.3.0.jar"),
+            "thesilverage": pick("thesilverage", "1.21.1", "neoforge"),
+            "theleadage": pick("theleadage", "1.21.1", "neoforge"),
             "gemsandcrystals": jar("gemsandcrystals-1.4.7-neoforge+1.21.1.jar"),
             "clutter": jar("clutter-1.21.1-0.6.7.jar"),
             "simpleores": pick("simpleores", "1.21.1", "neoforge"),
@@ -260,6 +260,7 @@ HOST_LOOK = {
     "regions_unexplored:chalk": ("single", "regions_unexplored:block/chalk"),
     "spawn:reefstone": ("single", "spawn:block/reefstone"),
     "wilderwild:gabbro": ("mirrored_turned", "wilderwild:block/gabbro"),
+    "nomansland:siltstone": ("mirrored_turned", "nomansland:block/underground/siltstone"),
     "betterend:flavolite": ("single", "betterend:block/flavolite"),
     "betterend:violecite": ("single", "betterend:block/violecite"),
     "betterend:sulphuric_rock": ("turned4", "betterend:block/sulphuric_rock", "betterend:block/sulphuric_rock_top"),
@@ -293,6 +294,7 @@ STONE_MODS = {
     "darkerdepths": {"display": "Darker Depths", "bands": "NeoForge"},
     "natures_spirit": {"display": "Nature's Spirit", "bands": "Fabric and NeoForge"},
     "quark": {"display": "Quark", "bands": "NeoForge"},
+    "nomansland": {"display": "No Man's Land", "bands": "NeoForge"},
     "forbidden_arcanus": {"display": "Forbidden and Arcanus", "bands": "NeoForge"},
     "meadow": {"display": "Let's Do Meadow", "bands": "Fabric and NeoForge"},
     "mythicupgrades": {"display": "Mythic Upgrades", "bands": "Fabric and NeoForge"},
@@ -313,11 +315,12 @@ STONE_JARS = {"minecraft": CLIENT_JAR,
               "embellishcraft": jar("embellishcraft-1.21.1-8.0.0.4.jar"),
               "biomeswevegone": pick("biomeswevegone", "1.21.1", "neoforge"),
               "galosphere": jar("Galosphere-1.21.1-1.5.5-NeoForge.jar"),
-              "atmospheric": jar("atmospheric-1.21.1-7.0.1.jar"),
+              "atmospheric": pick("atmospheric", "1.21.1", "neoforge"),
               "yungscavebiomes": jar("YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar"),
               "darkerdepths": jar("darkerdepths-2.1.6.jar"),
               "natures_spirit": pick("natures_spirit", "1.21.1", "neoforge"),
               "quark": pick("quark", "1.21.1", "neoforge"),
+              "nomansland": pick("nomansland", "1.21.1", "neoforge"),
               "forbidden_arcanus": pick("forbidden_arcanus", "1.21.1", "neoforge"),
               "meadow": pick("meadow", "1.21.1", "neoforge"),
               "mythicupgrades": jar("mythicupgrades-neoforge-1.21.1-5.1.1.jar"),
@@ -380,7 +383,8 @@ ANIMATED_OVERLAYS = {
 # from that mod's own ore texture, so attribution is an obligation, not a courtesy.
 MODS = {
     "born_in_chaos_v1": {"display": "Born in Chaos", "category": "born_in_chaos",
-                         "licence": "All Rights Reserved, used with permission", "author": "Mongoose_artist"},
+                         "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/borninchaos", "author": "Mongoose_artist"},
     "create":         {"display": "Create",            "category": "create",
                        "licence": "MIT",          "author": ""},
     "create_new_age": {"display": "Create: New Age",   "category": "create_new_age",
@@ -416,7 +420,7 @@ MODS = {
     "mysticalagriculture": {"display": "Mystical Agriculture", "category": "mystical_agriculture",
                        "licence": "MIT",          "author": "BlakeBr0"},
     "immersiveengineering": {"display": "Immersive Engineering", "category": "immersive_engineering",
-                       "licence": "Blu's License of Common Sense",
+                       "licence": "Blu's License of Common Sense, used with permission",
                        "author": "BluSunrize, Damien A.W. Hazard",
                        "link": "https://modrinth.com/mod/immersiveengineering"},
     "malum":          {"display": "Malum",             "category": "malum",
@@ -424,7 +428,7 @@ MODS = {
                        "author": "Sammy Semicolon",
                        "link": "https://modrinth.com/mod/malum"},
     "oreganized":     {"display": "Oreganized",        "category": "oreganized",
-                       "licence": "MIT code, assets All Rights Reserved",
+                       "licence": "MIT code, assets All Rights Reserved, used with permission",
                        "author": "Team Galena",
                        "link": "https://modrinth.com/mod/oreganized"},
     "mekanism":       {"display": "Mekanism",         "category": "mekanism",
@@ -492,21 +496,29 @@ MODS = {
     "simpleores": {"display": "SimpleOres", "category": "simpleores",
                        "licence": "LGPL-3.0", "author": "AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem"},
     "overworld_netherite_ore": {"display": "Sky's Overworld Netherite", "category": "overworldnetherite",
-                       "licence": "CC BY-NC 3.0, used with permission", "author": "SkyMods"},
+                       "licence": "CC BY-NC 3.0, used with permission",
+                       "link": "https://modrinth.com/mod/skys-overworld-netherite", "author": "SkyMods"},
     "buddycards": {"display": "Buddycards", "category": "buddycards",
-                       "licence": "All Rights Reserved, used with permission", "author": "Wildcard"},
+                       "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/buddycards", "author": "Wildcard"},
     "butchery": {"display": "Butchery", "category": "butchery",
-                       "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
+                       "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/butchery", "author": "Jmods"},
     "createnuclear": {"display": "Create Nuclear", "category": "createnuclear",
-                       "licence": "All Rights Reserved, used with permission", "author": "Create Nuclear team"},
+                       "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/createnuclear", "author": "Create Nuclear team"},
     "darkblades": {"display": "DarkBlades", "category": "darkblades",
-                       "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
+                       "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/darkblades", "author": "GamerPotion"},
     "divinerpg": {"display": "DivineRPG", "category": "divinerpg",
-                       "licence": "Custom licence, ore textures used with written permission", "author": "the DivineRPG team"},
+                       "licence": "Custom licence, ore textures used with written permission",
+                       "link": "https://modrinth.com/mod/divinerpg", "author": "the DivineRPG team"},
     "samurai_dynasty": {"display": "Samurai Dynasty", "category": "samuraidynasty",
-                       "licence": "LGPL-3.0, used with permission", "author": "VeroxUniverse"},
+                       "licence": "LGPL-3.0, used with permission",
+                       "link": "https://modrinth.com/mod/epic-samurais", "author": "VeroxUniverse"},
     "armageddon_mod": {"display": "Armageddon", "category": "armageddon",
-                       "licence": "Academic Free License 3.0, used with permission", "author": "choup"},
+                       "licence": "Academic Free License 3.0, used with permission",
+                       "link": "https://modrinth.com/mod/armageddon", "author": "choup"},
 }
 
 ORE_DEFS = [
@@ -1578,7 +1590,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "techreborn": ("fabric",),
     "modern_industrialization": ("neoforge",),   # its 1.20.1 build is Fabric; the loader flips
     "occultism": ("neoforge",),
-    "iceandfire": ("neoforge",),   # Ice and Fire CE 2.1.4, both platforms: NeoForge only at 1.21.1
+    "iceandfire": ("fabric", "neoforge"),   # Ice and Fire CE: NeoForge, and a Fabric beta (2.0-beta.15)
     "bigreactors": ("neoforge",),
     "mysticalagriculture": ("neoforge",),
     # Immersive Engineering, queried per version on the Modrinth API AND on CurseForge:
@@ -1607,6 +1619,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "darkerdepths": ('neoforge',),   # Darker Depths: NeoForge
     "natures_spirit": ('fabric', 'neoforge'),   # Nature's Spirit: Fabric and NeoForge
     "quark": ('neoforge',),   # Quark: NeoForge only on this band
+    "nomansland": ('neoforge',),   # No Man's Land: NeoForge
     "forbidden_arcanus": ('neoforge',),
     "meadow": ('fabric', 'neoforge'),
     "promenade": ('fabric', 'neoforge'),   # 6.0.1, 11 Oct 2026: its first 1.21.1 and first NeoForge build
@@ -1626,7 +1639,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "electrodynamics": ('neoforge',),
     "betternether": ('fabric',),
     "denseores": ('neoforge',),
-    "bno": ('fabric',),
+    "bno": ('fabric', 'neoforge'),
     "betterend": ('fabric',),   # BetterEnd: Fabric
     "legendary_monsters": ('neoforge',),   # Legendary Monsters: NeoForge
     "unusualend": ('neoforge',),   # Unusual End: NeoForge

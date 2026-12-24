@@ -86,7 +86,7 @@ final class ModdedPairs {
             case "wilderwild" -> here.equals("fabric") || here.equals("neoforge");
             case "yungscavebiomes" -> here.equals("fabric") || here.equals("neoforge");
             case "natures_spirit" -> here.equals("fabric") || here.equals("neoforge");
-            case "betterend" -> here.equals("fabric");
+            case "betterend" -> here.equals("fabric") || here.equals("neoforge");
             // END GENERATED stone loaders
             default -> false;
         };

@@ -211,8 +211,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     /** Stone tier only: generates in granite, diorite and andesite, never in tuff. */
     private static OreType mmStone(String name) {
+        return mmStone(name, NONE);
+    }
+
+    private static OreType mmStone(String name, IntProvider xp) {
         return ore(name, name, null, "mythicmetals",
-                of("mythicmetals", name + "_ore"), null, null, NONE, null, false, Set.of());
+                of("mythicmetals", name + "_ore"), null, null, xp, null, false, Set.of());
     }
 
     private static OreType mmNether(String name, String overlay, String oreId, IntProvider xp,
@@ -258,7 +262,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             .withStrength(3.5F, 4.5F);
     public static final OreType SILVER = mmStone("silver")
             .withStrength(2.5F, 3.5F);
-    public static final OreType STARRITE = mmStone("starrite")
+    public static final OreType STARRITE = mmStone("starrite", UniformInt.of(3, 6))
             .withStrength(5.0F, 6.0F);
     public static final OreType TIN = mmStone("tin")
             .withStrength(2.0F, 3.0F);
@@ -270,7 +274,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
      * the deepslate form is still this ore wherever another mod's stone swallows it.
      */
     public static final OreType ORICHALCUM = mmBoth("orichalcum", NONE, null).skipping("tuff")
-            .withStrength(5.5F, 6.5F);
+            .withStrength(5.5F, 6.5F, 6.0F, 7.0F);
 
     // Nether. Like our own gold and quartz these ADD ore, so they ride the basalt and blackstone
     // host toggles and the bastion protection. BANGLUM's nether form reuses the plain name for the
@@ -667,11 +671,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // would go dark the moment it replaced Cobblemon's ore.
     private static final Map<String, Integer> LIGHT = Map.of(
             "dawn_stone", 7, "fire_stone", 10, "shiny_stone", 12, "sun_stone", 2, "thunder_stone", 6,
-            "blazing_quartz", 6);
+            "blazing_quartz", 6, "dimensional_shard", 7, "nether_dimensional_shard", 7, "armageddon_voiderite", 5);
 
-    /** Block light the counterpart ore emits: 0 for almost every ore, and the same on every tier. */
-    public int lightEmission() {
-        return LIGHT.getOrDefault(name, 0);
+    /** Block light the counterpart ore emits in this host: 0 for almost every ore, the same on every tier but for unobtainium. */
+    public int lightFor(HostStone host) {
+        // Mythic Metals' deepslate unobtainium alone gives 1.
+        return "unobtainium".equals(name) && host.tier() == OreTier.DEEPSLATE ? 1 : LIGHT.getOrDefault(name, 0);
     }
 
     private static OreType cobblemon(String plain) {
@@ -694,7 +699,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     // --- Born in Chaos (mod id born_in_chaos_v1, All Rights Reserved; its author's permission, 20 Oct 2026) ---
     // Infected diamond: a trap that looks exactly like diamond ore (its models draw the game's own diamond
-    // textures, so its overlay is ours) and drops nothing; breaking it spawns a Diamond Thermite (TrapOreBlock).
+    // textures, so its overlay is ours) and drops nothing; breaking it spawns a Diamond Thermite (OreProcedures).
     // Only the deepslate form is declared: by the geology rule tuff is the one game rock that keeps diamond.
     // Its feature matches deepslate only, so the tuff variant ADDS ore, behind a switch that is off by
     // default (addsOre). Strength 4.5/3.0, read from InfectedDeepslateDiamondOreBlock.
@@ -1022,7 +1027,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             .withStrength(4.0F, 4.0F);
     public static final OreType MU_JADE = endForm("jade", "jade", "mythicupgrades", "jade_ore", UniformInt.of(6, 14))
             .withStrength(3.0F, 9.0F);
-    public static final OreType MM_END_STARRITE = endForm("end_starrite", "starrite", "mythicmetals", "end_stone_starrite_ore", NONE)
+    public static final OreType MM_END_STARRITE = endForm("end_starrite", "starrite", "mythicmetals", "end_stone_starrite_ore", UniformInt.of(3, 6))
             .withStrength(5.0F, 6.0F);
     public static final OreType HNS_ZENALITE = endForm("zenalite", "zenalite", "hazennstuff", "zenalite_end_stone_ore", UniformInt.of(2, 4))
             .withStrength(3.0F, 3.0F);
@@ -1241,7 +1246,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType BRZ_TIN = ore(
             "bronze_tin", "bronze_tin", "bronze_tin_deepslate", "bronze",
             of("bronze", "tin_ore_block"), of("bronze", "deepslate_tin_ore_block"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(2.5F, 2.5F, 4.5F, 3.0F);
 
     // --- Oritech (mod id oritech, CC BY 4.0): nickel, platinum in deepslate and end stone; its uranium is a patch feature, so no variants. Fabric and NeoForge at 1.21.1, NeoForge at 26.1 ---
     public static final OreType OT_NICKEL = ore(
@@ -1343,29 +1349,29 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "butchery_sulfur", "butchery_sulfur", null, "butchery",
             of("butchery", "sulfur_ore"), of("butchery", "deepslate_sulfur_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.0F, 3.0F, 1.0F, 4.5F);
 
     // --- Create Nuclear (mod id createnuclear, All Rights Reserved, used with permission, 19 Nov 2026): lead, nitrate, thorium and uranium. Fabric and Forge at 1.20.1, NeoForge at 1.21.1 ---
     public static final OreType CNU_LEAD = ore(
             "createnuclear_lead", "createnuclear_lead", null, "createnuclear",
             of("createnuclear", "lead_ore"), of("createnuclear", "deepslate_lead_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 4.0F, 2.0F, 4.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 3.0F);
     public static final OreType CNU_NITRATE = ore(
             "createnuclear_nitrate", "createnuclear_nitrate", null, "createnuclear",
             of("createnuclear", "nitrate_ore"), of("createnuclear", "deepslate_nitrate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 4.0F, 2.0F, 4.0F);
+            .withStrength(1.5F, 6.0F, 1.5F, 6.0F);
     public static final OreType CNU_THORIUM = ore(
             "createnuclear_thorium", "createnuclear_thorium", null, "createnuclear",
             of("createnuclear", "thorium_ore"), of("createnuclear", "deepslate_thorium_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 5.0F, 2.0F, 5.0F);
+            .withStrength(1.5F, 6.0F, 2.0F, 5.0F);
     public static final OreType CNU_URANIUM = ore(
             "createnuclear_uranium", "createnuclear_uranium", null, "createnuclear",
             of("createnuclear", "uranium_ore"), of("createnuclear", "deepslate_uranium_ore"), null,
-            NONE, null, false, Set.of())
-            .withStrength(3.0F, 4.0F, 3.0F, 4.0F);
+            UniformInt.of(1, 5), null, false, Set.of())
+            .withStrength(1.5F, 6.0F, 3.0F, 3.0F);
 
     // --- DarkBlades (mod id darkblades, All Rights Reserved, used with permission, 18 Nov 2026): one dark ore block for stone and deepslate, strength 10. Fabric and Forge at 1.20.1, Fabric and NeoForge at 1.21.1, NeoForge on 26.x ---
     public static final OreType DKB_DARK = ore(
@@ -1412,7 +1418,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType ARM_VOIDERITE = new OreType(
             "armageddon_voiderite", "armageddon_voiderite", "armageddon_voiderite", null, "armageddon_mod", null, null, null,
             NONE, null, false, Set.of(), null, of("armageddon_mod", "voiderite_ore"))
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(5.0F, 125.0F);
 
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1567,17 +1573,6 @@ public record OreType(String name, String key, String overlay, String deepslateO
             return cinnabarFamily;
         }
     }
-
-    /**
-     * Whether this ore does something of its own while it sits in the world or is mined, which its
-     * variants hand to the block they stand in for (see HostedOreBlock): Mythic Metals' banglum, which
-     * can blow up.
-     */
-    public boolean keepsBehaviour() {
-        return KEEPS_BEHAVIOUR.contains(key);
-    }
-
-    private static final Set<String> KEEPS_BEHAVIOUR = Set.of("banglum", "nether_banglum");
 
     /** Experience for this host, honouring a per-tier override. */
     public IntProvider xpFor(HostStone host) {

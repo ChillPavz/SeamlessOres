@@ -1,6 +1,7 @@
 package com.chillpavz.seamlessores.content;
 
 import com.chillpavz.seamlessores.Constants;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
@@ -40,6 +41,15 @@ public record OreVariant(HostStone host, OreType ore) {
     public Identifier source() {
         final Identifier own = ore.formIn(host);
         return own != null || host.placedBy() == null ? own : ore.forms().getFirst();
+    }
+
+    /**
+     * The block {@link #source()} names, or null. Only once every mod has registered, i.e. at server
+     * start or in the world, never during our own registration.
+     */
+    public Block sourceBlock() {
+        final Identifier source = source();
+        return source == null ? null : BuiltInRegistries.BLOCK.getOptional(source).orElse(null);
     }
 
     /** Whether this variant takes the deepslate form's strength and experience. */

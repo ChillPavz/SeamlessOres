@@ -1,7 +1,9 @@
 package com.chillpavz.seamlessores.worldgen;
 
 import com.chillpavz.seamlessores.Constants;
+import com.chillpavz.seamlessores.content.HostedOreBlock;
 import com.chillpavz.seamlessores.content.MatrixAliases;
+import com.chillpavz.seamlessores.content.OreVariant;
 import com.chillpavz.seamlessores.content.SourceDrift;
 import com.google.gson.JsonObject;
 import net.minecraft.core.Registry;
@@ -9,7 +11,9 @@ import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.levelgen.placement.CountPlacement;
 import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
 
@@ -181,6 +185,11 @@ public final class Worldgen {
         @Override
         public boolean rewriteFeature(RegistryAccess registries, Identifier id, UnaryOperator<JsonObject> edit) {
             return false;
+        }
+
+        @Override
+        public Block harvestedOre(OreVariant variant, IntProvider xp, BlockBehaviour.Properties properties) {
+            return new HostedOreBlock(variant, xp, properties);
         }
     }
 }

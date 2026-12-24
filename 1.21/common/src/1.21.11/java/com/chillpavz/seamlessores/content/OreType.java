@@ -199,8 +199,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     /** Stone tier only: generates in granite, diorite and andesite, never in tuff. */
     private static OreType mmStone(String name) {
+        return mmStone(name, NONE);
+    }
+
+    private static OreType mmStone(String name, IntProvider xp) {
         return ore(name, name, null, "mythicmetals",
-                of("mythicmetals", name + "_ore"), null, null, NONE, null, false, Set.of());
+                of("mythicmetals", name + "_ore"), null, null, xp, null, false, Set.of());
     }
 
     private static OreType mmNether(String name, String overlay, String oreId, IntProvider xp,
@@ -246,7 +250,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             .withStrength(3.5F, 4.5F);
     public static final OreType SILVER = mmStone("silver")
             .withStrength(2.5F, 3.5F);
-    public static final OreType STARRITE = mmStone("starrite")
+    public static final OreType STARRITE = mmStone("starrite", UniformInt.of(3, 6))
             .withStrength(5.0F, 6.0F);
     public static final OreType TIN = mmStone("tin")
             .withStrength(2.0F, 3.0F);
@@ -754,17 +758,6 @@ public record OreType(String name, String key, String overlay, String deepslateO
             case CINNABAR -> null;
         };
     }
-
-    /**
-     * Whether this ore does something of its own while it sits in the world or is mined, which its
-     * variants hand to the block they stand in for (see HostedOreBlock): Mythic Metals' banglum, which
-     * can blow up.
-     */
-    public boolean keepsBehaviour() {
-        return KEEPS_BEHAVIOUR.contains(key);
-    }
-
-    private static final Set<String> KEEPS_BEHAVIOUR = Set.of("banglum", "nether_banglum");
 
     /** Experience for this host, honouring a per-tier override. */
     public IntProvider xpFor(HostStone host) {

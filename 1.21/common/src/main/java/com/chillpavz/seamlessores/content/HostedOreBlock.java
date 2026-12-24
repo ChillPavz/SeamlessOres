@@ -1,14 +1,18 @@
 package com.chillpavz.seamlessores.content;
 
-import com.chillpavz.seamlessores.Constants;
+import com.chillpavz.seamlessores.content.SourceBehaviour.Hook;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
 /**
@@ -19,26 +23,19 @@ import net.minecraft.world.level.block.state.BlockState;
  * not have registered yet when we do. So it is read from the stone on use, and falls back to the
  * ore's own sound if the stone does not resolve.
  *
- * <p>An ore that does something of its own while it sits in the world or is mined
- * ({@link OreType#keepsBehaviour()}) hands those calls to the block it stands in for. Mythic Metals'
- * banglum ore can blow up as it is mined, more often in the Nether, with the odds moved by the tool's
- * enchantments and a Mythril Drill's upgrades, and smokes now and then as a warning. Calling that
- * block's own methods keeps every one of those details exactly as the installed version of the mod
- * has them, with no compile-time dependency on it. Those methods only work on the world and position
- * they are given, so they treat this block as their own. The source is resolved on first use, long
- * after every mod has registered; if it cannot be found, or a call into it fails, the variant logs
- * once and carries on as a plain ore.
+ * <p>An ore that does something of its own while it sits in the world or is mined hands those calls to the
+ * block it stands in for: see {@link SourceBehaviour}. The methods called only work on the world and position
+ * they are given, so they treat this block as their own.
  */
 public class HostedOreBlock extends DropExperienceBlock {
 
-    private final OreVariant variant;
-    private volatile Block source;
-    private volatile boolean disabled;
+    protected final OreVariant variant;
+    protected final SourceBehaviour behaviour;
 
     public HostedOreBlock(OreVariant variant, IntProvider xp, Properties properties) {
         super(xp, properties);
         this.variant = variant;
-        this.disabled = !variant.ore().keepsBehaviour();
+        this.behaviour = new SourceBehaviour(variant);
     }
 
     @Override
@@ -53,12 +50,12 @@ public class HostedOreBlock extends DropExperienceBlock {
 
     @Override
     public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
-        final Block delegate = source();
-        if (delegate != null) {
+        final Block source = behaviour.source(Hook.BREAKING);
+        if (source != null) {
             try {
-                return delegate.playerWillDestroy(level, pos, state, player);
+                return source.playerWillDestroy(level, pos, state, player);
             } catch (RuntimeException | LinkageError e) {
-                disable(e);
+                behaviour.failed(e);
             }
         }
         return super.playerWillDestroy(level, pos, state, player);
@@ -66,46 +63,61 @@ public class HostedOreBlock extends DropExperienceBlock {
 
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
-        final Block delegate = source();
-        if (delegate != null) {
+        final Block source = behaviour.source(Hook.ANIMATED);
+        if (source != null) {
             try {
-                delegate.animateTick(state, level, pos, random);
+                source.animateTick(state, level, pos, random);
                 return;
             } catch (RuntimeException | LinkageError e) {
-                disable(e);
+                behaviour.failed(e);
             }
         }
         super.animateTick(state, level, pos, random);
     }
 
-    /** The block whose behaviour this variant keeps, or null for a plain ore. */
-    private Block source() {
-        if (disabled) {
-            return null;
-        }
-        Block found = source;
-        if (found == null) {
-            found = variant.sourceBlock();
-            // Never delegate to another variant: that would loop between the two.
-            if (found == null || found instanceof HostedOreBlock) {
-                disable(null);
-                return null;
-            }
-            source = found;
-        }
-        return found;
-    }
-
-    private void disable(Throwable cause) {
-        if (disabled) {
+    /** The source harvests as any block does, with this block's own drops, then adds what is its own. */
+    @Override
+    public void playerDestroy(Level level, Player player, BlockPos pos, BlockState state, BlockEntity blockEntity,
+                              ItemStack tool) {
+        final Block source = behaviour.source(Hook.HARVESTED);
+        if (source == null) {
+            super.playerDestroy(level, player, pos, state, blockEntity, tool);
             return;
         }
-        disabled = true;
-        if (cause == null) {
-            Constants.LOG.warn("{} does not resolve, so {} behaves as a plain ore", variant.source(), this);
-        } else {
-            Constants.LOG.error("{} failed when called for {}, which behaves as a plain ore from now on",
-                    variant.source(), this, cause);
+        try {
+            source.playerDestroy(level, player, pos, state, blockEntity, tool);
+        } catch (RuntimeException | LinkageError e) {
+            // The drops may be out already, so they are not dropped again here.
+            behaviour.failed(e);
         }
+    }
+
+    @Override
+    public void destroy(LevelAccessor level, BlockPos pos, BlockState state) {
+        final Block source = behaviour.source(Hook.SHATTERED);
+        if (source != null) {
+            try {
+                source.destroy(level, pos, state);
+                return;
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+        super.destroy(level, pos, state);
+    }
+
+    /** With the source's own state: what it does may depend on which block it is asked about. */
+    @Override
+    protected void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+        final Block source = behaviour.source(Hook.RANDOM_TICKS);
+        if (source != null) {
+            try {
+                source.defaultBlockState().randomTick(level, pos, random);
+                return;
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+        super.randomTick(state, level, pos, random);
     }
 }

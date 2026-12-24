@@ -213,8 +213,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     /** Stone tier only: generates in granite, diorite and andesite, never in tuff. */
     private static OreType mmStone(String name) {
+        return mmStone(name, NONE);
+    }
+
+    private static OreType mmStone(String name, IntProvider xp) {
         return ore(name, name, null, "mythicmetals",
-                of("mythicmetals", name + "_ore"), null, null, NONE, null, false, Set.of());
+                of("mythicmetals", name + "_ore"), null, null, xp, null, false, Set.of());
     }
 
     private static OreType mmNether(String name, String overlay, String oreId, IntProvider xp,
@@ -225,15 +229,15 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     // Both tiers: granite, diorite, andesite and tuff.
     public static final OreType ADAMANTITE = mmBoth("adamantite", NONE, null)
-            .withStrength(4.0F, 5.0F, 6.0F, 12.0F);
+            .withStrength(5.0F, 6.0F, 6.0F, 7.0F);
     public static final OreType CARMOT = mmBoth("carmot", NONE, null)
             .withStrength(5.5F, 6.5F, 6.5F, 12.0F);
-    public static final OreType MORKITE = mmBoth("morkite", UniformInt.of(1, 2), UniformInt.of(1, 3))
-            .withStrength(3.0F, 4.0F, 3.0F, 4.0F);
+    public static final OreType MORKITE = mmBoth("morkite", UniformInt.of(1, 3), UniformInt.of(1, 4))
+            .withStrength(3.0F, 4.0F, 3.5F, 4.5F);
     public static final OreType MYTHRIL = mmBoth("mythril", NONE, null)
             .withStrength(5.0F, 6.0F, 5.5F, 6.5F);
     public static final OreType PROMETHEUM = mmBoth("prometheum", NONE, null)
-            .withStrength(5.0F, 6.0F, 6.0F, 7.0F);
+            .withStrength(5.0F, 6.0F, 5.0F, 6.5F);
     public static final OreType RUNITE = mmBoth("runite", NONE, null)
             .withStrength(8.0F, 9.0F, 9.0F, 10.0F);
     /** Unobtainium's DEEPSLATE ore is animated (4 frames) while its stone one is a still image. */
@@ -247,7 +251,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType AQUARIUM = mmStone("aquarium")
             .withStrength(4.0F, 5.0F);
     public static final OreType BANGLUM = mmStone("banglum")
-            .withStrength(5.0F, 5.5F);
+            .withStrength(5.0F, 6.0F);
     public static final OreType KYBER = mmStone("kyber")
             .withStrength(3.0F, 4.0F);
     public static final OreType MANGANESE = mmStone("manganese")
@@ -257,10 +261,10 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType PLATINUM = mmStone("platinum")
             .withStrength(3.5F, 4.5F);
     public static final OreType QUADRILLUM = mmStone("quadrillum")
-            .withStrength(3.5F, 4.5F);
+            .withStrength(4.0F, 5.0F);
     public static final OreType SILVER = mmStone("silver")
             .withStrength(2.5F, 3.5F);
-    public static final OreType STARRITE = mmStone("starrite")
+    public static final OreType STARRITE = mmStone("starrite", UniformInt.of(3, 6))
             .withStrength(5.0F, 6.0F);
     public static final OreType TIN = mmStone("tin")
             .withStrength(2.0F, 3.0F);
@@ -274,7 +278,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType ORICHALCUM = ore("orichalcum", "orichalcum", null, "mythicmetals",
             of("mythicmetals", "orichalcum_ore"), of("mythicmetals", "deepslate_orichalcum_ore"), null,
             NONE, null, false, Set.of("tuff"))
-            .withStrength(5.5F, 6.5F);
+            .withStrength(5.5F, 6.5F, 6.0F, 7.0F);
 
     // Nether. Like our own gold and quartz these ADD ore, so they ride the basalt and blackstone
     // host toggles and the bastion protection. BANGLUM's nether form reuses the plain name for the
@@ -289,8 +293,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
             .withStrength(5.0F, 6.0F);
     /** Mythic Metals already ships {@code blackstone_stormyx_ore}, so we only add the basalt one. */
     public static final OreType STORMYX =
-            mmNether("stormyx", "stormyx", "stormyx_ore", UniformInt.of(2, 4), Set.of("blackstone"))
-            .withStrength(5.0F, 6.0F);
+            mmNether("stormyx", "stormyx", "stormyx_ore", NONE, Set.of("blackstone"))
+            .withStrength(5.5F, 6.5F);
 
     // --- Silent's Gems (mod id silentgems, MIT) -------------------------------------------------
     // Every gem targets BOTH replaceables tags, so all four host stones apply and injecting them is
@@ -524,9 +528,9 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     /** Mystical Agriculture: Cucumber's BaseOreBlock with 2-5 on both tiers (read at 26.1.2). */
     public static final OreType INFERIUM =
-            modded("inferium", "mysticalagriculture", "mysticalagriculture", "inferium", UniformInt.of(2, 5));
+            modded("inferium", "mysticalagriculture", "mysticalagriculture", "inferium", NONE);
     public static final OreType PROSPERITY =
-            modded("prosperity", "mysticalagriculture", "mysticalagriculture", "prosperity", UniformInt.of(2, 5));
+            modded("prosperity", "mysticalagriculture", "mysticalagriculture", "prosperity", NONE);
 
     /**
      * Silent's Gems' opal: a {@code GemOreBlock} like every other gem, so {@link #GEM_XP}. It is
@@ -546,7 +550,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType EC_DARK = ore(
             "dark", "dark", null, "evilcraft",
             of("evilcraft", "dark_ore"), of("evilcraft", "dark_ore_deepslate"), null,
-            UniformInt.of(1, 5), null, true, Set.of());
+            UniformInt.of(1, 5), null, true, Set.of())
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     // --- BetterNether (mod id betternether; MIT): cincinnasite, nether lapis, redstone and ruby, all in netherrack ---
     public static final OreType BN_CINCINNASITE = ore(
@@ -634,7 +639,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType TR_TUNGSTEN = endForm("techreborn_tungsten", "techreborn_tungsten", "techreborn", "tungsten_ore", NONE);
     public static final OreType MU_JADE = endForm("jade", "jade", "mythicupgrades", "jade_ore", UniformInt.of(6, 14))
             .withStrength(3.0F, 9.0F);
-    public static final OreType MM_END_STARRITE = endForm("end_starrite", "starrite", "mythicmetals", "end_stone_starrite_ore", NONE)
+    public static final OreType MM_END_STARRITE = endForm("end_starrite", "starrite", "mythicmetals", "end_stone_starrite_ore", UniformInt.of(3, 6))
             .withStrength(5.0F, 6.0F);
 
     // --- Railcraft Reborn (mod id railcraft, its own licence: art may be used alongside it with attribution and a link): firestone and saltpeter are disks, so no variants. Forge at 1.20.1, NeoForge at 1.21.1 and 26.1 ---
@@ -673,7 +678,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType BRZ_TIN = ore(
             "bronze_tin", "bronze_tin", "bronze_tin_deepslate", "bronze",
             of("bronze", "tin_ore_block"), of("bronze", "deepslate_tin_ore_block"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(2.5F, 0.0F, 4.5F, 3.0F);
 
     // --- Oritech (mod id oritech, CC BY 4.0): nickel, platinum in deepslate and end stone; its uranium is a patch feature, so no variants. Fabric and NeoForge at 1.21.1, NeoForge at 26.1 ---
     public static final OreType OT_NICKEL = ore(
@@ -761,7 +767,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "butchery_sulfur", "butchery_sulfur", null, "butchery",
             of("butchery", "sulfur_ore"), of("butchery", "deepslate_sulfur_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.0F, 3.0F, 1.0F, 4.5F);
 
     // --- DarkBlades (mod id darkblades, All Rights Reserved, used with permission, 18 Nov 2026): one dark ore block for stone and deepslate, strength 10. Fabric and Forge at 1.20.1, Fabric and NeoForge at 1.21.1, NeoForge on 26.x ---
     public static final OreType DKB_DARK = ore(
@@ -774,19 +780,23 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType T2_ONYX = ore(
             "treasure2_onyx", "treasure2_onyx", null, "treasure2",
             of("treasure2", "onyx_ore"), of("treasure2", "deepslate_onyx_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_RUBY = ore(
             "treasure2_ruby", "treasure2_ruby", null, "treasure2",
             of("treasure2", "ruby_ore"), of("treasure2", "deepslate_ruby_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_SAPPHIRE = ore(
             "treasure2_sapphire", "treasure2_sapphire", null, "treasure2",
             of("treasure2", "sapphire_ore"), of("treasure2", "deepslate_sapphire_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_TOPAZ = ore(
             "treasure2_topaz", "treasure2_topaz", null, "treasure2",
             of("treasure2", "topaz_ore"), of("treasure2", "deepslate_topaz_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
 
     public static final List<OreType> ALL =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -894,6 +904,11 @@ public record OreType(String name, String key, String overlay, String deepslateO
             }
             return cinnabarFamily;
         }
+    }
+
+    /** Block light the counterpart ore gives in this host: 0 but for Mythic Metals' deepslate unobtainium. */
+    public int lightFor(HostStone host) {
+        return "unobtainium".equals(key) && host.tier() == OreTier.DEEPSLATE ? 1 : 0;
     }
 
     /** Experience for this host, honouring a per-tier override. */

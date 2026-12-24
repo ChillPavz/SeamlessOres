@@ -1,6 +1,7 @@
 package com.chillpavz.seamlessores.worldgen.era263;
 
 import com.chillpavz.seamlessores.Constants;
+import com.chillpavz.seamlessores.content.OreVariant;
 import com.chillpavz.seamlessores.worldgen.OreSite;
 import com.chillpavz.seamlessores.worldgen.WorldgenEra;
 import com.google.gson.JsonElement;
@@ -14,7 +15,9 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.RegistryOps;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.levelgen.feature.AbstractOreFeature;
 import net.minecraft.world.level.levelgen.feature.BlockReplacement;
 import net.minecraft.world.level.levelgen.feature.Feature;
@@ -207,5 +210,10 @@ public final class Era263 implements WorldgenEra {
             net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator generator,
             net.minecraft.world.level.block.state.BlockState fallback) {
         return generator.generatorSettings().value().defaultBlock();
+    }
+
+    @Override
+    public Block harvestedOre(OreVariant variant, IntProvider xp, BlockBehaviour.Properties properties) {
+        return new HarvestedOreBlock(variant, xp, properties);
     }
 }

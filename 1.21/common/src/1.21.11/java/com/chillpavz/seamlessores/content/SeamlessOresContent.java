@@ -12,6 +12,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -242,6 +243,17 @@ public final class SeamlessOresContent {
         // Safe here because every block built in this loop is registered immediately, so no
         // unregistered intrusive holder is ever left behind.
         properties.setId(variant.blockKey());
+
+        // Electrodynamics' radioactive ores act on random ticks (SourceBehaviour), which a block has to ask for.
+        if (SourceBehaviour.has(variant.ore(), SourceBehaviour.Hook.RANDOM_TICKS)) {
+            properties.randomTicks();
+        }
+
+        // A modded redstone-like ore copies the iron ore's properties, which know no light: give it redstone ore's 9 while
+        // lit, as its own mod does. EvilCraft's dark ore only sparkles.
+        if (variant.ore().redstoneLike() && variant.ore().requiredModId() != null && !"evilcraft".equals(variant.ore().requiredModId())) {
+            properties.lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 9 : 0);
+        }
 
         return variant.ore().redstoneLike()
                 ? new HostedRedStoneOreBlock(variant.host(), properties)

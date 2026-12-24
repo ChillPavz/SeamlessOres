@@ -6,12 +6,14 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.ArrayList;
@@ -239,17 +241,41 @@ public final class SeamlessOresContent {
         }
         // Light follows the ORE. A vanilla ore's copy carries its own; the vanilla block a modded ore
         // copies does not glow, so an ore that does (Malum's blazing quartz) sets it here.
-        final int light = variant.ore().lightEmission();
+        final int light = variant.ore().lightFor(variant.host());
         if (light > 0) {
             properties.lightLevel(state -> light);
         }
 
-        return variant.ore().redstoneLike()
-                ? new HostedRedStoneOreBlock(variant.host(), properties)
-                : TrapOreBlock.handles(variant.ore())
-                ? new TrapOreBlock(variant, variant.ore().xpFor(variant.host()), properties)
-                : DeepVoidOreBlock.handles(variant.ore())
-                ? new DeepVoidOreBlock(variant, variant.ore().xpFor(variant.host()), properties)
-                : new HostedOreBlock(variant, variant.ore().xpFor(variant.host()), properties);
+        // Electrodynamics' radioactive ores act on random ticks (SourceBehaviour), which a block has to ask for.
+        if (SourceBehaviour.has(variant.ore(), SourceBehaviour.Hook.RANDOM_TICKS)) {
+            properties.randomTicks();
+        }
+
+        final OreType ore = variant.ore();
+        // A modded redstone-like ore copies the iron ore's properties, which know no light: give it redstone ore's 9 while
+        // lit, as its own mod does. EvilCraft's dark ore only sparkles.
+        if (ore.redstoneLike() && ore.requiredModId() != null && !"evilcraft".equals(ore.requiredModId())) {
+            properties.lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 9 : 0);
+        }
+
+        if (ore.redstoneLike()) {
+            return OreGuard.handles(ore) ? new GuardedRedStoneOreBlock(variant, properties)
+                    : new HostedRedStoneOreBlock(variant.host(), properties);
+        }
+        final IntProvider xp = ore.xpFor(variant.host());
+        if (DeepVoidOreBlock.handles(ore)) {
+            return new DeepVoidOreBlock(variant, xp, properties);
+        }
+        if (GatedOreBlock.handles(ore)) {
+            return new GatedOreBlock(variant, xp, properties);
+        }
+        if (OreProcedures.handles(ore)) {
+            return new ProcedureOreBlock(variant, xp, properties);
+        }
+        if (GlowingOreBlock.handles(ore)) {
+            return new GlowingOreBlock(variant, xp, properties);
+        }
+        return OreGuard.handles(ore) ? new GuardedOreBlock(variant, xp, properties)
+                : new HostedOreBlock(variant, xp, properties);
     }
 }

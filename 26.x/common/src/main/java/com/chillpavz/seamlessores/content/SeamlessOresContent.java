@@ -1,17 +1,20 @@
 package com.chillpavz.seamlessores.content;
 
 import com.chillpavz.seamlessores.Constants;
+import com.chillpavz.seamlessores.worldgen.Worldgen;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.ArrayList;
@@ -252,8 +255,24 @@ public final class SeamlessOresContent {
         // unregistered intrusive holder is ever left behind.
         properties.setId(variant.blockKey());
 
-        return variant.ore().redstoneLike()
-                ? new HostedRedStoneOreBlock(variant.host(), properties)
-                : new HostedOreBlock(variant.host(), variant.ore().xpFor(variant.host()), properties);
+        // Light follows the ore; the vanilla block a modded ore copies gives none.
+        final int light = variant.ore().lightFor(variant.host());
+        if (light > 0) {
+            properties.lightLevel(state -> light);
+        }
+
+        // A modded redstone-like ore copies the iron ore's properties, which know no light: give it redstone ore's 9 while
+        // lit, as its own mod does. EvilCraft's dark ore only sparkles.
+        if (variant.ore().redstoneLike() && variant.ore().requiredModId() != null && !"evilcraft".equals(variant.ore().requiredModId())) {
+            properties.lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 9 : 0);
+        }
+
+        if (variant.ore().redstoneLike()) {
+            return new HostedRedStoneOreBlock(variant.host(), properties);
+        }
+        final IntProvider xp = variant.ore().xpFor(variant.host());
+        return SourceBehaviour.has(variant.ore(), SourceBehaviour.Hook.HARVESTED)
+                ? Worldgen.era().harvestedOre(variant, xp, properties)
+                : new HostedOreBlock(variant, xp, properties);
     }
 }

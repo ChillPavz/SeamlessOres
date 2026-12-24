@@ -103,8 +103,8 @@ MOD_JARS = {"create_new_age": CREATE_NEW_AGE_JAR,
             "evilcraft": jar("evilcraft-1.21.11-neoforge-1.2.62-828.jar"),
             "denseores": jar("denseores-1.3.jar"),
             "bronze": jar("bronze-neoforge-2.1.6+1.21.11.jar"),
-            "thesilverage": jar("thesilverage-neoforge-1.21.11-1.4.0.jar"),
-            "theleadage": jar("theleadage-neoforge-1.21.11-1.2.1.jar"),
+            "thesilverage": pick("thesilverage", "1.21.11", "neoforge"),
+            "theleadage": pick("theleadage", "1.21.11", "neoforge"),
             "gemsandcrystals": jar("gemsandcrystals-1.6.0-neoforge+1.21.11-hotfix.1.jar"),
             "simpleores": pick("simpleores", "1.21.11", "neoforge"),
             "electrodynamics": pick("electrodynamics", "1.21.11", "neoforge")}
@@ -1603,7 +1603,8 @@ def _credits():
         info = MODS[mod]
         # A bare "-" for an unstated author. A dash is normally banned from public-facing text, but
         # a column rule / not-applicable marker inside a markdown table is the documented exception.
-        lines.append(f"| {info['display']} | {info['author'] or '-'} | {info['licence']} |")
+        name = f"[{info['display']}]({info['link']})" if info.get("link") else info["display"]
+        lines.append(f"| {name} | {info['author'] or '-'} | {info['licence']} |")
     return lines + [""]
 
 

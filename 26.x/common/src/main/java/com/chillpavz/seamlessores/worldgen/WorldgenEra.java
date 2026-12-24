@@ -1,13 +1,16 @@
 package com.chillpavz.seamlessores.worldgen;
 
+import com.chillpavz.seamlessores.content.OreVariant;
 import com.google.gson.JsonObject;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.ChunkAccess;
 import net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator;
@@ -63,6 +66,12 @@ public interface WorldgenEra {
      * returns null to leave the feature as it is. False when the feature is absent or unchanged.
      */
     boolean rewriteFeature(RegistryAccess registries, Identifier id, UnaryOperator<JsonObject> edit);
+
+    /**
+     * The block of a variant whose source does something of its own when a player harvests it: {@code playerDestroy}
+     * takes a server level and player from 26.3. Asked while blocks register.
+     */
+    Block harvestedOre(OreVariant variant, IntProvider xp, BlockBehaviour.Properties properties);
 
     /** The biome a chunk holds at a quart position: {@code getNoiseBiome} up to 26.3, {@code getBiome} from 26.4. */
     Holder<Biome> chunkBiome(ChunkAccess chunk, int quartX, int quartY, int quartZ);

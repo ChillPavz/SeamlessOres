@@ -286,7 +286,7 @@ PROFILES = {
             "occultism": ("neoforge",),
             "theurgy": ("neoforge",),
             "evilcraft": ("neoforge",),
-            "betternether": ("fabric",),
+            "betternether": ("fabric", "neoforge"),
             "thesilverage": ('fabric', 'neoforge'),
             "theleadage": ('fabric', 'neoforge'),
             "gemsandcrystals": ('fabric', 'neoforge'),
@@ -431,7 +431,7 @@ STONE_MODS = {
     "wilderwild": {"display": "Wilder Wild", "bands": "Fabric 26.1.x to 26.3, NeoForge 26.2 and 26.3"},
     "yungscavebiomes": {"display": "YUNG's Cave Biomes", "bands": "Fabric and NeoForge, 26.1.x"},
     "natures_spirit": {"display": "Nature's Spirit", "bands": "Fabric and NeoForge, 26.1.x"},
-    "betterend": {"display": "BetterEnd", "bands": "Fabric, 26.1.x to 26.3"},
+    "betterend": {"display": "BetterEnd", "bands": "Fabric 26.1.x to 26.4.1, NeoForge 26.3"},
 }
 
 # The ores that get a cinnabar variant, by OVERLAY key: Nether gold is also named "gold", its overlay
@@ -566,9 +566,11 @@ MODS = {
     "simpleores": {"display": "SimpleOres", "category": "simpleores",
                        "licence": "LGPL-3.0", "author": "AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem"},
     "butchery": {"display": "Butchery", "category": "butchery",
-                       "licence": "All Rights Reserved, used with permission", "author": "Jmods"},
+                       "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/butchery", "author": "Jmods"},
     "darkblades": {"display": "DarkBlades", "category": "darkblades",
-                       "licence": "All Rights Reserved, used with permission", "author": "GamerPotion"},
+                       "licence": "All Rights Reserved, used with permission",
+                       "link": "https://modrinth.com/mod/darkblades", "author": "GamerPotion"},
     "treasure2": {"display": "Treasure2", "category": "treasure2",
                        "licence": "OSL-3.0", "author": "gottsch"},
 }
@@ -1178,7 +1180,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "wilderwild": ("fabric", "neoforge"),
     "yungscavebiomes": ('fabric', 'neoforge'),   # YUNG's Cave Biomes: Fabric and NeoForge
     "natures_spirit": ('fabric', 'neoforge'),   # Nature's Spirit: Fabric and NeoForge
-    "betterend": ('fabric',),   # BetterEnd: Fabric
+    "betterend": ('fabric', 'neoforge'),   # BetterEnd: Fabric, and NeoForge at 26.3
     "create": ("fabric",),
     "mythicupgrades": ("fabric", "neoforge"),
     "mythicmetals": ("fabric",),
@@ -1196,7 +1198,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "iceandfire": ("neoforge",),
     "theurgy": ("neoforge",),
     "evilcraft": ("neoforge",),
-    "betternether": ("fabric",),
+    "betternether": ("fabric", "neoforge"),   # NeoForge at 26.3
     "denseores": ("fabric", "neoforge"),
     "railcraft": ('neoforge',),
     "bronze": ('fabric', 'neoforge'),
@@ -1501,12 +1503,6 @@ def generate_json():
             "Ore left bare in a Lush Caves clay floor or moss carpet becomes clay or moss, so a",
         f"text.autoconfig.{MOD_ID}.option.lushCaves.@Tooltip[1]":
             "little ore is removed there. Bone meal on moss works exactly as in vanilla.",
-        f"text.autoconfig.{MOD_ID}.category.client": "Client",
-        f"text.autoconfig.{MOD_ID}.option.showUpdateNote": "One-time update note in chat",
-        f"text.autoconfig.{MOD_ID}.option.showUpdateNote.@Tooltip[0]":
-            "A short note in chat, once, the first time a world is joined after an update that adds",
-        f"text.autoconfig.{MOD_ID}.option.showUpdateNote.@Tooltip[1]":
-            "something new. Turn it off to never see it, for example in a modpack.",
         f"text.autoconfig.{MOD_ID}.option.sulfurCaves": "Sulfur Caves stay bare (removes ore)",
         f"text.autoconfig.{MOD_ID}.option.sulfurCaves.@Tooltip[0]":
             "No ore in or against the sulfur and cinnabar of the Sulfur Caves, including the large",
@@ -2184,7 +2180,8 @@ def _credits():
         info = MODS[mod]
         # A bare "-" for an unstated author. A dash is normally banned from public-facing text, but
         # a column rule / not-applicable marker inside a markdown table is the documented exception.
-        lines.append(f"| {info['display']} | {info['author'] or '-'} | {info['licence']} |")
+        name = f"[{info['display']}]({info['link']})" if info.get("link") else info["display"]
+        lines.append(f"| {name} | {info['author'] or '-'} | {info['licence']} |")
     return lines + [""]
 
 

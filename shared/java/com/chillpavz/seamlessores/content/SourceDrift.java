@@ -10,9 +10,10 @@ import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.TreeMap;
 
 /**
- * Reports, once per game, every variant whose hardness, blast resistance or experience differs from the
+ * Reports, once per game, every variant whose hardness, blast resistance, light or experience differs from the
  * ore it stands in for.
  *
  * <p>Those values are fixed when our blocks are built (from the game's ore, or from the ore mod's jar
@@ -26,7 +27,7 @@ import java.util.Map;
  */
 public final class SourceDrift {
 
-    private static final int SHOWN = 12;
+    private static final int SHOWN = 40;
     private static boolean checked;
 
     private SourceDrift() {
@@ -38,8 +39,10 @@ public final class SourceDrift {
         }
         checked = true;
         final Field xp = xpField();
-        final List<String> drifted = new ArrayList<>();
+        // One entry per source ore, not per variant: an ore has a variant in every stone, and all differ alike.
+        final Map<String, Integer> drifted = new TreeMap<>();
         int compared = 0;
+        int differing = 0;
         for (Map.Entry<OreVariant, Block> entry : SeamlessOresContent.blocks().entrySet()) {
             final Block ours = entry.getValue();
             final Block source = BuiltInRegistries.BLOCK.getOptional(entry.getKey().source()).orElse(null);
@@ -54,24 +57,31 @@ public final class SourceDrift {
             if (ours.getExplosionResistance() != source.getExplosionResistance()) {
                 differences.add("blast resistance " + ours.getExplosionResistance() + " vs " + source.getExplosionResistance());
             }
+            if (ours.defaultBlockState().getLightEmission() != source.defaultBlockState().getLightEmission()) {
+                differences.add("light " + ours.defaultBlockState().getLightEmission() + " vs "
+                        + source.defaultBlockState().getLightEmission());
+            }
             final String ourXp = experience(ours, xp);
             final String sourceXp = experience(source, xp);
-            if (xp != null && !ourXp.equals(sourceXp)) {
+            if (xp != null && readable(source) && !ourXp.equals(sourceXp)) {
                 differences.add("experience " + ourXp + " vs " + sourceXp);
             }
             if (!differences.isEmpty()) {
-                drifted.add(BuiltInRegistries.BLOCK.getKey(ours).getPath() + " (" + String.join(", ", differences)
-                        + " in " + BuiltInRegistries.BLOCK.getKey(source) + ")");
+                differing++;
+                drifted.merge(BuiltInRegistries.BLOCK.getKey(source) + " (" + String.join(", ", differences) + ")", 1,
+                        Integer::sum);
             }
         }
         if (drifted.isEmpty()) {
-            Constants.LOG.info("All {} ore variants match the hardness, blast resistance and experience of their source ore",
+            Constants.LOG.info("All {} ore variants match the hardness, blast resistance, light and experience of their source ore",
                     compared);
             return;
         }
-        Constants.LOG.warn("{} of {} ore variants differ from their source ore, ours first: {}{}",
-                drifted.size(), compared, String.join("; ", drifted.subList(0, Math.min(SHOWN, drifted.size()))),
-                drifted.size() > SHOWN ? "; and " + (drifted.size() - SHOWN) + " more" : "");
+        final List<String> shown = new ArrayList<>();
+        drifted.forEach((ore, variants) -> shown.add(ore + " x" + variants));
+        Constants.LOG.warn("{} of {} ore variants differ from their source ore, ours first: {}{}", differing, compared,
+                String.join("; ", shown.subList(0, Math.min(SHOWN, shown.size()))),
+                shown.size() > SHOWN ? "; and " + (shown.size() - SHOWN) + " more" : "");
     }
 
     /**
@@ -89,6 +99,11 @@ public final class SourceDrift {
         } catch (ReflectiveOperationException | RuntimeException e) {
             return "unreadable";
         }
+    }
+
+    /** A mod's own block class that is no DropExperienceBlock may give experience from code, which says nothing here. */
+    private static boolean readable(Block source) {
+        return source instanceof DropExperienceBlock || source.getClass() == Block.class;
     }
 
     private static Field xpField() {
