@@ -6,7 +6,7 @@ is on the `main` branch.
 
 | | |
 |---|---|
-| Horizon | Made for the 20 December 2026 nightly (`c666da0`), which plays Minecraft 26.3 |
+| Horizon | Made for the 23 December 2026 nightly (`fe2aeab`), which plays Minecraft 26.4.1 |
 | Environment | Client and server |
 | Dependencies | None |
 | Licence | All Rights Reserved, with a written permission for Horizon, see [GRANT.md](GRANT.md) |
@@ -43,13 +43,13 @@ The Java edition's ores and stones of other mods, its thinner copper, and its sm
 
 ## What was tested
 
-On Windows, in single player:
+On Windows, in single player, on Minecraft 26.4.1:
 
 - Every ore: its look from all six sides, and its drops and experience with a pickaxe, with Silk Touch
   and with the wrong tool.
 - Every redstone ore: lighting up when stepped on, clicked and hit, and going out again.
-- Worlds of one seed with and without the mod, in dripstone caves, Lush Caves, Sulfur Caves, basalt
-  deltas and around a bastion. With every setting off, no ore or stone differed.
+- Worlds of one seed with and without the mod, in an area each of Ice Caves, dripstone caves, Lush Caves,
+  Sulfur Caves, basalt deltas and around a bastion. With every setting off, no ore or stone differed.
 - The settings page, with everything off and with everything at its highest.
 - In one game with Ore Detector Reborn, which found all 47 ores.
 

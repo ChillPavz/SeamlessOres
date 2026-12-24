@@ -151,6 +151,7 @@ if 'looks' in PARTS:
     run('fill -8 200 -8 8 200 8 air', 'setblock 0 200 0 barrier', 'item replace entity @s weapon.mainhand with air')
     ctl('options-set', 'tutorialStep', 'none')
     ctl('options-set', 'chatVisibility', 2)  # Messages would lie over the picture.
+    ctl('wait', 40)  # The light of a redstone ore from an earlier part may still be fading.
     seen = {}
     for name, stone, ore, _ in share('looks'):
         for view in VIEWS:
