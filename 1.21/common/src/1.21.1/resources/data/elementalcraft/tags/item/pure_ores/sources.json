@@ -173,6 +173,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_powah_uraninite_poor_ore",
       "required": false
     },

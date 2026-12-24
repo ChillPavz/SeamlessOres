@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_aluminum_ore",
       "required": false
     },

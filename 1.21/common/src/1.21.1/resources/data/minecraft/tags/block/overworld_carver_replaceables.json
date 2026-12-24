@@ -19,6 +19,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_theleadage_lead_ore",
       "required": false
     },
@@ -45,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_theleadage_lead_ore",
       "required": false
     },
@@ -67,6 +75,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_theleadage_lead_ore",
       "required": false
     },
@@ -82,6 +94,10 @@
     },
     {
       "id": "seamlessores:tuff_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -135,6 +151,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_theleadage_lead_ore",
       "required": false
     },
@@ -144,6 +164,10 @@
     },
     {
       "id": "seamlessores:blockus_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -160,6 +184,10 @@
     },
     {
       "id": "seamlessores:blockus_marble_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -183,6 +211,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_bluestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_bluestone_simpleores_mythril_ore",
       "required": false
     },
@@ -196,6 +228,10 @@
     },
     {
       "id": "seamlessores:blockus_viridite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_viridite_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -219,6 +255,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_theleadage_lead_ore",
       "required": false
     },
@@ -236,6 +276,10 @@
     },
     {
       "id": "seamlessores:create_scoria_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -259,6 +303,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_theleadage_lead_ore",
       "required": false
     },
@@ -268,6 +316,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -287,11 +339,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_iron_ore",
       "required": false
     },
     {
       "id": "seamlessores:tfmg_galena_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -307,6 +367,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_theleadage_lead_ore",
       "required": false
     },
@@ -316,6 +380,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -332,6 +400,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -359,6 +431,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_theleadage_lead_ore",
       "required": false
     },
@@ -371,6 +447,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_theleadage_lead_ore",
       "required": false
     },
@@ -380,6 +460,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -408,6 +492,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -443,6 +531,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_larvikite_theleadage_lead_ore",
       "required": false
     },
@@ -452,6 +544,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -471,6 +567,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_theleadage_lead_ore",
       "required": false
     },
@@ -483,11 +583,35 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_theleadage_lead_ore",
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -500,6 +624,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -567,6 +695,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_theleadage_lead_ore",
       "required": false
     },
@@ -591,6 +723,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_theleadage_lead_ore",
       "required": false
     },
@@ -600,6 +736,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -619,6 +759,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_theleadage_lead_ore",
       "required": false
     },
@@ -632,6 +776,10 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -783,6 +931,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_theleadage_lead_ore",
       "required": false
     },
@@ -792,6 +944,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_thesilverage_silver_ore",
       "required": false
     },
     {
@@ -807,6 +963,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_theleadage_lead_ore",
       "required": false
     },
@@ -819,7 +979,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_thesilverage_silver_ore",
       "required": false
     },
     {

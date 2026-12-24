@@ -1001,6 +1001,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_densemekanism_dense_lead_ore",
       "required": false
     },

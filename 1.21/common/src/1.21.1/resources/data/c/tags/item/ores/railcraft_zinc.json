@@ -89,6 +89,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_railcraft_zinc_ore",
       "required": false
     },

@@ -492,6 +492,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

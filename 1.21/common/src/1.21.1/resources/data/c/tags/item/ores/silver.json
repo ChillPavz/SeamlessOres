@@ -929,6 +929,42 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentgems_silver_ore",
       "required": false
     },

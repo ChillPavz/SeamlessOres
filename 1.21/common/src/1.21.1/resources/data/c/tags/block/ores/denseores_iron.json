@@ -97,6 +97,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_iron_ore",
       "required": false
     },

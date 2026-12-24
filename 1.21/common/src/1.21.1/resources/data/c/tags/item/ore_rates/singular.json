@@ -1361,6 +1361,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_cobblemon_dusk_stone_ore",
       "required": false
     },

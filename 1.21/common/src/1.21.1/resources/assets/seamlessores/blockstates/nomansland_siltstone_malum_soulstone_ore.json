@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/nomansland_siltstone_malum_soulstone_ore"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_malum_soulstone_ore_mirrored"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_malum_soulstone_ore",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_malum_soulstone_ore_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

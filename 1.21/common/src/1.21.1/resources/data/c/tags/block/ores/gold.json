@@ -184,6 +184,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
       "required": false
     },

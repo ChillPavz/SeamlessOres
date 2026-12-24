@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mysticalagriculture_inferium_ore",
       "required": false
     },

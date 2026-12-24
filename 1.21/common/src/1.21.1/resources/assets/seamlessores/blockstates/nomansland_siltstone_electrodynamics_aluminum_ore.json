@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/nomansland_siltstone_electrodynamics_aluminum_ore"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_electrodynamics_aluminum_ore_mirrored"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_electrodynamics_aluminum_ore",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_electrodynamics_aluminum_ore_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

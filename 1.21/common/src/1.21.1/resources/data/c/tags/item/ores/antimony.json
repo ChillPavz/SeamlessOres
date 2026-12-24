@@ -93,6 +93,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_modern_industrialization_antimony_ore",
       "required": false
     },

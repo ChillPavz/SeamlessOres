@@ -85,6 +85,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_electrodynamics_silver_ore",
       "required": false
     },

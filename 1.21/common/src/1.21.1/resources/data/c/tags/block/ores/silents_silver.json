@@ -89,6 +89,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_silentgems_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentgems_silver_ore",
       "required": false
     },

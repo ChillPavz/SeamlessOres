@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_nitrate_ore",
       "required": false
     },

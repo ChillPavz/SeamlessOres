@@ -5500,6 +5500,210 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_lignite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_hazennstuff_chlorophyte_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

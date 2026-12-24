@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_hazennstuff_chlorophyte_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_hazennstuff_chlorophyte_ore",
       "required": false
     },

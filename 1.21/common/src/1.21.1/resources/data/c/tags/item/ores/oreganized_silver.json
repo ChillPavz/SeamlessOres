@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_oreganized_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_silver_ore",
       "required": false
     },

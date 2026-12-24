@@ -153,6 +153,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_malum_brilliant_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_malum_soulstone_ore",
       "required": false
     },

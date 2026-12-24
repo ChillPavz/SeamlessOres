@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/nomansland_siltstone_modern_industrialization_antimony_ore"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_modern_industrialization_antimony_ore_mirrored"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_modern_industrialization_antimony_ore",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_modern_industrialization_antimony_ore_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

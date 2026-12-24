@@ -2380,6 +2380,86 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_lignite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

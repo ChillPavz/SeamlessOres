@@ -97,6 +97,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_theleadage_lead_ore",
       "required": false
     },

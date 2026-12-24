@@ -106,7 +106,9 @@ CLASSES = {
     # massive sulphide: TFMG's galena, a lead-zinc ore body as rock
     "SULF": ["tfmg_galena"],
     # black shale and argillite (organic-rich sedimentary pelite): Born in Chaos' black argillite
-    "SHAL": ["born_in_chaos_v1_black_argillite", "regions_unexplored_argillite", "quark_shale"],
+    "SHAL": ["born_in_chaos_v1_black_argillite", "regions_unexplored_argillite", "quark_shale",
+             # No Man's Land's siltstone (owner, 23 Dec 2026): its own coal vein uses it as the rock around the coal
+             "nomansland_siltstone"],
     # serpentinite and the jadeitite / nephrite that forms from it (owner, 21 Oct 2026): EmbellishCraft's jade
     "SERP": ["embellishcraft_jade"],
     # chert and jasper, silica sedimentary (owner, 22 Oct 2026): Quark's jasper. Banded iron formation

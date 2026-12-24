@@ -101,6 +101,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_iceandfire_silver_ore",
       "required": false
     },

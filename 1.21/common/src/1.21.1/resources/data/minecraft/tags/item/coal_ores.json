@@ -30,6 +30,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_coal_ore",
       "required": false
     },
