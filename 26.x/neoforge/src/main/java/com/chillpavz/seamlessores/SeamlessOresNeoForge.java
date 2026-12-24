@@ -61,11 +61,6 @@ public class SeamlessOresNeoForge {
                 level.getServer().execute(() -> RetiredBlocks.convertChunk(level, event.getChunk()));
             }
         });
-
-        // FMLEnvironment.getDist() is a METHOD on 26.x, not a field.
-        if (FMLEnvironment.getDist() == Dist.CLIENT) {
-            SeamlessOresNeoForgeClient.init();
-        }
     }
 
     private void onServerAboutToStart(ServerAboutToStartEvent event) {

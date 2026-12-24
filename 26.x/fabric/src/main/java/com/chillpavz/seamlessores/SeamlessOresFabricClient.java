@@ -1,17 +1,14 @@
 package com.chillpavz.seamlessores;
 
-import com.chillpavz.seamlessores.client.MatrixMessage;
 import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 
 /**
- * Client only. Nothing here touches rendering: the chunk layer is derived from the texture's own alpha
- * from 26.1, so this entrypoint exists for the chat note alone.
+ * Empty on purpose: the older bands need a client entrypoint for their render layers and share one
+ * {@code fabric.mod.json} with this one, which names it. From 26.1 the layer is derived from the texture's own alpha.
  */
 public class SeamlessOresFabricClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        ClientTickEvents.END_CLIENT_TICK.register(MatrixMessage::onClientTick);
     }
 }
