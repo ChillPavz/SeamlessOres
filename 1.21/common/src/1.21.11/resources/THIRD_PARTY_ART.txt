@@ -1,8 +1,8 @@
 Seamless Ores: third-party art
 
-Seamless Ores' code is licensed under PolyForm Shield 1.0.0 (see LICENSE). The ore overlay
+Seamless Ores is All Rights Reserved (see LICENSE). The ore overlay
 textures listed below are derived from other mods' own ore textures. Each stays under the
-licence of the mod it comes from, shown with it; PolyForm Shield does not apply to them.
+licence of the mod it comes from, shown with it; that notice does not apply to them.
 The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.
 
 Bronze by Khazoda, GPL-3.0:
@@ -37,7 +37,7 @@ Dense Ores by NewJumperr, AGPL-3.0 (art, as its Modrinth page):
   assets/seamlessores/textures/block/denseores_nether_quartz_overlay.png
   assets/seamlessores/textures/block/denseores_redstone_overlay.png
 
-Electrodynamics by aurilisdev, skip999, Aurilisdev licence (credit and link):
+Electrodynamics by aurilisdev, skip999, Aurilisdev licence (credit and link): https://www.curseforge.com/minecraft/mc-mods/electrodynamics
   https://www.curseforge.com/minecraft/mc-mods/electrodynamics
   https://modrinth.com/mod/electrodynamics
   assets/seamlessores/textures/block/electrodynamics_aluminum_overlay.png

@@ -12,7 +12,7 @@ surroundings. The Nether variants are the one exception, and they are config gat
 | Minecraft | 1.20 and 1.20.1, one jar per loader |
 | Loaders | Fabric, Forge (the Forge jar also runs on NeoForge), Quilt (untested) |
 | Wiki | https://chillpavz.com/seamless-ores |
-| Licence | PolyForm Shield 1.0.0, see `LICENSE` |
+| Licence | All Rights Reserved, see `LICENSE` |
 
 An original mod. Not a fork or a port of any other project.
 
@@ -2626,7 +2626,7 @@ is theirs and is used under the licence shown:
 
 | Mod | Author | Licence |
 |---|---|---|
-| Born in Chaos | Mongoose_artist | All Rights Reserved, used with permission |
+| [Born in Chaos](https://modrinth.com/mod/borninchaos) | Mongoose_artist | All Rights Reserved, used with permission |
 | Create | - | MIT |
 | Create: New Age | Antarctic Gardens | BSD-3-Clause |
 | Create: TFMG | DrMangoTea, Pepa, Luna | MIT |
@@ -2645,9 +2645,9 @@ is theirs and is used under the licence shown:
 | Occultism | Kli Kli | MIT |
 | Extreme Reactors | ZeroNoRyouki | MIT |
 | Mystical Agriculture | BlakeBr0 | MIT |
-| [Immersive Engineering](https://modrinth.com/mod/immersiveengineering) | BluSunrize, Damien A.W. Hazard | Blu's License of Common Sense |
+| [Immersive Engineering](https://modrinth.com/mod/immersiveengineering) | BluSunrize, Damien A.W. Hazard | Blu's License of Common Sense, used with permission |
 | [Malum](https://modrinth.com/mod/malum) | Sammy Semicolon | All Rights Reserved, used with permission |
-| [Oreganized](https://modrinth.com/mod/oreganized) | Team Galena | MIT code, assets All Rights Reserved |
+| [Oreganized](https://modrinth.com/mod/oreganized) | Team Galena | MIT code, assets All Rights Reserved, used with permission |
 | [Mekanism](https://modrinth.com/mod/mekanism) | Aidan C. Brady | MIT |
 | Cobblemon | The Cobblemon Team | MPL-2.0 |
 | Bigger Reactors | RogueLogix, gizmocodes, Ridanisaurus | LGPL-2.1 |
@@ -2686,20 +2686,20 @@ is theirs and is used under the licence shown:
 | Clutter | EmilSG | MIT |
 | SimpleOres | AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem | LGPL-3.0 |
 | The Deep Void | Sombrius | MIT |
-| Valoria | IriDark | Code GPL-3.0, assets CC BY-NC 4.0, used with permission |
-| Sky's Overworld Netherite | SkyMods | CC BY-NC 3.0, used with permission |
-| Buddycards | Wildcard | All Rights Reserved, used with permission |
-| Butchery | Jmods | All Rights Reserved, used with permission |
-| Create: Love and War | slow_dreamer | All Rights Reserved, used with permission |
-| Create Nuclear | Create Nuclear team | All Rights Reserved, used with permission |
-| DarkBlades | GamerPotion | All Rights Reserved, used with permission |
-| DivineRPG | the DivineRPG team | Custom licence, ore textures used with written permission |
+| [Valoria](https://modrinth.com/mod/valoria) | IriDark | Code GPL-3.0, assets CC BY-NC 4.0, used with permission |
+| [Sky's Overworld Netherite](https://modrinth.com/mod/skys-overworld-netherite) | SkyMods | CC BY-NC 3.0, used with permission |
+| [Buddycards](https://modrinth.com/mod/buddycards) | Wildcard | All Rights Reserved, used with permission |
+| [Butchery](https://modrinth.com/mod/butchery) | Jmods | All Rights Reserved, used with permission |
+| [Create: Love and War](https://modrinth.com/mod/create-love-war) | slow_dreamer | All Rights Reserved, used with permission |
+| [Create Nuclear](https://modrinth.com/mod/createnuclear) | Create Nuclear team | All Rights Reserved, used with permission |
+| [DarkBlades](https://modrinth.com/mod/darkblades) | GamerPotion | All Rights Reserved, used with permission |
+| [DivineRPG](https://modrinth.com/mod/divinerpg) | the DivineRPG team | Custom licence, ore textures used with written permission |
 | [Fossils and Archeology: Revival](https://modrinth.com/mod/fossils-and-archeology-revival) | DDinoDan and the Fossils team | Code MIT, assets All Rights Reserved, used with permission |
-| Samurai Dynasty | VeroxUniverse | LGPL-3.0, used with permission |
-| Survival Instinct | Tohirogosu | Academic Free License 3.0, used with permission |
-| Terramity | Aurukel | All Rights Reserved, used with permission |
-| The Box of Horrors | Kuro Modding | CC BY-NC 3.0, used with permission |
-| Armageddon | choup | Academic Free License 3.0, used with permission |
+| [Samurai Dynasty](https://modrinth.com/mod/epic-samurais) | VeroxUniverse | LGPL-3.0, used with permission |
+| [Survival Instinct](https://modrinth.com/mod/survival-instinct) | Tohirogosu | Academic Free License 3.0, used with permission |
+| [Terramity](https://modrinth.com/mod/terramity) | Aurukel | All Rights Reserved, used with permission |
+| [The Box of Horrors](https://modrinth.com/mod/the-box-of-horrors) | Kuro Modding | CC BY-NC 3.0, used with permission |
+| [Armageddon](https://modrinth.com/mod/armageddon) | choup | Academic Free License 3.0, used with permission |
 <!-- END GENERATED credits -->
 
 The Immersive Engineering variants (aluminum, lead, nickel, silver and uranium) are derived from

@@ -1,8 +1,8 @@
 Seamless Ores: third-party art
 
-Seamless Ores' code is licensed under PolyForm Shield 1.0.0 (see LICENSE). The ore overlay
+Seamless Ores is All Rights Reserved (see LICENSE). The ore overlay
 textures listed below are derived from other mods' own ore textures. Each stays under the
-licence of the mod it comes from, shown with it; PolyForm Shield does not apply to them.
+licence of the mod it comes from, shown with it; that notice does not apply to them.
 The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.
 
 BetterNether by quiqueck, paulevs, MIT:
@@ -12,7 +12,7 @@ BetterNether by quiqueck, paulevs, MIT:
 Bronze by Khazoda, GPL-3.0:
   assets/seamlessores/textures/block/bronze_tin_overlay.png
 
-Butchery by Jmods, All Rights Reserved, used with permission:
+Butchery by Jmods, All Rights Reserved, used with permission: https://modrinth.com/mod/butchery
   assets/seamlessores/textures/block/butchery_sulfur_overlay.png
 
 Create, MIT:
@@ -25,7 +25,7 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
   assets/seamlessores/textures/block/lead_overlay.png
   assets/seamlessores/textures/block/lithium_overlay.png
 
-DarkBlades by GamerPotion, All Rights Reserved, used with permission:
+DarkBlades by GamerPotion, All Rights Reserved, used with permission: https://modrinth.com/mod/darkblades
   assets/seamlessores/textures/block/darkblades_dark_overlay.png
 
 Dense Mekanism, MIT:

@@ -12,7 +12,7 @@ surroundings. The Nether variants are the one exception, and they are config gat
 | Minecraft | 1.21.11 |
 | Loaders | Fabric, NeoForge, Quilt (untested) |
 | Wiki | https://chillpavz.com/seamless-ores |
-| Licence | PolyForm Shield 1.0.0, see `LICENSE` |
+| Licence | All Rights Reserved, see `LICENSE` |
 
 An original mod. Not a fork or a port of any other project.
 
@@ -611,7 +611,7 @@ is theirs and is used under the licence shown:
 | The Lead Age | PhantomWing | MIT |
 | Gems and Crystals | Coliwogg | MIT |
 | SimpleOres | AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem | LGPL-3.0 |
-| Electrodynamics | aurilisdev, skip999 | Aurilisdev licence (credit and link) |
+| [Electrodynamics](https://www.curseforge.com/minecraft/mc-mods/electrodynamics) | aurilisdev, skip999 | Aurilisdev licence (credit and link) |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.

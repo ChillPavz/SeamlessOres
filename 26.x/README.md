@@ -18,7 +18,7 @@ up).
 | Minecraft | 26.1, 26.1.1, 26.1.2, 26.2 and 26.3, one jar per loader |
 | Loaders | Fabric, NeoForge, Quilt (untested) |
 | Wiki | https://chillpavz.com/seamless-ores |
-| Licence | PolyForm Shield 1.0.0, see `LICENSE` |
+| Licence | All Rights Reserved, see `LICENSE` |
 
 An original mod. Not a fork or a port of any other project.
 
@@ -349,7 +349,7 @@ your loader at your Minecraft version:
 | 26.2 | Fabric | 161 | BetterNether, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
 | 26.2 | NeoForge | 168 | DarkBlades, Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
 | 26.3 | Fabric | 125 | BetterNether, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
-| 26.3 | NeoForge | 111 | DarkBlades, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, SimpleOres, The Lead Age, The Silver Age, Theurgy |
+| 26.3 | NeoForge | 115 | BetterNether, DarkBlades, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, SimpleOres, The Lead Age, The Silver Age, Theurgy |
 | 26.4 | Fabric | 84 | Energized Power, Tech Reborn |
 | 26.4 | NeoForge | 48 | Energized Power |
 
@@ -756,7 +756,7 @@ Stones: Chert `natures_spirit_chert`, Travertine `natures_spirit_travertine`, Wh
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Chert |
 | Tin | `bronze_tin` | Bronze `bronze` | Travertine, White Chalk |
 
-**BetterEnd, requires `betterend`** (Fabric, 26.1.x to 26.3)
+**BetterEnd, requires `betterend`** (Fabric 26.1.x to 26.4.1, NeoForge 26.3)
 
 Stones: Flavolite `betterend_flavolite`, Violecite `betterend_violecite`, Sulphuric Rock `betterend_sulphuric_rock`, Brimstone `betterend_brimstone`, Umbralith `betterend_umbralith`, Azure Jadestone `betterend_azure_jadestone`, Sandy Jadestone `betterend_sandy_jadestone`, Virid Jadestone `betterend_virid_jadestone`
 
@@ -908,8 +908,8 @@ is theirs and is used under the licence shown:
 | Gems and Crystals | Coliwogg | MIT |
 | Stellaris | Exodus Studio | MIT |
 | SimpleOres | AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem | LGPL-3.0 |
-| Butchery | Jmods | All Rights Reserved, used with permission |
-| DarkBlades | GamerPotion | All Rights Reserved, used with permission |
+| [Butchery](https://modrinth.com/mod/butchery) | Jmods | All Rights Reserved, used with permission |
+| [DarkBlades](https://modrinth.com/mod/darkblades) | GamerPotion | All Rights Reserved, used with permission |
 | Treasure2 | gottsch | OSL-3.0 |
 <!-- END GENERATED credits -->
 

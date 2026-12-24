@@ -68,7 +68,7 @@ each folder's `tools/generate_assets.py`. Jars land in each loader's `build/libs
 
 Used with their authors' permission: [Armageddon](https://modrinth.com/mod/armageddon), [Born in Chaos](https://modrinth.com/mod/borninchaos), [The Box of Horrors](https://modrinth.com/mod/the-box-of-horrors), [Buddycards](https://modrinth.com/mod/buddycards), [Butchery](https://modrinth.com/mod/butchery), [Create Nuclear](https://modrinth.com/mod/createnuclear), [Create: Love and War](https://modrinth.com/mod/create-love-war), [DarkBlades](https://modrinth.com/mod/darkblades), [DivineRPG](https://modrinth.com/mod/divinerpg), [Fossils and Archeology: Revival](https://modrinth.com/mod/fossils-and-archeology-revival), [Immersive Engineering](https://modrinth.com/mod/immersiveengineering), [Malum](https://modrinth.com/mod/malum), [Oreganized](https://modrinth.com/mod/oreganized), [Samurai Dynasty](https://modrinth.com/mod/epic-samurais), [Sky's Overworld Netherite](https://modrinth.com/mod/skys-overworld-netherite), [Survival Instinct](https://modrinth.com/mod/survival-instinct), [Terramity](https://modrinth.com/mod/terramity) and [Valoria](https://modrinth.com/mod/valoria).
 
-PolyForm Shield 1.0.0, see `LICENSE`. Every overlay derived from another mod's ore textures is credited,
+All Rights Reserved, see `LICENSE`. An unmodified build may go into any modpack without asking. Every overlay derived from another mod's ore textures is credited,
 with that mod's authors and licence, in each version's README and in the `THIRD_PARTY_ART.txt` every jar
 carries.
 

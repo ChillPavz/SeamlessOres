@@ -195,15 +195,18 @@ def write_art_notice(path, ore_defs, mods):
             if key and key not in vanilla and key in used:
                 by_mod.setdefault(mod, set()).add(f"assets/{MOD_ID}/textures/block/{key}_overlay.png")
     lines = ["Seamless Ores: third-party art", "",
-             "Seamless Ores' code is licensed under PolyForm Shield 1.0.0 (see LICENSE). The ore overlay",
+             "Seamless Ores is All Rights Reserved (see LICENSE). The ore overlay",
              "textures listed below are derived from other mods' own ore textures. Each stays under the",
-             "licence of the mod it comes from, shown with it; PolyForm Shield does not apply to them.",
+             "licence of the mod it comes from, shown with it; that notice does not apply to them.",
              "The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.",
              ""]
     for mod in sorted(by_mod, key=lambda m: mods[m]["display"].lower()):
         info = mods[mod]
         author = f" by {info['author']}" if info.get("author") and info["author"] != "-" else ""
-        lines.append(f"{info['display']}{author}, {info['licence']}:")
+        # An author who gave permission was promised a credit with a link; no link, no build.
+        if "permission" in info["licence"].lower() and not info.get("link"):
+            raise SystemExit(f"{info['display']}: used with permission but has no link in MODS")
+        lines.append(f"{info['display']}{author}, {info['licence']}:" + (f" {info['link']}" if info.get("link") else ""))
         lines += [f"  {link}" for link in info.get("notice_links", ())]   # a licence that asks for its page
         lines += [f"  {f}" for f in sorted(by_mod[mod])]
         lines.append("")

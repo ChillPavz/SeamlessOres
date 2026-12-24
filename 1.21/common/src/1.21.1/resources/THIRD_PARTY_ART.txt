@@ -1,14 +1,14 @@
 Seamless Ores: third-party art
 
-Seamless Ores' code is licensed under PolyForm Shield 1.0.0 (see LICENSE). The ore overlay
+Seamless Ores is All Rights Reserved (see LICENSE). The ore overlay
 textures listed below are derived from other mods' own ore textures. Each stays under the
-licence of the mod it comes from, shown with it; PolyForm Shield does not apply to them.
+licence of the mod it comes from, shown with it; that notice does not apply to them.
 The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.
 
 Actually Additions by Ellpeck, MIT:
   assets/seamlessores/textures/block/black_quartz_overlay.png
 
-Armageddon by choup, Academic Free License 3.0, used with permission:
+Armageddon by choup, Academic Free License 3.0, used with permission: https://modrinth.com/mod/armageddon
   assets/seamlessores/textures/block/armageddon_voiderite_overlay.png
 
 Basic Nether Ores by cScotPlay, MIT:
@@ -24,10 +24,10 @@ BetterNether by quiqueck, paulevs, MIT:
 Bronze by Khazoda, GPL-3.0:
   assets/seamlessores/textures/block/bronze_tin_overlay.png
 
-Buddycards by Wildcard, All Rights Reserved, used with permission:
+Buddycards by Wildcard, All Rights Reserved, used with permission: https://modrinth.com/mod/buddycards
   assets/seamlessores/textures/block/buddycards_luminis_overlay.png
 
-Butchery by Jmods, All Rights Reserved, used with permission:
+Butchery by Jmods, All Rights Reserved, used with permission: https://modrinth.com/mod/butchery
   assets/seamlessores/textures/block/butchery_sulfur_overlay.png
 
 Clutter by EmilSG, MIT:
@@ -60,6 +60,8 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/dusk_stone_minecraft_blackstone_end_overlay.png
   assets/seamlessores/textures/block/dusk_stone_minecraft_blackstone_overlay.png
   assets/seamlessores/textures/block/dusk_stone_minecraft_smooth_basalt_overlay.png
+  assets/seamlessores/textures/block/dusk_stone_nomansland_siltstone_mirrored_overlay.png
+  assets/seamlessores/textures/block/dusk_stone_nomansland_siltstone_overlay.png
   assets/seamlessores/textures/block/dusk_stone_promenade_asphalt_overlay.png
   assets/seamlessores/textures/block/dusk_stone_quark_shale_overlay.png
   assets/seamlessores/textures/block/dusk_stone_regions_unexplored_argillite_mirrored_overlay.png
@@ -135,6 +137,8 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/leaf_stone_meadow_limestone_overlay.png
   assets/seamlessores/textures/block/leaf_stone_natures_spirit_travertine_overlay.png
   assets/seamlessores/textures/block/leaf_stone_natures_spirit_white_chalk_overlay.png
+  assets/seamlessores/textures/block/leaf_stone_nomansland_siltstone_mirrored_overlay.png
+  assets/seamlessores/textures/block/leaf_stone_nomansland_siltstone_overlay.png
   assets/seamlessores/textures/block/leaf_stone_promenade_asphalt_overlay.png
   assets/seamlessores/textures/block/leaf_stone_quark_limestone_overlay.png
   assets/seamlessores/textures/block/leaf_stone_quark_shale_overlay.png
@@ -245,7 +249,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
 Create, MIT:
   assets/seamlessores/textures/block/zinc_overlay.png
 
-Create Nuclear by Create Nuclear team, All Rights Reserved, used with permission:
+Create Nuclear by Create Nuclear team, All Rights Reserved, used with permission: https://modrinth.com/mod/createnuclear
   assets/seamlessores/textures/block/createnuclear_lead_overlay.png
   assets/seamlessores/textures/block/createnuclear_nitrate_overlay.png
   assets/seamlessores/textures/block/createnuclear_thorium_overlay.png
@@ -267,7 +271,7 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
   assets/seamlessores/textures/block/lithium_overlay.png
   assets/seamlessores/textures/block/nickel_overlay.png
 
-DarkBlades by GamerPotion, All Rights Reserved, used with permission:
+DarkBlades by GamerPotion, All Rights Reserved, used with permission: https://modrinth.com/mod/darkblades
   assets/seamlessores/textures/block/darkblades_dark_overlay.png
 
 Dense Mekanism, MIT:
@@ -291,7 +295,7 @@ Dense Ores by NewJumperr, AGPL-3.0 (art, as its Modrinth page):
   assets/seamlessores/textures/block/denseores_nether_quartz_overlay.png
   assets/seamlessores/textures/block/denseores_redstone_overlay.png
 
-DivineRPG by the DivineRPG team, Custom licence, ore textures used with written permission:
+DivineRPG by the DivineRPG team, Custom licence, ore textures used with written permission: https://modrinth.com/mod/divinerpg
   assets/seamlessores/textures/block/divinerpg_arlemite_deepslate_overlay.png
   assets/seamlessores/textures/block/divinerpg_arlemite_overlay.png
   assets/seamlessores/textures/block/divinerpg_bloodgem_overlay.png
@@ -301,7 +305,7 @@ DivineRPG by the DivineRPG team, Custom licence, ore textures used with written 
   assets/seamlessores/textures/block/divinerpg_rupee_overlay.png
   assets/seamlessores/textures/block/divinerpg_torridite_overlay.png
 
-Electrodynamics by Sebastian Siljuholtet Johansen (aurilisdev), skip999, Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page:
+Electrodynamics by Sebastian Siljuholtet Johansen (aurilisdev), skip999, Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page: https://www.curseforge.com/minecraft/mc-mods/electrodynamics
   https://www.curseforge.com/minecraft/mc-mods/electrodynamics
   https://modrinth.com/mod/electrodynamics
   assets/seamlessores/textures/block/electrodynamics_aluminum_overlay.png
@@ -362,19 +366,19 @@ Ice and Fire by Alexthe666, the Community Edition by IAFEnvoy, LGPL-3.0:
   assets/seamlessores/textures/block/iceandfire_sapphire_overlay.png
   assets/seamlessores/textures/block/iceandfire_silver_overlay.png
 
-Immersive Engineering by BluSunrize, Damien A.W. Hazard, Blu's License of Common Sense:
+Immersive Engineering by BluSunrize, Damien A.W. Hazard, Blu's License of Common Sense, used with permission: https://modrinth.com/mod/immersiveengineering
   assets/seamlessores/textures/block/ie_aluminum_overlay.png
   assets/seamlessores/textures/block/ie_lead_overlay.png
   assets/seamlessores/textures/block/ie_silver_overlay.png
   assets/seamlessores/textures/block/ie_uranium_overlay.png
 
-Malum by Sammy Semicolon, All Rights Reserved, used with permission:
+Malum by Sammy Semicolon, All Rights Reserved, used with permission: https://modrinth.com/mod/malum
   assets/seamlessores/textures/block/blazing_quartz_overlay.png
   assets/seamlessores/textures/block/brilliant_overlay.png
   assets/seamlessores/textures/block/natural_quartz_overlay.png
   assets/seamlessores/textures/block/soulstone_overlay.png
 
-Mekanism by Aidan C. Brady, MIT:
+Mekanism by Aidan C. Brady, MIT: https://modrinth.com/mod/mekanism
   assets/seamlessores/textures/block/mek_fluorite_overlay.png
   assets/seamlessores/textures/block/mek_lead_overlay.png
   assets/seamlessores/textures/block/mek_tin_overlay.png
@@ -434,7 +438,7 @@ Mythic Upgrades by TriQue, MIT:
 Occultism by Kli Kli, MIT:
   assets/seamlessores/textures/block/occultism_silver_overlay.png
 
-Oreganized by Team Galena, MIT code, assets All Rights Reserved:
+Oreganized by Team Galena, MIT code, assets All Rights Reserved, used with permission: https://modrinth.com/mod/oreganized
   assets/seamlessores/textures/block/oreganized_lead_overlay.png
   assets/seamlessores/textures/block/oreganized_silver_overlay.png
 
@@ -467,7 +471,7 @@ Railcraft Reborn by Sm0keySa1m0n, Edivad99, Railcraft Reborn License:
 RFTools Base by McJty, MIT:
   assets/seamlessores/textures/block/dimensional_shard_overlay.png
 
-Samurai Dynasty by VeroxUniverse, LGPL-3.0, used with permission:
+Samurai Dynasty by VeroxUniverse, LGPL-3.0, used with permission: https://modrinth.com/mod/epic-samurais
   assets/seamlessores/textures/block/samurai_dynasty_jade_overlay.png
 
 Silent Gear by SilentChaos512, MIT:
@@ -518,7 +522,7 @@ SimpleOres by AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem, LGPL-3.0:
   assets/seamlessores/textures/block/simpleores_onyx_overlay.png
   assets/seamlessores/textures/block/simpleores_tin_overlay.png
 
-Sky's Overworld Netherite by SkyMods, CC BY-NC 3.0, used with permission:
+Sky's Overworld Netherite by SkyMods, CC BY-NC 3.0, used with permission: https://modrinth.com/mod/skys-overworld-netherite
   assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_overlay.png
   assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_top_overlay.png
 
