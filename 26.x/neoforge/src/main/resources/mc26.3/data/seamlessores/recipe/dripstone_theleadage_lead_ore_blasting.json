@@ -15,7 +15,7 @@
     }
   ],
   "type": "minecraft:blasting",
-  "cookingtime": 100,
+  "cookingtime": 200,
   "experience": 0.7,
   "ingredient": "seamlessores:dripstone_theleadage_lead_ore",
   "result": {

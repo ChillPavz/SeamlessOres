@@ -15,7 +15,7 @@
     }
   ],
   "type": "minecraft:blasting",
-  "cookingtime": 100,
+  "cookingtime": 200,
   "experience": 0.7,
   "ingredient": "seamlessores:andesite_theleadage_lead_ore",
   "result": {

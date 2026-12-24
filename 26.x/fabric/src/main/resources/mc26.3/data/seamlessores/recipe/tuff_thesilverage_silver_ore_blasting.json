@@ -15,7 +15,7 @@
     }
   ],
   "type": "minecraft:blasting",
-  "cookingtime": 100,
+  "cookingtime": 200,
   "experience": 1.0,
   "ingredient": "seamlessores:tuff_thesilverage_silver_ore",
   "result": {
