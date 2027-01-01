@@ -4,6 +4,8 @@ import com.chillpavz.seamlessores.Constants;
 import com.chillpavz.seamlessores.SeamlessOresConfig;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
+import net.minecraft.core.RegistryAccess;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.BiomeGenerationSettings;
@@ -112,6 +114,28 @@ public final class CopperDensityInjector {
             }
         }
 
+        if (changed > 0) {
+            ranAtLeastOnce = true;
+            Constants.LOG.info("Worldgen: thinned {} copper feature(s)", changed);
+        }
+    }
+
+    /**
+     * Thins copper at the start of a DEDICATED server.
+     *
+     * <p>Only the client calls {@code ChunkGenerator.validate()}, where it opens or creates a world, so on a
+     * dedicated server {@link #thinBeforeFeatureTable} never runs. There the feature-order table is built at the
+     * first chunk decoration, always after the server-start hook, so rebinding from that hook is safe.
+     * <b>Never call this in single player:</b> the table stands by then, and decoration dies on an index of -1.
+     */
+    public static void thinOnDedicatedServer(RegistryAccess registries) {
+        int changed = 0;
+        // The registry, not each biome's list: every biome reads its features through these same holders.
+        for (Holder.Reference<PlacedFeature> holder : registries.registryOrThrow(Registries.PLACED_FEATURE).holders().toList()) {
+            if (thin(holder)) {
+                changed++;
+            }
+        }
         if (changed > 0) {
             ranAtLeastOnce = true;
             Constants.LOG.info("Worldgen: thinned {} copper feature(s)", changed);

@@ -63,7 +63,7 @@ public class SeamlessOresNeoForge {
 
     private void onServerAboutToStart(ServerAboutToStartEvent event) {
 
-        Worldgen.onServerStarting(event.getServer().registryAccess());
+        Worldgen.onServerStarting(event.getServer().registryAccess(), event.getServer().isDedicatedServer());
     }
 
     private void onRegister(RegisterEvent event) {

@@ -18,7 +18,7 @@ public final class Worldgen {
     }
 
     /** The ore targets (both sides), the large veins, the dripstone shell swap and the Lush Caves patches. */
-    public static void onServerStarting(RegistryAccess registries) {
+    public static void onServerStarting(RegistryAccess registries, boolean dedicatedServer) {
         // Hardness, blast resistance and experience are fixed when our blocks are built: say so once if a
         // source ore has since changed (a mod update, a modpack script).
         run("Source drift", SourceDrift::check);
@@ -26,11 +26,14 @@ public final class Worldgen {
         run("Sulfur Caves", () -> SulfurCaves.prepare(registries));
         run(OreSideInjector.NAME, () -> OreSideInjector.inject(registries, ERA));
         run(StoneSideInjector.NAME, () -> StoneSideInjector.inject(registries, ERA));
-        // Copper is thinned separately, and NOT from here. It edits placement COUNTS by rebinding a
-        // placed feature to a new instance, which has to happen before ChunkGenerator builds its
-        // feature-order table or chunk decoration dies on an index of -1. It therefore runs from
-        // ChunkGeneratorMixin at the head of validate(); this only reports a thinning that should have
-        // happened and did not. See CopperDensityInjector and ChunkGeneratorMixin.
+        // Copper is thinned separately. It edits placement COUNTS by rebinding a placed feature to a new
+        // instance, which has to happen before ChunkGenerator builds its feature-order table or chunk
+        // decoration dies on an index of -1. In single player that is ChunkGeneratorMixin, at the head of
+        // validate(), and NOT here; a dedicated server never calls validate() and builds the table later,
+        // so there it is here. Then a thinning that should have happened and did not is reported.
+        if (dedicatedServer) {
+            run("Copper", () -> CopperDensityInjector.thinOnDedicatedServer(registries));
+        }
         CopperDensityInjector.warnIfNeverRan();
         // The large copper and iron veins come from OreVeinifier during noise generation, invisible to
         // the ore features.
