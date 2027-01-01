@@ -225,6 +225,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },

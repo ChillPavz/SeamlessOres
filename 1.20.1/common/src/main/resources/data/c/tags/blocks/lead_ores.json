@@ -293,6 +293,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_techreborn_lead_ore",
       "required": false
     },

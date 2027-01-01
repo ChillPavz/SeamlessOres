@@ -117,6 +117,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_iceandfire_sapphire_ore",
       "required": false
     },

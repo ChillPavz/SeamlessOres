@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_densemekanism_dense_tin_ore",
       "required": false
     },

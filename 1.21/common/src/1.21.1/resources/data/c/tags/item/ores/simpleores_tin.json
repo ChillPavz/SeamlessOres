@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_simpleores_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_simpleores_tin_ore",
       "required": false
     },

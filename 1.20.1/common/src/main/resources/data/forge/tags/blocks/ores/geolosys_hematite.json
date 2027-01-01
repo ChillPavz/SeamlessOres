@@ -73,6 +73,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_hematite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_geolosys_hematite_ore",
       "required": false
     },

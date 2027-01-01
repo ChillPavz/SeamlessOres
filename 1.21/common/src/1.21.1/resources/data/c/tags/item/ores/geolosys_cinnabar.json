@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_geolosys_cinnabar_ore",
       "required": false
     }

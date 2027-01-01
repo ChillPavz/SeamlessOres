@@ -589,6 +589,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_electrodynamics_silver_ore",
       "required": false
     },

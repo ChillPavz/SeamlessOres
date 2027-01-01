@@ -270,6 +270,10 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean primalmagickMarble = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean betterendFlavolite = false;
 
     @ConfigEntry.Category("modded_stones")
@@ -657,6 +661,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("natures_spirit_travertine", naturesSpiritTravertine);
         values.hosts.put("natures_spirit_white_chalk", naturesSpiritWhiteChalk);
         values.hosts.put("natures_spirit_pink_sandstone", naturesSpiritPinkSandstone);
+        values.hosts.put("primalmagick_marble", primalmagickMarble);
         values.hosts.put("betterend_flavolite", betterendFlavolite);
         values.hosts.put("betterend_violecite", betterendViolecite);
         values.hosts.put("betterend_sulphuric_rock", betterendSulphuricRock);

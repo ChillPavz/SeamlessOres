@@ -309,6 +309,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_energizedpower_tin_ore",
       "required": false
     },

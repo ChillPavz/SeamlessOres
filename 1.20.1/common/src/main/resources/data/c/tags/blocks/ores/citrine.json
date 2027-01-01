@@ -101,6 +101,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mythicupgrades_citrine_ore",
       "required": false
     },

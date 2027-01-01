@@ -2261,6 +2261,90 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_garnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_flavolite_mythicupgrades_ametrine_ore",
       "required": false
     },

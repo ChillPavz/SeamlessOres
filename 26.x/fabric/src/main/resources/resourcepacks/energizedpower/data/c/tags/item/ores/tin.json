@@ -31,6 +31,10 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_energizedpower_tin_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_energizedpower_tin_ore",
+      "required": false
     }
   ]
 }

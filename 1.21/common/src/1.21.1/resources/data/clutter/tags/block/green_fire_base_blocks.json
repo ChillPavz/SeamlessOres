@@ -130,6 +130,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

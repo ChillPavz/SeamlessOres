@@ -39,6 +39,10 @@
     {
       "id": "seamlessores:natures_spirit_chert_silentgems_silver_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_silver_ore",
+      "required": false
     }
   ]
 }

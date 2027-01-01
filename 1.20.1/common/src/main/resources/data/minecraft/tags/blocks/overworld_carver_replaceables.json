@@ -707,6 +707,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

@@ -43,6 +43,10 @@
     {
       "id": "seamlessores:natures_spirit_chert_allomancy_silver_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_silver_ore",
+      "required": false
     }
   ]
 }

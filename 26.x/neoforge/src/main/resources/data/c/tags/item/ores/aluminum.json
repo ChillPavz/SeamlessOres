@@ -107,6 +107,14 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_aluminum_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_aluminum_ore",
+      "required": false
     }
   ]
 }

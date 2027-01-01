@@ -445,6 +445,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

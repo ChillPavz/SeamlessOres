@@ -210,6 +210,14 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_coal_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_emerald_ore",
+      "required": false
     }
   ]
 }

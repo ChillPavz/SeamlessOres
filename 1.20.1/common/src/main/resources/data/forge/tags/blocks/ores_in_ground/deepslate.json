@@ -1973,6 +1973,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

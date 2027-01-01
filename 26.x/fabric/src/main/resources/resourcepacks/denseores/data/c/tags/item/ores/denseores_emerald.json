@@ -43,6 +43,10 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_denseores_dense_emerald_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_emerald_ore",
+      "required": false
     }
   ]
 }

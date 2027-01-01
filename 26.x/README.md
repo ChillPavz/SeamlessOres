@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**1220 blocks** in the `seamlessores` namespace.
+**1268 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -497,7 +497,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**807 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**855 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, every 26.x version, both loaders)
 
@@ -1034,6 +1034,61 @@ Stones: Chert `natures_spirit_chert`, Travertine `natures_spirit_travertine`, Wh
 | Citrine | `crystals_overhauled_citrine` | Crystals Overhauled `crystals_overhauled` | Chert |
 | Malachite | `crystals_overhauled_malachite` | Crystals Overhauled `crystals_overhauled` | Chert |
 
+**Primal Magick, requires `primalmagick`** (NeoForge, 26.1.x)
+
+Stones: Marble `primalmagick_marble`
+
+| Ore | `<ore>` | Also requires | In |
+|---|---|---|---|
+| Iron | `iron` |  | Marble |
+| Copper | `copper` |  | Marble |
+| Gold | `gold` |  | Marble |
+| Lapis Lazuli | `lapis` |  | Marble |
+| Emerald | `emerald` |  | Marble |
+| Garnet | `garnet` | Silent's Gems `silentgems` | Marble |
+| Ruby | `silents_ruby` | Silent's Gems `silentgems` | Marble |
+| Sapphire | `silents_sapphire` | Silent's Gems `silentgems` | Marble |
+| Silver | `silents_silver` | Silent's Gems `silentgems` | Marble |
+| Uraninite | `uraninite` | Powah `powah` | Marble |
+| Uraninite Poor | `uraninite_poor` | Powah `powah` | Marble |
+| Uraninite Dense | `uraninite_dense` | Powah `powah` | Marble |
+| Tin | `energized_tin` | Energized Power `energizedpower` | Marble |
+| Silver | `occultism_silver` | Occultism `occultism` | Marble |
+| Sapphire | `iceandfire_sapphire` | Ice and Fire `iceandfire` | Marble |
+| Silver | `iceandfire_silver` | Ice and Fire `iceandfire` | Marble |
+| Dense Copper | `denseores_copper` | Dense Ores `denseores` | Marble |
+| Dense Iron | `denseores_iron` | Dense Ores `denseores` | Marble |
+| Dense Lapis Lazuli | `denseores_lapis` | Dense Ores `denseores` | Marble |
+| Dense Emerald | `denseores_emerald` | Dense Ores `denseores` | Marble |
+| Lead | `railcraft_lead` | Railcraft Reborn `railcraft` | Marble |
+| Silver | `railcraft_silver` | Railcraft Reborn `railcraft` | Marble |
+| Tin | `railcraft_tin` | Railcraft Reborn `railcraft` | Marble |
+| Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Marble |
+| Tin | `bronze_tin` | Bronze `bronze` | Marble |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Marble |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Marble |
+| Tin | `simpleores_tin` | SimpleOres `simpleores` | Marble |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Marble |
+| Ruby | `treasure2_ruby` | Treasure2 `treasure2` | Marble |
+| Sapphire | `treasure2_sapphire` | Treasure2 `treasure2` | Marble |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Marble |
+| Fluorite | `electrodynamics_fluorite` | Electrodynamics `electrodynamics` | Marble |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Marble |
+| Molybdenum | `electrodynamics_molybdenum` | Electrodynamics `electrodynamics` | Marble |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Marble |
+| Tin | `electrodynamics_tin` | Electrodynamics `electrodynamics` | Marble |
+| Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Marble |
+| Silver | `werewolves_silver` | Werewolves: Become a Beast `werewolves` | Marble |
+| Aluminum | `allomancy_aluminum` | Allomancy `allomancy` | Marble |
+| Cadmium | `allomancy_cadmium` | Allomancy `allomancy` | Marble |
+| Lead | `allomancy_lead` | Allomancy `allomancy` | Marble |
+| Silver | `allomancy_silver` | Allomancy `allomancy` | Marble |
+| Tin | `allomancy_tin` | Allomancy `allomancy` | Marble |
+| Zinc | `allomancy_zinc` | Allomancy `allomancy` | Marble |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Marble |
+| Citrine | `crystals_overhauled_citrine` | Crystals Overhauled `crystals_overhauled` | Marble |
+| Malachite | `crystals_overhauled_malachite` | Crystals Overhauled `crystals_overhauled` | Marble |
+
 **BetterEnd, requires `betterend`** (Fabric 26.1.x to 26.4.1, NeoForge 26.3)
 
 Stones: Flavolite `betterend_flavolite`, Violecite `betterend_violecite`, Sulphuric Rock `betterend_sulphuric_rock`, Brimstone `betterend_brimstone`, Umbralith `betterend_umbralith`, Azure Jadestone `betterend_azure_jadestone`, Sandy Jadestone `betterend_sandy_jadestone`, Virid Jadestone `betterend_virid_jadestone`
@@ -1068,7 +1123,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 1220 blocks takes **182 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 1268 blocks takes **182 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png

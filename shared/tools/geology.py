@@ -152,7 +152,9 @@ CLASSES = {
     "ASPH": ["promenade_asphalt", "tfmg_lignite"],
     "MARB": ["blockus_marble", "embellishcraft_marble",
              # Blue Power's marble (1 Jan 2027)
-             "bluepower_marble"],
+             "bluepower_marble",
+             # Primal Magick's marble, under its older and its newer id (1 Jan 2027)
+             "primalmagick_marble_raw", "primalmagick_marble"],
     # metamorphic pelite
     # EmbellishCraft's slate is the same pelite at low grade
     "SCH": ["mythicupgrades_%s_schist" % g for g in ("aquamarine", "citrine", "peridot", "topaz")] + ["twigs_schist",

@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_densemekanism_dense_uranium_ore",
       "required": false
     },

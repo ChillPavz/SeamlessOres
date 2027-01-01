@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:calcite_denseores_dense_lapis_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_lapis_ore",
+      "required": false
     }
   ]
 }

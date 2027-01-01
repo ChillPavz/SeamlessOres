@@ -97,6 +97,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_samurai_dynasty_silver_ore",
       "required": false
     },

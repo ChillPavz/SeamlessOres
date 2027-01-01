@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_mekanism_fluorite_ore",
       "required": false
     }

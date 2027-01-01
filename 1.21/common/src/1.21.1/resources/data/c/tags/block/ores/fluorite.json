@@ -125,6 +125,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_fluorite_ore",
       "required": false
     },

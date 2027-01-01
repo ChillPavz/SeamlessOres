@@ -639,6 +639,26 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_primalmagick_rock_salt_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_thesilverage_silver_ore",
+      "required": false
     }
   ]
 }

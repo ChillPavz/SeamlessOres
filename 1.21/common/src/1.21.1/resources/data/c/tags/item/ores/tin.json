@@ -333,6 +333,54 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_tin_ore",
       "required": false
     },

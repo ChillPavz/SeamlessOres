@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_sapphire_ore",
       "required": false
     }

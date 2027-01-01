@@ -1401,6 +1401,62 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_densemekanism_dense_lead_ore",
       "required": false
     },

@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_buddycards_luminis_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_buddycards_luminis_ore",
       "required": false
     }

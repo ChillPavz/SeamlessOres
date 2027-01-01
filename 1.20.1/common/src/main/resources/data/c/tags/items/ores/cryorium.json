@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:embellishcraft_slate_epicpaladins_cryorium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_epicpaladins_cryorium_ore",
+      "required": false
     }
   ]
 }

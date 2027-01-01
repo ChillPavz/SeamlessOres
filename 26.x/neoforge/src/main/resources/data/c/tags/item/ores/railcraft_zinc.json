@@ -35,6 +35,10 @@
     {
       "id": "seamlessores:natures_spirit_chert_railcraft_zinc_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_zinc_ore",
+      "required": false
     }
   ]
 }

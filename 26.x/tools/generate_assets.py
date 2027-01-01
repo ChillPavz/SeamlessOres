@@ -467,6 +467,7 @@ HOST_LOOK = {
     "natures_spirit:travertine": ("single", "natures_spirit:block/travertine"),
     "natures_spirit:white_chalk": ("single", "natures_spirit:block/white_chalk"),
     "natures_spirit:pink_sandstone": ("bottom_top", "natures_spirit:block/pink_sandstone", "natures_spirit:block/pink_sandstone_top", "natures_spirit:block/pink_sandstone_bottom"),
+    "primalmagick:marble": ("single", "primalmagick:block/marble"),
     "betterend:flavolite": ("single", "betterend:block/flavolite"),
     "betterend:violecite": ("single", "betterend:block/violecite"),
     "betterend:sulphuric_rock": ("turned4", "betterend:block/sulphuric_rock", "betterend:block/sulphuric_rock_top"),
@@ -494,6 +495,7 @@ STONE_MODS = {
     "wilderwild": {"display": "Wilder Wild", "bands": "Fabric 26.1.x to 26.3, NeoForge 26.2 and 26.3"},
     "yungscavebiomes": {"display": "YUNG's Cave Biomes", "bands": "Fabric and NeoForge, 26.1.x"},
     "natures_spirit": {"display": "Nature's Spirit", "bands": "Fabric and NeoForge, 26.1.x"},
+    "primalmagick": {"display": "Primal Magick", "bands": "NeoForge, 26.1.x"},
     "betterend": {"display": "BetterEnd", "bands": "Fabric 26.1.x to 26.4.1, NeoForge 26.3"},
 }
 

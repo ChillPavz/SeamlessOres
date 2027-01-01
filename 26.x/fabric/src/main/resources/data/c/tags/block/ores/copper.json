@@ -96,6 +96,10 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_copper_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_copper_ore",
+      "required": false
     }
   ]
 }

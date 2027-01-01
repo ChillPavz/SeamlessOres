@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_tank_defenses_aluminum_ore",
       "required": false
     },

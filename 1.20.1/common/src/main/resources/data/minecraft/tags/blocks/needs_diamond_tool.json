@@ -953,6 +953,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_create_tank_defenses_titanium_ore",
       "required": false
     },

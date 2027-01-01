@@ -115,6 +115,14 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_simpleores_tin_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_simpleores_mythril_ore",
+      "required": false
     }
   ]
 }

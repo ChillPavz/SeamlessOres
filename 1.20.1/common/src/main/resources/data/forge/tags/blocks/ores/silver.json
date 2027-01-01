@@ -1437,6 +1437,62 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentgems_silver_ore",
       "required": false
     },

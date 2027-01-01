@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_crystals_overhauled_peridotite_ore",
       "required": false
     },

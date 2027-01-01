@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_superbwarfare_scheelite_ore",
       "required": false
     },

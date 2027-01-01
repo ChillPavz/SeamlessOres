@@ -89,6 +89,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_silver_ore",
       "required": false
     },

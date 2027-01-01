@@ -51,6 +51,10 @@
     {
       "id": "seamlessores:wilderwild_gabbro_deepresonance_resonating_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_deepresonance_resonating_ore",
+      "required": false
     }
   ]
 }

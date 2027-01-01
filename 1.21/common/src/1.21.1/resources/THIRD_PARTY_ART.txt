@@ -61,6 +61,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/dawn_stone_embellishcraft_marble_overlay.png
   assets/seamlessores/textures/block/dawn_stone_granite_overlay.png
   assets/seamlessores/textures/block/dawn_stone_minecraft_calcite_overlay.png
+  assets/seamlessores/textures/block/dawn_stone_primalmagick_marble_raw_overlay.png
   assets/seamlessores/textures/block/dawn_stone_regions_unexplored_mossy_stone_mirrored_overlay.png
   assets/seamlessores/textures/block/dawn_stone_regions_unexplored_mossy_stone_overlay.png
   assets/seamlessores/textures/block/dawn_stone_twigs_rhyolite_end_overlay.png
@@ -131,6 +132,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/ice_stone_embellishcraft_marble_overlay.png
   assets/seamlessores/textures/block/ice_stone_embellishcraft_slate_overlay.png
   assets/seamlessores/textures/block/ice_stone_minecraft_calcite_overlay.png
+  assets/seamlessores/textures/block/ice_stone_primalmagick_marble_raw_overlay.png
   assets/seamlessores/textures/block/ice_stone_promenade_blunite_overlay.png
   assets/seamlessores/textures/block/ice_stone_regions_unexplored_mossy_stone_mirrored_overlay.png
   assets/seamlessores/textures/block/ice_stone_regions_unexplored_mossy_stone_overlay.png
@@ -196,6 +198,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/shiny_stone_embellishcraft_slate_overlay.png
   assets/seamlessores/textures/block/shiny_stone_granite_overlay.png
   assets/seamlessores/textures/block/shiny_stone_minecraft_calcite_overlay.png
+  assets/seamlessores/textures/block/shiny_stone_primalmagick_marble_raw_overlay.png
   assets/seamlessores/textures/block/shiny_stone_regions_unexplored_mossy_stone_mirrored_overlay.png
   assets/seamlessores/textures/block/shiny_stone_regions_unexplored_mossy_stone_overlay.png
   assets/seamlessores/textures/block/shiny_stone_twigs_schist_overlay.png
@@ -258,6 +261,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/water_stone_minecraft_calcite_overlay.png
   assets/seamlessores/textures/block/water_stone_natures_spirit_travertine_overlay.png
   assets/seamlessores/textures/block/water_stone_natures_spirit_white_chalk_overlay.png
+  assets/seamlessores/textures/block/water_stone_primalmagick_marble_raw_overlay.png
   assets/seamlessores/textures/block/water_stone_promenade_blunite_overlay.png
   assets/seamlessores/textures/block/water_stone_quark_limestone_overlay.png
   assets/seamlessores/textures/block/water_stone_regions_unexplored_chalk_overlay.png

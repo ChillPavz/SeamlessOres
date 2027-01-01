@@ -39,6 +39,10 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_powah_uraninite_poor_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_poor_ore",
+      "required": false
     }
   ]
 }

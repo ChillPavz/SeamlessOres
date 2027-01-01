@@ -3391,6 +3391,198 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_primalmagick_rock_salt_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_garnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_treasure2_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_treasure2_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_crystals_overhauled_malachite_ore",
+      "required": false
     }
   ]
 }

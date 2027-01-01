@@ -126,6 +126,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
@@ -479,6 +483,14 @@
     },
     {
       "id": "seamlessores:bluepower_marble_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_hematite_ore",
       "required": false
     },
     {

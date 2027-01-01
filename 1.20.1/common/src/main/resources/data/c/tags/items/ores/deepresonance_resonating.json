@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
       "required": false
     }

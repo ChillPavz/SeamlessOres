@@ -117,6 +117,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_simpleores_mythril_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_simpleores_mythril_ore",
       "required": false
     },

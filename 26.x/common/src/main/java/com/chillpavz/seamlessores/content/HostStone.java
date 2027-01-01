@@ -219,6 +219,13 @@ public final class HostStone {
             OreTier.STONE, MapColor.SAND,
             COAL, IRON, COPPER, GOLD, ZINC);
 
+    // Primal Magick (Forge at 1.20.1, NeoForge above): marble as two minecraft:ore blobs on base_stone_overworld at
+    // underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome, y 0 to 60 and 64 to 128.
+    // Hardness 1.5, map colour read from BlocksPM. Its id is marble_raw up to 1.21.1, marble from 26.1.
+    public static final HostStone PRIMALMAGICK_MARBLE = placed("primalmagick", "marble",
+            OreTier.STONE, MapColor.QUARTZ,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND);
+
     // BetterEnd (Fabric only, every band): its End biomes' surface rules lay these, before every feature, in no
     // ore tag, so the End's ores never form in them and a variant ADDS ore (switches Off by default). Brimstone
     // takes its inactive look, the one it is laid in. Umbralith picks one of seven textures by weight, as
@@ -249,6 +256,7 @@ public final class HostStone {
             WILDERWILD_GABBRO,
             YUNGSCAVEBIOMES_ANCIENT_SANDSTONE, NATURES_SPIRIT_CHERT, NATURES_SPIRIT_TRAVERTINE, NATURES_SPIRIT_WHITE_CHALK,
             NATURES_SPIRIT_PINK_SANDSTONE,
+            PRIMALMAGICK_MARBLE,
             BETTEREND_FLAVOLITE, BETTEREND_VIOLECITE, BETTEREND_SULPHURIC_ROCK, BETTEREND_BRIMSTONE,
             BETTEREND_UMBRALITH, BETTEREND_AZURE_JADESTONE, BETTEREND_SANDY_JADESTONE, BETTEREND_VIRID_JADESTONE);
 

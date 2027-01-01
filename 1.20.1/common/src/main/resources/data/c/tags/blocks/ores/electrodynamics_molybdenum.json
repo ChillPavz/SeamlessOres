@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:bluepower_marble_electrodynamics_molybdenum_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_electrodynamics_molybdenum_ore",
+      "required": false
     }
   ]
 }

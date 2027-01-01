@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
       "required": false
     },

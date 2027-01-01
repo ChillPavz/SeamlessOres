@@ -58,6 +58,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_flavolite_beo_end_lapis_ore",
       "required": false
     },

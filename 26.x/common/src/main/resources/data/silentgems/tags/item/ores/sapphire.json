@@ -3,6 +3,10 @@
     {
       "id": "seamlessores:blackstone_silentgems_sapphire_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_silentgems_sapphire_ore",
+      "required": false
     }
   ]
 }

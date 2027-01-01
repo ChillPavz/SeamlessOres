@@ -79,6 +79,10 @@
     {
       "id": "seamlessores:natures_spirit_chert_thesilverage_silver_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_thesilverage_silver_ore",
+      "required": false
     }
   ]
 }

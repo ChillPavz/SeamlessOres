@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },

@@ -113,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_theleadage_lead_ore",
       "required": false
     },

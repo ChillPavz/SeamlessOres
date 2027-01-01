@@ -251,6 +251,26 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_railcraft_tin_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_werewolves_silver_ore",
+      "required": false
     }
   ]
 }

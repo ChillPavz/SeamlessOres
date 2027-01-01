@@ -229,6 +229,13 @@ public final class HostStone {
             OreTier.STONE, MapColor.COLOR_LIGHT_GRAY,
             COAL, IRON, COPPER, GOLD, EMERALD);
 
+    // Primal Magick (Forge at 1.20.1, NeoForge above): marble as two minecraft:ore blobs on base_stone_overworld at
+    // underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome, y 0 to 60 and 64 to 128.
+    // Hardness 1.5, map colour read from BlocksPM. Its id is marble_raw up to 1.21.1, marble from 26.1.
+    public static final HostStone PRIMALMAGICK_MARBLE_RAW = placed("primalmagick", "marble_raw",
+            OreTier.STONE, MapColor.QUARTZ,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -428,6 +435,7 @@ public final class HostStone {
             QUARK_LIMESTONE, QUARK_JASPER, QUARK_SHALE, NOMANSLAND_SILTSTONE,
             SUBTERROUS_DACITE, SUBTERROUS_GABBRO, SUBTERROUS_SHALE, SUBTERROUS_ARKOSE, SUBTERROUS_GREEN_MARLSTONE,
             SUBTERROUS_MARLSTONE,
+            PRIMALMAGICK_MARBLE_RAW,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,

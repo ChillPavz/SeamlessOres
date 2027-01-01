@@ -51,6 +51,10 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_zinc_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_allomancy_zinc_ore",
+      "required": false
     }
   ]
 }

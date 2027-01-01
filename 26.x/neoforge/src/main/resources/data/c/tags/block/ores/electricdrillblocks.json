@@ -335,6 +335,30 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_electrodynamics_salt_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_electrodynamics_tin_ore",
+      "required": false
     }
   ]
 }

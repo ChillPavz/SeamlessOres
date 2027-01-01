@@ -71,6 +71,10 @@
     {
       "id": "seamlessores:natures_spirit_chert_crystals_overhauled_malachite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_crystals_overhauled_malachite_ore",
+      "required": false
     }
   ]
 }

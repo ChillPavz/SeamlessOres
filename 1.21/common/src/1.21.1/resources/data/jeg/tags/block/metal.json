@@ -450,6 +450,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

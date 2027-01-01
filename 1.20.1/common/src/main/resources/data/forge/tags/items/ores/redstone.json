@@ -206,6 +206,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_redstone_ore",
       "required": false
     },

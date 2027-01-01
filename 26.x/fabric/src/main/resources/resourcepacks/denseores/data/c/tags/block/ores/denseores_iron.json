@@ -103,6 +103,10 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_denseores_dense_iron_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_denseores_dense_iron_ore",
+      "required": false
     }
   ]
 }

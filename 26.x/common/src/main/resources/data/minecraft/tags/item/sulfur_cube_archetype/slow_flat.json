@@ -536,6 +536,26 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_theleadage_lead_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_theleadage_lead_ore",
+      "required": false
     }
   ]
 }

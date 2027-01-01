@@ -373,6 +373,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_cobblemon_ice_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_cobblemon_shiny_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:primalmagick_marble_raw_cobblemon_water_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_cobblemon_dusk_stone_ore",
       "required": false
     },

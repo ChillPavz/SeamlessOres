@@ -253,7 +253,8 @@ MOD_PREFIXES = ("end_", "beo_", "bno_", "silents_", "techreborn_", "energized_",
 MOD_RENAMES = (("denseores_ancient_", "ancient_"), ("denseores_", "dense_"))
 # A stone whose display name is not its id path, title-cased.
 # By block path, or by host name where one block hosts twice (deep blackstone, besides the Nether one).
-STONE_NAMES = {"dripstone_block": "Dripstone", "minecraft_blackstone": "Deep Blackstone"}
+STONE_NAMES = {"dripstone_block": "Dripstone", "minecraft_blackstone": "Deep Blackstone",
+               "marble_raw": "Marble"}
 
 
 def write_art_notice(path, ore_defs, mods):

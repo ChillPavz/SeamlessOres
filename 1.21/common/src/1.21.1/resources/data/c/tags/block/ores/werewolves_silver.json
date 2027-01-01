@@ -93,6 +93,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_werewolves_silver_ore",
       "required": false
     },

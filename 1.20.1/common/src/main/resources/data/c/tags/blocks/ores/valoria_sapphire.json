@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:primalmagick_marble_raw_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
       "required": false
     }
