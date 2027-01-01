@@ -1938,6 +1938,25 @@
     "mysticalagriculture:deepslate_prosperity_ore"
    ]
   },
+  "psg_nether_sulphur": {
+   "mod": "psg",
+   "forms": [
+    "psg:nether_sulphur_ore"
+   ]
+  },
+  "psg_potassium": {
+   "mod": "psg",
+   "forms": [
+    "psg:potassium_ore"
+   ]
+  },
+  "psg_sulphur": {
+   "mod": "psg",
+   "forms": [
+    "psg:sulphur_ore",
+    "psg:deepslate_sulphur_ore"
+   ]
+  },
   "pyrite": {
    "mod": "techreborn",
    "forms": [
@@ -2998,6 +3017,18 @@
     ],
     "rate": 0.17
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.16
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.59
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -3378,6 +3409,18 @@
     ],
     "rate": 0.36
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.69
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -3722,6 +3765,18 @@
     ],
     "rate": 0.36
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.69
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -4065,6 +4120,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.36
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.69
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
    },
    "railcraft_nickel": {
     "where": [
@@ -4530,6 +4597,18 @@
     ],
     "rate": 0.21
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.72
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.2
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -4909,6 +4988,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.36
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.69
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
    },
    "railcraft_nickel": {
     "where": [
@@ -6038,6 +6129,18 @@
     ],
     "rate": 0.64
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.77
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.32
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -6485,6 +6588,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.96
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.11
    },
    "railcraft_nickel": {
     "where": [
@@ -6982,6 +7097,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.56
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.94
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.11
    },
    "railcraft_nickel": {
     "where": [
@@ -10364,6 +10491,18 @@
     ],
     "rate": 108.1
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.38
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.62
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -11992,6 +12131,18 @@
      "1.20.1 forge"
     ],
     "rate": 56.52
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 48.9
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.48
    },
    "quadrillum": {
     "where": [
@@ -13744,6 +13895,18 @@
     ],
     "rate": 72.26
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.53
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 53.03
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -15494,6 +15657,18 @@
      "1.20.1 forge"
     ],
     "rate": 75.08
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.97
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.11
    },
    "quadrillum": {
     "where": [
@@ -17246,6 +17421,18 @@
     ],
     "rate": 48.98
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.38
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.95
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -18123,6 +18310,12 @@
      "1.20.1 fabric"
     ],
     "rate": 6.72
+   },
+   "psg_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 287.73
    },
    "pyrite": {
     "where": [
@@ -19765,6 +19958,24 @@
      "1.20.1 forge"
     ],
     "rate": 64.89
+   },
+   "psg_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 189.08
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.15
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.63
    },
    "pyrite": {
     "where": [
@@ -21599,6 +21810,18 @@
     ],
     "rate": 53.43
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.24
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.22
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -23019,6 +23242,12 @@
     ],
     "rate": 9.32
    },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.35
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -24352,6 +24581,12 @@
      "1.20.1 forge"
     ],
     "rate": 568.38
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 82.5
    },
    "railcraft_lead": {
     "where": [
@@ -25692,6 +25927,12 @@
      "1.20.1 forge"
     ],
     "rate": 37.27
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.41
    },
    "railcraft_lead": {
     "where": [
@@ -27051,6 +27292,18 @@
     ],
     "rate": 373.68
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.27
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -28199,6 +28452,18 @@
     ],
     "rate": 15.69
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.71
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.33
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -28771,6 +29036,18 @@
     ],
     "rate": 0.69
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.74
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.19
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -29265,6 +29542,18 @@
     ],
     "rate": 1.04
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.57
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.24
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -29734,6 +30023,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.16
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.63
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.48
    },
    "railcraft_nickel": {
     "where": [
@@ -30516,6 +30817,18 @@
      "1.20.1 forge"
     ],
     "rate": 21.93
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 109.38
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.87
    },
    "railcraft_lead": {
     "where": [
@@ -32199,6 +32512,12 @@
     ],
     "rate": 533.82
    },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.67
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -33755,6 +34074,18 @@
      "1.20.1 forge"
     ],
     "rate": 26.72
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.93
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.17
    },
    "quadrillum": {
     "where": [
@@ -35513,6 +35844,18 @@
     ],
     "rate": 26.72
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.93
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.17
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -37269,6 +37612,18 @@
      "1.20.1 forge"
     ],
     "rate": 26.72
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.93
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.17
    },
    "quadrillum": {
     "where": [
@@ -39172,6 +39527,18 @@
     ],
     "rate": 22.43
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.94
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.37
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -40837,6 +41204,18 @@
      "1.20.1 forge"
     ],
     "rate": 5.1
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.55
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.11
    },
    "quadrillum": {
     "where": [
@@ -42595,6 +42974,18 @@
     ],
     "rate": 33.1
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.64
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.3
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -44345,6 +44736,18 @@
      "1.20.1 forge"
     ],
     "rate": 55.98
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 48.44
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.08
    },
    "quadrillum": {
     "where": [
@@ -46406,6 +46809,24 @@
     ],
     "rate": 52.16
    },
+   "psg_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.61
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.13
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.28
+   },
    "pyrite": {
     "where": [
      "1.20.1 fabric"
@@ -47903,6 +48324,18 @@
     ],
     "rate": 11.85
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 114.32
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.26
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -48627,6 +49060,18 @@
     ],
     "rate": 0.47
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.48
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -49174,6 +49619,18 @@
     ],
     "rate": 0.19
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.83
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.97
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -49695,6 +50152,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.14
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.25
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.28
    },
    "railcraft_nickel": {
     "where": [
@@ -53262,6 +53731,18 @@
     ],
     "rate": 179.82
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 589.8
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 351.95
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -54518,6 +54999,18 @@
     ],
     "rate": 524.48
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1720.25
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1026.52
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -55767,6 +56260,18 @@
      "1.20.1 forge"
     ],
     "rate": 179.82
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 589.8
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 351.95
    },
    "railcraft_lead": {
     "where": [
@@ -57093,6 +57598,18 @@
     ],
     "rate": 1.02
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.21
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.35
+   },
    "quadrillum": {
     "where": [
      "1.20.1 fabric"
@@ -57790,6 +58307,12 @@
     ],
     "rate": 1.71
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.17
+   },
    "railcraft_nickel": {
     "where": [
      "1.20.1 forge"
@@ -58266,6 +58789,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.41
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.12
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.14
    },
    "railcraft_nickel": {
     "where": [
@@ -59483,6 +60018,18 @@
      "1.20.1 forge"
     ],
     "rate": 23.87
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.39
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.94
    },
    "quadrillum": {
     "where": [
@@ -60968,6 +61515,18 @@
     ],
     "rate": 69.97
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.55
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.36
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -62403,6 +62962,18 @@
      "1.20.1 forge"
     ],
     "rate": 69.97
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.55
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.36
    },
    "railcraft_lead": {
     "where": [
@@ -63840,6 +64411,18 @@
     ],
     "rate": 69.97
    },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.55
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.36
+   },
    "railcraft_lead": {
     "where": [
      "1.20.1 forge"
@@ -64565,6 +65148,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.46
+   },
+   "psg_nether_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.52
    },
    "pyrite": {
     "where": [
@@ -65832,6 +66421,18 @@
      "1.20.1 forge"
     ],
     "rate": 114.18
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.2
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.94
    },
    "quadrillum": {
     "where": [
@@ -67564,6 +68165,18 @@
      "1.20.1 forge"
     ],
     "rate": 11.6
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.67
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
    },
    "quadrillum": {
     "where": [
@@ -70597,6 +71210,18 @@
      "1.20.1 forge"
     ],
     "rate": 95.94
+   },
+   "psg_potassium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.08
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.98
    },
    "quadrillum": {
     "where": [

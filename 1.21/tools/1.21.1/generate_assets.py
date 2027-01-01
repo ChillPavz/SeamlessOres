@@ -195,7 +195,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "forestry": pick("forestry", "1.21.1", "neoforge"),
             "evolvedmekanism": pick("evolvedmekanism", "1.21.1", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "1.21.1", "neoforge"),
-            "pixelmon": pick("pixelmon", "1.21.1", "neoforge")}
+            "pixelmon": pick("pixelmon", "1.21.1", "neoforge"),
+            "psg": pick("psg", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -599,6 +600,9 @@ MODS = {
     "pixelmon": {"display": "Pixelmon", "category": "pixelmon",
                        "licence": "All Rights Reserved, used with permission", "author": "the Pixelmon team",
                        "link": "https://modrinth.com/mod/pixelmon"},
+    "psg": {"display": "Potassium 'n' Sulfur's Gunpowder", "category": "psg",
+                       "licence": "All Rights Reserved, used with permission", "author": "Alessandra",
+                       "link": "https://modrinth.com/mod/potassium-sulfur-gunpowder-psg"},
 }
 
 ORE_DEFS = [
@@ -1909,6 +1913,16 @@ ORE_DEFS = [
     {"name": "pixelmon_water_stone", "overlay": "pixelmon_water_stone", "deepslate_overlay": "pixelmon_water_stone_deepslate", "source": "water_stone_ore", "base": "stone",
      "mod": "pixelmon",
      "tiers": {"stone": "water_stone_ore", "deepslate": "deepslate_water_stone_ore"}},
+    # --- Potassium 'n' Sulfur's Gunpowder (mod id psg, All Rights Reserved, used with permission): potassium, and sulphur, in the Nether too ---
+    {"name": "psg_potassium", "overlay": "psg_potassium", "source": "potassium_ore", "base": "stone",
+     "mod": "psg",
+     "tiers": {"stone": "potassium_ore"}},
+    {"name": "psg_sulphur", "overlay": "psg_sulphur", "deepslate_overlay": "psg_sulphur_deepslate", "source": "sulphur_ore", "base": "stone",
+     "mod": "psg",
+     "tiers": {"stone": "sulphur_ore", "deepslate": "deepslate_sulphur_ore"}},
+    {"name": "psg_nether_sulphur", "overlay": "psg_nether_sulphur", "source": "nether_sulphur_ore", "base": "netherrack",
+     "mod": "psg",
+     "tiers": {"nether": "nether_sulphur_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2092,6 +2106,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "evolvedmekanism": ('neoforge',),
     "nuclearcraft": ('neoforge',),
     "pixelmon": ('neoforge',),
+    "psg": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -2200,6 +2215,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.psg": "Potassium 'n' Sulfur's Gunpowder",
         f"text.autoconfig.{MOD_ID}.category.pixelmon": "Pixelmon",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.evolvedmekanism": "Evolved Mekanism",
@@ -2279,6 +2295,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.psg": "Potassium 'n' Sulfur's Gunpowder: variants",
+        f"text.autoconfig.{MOD_ID}.option.psg.@Tooltip":
+            "Generate host-matched potassium and sulphur ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.pixelmonMod": "Pixelmon: variants",
         f"text.autoconfig.{MOD_ID}.option.pixelmonMod.@Tooltip":

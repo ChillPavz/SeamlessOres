@@ -162,6 +162,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("nuclearcraft", "nuclearcraft");
         MOD_CATEGORIES.put("pixelmon", "pixelmon");
         MOD_CATEGORIES.put("dungeons_and_combat", "dungeons_and_combat");
+        MOD_CATEGORIES.put("psg", "psg");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

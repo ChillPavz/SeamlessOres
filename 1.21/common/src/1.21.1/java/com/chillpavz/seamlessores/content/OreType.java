@@ -670,6 +670,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // stone and deepslate, and the nether fire stone sets 10 directly. A variant that did not match
     // would go dark the moment it replaced Cobblemon's ore.
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("psg_nether_sulphur", 1),
             Map.entry("soulsweapons_moonstone", 9),
             Map.entry("irons_spellbooks_mithril", 9),
             Map.entry("hbm_nether_coal", 10),
@@ -1948,6 +1949,22 @@ public record OreType(String name, String key, String overlay, String deepslateO
             of("pixelmon", "water_stone_ore"), of("pixelmon", "deepslate_water_stone_ore"), null,
             NONE, null, false, Set.of());
 
+    // --- Potassium 'n' Sulfur's Gunpowder (mod id psg, All Rights Reserved, used with permission): potassium, and sulphur, in the Nether too ---
+    public static final OreType PSG_POTASSIUM = ore(
+            "psg_potassium", "psg_potassium", null, "psg",
+            of("psg", "potassium_ore"), null, null,
+            NONE, null, false, Set.of());
+    public static final OreType PSG_SULPHUR = ore(
+            "psg_sulphur", "psg_sulphur", "psg_sulphur_deepslate", "psg",
+            of("psg", "sulphur_ore"), of("psg", "deepslate_sulphur_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 8.2F, 4.5F, 3.0F);
+    public static final OreType PSG_N_SULPHUR = ore(
+            "psg_nether_sulphur", "psg_nether_sulphur", null, "psg",
+            null, null, of("psg", "nether_sulphur_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2037,7 +2054,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     FOR_APATITE, FOR_TIN,
                     EMK_N_FLUORITE, EMK_N_LEAD, EMK_N_OSMIUM, EMK_N_TIN, EMK_N_URANIUM,
                     NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM,
-                    PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER, PXM_DAWN_STONE, PXM_DUSK_STONE, PXM_FIRE_STONE, PXM_LEAF_STONE, PXM_MOON_STONE, PXM_SHINY_STONE, PXM_THUNDER_STONE, PXM_WATER_STONE);
+                    PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER, PXM_DAWN_STONE, PXM_DUSK_STONE, PXM_FIRE_STONE, PXM_LEAF_STONE, PXM_MOON_STONE, PXM_SHINY_STONE, PXM_THUNDER_STONE, PXM_WATER_STONE,
+                    PSG_POTASSIUM, PSG_SULPHUR, PSG_N_SULPHUR);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
