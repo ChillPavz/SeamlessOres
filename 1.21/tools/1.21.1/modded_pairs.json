@@ -15,6 +15,55 @@
     "silentgems:deepslate_alexandrite_ore"
    ]
   },
+  "allomancy_aluminum": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:aluminum_ore",
+    "allomancy:deepslate_aluminum_ore"
+   ]
+  },
+  "allomancy_cadmium": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:cadmium_ore",
+    "allomancy:deepslate_cadmium_ore"
+   ]
+  },
+  "allomancy_chromium": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:chromium_ore",
+    "allomancy:deepslate_chromium_ore"
+   ]
+  },
+  "allomancy_lead": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:lead_ore",
+    "allomancy:deepslate_lead_ore"
+   ]
+  },
+  "allomancy_silver": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:silver_ore",
+    "allomancy:deepslate_silver_ore"
+   ]
+  },
+  "allomancy_tin": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:tin_ore",
+    "allomancy:deepslate_tin_ore"
+   ]
+  },
+  "allomancy_zinc": {
+   "mod": "allomancy",
+   "forms": [
+    "allomancy:zinc_ore",
+    "allomancy:deepslate_zinc_ore"
+   ]
+  },
   "ametrine": {
    "mod": "mythicupgrades",
    "forms": [
@@ -2119,6 +2168,24 @@
  },
  "hosts": {
   "atmospheric:arid_sandstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.51
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 201.9
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.82
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -2535,6 +2602,24 @@
    }
   },
   "atmospheric:ivory_travertine": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.99
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.52
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -2813,6 +2898,24 @@
    }
   },
   "atmospheric:peach_travertine": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.99
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.52
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -3091,6 +3194,24 @@
    }
   },
   "atmospheric:persimmon_travertine": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.99
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.52
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -3369,6 +3490,24 @@
    }
   },
   "atmospheric:red_arid_sandstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.5
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.3
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.94
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -3773,6 +3912,24 @@
    }
   },
   "atmospheric:saffron_travertine": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.99
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.52
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -5219,6 +5376,24 @@
    }
   },
   "biomeswevegone:dacite": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.27
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.07
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.03
+   },
    "bronze_tin": {
     "where": [
      "1.21.1 fabric",
@@ -5543,6 +5718,24 @@
    }
   },
   "biomeswevegone:red_rock": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.36
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.59
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.19
+   },
    "aquarium": {
     "where": [
      "1.21.1 fabric"
@@ -5885,6 +6078,24 @@
    }
   },
   "biomeswevegone:white_dacite": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.46
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.89
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.53
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -7910,6 +8121,30 @@
    }
   },
   "born_in_chaos_v1:black_argillite": {
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.13
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 106.13
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 264.07
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 150.61
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -8931,6 +9166,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.22
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.58
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.33
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.01
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 115.15
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.68
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.54
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.32
    },
    "antimony": {
     "where": [
@@ -10032,6 +10309,48 @@
     ],
     "rate": 0.29
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.49
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.88
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.99
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 147.23
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.98
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 94.02
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.19
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -11132,6 +11451,48 @@
     ],
     "rate": 0.3
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.27
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.7
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.14
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 152.99
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 87.26
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 97.7
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 94.76
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -12231,6 +12592,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.19
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.83
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.15
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.27
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 99.8
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.92
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.73
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.81
    },
    "antimony": {
     "where": [
@@ -13616,6 +14019,48 @@
     ],
     "rate": 0.26
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.75
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.38
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 132.22
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.41
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 84.44
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.9
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -14992,6 +15437,48 @@
     ],
     "rate": 0.21
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.64
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.44
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.66
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.87
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.1
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.53
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.43
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -16092,6 +16579,30 @@
     ],
     "rate": 0.36
    },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.73
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.71
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.68
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -17101,6 +17612,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 22.26
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 288.75
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 204.39
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 714.14
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 407.32
    },
    "antimony": {
     "where": [
@@ -18142,6 +18677,30 @@
     ],
     "rate": 1.46
    },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.93
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.4
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.83
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.71
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -19163,6 +19722,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.37
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.14
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.83
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 110.25
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.88
    },
    "antimony": {
     "where": [
@@ -20198,6 +20781,42 @@
    }
   },
   "embellishcraft:gneiss": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.49
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.13
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.87
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.48
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.57
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 76.01
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -21082,6 +21701,24 @@
    }
   },
   "embellishcraft:jade": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.57
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.05
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.56
+   },
    "bronze_tin": {
     "where": [
      "1.21.1 neoforge"
@@ -21342,6 +21979,24 @@
    }
   },
   "embellishcraft:larvikite": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.32
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.7
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.74
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -21812,6 +22467,24 @@
    }
   },
   "embellishcraft:marble": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.51
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.27
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.6
+   },
    "bronze_tin": {
     "where": [
      "1.21.1 neoforge"
@@ -22060,6 +22733,24 @@
    }
   },
   "embellishcraft:slate": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.79
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.58
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.46
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -22751,6 +23442,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 58.94
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 96.4
    },
    "antimony": {
     "where": [
@@ -23521,6 +24218,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.68
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.11
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.02
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.42
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.49
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.33
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.73
    },
    "antimony": {
     "where": [
@@ -24840,6 +25579,48 @@
     ],
     "rate": 0.68
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.11
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.02
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.42
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.49
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.33
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.73
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -26157,6 +26938,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.68
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.11
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.02
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.42
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.49
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.33
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.73
    },
    "antimony": {
     "where": [
@@ -27736,6 +28559,42 @@
    }
   },
   "meadow:limestone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 123.89
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.09
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.97
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -28672,6 +29531,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.16
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.86
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.55
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.18
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.09
    },
    "antimony": {
     "where": [
@@ -29949,6 +30832,48 @@
     ],
     "rate": 0.13
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.84
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.57
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.19
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.45
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.47
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.07
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.78
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -31049,6 +31974,48 @@
     ],
     "rate": 0.22
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.24
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.18
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.6
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 114.05
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.05
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 72.84
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.64
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -32148,6 +33115,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.21
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.83
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.07
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.7
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 106.28
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.62
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.87
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.83
    },
    "antimony": {
     "where": [
@@ -33587,6 +34596,42 @@
    }
   },
   "natures_spirit:chert": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 215.07
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.79
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.73
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.13
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 281.64
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 163.86
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -34534,6 +35579,24 @@
    }
   },
   "natures_spirit:pink_sandstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.7
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.74
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.5
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -34937,6 +36000,24 @@
    }
   },
   "natures_spirit:travertine": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 94.57
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 101.04
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.43
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -35358,6 +36439,24 @@
    }
   },
   "natures_spirit:white_chalk": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.91
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.52
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.15
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -35743,6 +36842,42 @@
    }
   },
   "nomansland:siltstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4158.0
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 346.14
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 721.88
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 411.74
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5445.0
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3168.0
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -36669,6 +37804,48 @@
    }
   },
   "promenade:asphalt": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.68
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.97
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 96.73
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.17
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 102.71
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 98.01
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -37893,6 +39070,48 @@
    }
   },
   "promenade:blunite": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.19
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.97
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 96.73
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.17
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 110.64
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.49
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -39117,6 +40336,42 @@
    }
   },
   "quark:jasper": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 835.39
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 136.03
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 283.69
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 161.81
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1248.63
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 804.46
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -40073,6 +41328,42 @@
    }
   },
   "quark:limestone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2436.54
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 396.75
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 827.43
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 471.94
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3641.84
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2346.34
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -41035,6 +42326,42 @@
    }
   },
   "quark:shale": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1392.31
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 226.72
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 472.82
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 269.68
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2081.05
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1340.76
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -41997,6 +43324,30 @@
    }
   },
   "regions_unexplored:argillite": {
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.4
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.58
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.63
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.93
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -43081,6 +44432,24 @@
    }
   },
   "regions_unexplored:chalk": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.74
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.56
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.9
+   },
    "bronze_tin": {
     "where": [
      "1.21.1 fabric",
@@ -43398,6 +44767,24 @@
    }
   },
   "regions_unexplored:mossy_stone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.78
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.58
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.8
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -43795,6 +45182,42 @@
    }
   },
   "spawn:reefstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.9
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.4
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.2
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.51
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.69
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 87.74
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -44726,6 +46149,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.62
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.9
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.84
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.75
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.68
    },
    "antimony": {
     "where": [
@@ -45914,6 +47361,48 @@
    }
   },
   "subterrous:dacite": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.78
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 110.53
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.04
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.16
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.86
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -47139,6 +48628,30 @@
     ],
     "rate": 15.08
    },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 133.85
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.37
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 90.24
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.47
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -48174,6 +49687,42 @@
    }
   },
   "subterrous:green_marlstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.32
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.97
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.43
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.67
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.14
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.39
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -49326,6 +50875,18 @@
    }
   },
   "subterrous:marlstone": {
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.4
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.97
+   },
    "bronze_tin": {
     "where": [
      "1.21.1 fabric",
@@ -49573,6 +51134,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.18
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.0
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.09
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.68
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.1
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.7
    },
    "antimony": {
     "where": [
@@ -50736,6 +52333,48 @@
     ],
     "rate": 0.28
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.22
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.25
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 142.57
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.32
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.05
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 88.3
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -51836,6 +53475,48 @@
     ],
     "rate": 0.28
    },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.22
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.25
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 142.57
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.32
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.05
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 88.3
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -52935,6 +54616,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.28
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.22
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.25
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 142.57
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.32
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.05
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 88.3
    },
    "antimony": {
     "where": [
@@ -54418,6 +56141,30 @@
     ],
     "rate": 3.93
    },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.95
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.0
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 162.61
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 92.75
+   },
    "antimony": {
     "where": [
      "1.21.1 neoforge"
@@ -55656,6 +57403,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.36
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.14
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.23
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.81
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.34
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.32
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.78
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.71
    },
    "antimony": {
     "where": [
@@ -58792,6 +60581,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.09
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.63
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.75
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.73
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.44
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.63
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.63
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.72
    },
    "antimony": {
     "where": [

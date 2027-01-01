@@ -232,6 +232,9 @@ public final class SeamlessOresConfig {
     /** Whether HBM's Nuclear Tech: Continuum variants generate. Pure restyle. */
     public static boolean hbm = true;
 
+    /** Whether Allomancy variants generate. Pure restyle. */
+    public static boolean allomancy = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -286,6 +289,7 @@ public final class SeamlessOresConfig {
             case "rftoolsbase" -> rftoolsBase;
             case "werewolves" -> werewolves;
             case "hbm" -> hbm;
+            case "allomancy" -> allomancy;
             default -> true;
         };
     }
@@ -493,6 +497,7 @@ public final class SeamlessOresConfig {
         public boolean rftoolsBase = true;
         public boolean werewolves = true;
         public boolean hbm = true;
+        public boolean allomancy = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -568,6 +573,7 @@ public final class SeamlessOresConfig {
         rftoolsBase = values.rftoolsBase;
         werewolves = values.werewolves;
         hbm = values.hbm;
+        allomancy = values.allomancy;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

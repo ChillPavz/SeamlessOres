@@ -150,6 +150,7 @@ PROFILES = {
             "rftoolsbase": pick("rftoolsbase", "26.1.2", "neoforge"),
             "werewolves": pick("werewolves", "26.1.2", "neoforge"),
             "hbm": pick("hbm", "26.1.2", "neoforge"),
+            "allomancy": pick("allomancy", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -188,6 +189,7 @@ PROFILES = {
             "rftoolsbase": ('fabric', 'neoforge'),
             "werewolves": ('neoforge',),
             "hbm": ('fabric', 'neoforge'),
+            "allomancy": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -231,6 +233,7 @@ PROFILES = {
             "rftoolsbase": pick("rftoolsbase", "26.2", "neoforge"),
             "werewolves": pick("werewolves", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "hbm": pick("hbm", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "allomancy": pick("allomancy", "26.2", "neoforge"),
         },
         "available": {
             "create": ("fabric",),
@@ -252,6 +255,7 @@ PROFILES = {
             "darkblades": ('neoforge',),
             "electrodynamics": ('neoforge',),
             "rftoolsbase": ('fabric', 'neoforge'),
+            "allomancy": ('neoforge',),
         },
     },
     # 26.3 (data formats 121 and up): a new loot format, silk touch as a single "condition" (see
@@ -302,6 +306,7 @@ PROFILES = {
             "rftoolsbase": pick("rftoolsbase", "26.3", "neoforge"),
             "werewolves": pick("werewolves", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "hbm": pick("hbm", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "allomancy": pick("allomancy", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -320,6 +325,7 @@ PROFILES = {
             "jeg": ('neoforge',),
             "electrodynamics": ('neoforge',),
             "rftoolsbase": ('fabric', 'neoforge'),
+            "allomancy": ('neoforge',),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -336,6 +342,7 @@ PROFILES = {
             "energizedpower": ("fabric", "neoforge"),
             "techreborn": ("fabric",),
             "mekanism": ('neoforge',),
+            "allomancy": ('neoforge',),
         },
     },
 }
@@ -346,6 +353,7 @@ PROFILES["26.4"]["jars"] = {
     "energizedpower": pick("energizedpower", "26.4", "fabric"),
     "techreborn": pick("techreborn", "26.4", "fabric"),
     "mekanism": pick("mekanism", "26.4.1", "neoforge"),
+    "allomancy": pick("allomancy", "26.4.1", "neoforge"),
 }
 
 CLIENT_JAR = None
@@ -621,6 +629,9 @@ MODS = {
     "hbm": {"display": "HBM's Nuclear Tech: Continuum", "category": "hbm",
                        "licence": "GPL-3.0", "author": "HbMinecraft, TheOriginalGolem and contributors",
                        "link": "https://www.curseforge.com/minecraft/mc-mods/ntm-continuum"},
+    "allomancy": {"display": "Allomancy", "category": "allomancy",
+                       "licence": "GPL-3.0", "author": "legobmw99",
+                       "link": "https://modrinth.com/mod/allomancy"},
 }
 
 ORE_DEFS = [
@@ -1332,6 +1343,28 @@ ORE_DEFS = [
     {"name": "hbm_nether_plutonium", "overlay": "hbm_nether_plutonium", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_plutonium", "base": "netherrack",
      "mod": "hbm",
      "tiers": {"nether": "ore_nether_plutonium"}},
+    # --- Allomancy (mod id allomancy, GPL-3.0): seven metals ---
+    {"name": "allomancy_aluminum", "overlay": "allomancy_aluminum", "source": "aluminum_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "aluminum_ore", "deepslate": "deepslate_aluminum_ore"}},
+    {"name": "allomancy_cadmium", "overlay": "allomancy_cadmium", "source": "cadmium_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "cadmium_ore", "deepslate": "deepslate_cadmium_ore"}},
+    {"name": "allomancy_chromium", "overlay": "allomancy_chromium", "source": "chromium_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "chromium_ore", "deepslate": "deepslate_chromium_ore"}},
+    {"name": "allomancy_lead", "overlay": "allomancy_lead", "source": "lead_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "lead_ore", "deepslate": "deepslate_lead_ore"}},
+    {"name": "allomancy_silver", "overlay": "allomancy_silver", "source": "silver_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
+    {"name": "allomancy_tin", "overlay": "allomancy_tin", "source": "tin_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "tin_ore", "deepslate": "deepslate_tin_ore"}},
+    {"name": "allomancy_zinc", "overlay": "allomancy_zinc", "source": "zinc_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "zinc_ore", "deepslate": "deepslate_zinc_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1440,6 +1473,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "rftoolsbase": ('fabric', 'neoforge'),
     "werewolves": ('neoforge',),
     "hbm": ('fabric', 'neoforge'),
+    "allomancy": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1602,6 +1636,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.hbm": "HBM's Nuclear Tech: Continuum",
         f"text.autoconfig.{MOD_ID}.category.werewolves": "Werewolves: Become a Beast",
         f"text.autoconfig.{MOD_ID}.category.rftools_base": "RFTools Base",
@@ -1642,6 +1677,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.allomancy": "Allomancy: variants",
+        f"text.autoconfig.{MOD_ID}.option.allomancy.@Tooltip":
+            "Generate host-matched metal ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.hbm": "HBM's Nuclear Tech: Continuum: variants",
         f"text.autoconfig.{MOD_ID}.option.hbm.@Tooltip":

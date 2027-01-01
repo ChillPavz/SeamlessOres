@@ -555,6 +555,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean hbm = true;
 
+    // --- Allomancy -----------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("allomancy")
+    @ConfigEntry.Gui.Tooltip
+    public boolean allomancy = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -686,6 +692,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.rftoolsBase = rftoolsBase;
         values.werewolves = werewolves;
         values.hbm = hbm;
+        values.allomancy = allomancy;
 
         SeamlessOresConfig.apply(values);
     }

@@ -382,6 +382,9 @@ public final class SeamlessOresConfig {
     /** Whether Stargate Journey variants generate. Pure restyle. */
     public static boolean sgjourney = true;
 
+    /** Whether Allomancy variants generate. Pure restyle. */
+    public static boolean allomancy = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -480,6 +483,7 @@ public final class SeamlessOresConfig {
             case "hbm" -> hbm;
             case "irons_spellbooks" -> ironsSpellbooks;
             case "sgjourney" -> sgjourney;
+            case "allomancy" -> allomancy;
             default -> true;
         };
     }
@@ -732,6 +736,7 @@ public final class SeamlessOresConfig {
         public boolean hbm = true;
         public boolean ironsSpellbooks = true;
         public boolean sgjourney = true;
+        public boolean allomancy = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -852,6 +857,7 @@ public final class SeamlessOresConfig {
         hbm = values.hbm;
         ironsSpellbooks = values.ironsSpellbooks;
         sgjourney = values.sgjourney;
+        allomancy = values.allomancy;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

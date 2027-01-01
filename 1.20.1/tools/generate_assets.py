@@ -231,7 +231,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "overworldnetheriteoremodfabric": pick("overworldnetheriteoremodfabric", "1.20.1", "fabric"),
             "hbm": pick("hbm", "1.20.1", "forge"),
             "irons_spellbooks": pick("irons_spellbooks", "1.20.1", "forge"),
-            "sgjourney": pick("sgjourney", "1.20.1", "forge")}
+            "sgjourney": pick("sgjourney", "1.20.1", "forge"),
+            "allomancy": pick("allomancy", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -635,6 +636,9 @@ MODS = {
     "sgjourney": {"display": "Stargate Journey", "category": "sgjourney",
                        "licence": "CC BY-NC-SA 4.0, used with permission", "author": "Povstalec",
                        "link": "https://modrinth.com/mod/sgjourney"},
+    "allomancy": {"display": "Allomancy", "category": "allomancy",
+                       "licence": "GPL-3.0", "author": "legobmw99",
+                       "link": "https://modrinth.com/mod/allomancy"},
 }
 
 ORE_DEFS = [
@@ -1910,6 +1914,28 @@ ORE_DEFS = [
     {"name": "sgjourney_trinium", "overlay": "sgjourney_trinium", "source": "trinium_ore", "base": "stone",
      "mod": "sgjourney",
      "tiers": {"stone": "trinium_ore", "deepslate": "deepslate_trinium_ore"}},
+    # --- Allomancy (mod id allomancy, GPL-3.0): seven metals ---
+    {"name": "allomancy_aluminum", "overlay": "allomancy_aluminum", "source": "aluminum_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "aluminum_ore", "deepslate": "deepslate_aluminum_ore"}},
+    {"name": "allomancy_cadmium", "overlay": "allomancy_cadmium", "source": "cadmium_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "cadmium_ore", "deepslate": "deepslate_cadmium_ore"}},
+    {"name": "allomancy_chromium", "overlay": "allomancy_chromium", "source": "chromium_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "chromium_ore", "deepslate": "deepslate_chromium_ore"}},
+    {"name": "allomancy_lead", "overlay": "allomancy_lead", "source": "lead_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "lead_ore", "deepslate": "deepslate_lead_ore"}},
+    {"name": "allomancy_silver", "overlay": "allomancy_silver", "source": "silver_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
+    {"name": "allomancy_tin", "overlay": "allomancy_tin", "source": "tin_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "tin_ore", "deepslate": "deepslate_tin_ore"}},
+    {"name": "allomancy_zinc", "overlay": "allomancy_zinc", "source": "zinc_ore", "base": "stone",
+     "mod": "allomancy",
+     "tiers": {"stone": "zinc_ore", "deepslate": "deepslate_zinc_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2111,6 +2137,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "hbm": ('fabric', 'forge'),
     "irons_spellbooks": ('forge',),
     "sgjourney": ('forge',),
+    "allomancy": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2254,6 +2281,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.sgjourney": "Stargate Journey",
         f"text.autoconfig.{MOD_ID}.category.irons_spellbooks": "Iron's Spells 'n Spellbooks",
         f"text.autoconfig.{MOD_ID}.category.hbm": "HBM's Nuclear Tech: Continuum",
@@ -2336,6 +2364,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.allomancy": "Allomancy: variants",
+        f"text.autoconfig.{MOD_ID}.option.allomancy.@Tooltip":
+            "Generate host-matched metal ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.sgjourney": "Stargate Journey: variants",
         f"text.autoconfig.{MOD_ID}.option.sgjourney.@Tooltip":
