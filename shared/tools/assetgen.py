@@ -11,6 +11,7 @@ Nothing here may name a band, a Minecraft version or a jar. What changes between
 parameter (the model's render_type, which the game derives itself from 26.1 on).
 """
 
+import functools
 import json
 import os
 import re
@@ -66,6 +67,20 @@ def pick(mod, mc, loaders, env=None):
     return path
 
 
+class _OpenJar(zipfile.ZipFile):
+    """A jar that stays open: a generator asks the same few jars for thousands of tables, and reading a big jar's
+    index is most of that work."""
+
+    def __exit__(self, *exc):
+        return None
+
+
+@functools.cache
+def open_jar(path):
+    """`with open_jar(path) as jar:`, the same open jar every time. Read only."""
+    return _OpenJar(path)
+
+
 def jar(file_name, env=None):
     """A jar from the library, found by its file name in any of its folders, or the path in the
     environment variable `env` when that is set. A name the library does not hold is returned as a
@@ -101,15 +116,22 @@ def write_json(path, data):
         CAPTURE[os.path.normpath(path)] = data
         return
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    # LF on every platform: the jar carries these bytes, and the repository stores LF.
-    with open(path, "w", encoding="utf-8", newline="\n") as handle:
-        json.dump(data, handle, indent=2)
-        handle.write("\n")
+    write_text(path, json.dumps(data, indent=2) + "\n")
 
 
 def write_text(path, text):
-    with open(path, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(text)
+    """LF on every platform: the jar carries these bytes, and the repository stores LF. A file that already
+    holds them is left alone, so generators of several bands may run side by side: what they share
+    (OreGeology.java) is only ever read."""
+    data = text.encode("utf-8")
+    try:
+        with open(path, "rb") as handle:
+            if handle.read() == data:
+                return
+    except FileNotFoundError:
+        pass
+    with open(path, "wb") as handle:
+        handle.write(data)
 
 
 # House style: this project does not use U+2014 EM DASH or U+2013 EN DASH in player-facing text.
@@ -373,9 +395,10 @@ POOL = os.path.join(REPO, "shared", "textures", "block")
 
 
 def texture_path(band_textures, file_name):
-    """Where a band's texture file is: its own copy (an override) if it has one, else the pool's.
-    None if neither has it."""
-    for folder in (band_textures, POOL):
+    """Where a band's texture file is: its own copy (an override) if it has one, else the pool's, else, in a
+    stand-in build only, the stand-in's. None if none has it."""
+    import approved
+    for folder in (band_textures, POOL, *((approved.STAND_INS,) if approved.stand_ins() else ())):
         path = os.path.join(folder, file_name)
         if os.path.exists(path):
             return path

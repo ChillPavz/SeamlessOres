@@ -798,7 +798,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
 
-    public static final List<OreType> ALL =
+    /** Every ore this mod knows, in table order. */
+    private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
                     AQUAMARINE, CITRINE, PERIDOT, TOPAZ, NECOIUM, RUBY, SAPPHIRE, AMETRINE,
@@ -836,6 +837,9 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     BTC_SULFUR,
                     DKB_DARK,
                     T2_ONYX, T2_RUBY, T2_SAPPHIRE, T2_TOPAZ);
+
+    /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
+    public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

@@ -23,7 +23,7 @@ import re
 import sys
 import zipfile
 
-from assetgen import jar_tags
+from assetgen import jar_tags, open_jar
 
 POLICY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source_tags.json")
 
@@ -104,7 +104,7 @@ def _cooking_recipes(jar_path):
     """[(path in jar, recipe)] of every smelting and blasting recipe in a jar, read once per jar."""
     if jar_path not in _RECIPES:
         found = []
-        with zipfile.ZipFile(jar_path) as jar:
+        with open_jar(jar_path) as jar:
             for name in jar.namelist():
                 if re.match(r"^data/[^/]+/recipes?/.+\.json$", name):
                     try:

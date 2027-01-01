@@ -41,6 +41,7 @@ import zipfile
 # The machinery every band shares (models, loot, tags, the host table, the texture pool, geology).
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
                                 "shared", "tools"))
+import approved  # noqa: E402
 import assetgen  # noqa: E402
 import parity  # noqa: E402
 import placed  # noqa: E402
@@ -1112,6 +1113,8 @@ ORE_DEFS = [
      "mod": "treasure2",
      "tiers": {"stone": "topaz_ore", "deepslate": "deepslate_topaz_ore"}},
 ]
+# Only the ores whose art is finished (shared/tools/approved.py).
+ORE_DEFS = approved.shipping(ORE_DEFS)
 
 # A translucent ore takes the colour of the rock behind it: a host with no hand-made overlay of its own gets
 # one painted over its stone (placed.translucent_overlays), from the layer the pack's solver recovered.
@@ -1707,6 +1710,8 @@ def generate_json():
     # Animation metadata for the overlays that need it. It ships next to the texture, which is where
     # the vanilla sprite loader looks; nothing else has to know.
     for overlay, animation in ANIMATED_OVERLAYS.items():
+        if overlay in approved.HELD_OVERLAYS:
+            continue
         if not texture_path(textures, f"{overlay}_overlay.png"):
             print(f"  !! {overlay}_overlay.png is missing, so its animation metadata was skipped")
             continue
@@ -1846,7 +1851,7 @@ def generate_data():
                                      f"required to transform its own table and was not found at {jar_path}."
                                      f" Fix its path in PROFILES or COMMON_JARS.")
                 loot_path = f"data/{source_id.split(':')[0]}/loot_table/blocks/{source}.json"
-                with zipfile.ZipFile(jar_path) as source_jar:
+                with assetgen.open_jar(jar_path) as source_jar:
                     try:
                         with source_jar.open(loot_path) as handle:
                             table = json.load(handle)

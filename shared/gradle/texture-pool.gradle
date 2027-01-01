@@ -10,6 +10,9 @@
 //   - a band copy is byte-identical to the pool copy (delete it: the pool already serves it),
 //   - a band copy is not named by any of the band's models (it would ship unused).
 //
+// -PstandIns=<folder> looks there too for an overlay that is in neither: a test build of ores whose art is not
+// finished (shared/tools/approved.py). Without it such a build stops here. Never pass it for a release.
+//
 // Applied at the END of common/build.gradle: it publishes the copied overlays to the loaders as one
 // more commonResources folder, and the band's own folders (era folders included) must all be added
 // by then.
@@ -17,6 +20,7 @@
 import groovy.json.JsonSlurper
 
 def poolDir = file('../../shared/textures/block')
+def standIns = findProperty('standIns') ? file(findProperty('standIns')) : null
 def pooledOut = layout.buildDirectory.dir('generated/texturePool')
 def ownDirs = { sourceSets.main.resources.srcDirs.findAll { it.exists() } }
 
@@ -24,6 +28,9 @@ def poolTextures = tasks.register('poolTextures') {
     group = 'build'
     description = 'Copies the overlays this band\'s models name from shared/textures into the jar.'
     inputs.dir(poolDir)
+    if (standIns != null) {
+        inputs.dir(standIns)
+    }
     ownDirs().each { inputs.dir(it) }
     outputs.dir(pooledOut)
     doLast {
@@ -71,6 +78,9 @@ def poolTextures = tasks.register('poolTextures') {
             [texture + '.png', texture + '.png.mcmeta'].each { String fileName ->
                 if (own.containsKey(fileName)) return
                 def pooled = new File(poolDir, fileName)
+                if (!pooled.exists() && standIns != null) {
+                    pooled = new File(standIns, fileName)
+                }
                 if (pooled.exists()) {
                     new File(target, fileName).bytes = pooled.bytes
                     copied++
@@ -81,6 +91,9 @@ def poolTextures = tasks.register('poolTextures') {
         }
         if (problems) {
             throw new GradleException("Texture pool:\n  " + problems.join('\n  '))
+        }
+        if (standIns != null) {
+            logger.warn("Texture pool: STAND-IN ART IS IN THIS BUILD, it is not for release")
         }
         logger.lifecycle("Texture pool: ${named.size()} overlays named, ${copied} files from the pool, " +
                 "${own.size()} band overrides")

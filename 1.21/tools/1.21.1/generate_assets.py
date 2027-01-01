@@ -35,6 +35,7 @@ import zipfile
 
 # The overlay art lives once, in the repository's shared/textures pool (shared/tools/assetgen.py).
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "shared", "tools"))
+import approved  # noqa: E402
 import assetgen  # noqa: E402
 import parity  # noqa: E402
 from assetgen import (POOL, TOOL_TAGS, assert_no_dashes, era_file, jar, jar_tags, pick,  # noqa: E402
@@ -1503,6 +1504,8 @@ ORE_DEFS = [
      "mod": "armageddon_mod",
      "tiers": {"end": "voiderite_ore"}},
 ]
+# Only the ores whose art is finished (shared/tools/approved.py).
+ORE_DEFS = approved.shipping(ORE_DEFS)
 
 # Cobblemon's per-host overlays, precomposited from the solved edge ring (the pack's
 # solve_cobblemon_translucency.py). Basalt and blackstone draw a different texture on their end faces,
@@ -2260,6 +2263,8 @@ def generate_json():
     # the vanilla sprite loader looks; nothing else has to know.
     textures = os.path.join(root, "textures", "block")
     for overlay, animation in ANIMATED_OVERLAYS.items():
+        if overlay in approved.HELD_OVERLAYS:
+            continue
         if not texture_path(textures, f"{overlay}_overlay.png"):
             print(f"  !! {overlay}_overlay.png is missing, so its animation metadata was skipped")
             continue
@@ -2348,7 +2353,7 @@ def generate_data():
                             f"required to transform its own table and was not found at "
                             f"{mod_jar_path}. Set the matching *_JAR environment variable."
                         )
-                    with zipfile.ZipFile(mod_jar_path) as mod_zip:
+                    with assetgen.open_jar(mod_jar_path) as mod_zip:
                         loot_path = f"data/{mod}/loot_table/blocks/{vanilla}.json"
                         try:
                             with mod_zip.open(loot_path) as handle:

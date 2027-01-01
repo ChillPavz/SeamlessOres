@@ -1,4 +1,483 @@
 {
+  "ores": {
+    "coal": [
+      "minecraft:coal_ore",
+      "minecraft:deepslate_coal_ore"
+    ],
+    "iron": [
+      "minecraft:iron_ore",
+      "minecraft:deepslate_iron_ore"
+    ],
+    "copper": [
+      "minecraft:copper_ore",
+      "minecraft:deepslate_copper_ore"
+    ],
+    "gold": [
+      "minecraft:gold_ore",
+      "minecraft:deepslate_gold_ore"
+    ],
+    "lapis": [
+      "minecraft:lapis_ore",
+      "minecraft:deepslate_lapis_ore"
+    ],
+    "diamond": [
+      "minecraft:diamond_ore",
+      "minecraft:deepslate_diamond_ore"
+    ],
+    "emerald": [
+      "minecraft:emerald_ore",
+      "minecraft:deepslate_emerald_ore"
+    ],
+    "redstone": [
+      "minecraft:redstone_ore",
+      "minecraft:deepslate_redstone_ore"
+    ],
+    "nether_gold": [
+      "minecraft:nether_gold_ore"
+    ],
+    "quartz": [
+      "minecraft:nether_quartz_ore"
+    ],
+    "zinc": [
+      "create:zinc_ore",
+      "create:deepslate_zinc_ore"
+    ],
+    "aquamarine": [
+      "mythicupgrades:aquamarine_ore",
+      "mythicupgrades:deepslate_aquamarine_ore"
+    ],
+    "citrine": [
+      "mythicupgrades:citrine_ore",
+      "mythicupgrades:deepslate_citrine_ore"
+    ],
+    "peridot": [
+      "mythicupgrades:peridot_ore",
+      "mythicupgrades:deepslate_peridot_ore"
+    ],
+    "topaz": [
+      "mythicupgrades:topaz_ore",
+      "mythicupgrades:deepslate_topaz_ore"
+    ],
+    "necoium": [
+      "mythicupgrades:necoium_ore",
+      "mythicupgrades:deepslate_necoium_ore"
+    ],
+    "ruby": [
+      "mythicupgrades:ruby_ore"
+    ],
+    "sapphire": [
+      "mythicupgrades:sapphire_ore"
+    ],
+    "adamantite": [
+      "mythicmetals:adamantite_ore",
+      "mythicmetals:deepslate_adamantite_ore"
+    ],
+    "carmot": [
+      "mythicmetals:carmot_ore",
+      "mythicmetals:deepslate_carmot_ore"
+    ],
+    "morkite": [
+      "mythicmetals:morkite_ore",
+      "mythicmetals:deepslate_morkite_ore"
+    ],
+    "mythril": [
+      "mythicmetals:mythril_ore",
+      "mythicmetals:deepslate_mythril_ore"
+    ],
+    "prometheum": [
+      "mythicmetals:prometheum_ore",
+      "mythicmetals:deepslate_prometheum_ore"
+    ],
+    "runite": [
+      "mythicmetals:runite_ore",
+      "mythicmetals:deepslate_runite_ore"
+    ],
+    "unobtainium": [
+      "mythicmetals:unobtainium_ore",
+      "mythicmetals:deepslate_unobtainium_ore"
+    ],
+    "aquarium": [
+      "mythicmetals:aquarium_ore"
+    ],
+    "banglum": [
+      "mythicmetals:banglum_ore"
+    ],
+    "kyber": [
+      "mythicmetals:kyber_ore"
+    ],
+    "manganese": [
+      "mythicmetals:manganese_ore"
+    ],
+    "osmium": [
+      "mythicmetals:osmium_ore"
+    ],
+    "platinum": [
+      "mythicmetals:platinum_ore"
+    ],
+    "quadrillum": [
+      "mythicmetals:quadrillum_ore"
+    ],
+    "silver": [
+      "mythicmetals:silver_ore"
+    ],
+    "starrite": [
+      "mythicmetals:starrite_ore"
+    ],
+    "tin": [
+      "mythicmetals:tin_ore"
+    ],
+    "orichalcum": [
+      "mythicmetals:orichalcum_ore",
+      "mythicmetals:deepslate_orichalcum_ore"
+    ],
+    "nether_banglum": [
+      "mythicmetals:nether_banglum_ore"
+    ],
+    "midas_gold": [
+      "mythicmetals:midas_gold_ore"
+    ],
+    "palladium": [
+      "mythicmetals:palladium_ore"
+    ],
+    "stormyx": [
+      "mythicmetals:stormyx_ore"
+    ],
+    "alexandrite": [
+      "silentgems:alexandrite_ore",
+      "silentgems:deepslate_alexandrite_ore"
+    ],
+    "ammolite": [
+      "silentgems:ammolite_ore",
+      "silentgems:deepslate_ammolite_ore"
+    ],
+    "black_diamond": [
+      "silentgems:black_diamond_ore",
+      "silentgems:deepslate_black_diamond_ore"
+    ],
+    "carnelian": [
+      "silentgems:carnelian_ore",
+      "silentgems:deepslate_carnelian_ore"
+    ],
+    "chaos": [
+      "silentgems:chaos_ore",
+      "silentgems:deepslate_chaos_ore"
+    ],
+    "garnet": [
+      "silentgems:garnet_ore",
+      "silentgems:deepslate_garnet_ore"
+    ],
+    "heliodor": [
+      "silentgems:heliodor_ore",
+      "silentgems:deepslate_heliodor_ore"
+    ],
+    "iolite": [
+      "silentgems:iolite_ore",
+      "silentgems:deepslate_iolite_ore"
+    ],
+    "kyanite": [
+      "silentgems:kyanite_ore",
+      "silentgems:deepslate_kyanite_ore"
+    ],
+    "moldavite": [
+      "silentgems:moldavite_ore",
+      "silentgems:deepslate_moldavite_ore"
+    ],
+    "pearl": [
+      "silentgems:pearl_ore",
+      "silentgems:deepslate_pearl_ore"
+    ],
+    "rose_quartz": [
+      "silentgems:rose_quartz_ore",
+      "silentgems:deepslate_rose_quartz_ore"
+    ],
+    "silents_ruby": [
+      "silentgems:ruby_ore",
+      "silentgems:deepslate_ruby_ore"
+    ],
+    "silents_sapphire": [
+      "silentgems:sapphire_ore",
+      "silentgems:deepslate_sapphire_ore"
+    ],
+    "tanzanite": [
+      "silentgems:tanzanite_ore",
+      "silentgems:deepslate_tanzanite_ore"
+    ],
+    "turquoise": [
+      "silentgems:turquoise_ore",
+      "silentgems:deepslate_turquoise_ore"
+    ],
+    "white_diamond": [
+      "silentgems:white_diamond_ore",
+      "silentgems:deepslate_white_diamond_ore"
+    ],
+    "silents_aquamarine": [
+      "silentgems:aquamarine_ore",
+      "silentgems:deepslate_aquamarine_ore"
+    ],
+    "silents_citrine": [
+      "silentgems:citrine_ore",
+      "silentgems:deepslate_citrine_ore"
+    ],
+    "silents_peridot": [
+      "silentgems:peridot_ore",
+      "silentgems:deepslate_peridot_ore"
+    ],
+    "silents_topaz": [
+      "silentgems:topaz_ore",
+      "silentgems:deepslate_topaz_ore"
+    ],
+    "silents_silver": [
+      "silentgems:silver_ore",
+      "silentgems:deepslate_silver_ore"
+    ],
+    "dense_fluorite": [
+      "densemekanism:dense_fluorite_ore",
+      "densemekanism:dense_deepslate_fluorite_ore"
+    ],
+    "dense_lead": [
+      "densemekanism:dense_lead_ore",
+      "densemekanism:dense_deepslate_lead_ore"
+    ],
+    "dense_osmium": [
+      "densemekanism:dense_osmium_ore",
+      "densemekanism:dense_deepslate_osmium_ore"
+    ],
+    "dense_tin": [
+      "densemekanism:dense_tin_ore",
+      "densemekanism:dense_deepslate_tin_ore"
+    ],
+    "dense_uranium": [
+      "densemekanism:dense_uranium_ore",
+      "densemekanism:dense_deepslate_uranium_ore"
+    ],
+    "uraninite": [
+      "powah:uraninite_ore",
+      "powah:deepslate_uraninite_ore"
+    ],
+    "uraninite_poor": [
+      "powah:uraninite_ore_poor",
+      "powah:deepslate_uraninite_ore_poor"
+    ],
+    "uraninite_dense": [
+      "powah:uraninite_ore_dense",
+      "powah:deepslate_uraninite_ore_dense"
+    ],
+    "lead": [
+      "tfmg:lead_ore",
+      "tfmg:deepslate_lead_ore"
+    ],
+    "lithium": [
+      "tfmg:lithium_ore",
+      "tfmg:deepslate_lithium_ore"
+    ],
+    "nickel": [
+      "tfmg:nickel_ore",
+      "tfmg:deepslate_nickel_ore"
+    ],
+    "energized_tin": [
+      "energizedpower:tin_ore",
+      "energizedpower:deepslate_tin_ore"
+    ],
+    "gleaming": [
+      "things:gleaming_ore",
+      "things:deepslate_gleaming_ore"
+    ],
+    "bort": [
+      "silentgear:bort_ore",
+      "silentgear:deepslate_bort_ore"
+    ],
+    "thorium": [
+      "create_new_age:thorium_ore"
+    ],
+    "nether_alexandrite": [
+      "silentgems:nether_alexandrite_ore"
+    ],
+    "nether_black_diamond": [
+      "silentgems:nether_black_diamond_ore"
+    ],
+    "nether_carnelian": [
+      "silentgems:nether_carnelian_ore"
+    ],
+    "nether_silents_citrine": [
+      "silentgems:nether_citrine_ore"
+    ],
+    "nether_iolite": [
+      "silentgems:nether_iolite_ore"
+    ],
+    "nether_moldavite": [
+      "silentgems:nether_moldavite_ore"
+    ],
+    "nether_pearl": [
+      "silentgems:nether_pearl_ore"
+    ],
+    "nether_tanzanite": [
+      "silentgems:nether_tanzanite_ore"
+    ],
+    "opal": [
+      "silentgems:opal_ore",
+      "silentgems:deepslate_opal_ore"
+    ],
+    "dark": [
+      "evilcraft:dark_ore",
+      "evilcraft:dark_ore_deepslate"
+    ],
+    "denseores_coal": [
+      "denseores:dense_coal_ore",
+      "denseores:dense_deepslate_coal_ore"
+    ],
+    "denseores_copper": [
+      "denseores:dense_copper_ore",
+      "denseores:dense_deepslate_copper_ore"
+    ],
+    "denseores_iron": [
+      "denseores:dense_iron_ore",
+      "denseores:dense_deepslate_iron_ore"
+    ],
+    "denseores_gold": [
+      "denseores:dense_gold_ore",
+      "denseores:dense_deepslate_gold_ore"
+    ],
+    "denseores_lapis": [
+      "denseores:dense_lapis_ore",
+      "denseores:dense_deepslate_lapis_ore"
+    ],
+    "denseores_redstone": [
+      "denseores:dense_redstone_ore",
+      "denseores:dense_deepslate_redstone_ore"
+    ],
+    "denseores_diamond": [
+      "denseores:dense_diamond_ore",
+      "denseores:dense_deepslate_diamond_ore"
+    ],
+    "denseores_emerald": [
+      "denseores:dense_emerald_ore",
+      "denseores:dense_deepslate_emerald_ore"
+    ],
+    "denseores_nether_gold": [
+      "denseores:dense_nether_gold_ore"
+    ],
+    "denseores_nether_quartz": [
+      "denseores:dense_nether_quartz_ore"
+    ],
+    "denseores_ancient_nether": [
+      "denseores:ancient_nether_ore"
+    ],
+    "bronze_tin": [
+      "bronze:tin_ore_block",
+      "bronze:deepslate_tin_ore_block"
+    ],
+    "thesilverage_silver": [
+      "thesilverage:silver_ore",
+      "thesilverage:deepslate_silver_ore"
+    ],
+    "theleadage_lead": [
+      "theleadage:lead_ore",
+      "theleadage:deepslate_lead_ore"
+    ],
+    "gemsandcrystals_amethyst": [
+      "gemsandcrystals:amethyst_ore",
+      "gemsandcrystals:deepslate_amethyst_ore"
+    ],
+    "gemsandcrystals_quartz": [
+      "gemsandcrystals:quartz_ore",
+      "gemsandcrystals:deepslate_quartz_ore"
+    ],
+    "gemsandcrystals_ruby": [
+      "gemsandcrystals:ruby_ore",
+      "gemsandcrystals:deepslate_ruby_ore"
+    ],
+    "gemsandcrystals_sapphire": [
+      "gemsandcrystals:sapphire_ore",
+      "gemsandcrystals:deepslate_sapphire_ore"
+    ],
+    "gemsandcrystals_topaz": [
+      "gemsandcrystals:topaz_ore",
+      "gemsandcrystals:deepslate_topaz_ore"
+    ],
+    "simpleores_tin": [
+      "simpleores:tin_ore",
+      "simpleores:deepslate_tin_ore"
+    ],
+    "simpleores_mythril": [
+      "simpleores:mythril_ore",
+      "simpleores:deepslate_mythril_ore"
+    ],
+    "simpleores_adamantium": [
+      "simpleores:adamantium_ore",
+      "simpleores:deepslate_adamantium_ore"
+    ],
+    "simpleores_onyx": [
+      "simpleores:onyx_ore"
+    ],
+    "electrodynamics_aluminum": [
+      "electrodynamics:orealuminum",
+      "electrodynamics:deepslateorealuminum"
+    ],
+    "electrodynamics_chromium": [
+      "electrodynamics:orechromium",
+      "electrodynamics:deepslateorechromium"
+    ],
+    "electrodynamics_fluorite": [
+      "electrodynamics:orefluorite",
+      "electrodynamics:deepslateorefluorite"
+    ],
+    "electrodynamics_lead": [
+      "electrodynamics:orelead",
+      "electrodynamics:deepslateorelead"
+    ],
+    "electrodynamics_lithium": [
+      "electrodynamics:orelithium",
+      "electrodynamics:deepslateorelithium"
+    ],
+    "electrodynamics_molybdenum": [
+      "electrodynamics:oremolybdenum",
+      "electrodynamics:deepslateoremolybdenum"
+    ],
+    "electrodynamics_monazite": [
+      "electrodynamics:oremonazite",
+      "electrodynamics:deepslateoremonazite"
+    ],
+    "electrodynamics_niter": [
+      "electrodynamics:oreniter",
+      "electrodynamics:deepslateoreniter"
+    ],
+    "electrodynamics_salt": [
+      "electrodynamics:oresalt",
+      "electrodynamics:deepslateoresalt"
+    ],
+    "electrodynamics_silver": [
+      "electrodynamics:oresilver",
+      "electrodynamics:deepslateoresilver"
+    ],
+    "electrodynamics_sulfur": [
+      "electrodynamics:oresulfur",
+      "electrodynamics:deepslateoresulfur"
+    ],
+    "electrodynamics_sylvite": [
+      "electrodynamics:oresylvite",
+      "electrodynamics:deepslateoresylvite"
+    ],
+    "electrodynamics_thorium": [
+      "electrodynamics:orethorium",
+      "electrodynamics:deepslateorethorium"
+    ],
+    "electrodynamics_tin": [
+      "electrodynamics:oretin",
+      "electrodynamics:deepslateoretin"
+    ],
+    "electrodynamics_titanium": [
+      "electrodynamics:oretitanium",
+      "electrodynamics:deepslateoretitanium"
+    ],
+    "electrodynamics_uranium": [
+      "electrodynamics:oreuranium",
+      "electrodynamics:deepslateoreuranium"
+    ],
+    "electrodynamics_vanadium": [
+      "electrodynamics:orevanadium",
+      "electrodynamics:deepslateorevanadium"
+    ]
+  },
   "ids": {
     "granite|coal": "granite_coal_ore",
     "granite|iron": "granite_iron_ore",

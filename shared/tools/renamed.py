@@ -13,6 +13,7 @@ be ambiguous: two variants with one id, or a variant taking an id that once mean
 import json
 import os
 
+import approved
 from assetgen import write_json
 
 MOD_ID = "seamlessores"
@@ -91,5 +92,8 @@ def write(hosts, variants, retired_path, resources_dir):
                      and old not in retired)
     if missing:
         print(f"  renamed ids whose new block this band does not build (left unconverted): {missing}")
-    write_json(os.path.join(resources_dir, MOD_ID, "ids.json"), {"ids": ids, "renamed": renamed})
+    # "ores": what this build ships, by ore key with the ore's own blocks. OreType.ALL is this set (an ore held
+    # back by approved.py is in the Java table and not here), and the release check reads it from the built jar.
+    ores = {ore["key"]: approved.forms(ore) for ore in hosts.ore_defs}
+    write_json(os.path.join(resources_dir, MOD_ID, "ids.json"), {"ores": ores, "ids": ids, "renamed": renamed})
     return len(renamed)

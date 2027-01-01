@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.BiConsumer;
 import java.util.function.Predicate;
 
@@ -40,6 +41,9 @@ public final class VariantIds {
 
     private static Map<String, String> renamed;
 
+    /** The ore keys this build ships, or null where the file does not say. */
+    private static Set<String> ores;
+
     private static boolean warned;
 
     /**
@@ -61,6 +65,16 @@ public final class VariantIds {
             }
         }
         return legacy;
+    }
+
+    /**
+     * Whether this build ships the ore with this {@code OreType.key()}. An ore whose art is not finished is in
+     * the ore table and not in the file: it then has no blocks and no worldgen of any kind, so the game is as it
+     * would be without it. True for every ore where the file does not say.
+     */
+    public static boolean ships(String oreKey) {
+        load();
+        return ores == null || ores.contains(oreKey);
     }
 
     /** Shipped old id path -> its new one. */
@@ -109,6 +123,9 @@ public final class VariantIds {
                 Constants.LOG.error("{} is missing from the jar; variants take their pre-6.0.0 ids", FILE);
             } else {
                 final JsonObject root = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonObject();
+                if (root.has("ores")) {
+                    ores = Set.copyOf(root.getAsJsonObject("ores").keySet());
+                }
                 for (Map.Entry<String, JsonElement> entry : root.getAsJsonObject("ids").entrySet()) {
                     byPair.put(entry.getKey(), entry.getValue().getAsString());
                 }

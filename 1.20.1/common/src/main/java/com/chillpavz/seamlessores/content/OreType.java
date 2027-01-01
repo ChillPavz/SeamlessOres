@@ -1736,7 +1736,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("armageddon_mod", "voiderite_ore"))
             .withStrength(5.0F, 125.0F);
 
-    public static final List<OreType> ALL =
+    /** Every ore this mod knows, in table order. */
+    private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
                     ZINC,
                     AQUAMARINE, CITRINE, PERIDOT, TOPAZ, NECOIUM, RUBY, SAPPHIRE, AMETRINE,
@@ -1819,6 +1820,9 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     TRM_SAPPHIRE, TRM_TOPAZ, TRM_DIMLITE, TRM_IRIDIUM, TRM_RUBY, TRM_DAEMONIUM, TRM_ONYX,
                     BOH_SPINEL,
                     ARM_VOIDERITE);
+
+    /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
+    public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
 
     private static final Map<String, OreType> BY_KEY = byKey();
 

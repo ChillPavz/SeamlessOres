@@ -14,10 +14,10 @@ import io
 import json
 import os
 import sys
-import zipfile
 
+import approved
 import geology
-from assetgen import (MOD_ID, MOD_PREFIXES, MOD_RENAMES, POOL, STONE_NAMES, camel, replace_block, stone_name, texture_path, title, write_text)
+from assetgen import (MOD_ID, MOD_PREFIXES, MOD_RENAMES, POOL, open_jar, STONE_NAMES, camel, replace_block, stone_name, texture_path, title, write_text)
 
 
 def index_ores(ore_defs):
@@ -99,6 +99,10 @@ def load_pairs(path, ore_by_key):
     only checked against it: a kind the table does not have, or has with other forms, is an error."""
     with open(path, encoding="utf-8") as handle:
         pairs = json.load(handle)
+    for held in approved.HELD:      # measured, but not in this build
+        pairs["kinds"].pop(held, None)
+        for ores in pairs["hosts"].values():
+            ores.pop(held, None)
     for key, kind in pairs["kinds"].items():
         ore = ore_by_key.get(key)
         if ore is None or forms_of(ore) != kind["forms"]:
@@ -130,7 +134,10 @@ class Hosts(dict):
             unknown = [o for o in listed if o not in self.ore_by_key]
             if unknown:
                 sys.exit(f"{host_id} lists unknown ores {unknown}")
-            listed = listed + list(self.pairs["hosts"].get(host_id, {}))
+            measured = self.pairs["hosts"].get(host_id, {})
+            for key in [k for k in measured if not approved.in_scope(placed_by, self.ore_by_key[k].get("mod"))]:
+                del measured[key]       # left out, not refused: the plain ore stays there (approved.SMALL)
+            listed = listed + list(measured)
             swallows = [o["key"] for o in ore_defs if o["key"] in listed]
             if host_id not in host_look:
                 sys.exit(f"{host_id} has no HOST_LOOK entry")
@@ -329,7 +336,7 @@ def texture_of(ref, jars):
     ns, path = ref.split(":", 1)
     if ns not in jars:
         sys.exit(f"no jar to read {ref} from: add the {ns} jar")
-    with zipfile.ZipFile(jars[ns]) as jar:
+    with open_jar(jars[ns]) as jar:
         image = Image.open(io.BytesIO(jar.read(f"assets/{ns}/textures/{path}.png"))).convert("RGB")
     return image.crop((0, 0, 16, 16))
 
