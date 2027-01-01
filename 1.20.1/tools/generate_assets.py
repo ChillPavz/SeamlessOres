@@ -243,7 +243,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "mna": pick("mna", "1.20.1", "forge"),
             "deepresonance": pick("deepresonance", "1.20.1", "forge"),
             "feywild": pick("feywild", "1.20.1", "forge"),
-            "forestry": pick("forestry", "1.20.1", "forge")}
+            "forestry": pick("forestry", "1.20.1", "forge"),
+            "evolvedmekanism": pick("evolvedmekanism", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -684,6 +685,9 @@ MODS = {
     "forestry": {"display": "Forestry: Community Edition", "category": "forestry",
                        "licence": "LGPL-3.0", "author": "SirSengir and the Forestry team, thedarkcolour",
                        "link": "https://modrinth.com/mod/forestry-community-edition"},
+    "evolvedmekanism": {"display": "Evolved Mekanism", "category": "evolvedmekanism",
+                       "licence": "MIT", "author": "iglee42",
+                       "link": "https://modrinth.com/mod/evolved-mekanism"},
 }
 
 ORE_DEFS = [
@@ -2070,6 +2074,22 @@ ORE_DEFS = [
     {"name": "forestry_tin", "overlay": "forestry_tin", "source": "tin_ore", "base": "stone",
      "mod": "forestry",
      "tiers": {"stone": "tin_ore", "deepslate": "deepslate_tin_ore"}},
+    # --- Evolved Mekanism (mod id evolvedmekanism, MIT): Mekanism's metals in netherrack; its noctis rozuli hides as lapis ore and has no variants ---
+    {"name": "evolvedmekanism_nether_fluorite", "overlay": "evolvedmekanism_nether_fluorite", "source": "netherrack_fluorite_ore", "base": "netherrack",
+     "mod": "evolvedmekanism",
+     "tiers": {"nether": "netherrack_fluorite_ore"}},
+    {"name": "evolvedmekanism_nether_lead", "overlay": "evolvedmekanism_nether_lead", "source": "netherrack_lead_ore", "base": "netherrack",
+     "mod": "evolvedmekanism",
+     "tiers": {"nether": "netherrack_lead_ore"}},
+    {"name": "evolvedmekanism_nether_osmium", "overlay": "evolvedmekanism_nether_osmium", "source": "netherrack_osmium_ore", "base": "netherrack",
+     "mod": "evolvedmekanism",
+     "tiers": {"nether": "netherrack_osmium_ore"}},
+    {"name": "evolvedmekanism_nether_tin", "overlay": "evolvedmekanism_nether_tin", "source": "netherrack_tin_ore", "base": "netherrack",
+     "mod": "evolvedmekanism",
+     "tiers": {"nether": "netherrack_tin_ore"}},
+    {"name": "evolvedmekanism_nether_uranium", "overlay": "evolvedmekanism_nether_uranium", "source": "netherrack_uranium_ore", "base": "netherrack",
+     "mod": "evolvedmekanism",
+     "tiers": {"nether": "netherrack_uranium_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2283,6 +2303,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "deepresonance": ('forge',),
     "feywild": ('forge',),
     "forestry": ('forge',),
+    "evolvedmekanism": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2426,6 +2447,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.evolvedmekanism": "Evolved Mekanism",
         f"text.autoconfig.{MOD_ID}.category.forestry": "Forestry: Community Edition",
         f"text.autoconfig.{MOD_ID}.category.feywild": "Feywild",
         f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
@@ -2520,6 +2542,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.evolvedmekanism": "Evolved Mekanism: variants",
+        f"text.autoconfig.{MOD_ID}.option.evolvedmekanism.@Tooltip":
+            "Generate host-matched Nether metal ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.forestryMod": "Forestry: Community Edition: variants",
         f"text.autoconfig.{MOD_ID}.option.forestryMod.@Tooltip":

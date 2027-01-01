@@ -933,6 +933,36 @@
     "epicpaladins:jade_ore"
    ]
   },
+  "evolvedmekanism_nether_fluorite": {
+   "mod": "evolvedmekanism",
+   "forms": [
+    "evolvedmekanism:netherrack_fluorite_ore"
+   ]
+  },
+  "evolvedmekanism_nether_lead": {
+   "mod": "evolvedmekanism",
+   "forms": [
+    "evolvedmekanism:netherrack_lead_ore"
+   ]
+  },
+  "evolvedmekanism_nether_osmium": {
+   "mod": "evolvedmekanism",
+   "forms": [
+    "evolvedmekanism:netherrack_osmium_ore"
+   ]
+  },
+  "evolvedmekanism_nether_tin": {
+   "mod": "evolvedmekanism",
+   "forms": [
+    "evolvedmekanism:netherrack_tin_ore"
+   ]
+  },
+  "evolvedmekanism_nether_uranium": {
+   "mod": "evolvedmekanism",
+   "forms": [
+    "evolvedmekanism:netherrack_uranium_ore"
+   ]
+  },
   "expandeddelight_salt": {
    "mod": "expandeddelight",
    "forms": [
@@ -14587,6 +14617,36 @@
     ],
     "rate": 20.25
    },
+   "evolvedmekanism_nether_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 214.12
+   },
+   "evolvedmekanism_nether_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 272.67
+   },
+   "evolvedmekanism_nether_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2214.91
+   },
+   "evolvedmekanism_nether_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 671.43
+   },
+   "evolvedmekanism_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 265.4
+   },
    "fire_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -15296,6 +15356,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 14.43
+   },
+   "evolvedmekanism_nether_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 140.71
+   },
+   "evolvedmekanism_nether_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 179.19
+   },
+   "evolvedmekanism_nether_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1455.56
+   },
+   "evolvedmekanism_nether_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 441.24
+   },
+   "evolvedmekanism_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 174.41
    },
    "expandeddelight_salt": {
     "where": [
@@ -35403,6 +35493,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.6
+   },
+   "evolvedmekanism_nether_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.97
+   },
+   "evolvedmekanism_nether_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 80.18
+   },
+   "evolvedmekanism_nether_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 651.33
+   },
+   "evolvedmekanism_nether_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 197.45
+   },
+   "evolvedmekanism_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.05
    },
    "expandeddelight_salt": {
     "where": [
@@ -58895,6 +59015,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.94
+   },
+   "evolvedmekanism_nether_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.03
+   },
+   "evolvedmekanism_nether_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.14
+   },
+   "evolvedmekanism_nether_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 155.48
+   },
+   "evolvedmekanism_nether_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.13
+   },
+   "evolvedmekanism_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.63
    },
    "fire_stone": {
     "where": [

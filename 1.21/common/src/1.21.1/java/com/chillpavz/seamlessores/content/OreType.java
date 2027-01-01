@@ -1805,6 +1805,33 @@ public record OreType(String name, String key, String overlay, String deepslateO
             of("forestry", "tin_ore"), of("forestry", "deepslate_tin_ore"), null,
             NONE, null, false, Set.of());
 
+    // --- Evolved Mekanism (mod id evolvedmekanism, MIT): Mekanism's metals in netherrack; its noctis rozuli hides as lapis ore and has no variants ---
+    public static final OreType EMK_N_FLUORITE = ore(
+            "evolvedmekanism_nether_fluorite", "evolvedmekanism_nether_fluorite", null, "evolvedmekanism",
+            null, null, of("evolvedmekanism", "netherrack_fluorite_ore"),
+            UniformInt.of(1, 4), null, false, Set.of())
+            .withStrength(0.4F, 0.4F);
+    public static final OreType EMK_N_LEAD = ore(
+            "evolvedmekanism_nether_lead", "evolvedmekanism_nether_lead", null, "evolvedmekanism",
+            null, null, of("evolvedmekanism", "netherrack_lead_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(0.4F, 0.4F);
+    public static final OreType EMK_N_OSMIUM = ore(
+            "evolvedmekanism_nether_osmium", "evolvedmekanism_nether_osmium", null, "evolvedmekanism",
+            null, null, of("evolvedmekanism", "netherrack_osmium_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(0.4F, 0.4F);
+    public static final OreType EMK_N_TIN = ore(
+            "evolvedmekanism_nether_tin", "evolvedmekanism_nether_tin", null, "evolvedmekanism",
+            null, null, of("evolvedmekanism", "netherrack_tin_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(0.4F, 0.4F);
+    public static final OreType EMK_N_URANIUM = ore(
+            "evolvedmekanism_nether_uranium", "evolvedmekanism_nether_uranium", null, "evolvedmekanism",
+            null, null, of("evolvedmekanism", "netherrack_uranium_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(0.4F, 0.4F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1891,7 +1918,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     MNA_VINTEUM,
                     DRS_RESONATING, DRS_N_RESONATING,
                     FEY_GEM,
-                    FOR_APATITE, FOR_TIN);
+                    FOR_APATITE, FOR_TIN,
+                    EMK_N_FLUORITE, EMK_N_LEAD, EMK_N_OSMIUM, EMK_N_TIN, EMK_N_URANIUM);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
