@@ -2021,6 +2021,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             of("soulsweapons", "verglas_ore"), of("soulsweapons", "verglas_ore_deepslate"), null,
             UniformInt.of(4, 8), null, false, Set.of());
 
+    // --- Legendary Monsters (mod id legendary_monsters, All Rights Reserved, used with permission): enderitium in end stone ---
+    public static final OreType LMO_ENDERITIUM = new OreType(
+            "legendary_monsters_enderitium", "legendary_monsters_enderitium", "legendary_monsters_enderitium", null, "legendary_monsters", null, null, null,
+            NONE, null, false, Set.of(), null, of("legendary_monsters", "enderitium_ore"))
+            .withStrength(2.5F, 2.5F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2115,7 +2121,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     GRC_SALT, GRC_N_SALT, GRC_E_SALT,
                     RND_AJA,
                     PMG_ROCK_SALT, PMG_QUARTZ,
-                    SSW_MOONSTONE, SSW_VERGLAS);
+                    SSW_MOONSTONE, SSW_VERGLAS,
+                    LMO_ENDERITIUM);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

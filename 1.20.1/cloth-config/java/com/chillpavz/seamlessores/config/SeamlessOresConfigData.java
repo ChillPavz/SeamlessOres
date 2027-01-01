@@ -1041,6 +1041,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean soulsweapons = true;
 
+    // --- Legendary Monsters --------------------------------------------------------------------------
+
+    @ConfigEntry.Category("legendary_monsters")
+    @ConfigEntry.Gui.Tooltip
+    public boolean legendaryMonsters = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1269,6 +1275,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.roundabout = roundabout;
         values.primalmagick = primalmagick;
         values.soulsweapons = soulsweapons;
+        values.legendaryMonsters = legendaryMonsters;
 
         SeamlessOresConfig.apply(values);
     }

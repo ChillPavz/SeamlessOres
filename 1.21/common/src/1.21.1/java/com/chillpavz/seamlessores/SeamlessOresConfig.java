@@ -348,6 +348,9 @@ public final class SeamlessOresConfig {
     /** Whether Marium's Soulslike Weaponry variants generate. Pure restyle. */
     public static boolean soulsweapons = true;
 
+    /** Whether Legendary Monsters variants generate. Pure restyle. */
+    public static boolean legendaryMonsters = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -435,6 +438,7 @@ public final class SeamlessOresConfig {
             case "growthcraft" -> growthcraft;
             case "primalmagick" -> primalmagick;
             case "soulsweapons" -> soulsweapons;
+            case "legendary_monsters" -> legendaryMonsters;
             default -> true;
         };
     }
@@ -676,6 +680,7 @@ public final class SeamlessOresConfig {
         public boolean growthcraft = true;
         public boolean primalmagick = true;
         public boolean soulsweapons = true;
+        public boolean legendaryMonsters = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -785,6 +790,7 @@ public final class SeamlessOresConfig {
         growthcraft = values.growthcraft;
         primalmagick = values.primalmagick;
         soulsweapons = values.soulsweapons;
+        legendaryMonsters = values.legendaryMonsters;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "
