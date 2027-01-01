@@ -602,6 +602,10 @@ def silk_touch_to(table, source, our_id, name, where):
     for pool in table.get("pools", []):
         for entry in pool.get("entries", []):
             visit(entry, is_silk_touch_branch(pool))
+    # Two sets of drops of which a setting of the mod picks one (HBM's "raw ores"): each pool has its own condition and
+    # its own silk touch branch, and both drop our block.
+    if swapped > 1 and swapped == len(table["pools"]) and all(pool.get("conditions") or pool.get("condition") for pool in table["pools"]):
+        return
     # None at all is fine where the source has no silk touch branch (Treasure2's ores always drop the gem).
     if swapped != 1 and not (swapped == 0 and (f'"name": "{source}"' in json.dumps(table) or "silk_touch" not in json.dumps(table))):
         sys.exit(f"  !! {name} ({where}): expected one silk touch drop of {source}, found {swapped}")

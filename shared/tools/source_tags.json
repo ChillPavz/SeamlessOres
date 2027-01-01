@@ -81,7 +81,20 @@
     "stellaris:titanium": "Stellaris: every titanium block, the ores included",
     "clutter:green_fire_base_blocks": "Clutter: fire on these burns green (copper ores among them)",
     "simpleores:ores": "SimpleOres: its own list of its ores",
-    "the_deep_void:ores": "The Deep Void: its own list of its ores"
+    "the_deep_void:ores": "The Deep Void: its own list of its ores",
+    "hbm:hazardous": "HBM's Nuclear Tech: what harms the player who carries it or stands on it; an ore in granite is no safer",
+    "hbm:hazardous/*": "HBM's kinds of hazard, as above",
+    "deepresonance:resonant_ore": "Deep Resonance: its own group of its ores",
+    "fabric:mineable/needs_tool_level_*": "Crystals Overhauled: its harvest level, spelled for Fabric",
+    "fabric:needs_tool_level_*": "Crystals Overhauled's harvest level, as above",
+    "neoforge:needs_netherite_tool": "Iron's Spells' mithril: a netherite pickaxe is needed",
+    "pixelmon:hammerable": "Pixelmon: what its hammers mine",
+    "pixelmon:ores": "Pixelmon: its own group of its ores",
+    "pixelmon:ores/*": "Pixelmon's groups by metal and gem",
+    "sgjourney:naquadah_ores": "Stargate Journey: its own group of its ores",
+    "sgjourney:trinium_ores": "Stargate Journey's group, as above",
+    "witcher_rpg:dark_iron_ore": "Witcher: its own group of its ores",
+    "witcher_rpg:silver_ore": "Witcher's group, as above"
   },
   "skip": {
     "valoria:incorrect_for_*_tool": "names only the tier tags (needs_iron_tool and the like), which the variant joins by itself",
