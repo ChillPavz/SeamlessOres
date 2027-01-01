@@ -1658,6 +1658,24 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(20.0F, 1200.0F, 20.0F, 1200.0F);
 
+    // --- Stargate Journey (mod id sgjourney, CC BY-NC-SA 4.0, used with permission): naquadah, in the Nether too, and trinium ---
+    public static final OreType SGJ_NAQUADAH = ore(
+            "sgjourney_naquadah", "sgjourney_naquadah", null, "sgjourney",
+            of("sgjourney", "naquadah_ore"), of("sgjourney", "deepslate_naquadah_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType SGJ_N_NAQUADAH = ore(
+            "sgjourney_nether_naquadah", "sgjourney_naquadah", null, "sgjourney",
+            null, null, of("sgjourney", "nether_naquadah_ore"),
+            NONE, null, false, Set.of())
+            .withKey("sgjourney_nether_naquadah")
+            .withStrength(3.0F, 3.0F);
+    public static final OreType SGJ_TRINIUM = ore(
+            "sgjourney_trinium", "sgjourney_trinium", null, "sgjourney",
+            of("sgjourney", "trinium_ore"), of("sgjourney", "deepslate_trinium_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.5F, 3.0F, 4.5F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1733,7 +1751,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
                     BEO_COAL, BEO_COPPER, BEO_DIAMOND, BEO_EMERALD, BEO_IRON, BEO_LAPIS, BEO_REDSTONE, BEO_ALUMINUM, BEO_LEAD, BEO_NICKEL, BEO_OSMIUM, BEO_SILVER, BEO_TIN, BEO_URANIUM, BEO_ZINC,
                     HBM_URANIUM, HBM_THORIUM, HBM_TITANIUM, HBM_SULFUR, HBM_ALUMINIUM, HBM_FLUORITE, HBM_NITER, HBM_TUNGSTEN, HBM_LEAD, HBM_BERYLLIUM, HBM_RARE_EARTH, HBM_LIGNITE, HBM_ASBESTOS, HBM_CINNABAR, HBM_COBALT, HBM_IRON_CLUSTER, HBM_TITANIUM_CLUSTER, HBM_ALUMINIUM_CLUSTER, HBM_COPPER_CLUSTER, HBM_N_URANIUM, HBM_N_TUNGSTEN, HBM_N_SULFUR, HBM_N_PHOSPHORUS, HBM_N_COAL, HBM_N_COBALT, HBM_N_PLUTONIUM,
-                    ISS_MITHRIL);
+                    ISS_MITHRIL,
+                    SGJ_NAQUADAH, SGJ_N_NAQUADAH, SGJ_TRINIUM);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

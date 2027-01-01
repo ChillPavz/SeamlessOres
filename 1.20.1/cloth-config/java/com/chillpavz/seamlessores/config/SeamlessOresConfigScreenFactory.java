@@ -145,6 +145,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("overworldnetheriteoremodfabric", "overworldnetheritefabric");
         MOD_CATEGORIES.put("hbm", "hbm");
         MOD_CATEGORIES.put("irons_spellbooks", "irons_spellbooks");
+        MOD_CATEGORIES.put("sgjourney", "sgjourney");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

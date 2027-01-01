@@ -1736,6 +1736,26 @@
     "scguns:deepslate_sulfur_ore"
    ]
   },
+  "sgjourney_naquadah": {
+   "mod": "sgjourney",
+   "forms": [
+    "sgjourney:naquadah_ore",
+    "sgjourney:deepslate_naquadah_ore"
+   ]
+  },
+  "sgjourney_nether_naquadah": {
+   "mod": "sgjourney",
+   "forms": [
+    "sgjourney:nether_naquadah_ore"
+   ]
+  },
+  "sgjourney_trinium": {
+   "mod": "sgjourney",
+   "forms": [
+    "sgjourney:trinium_ore",
+    "sgjourney:deepslate_trinium_ore"
+   ]
+  },
   "sheldonite": {
    "mod": "techreborn",
    "forms": [
@@ -2551,6 +2571,18 @@
     ],
     "rate": 6.22
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 352.24
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 87.28
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -2829,6 +2861,18 @@
     ],
     "rate": 1.03
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.93
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.84
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -3095,6 +3139,18 @@
     ],
     "rate": 1.03
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.93
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.84
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -3360,6 +3416,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.03
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.93
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.84
    },
    "shiny_stone": {
     "where": [
@@ -3741,6 +3809,18 @@
     ],
     "rate": 2.07
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 117.41
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.09
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -4018,6 +4098,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.03
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.93
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.84
    },
    "shiny_stone": {
     "where": [
@@ -5069,6 +5161,18 @@
     ],
     "rate": 36.94
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 195.56
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.74
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -5449,6 +5553,18 @@
      "1.20.1 forge"
     ],
     "rate": 3.1
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.64
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.94
    },
    "shiny_stone": {
     "where": [
@@ -5872,6 +5988,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.28
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 117.33
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.52
    },
    "shiny_stone": {
     "where": [
@@ -8994,6 +9122,18 @@
     ],
     "rate": 39.67
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 127.53
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.78
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -10400,6 +10540,18 @@
      "1.20.1 forge"
     ],
     "rate": 35.51
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 207.93
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.86
    },
    "shiny_stone": {
     "where": [
@@ -11901,6 +12053,18 @@
     ],
     "rate": 45.4
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 265.86
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.29
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -13400,6 +13564,18 @@
      "1.20.1 forge"
     ],
     "rate": 47.18
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 276.26
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.98
    },
    "shiny_stone": {
     "where": [
@@ -14901,6 +15077,18 @@
     ],
     "rate": 30.78
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 180.21
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.34
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -15607,6 +15795,12 @@
      "1.20.1 forge"
     ],
     "rate": 119.85
+   },
+   "sgjourney_nether_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 112.36
    },
    "simpleores_onyx": {
     "where": [
@@ -17086,6 +17280,24 @@
      "1.20.1 forge"
     ],
     "rate": 40.77
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 238.76
+   },
+   "sgjourney_nether_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 73.84
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.87
    },
    "shiny_stone": {
     "where": [
@@ -18630,6 +18842,18 @@
     ],
     "rate": 33.57
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 196.59
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.01
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -19817,6 +20041,12 @@
     ],
     "rate": 3.42
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.35
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -20953,6 +21183,18 @@
     ],
     "rate": 208.6
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 143.55
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -22082,6 +22324,12 @@
      "1.20.1 forge"
     ],
     "rate": 13.68
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.41
    },
    "shiny_stone": {
     "where": [
@@ -23225,6 +23473,18 @@
     ],
     "rate": 137.14
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 153.79
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.55
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -24175,6 +24435,18 @@
     ],
     "rate": 30.8
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 252.16
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.71
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -24609,6 +24881,18 @@
     ],
     "rate": 39.82
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 201.67
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.42
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -25031,6 +25315,18 @@
     ],
     "rate": 4.0
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.88
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.47
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -25392,6 +25688,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.51
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 403.33
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.15
    },
    "shiny_stone": {
     "where": [
@@ -26072,6 +26380,18 @@
      "1.20.1 forge"
     ],
     "rate": 24.0
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 628.91
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 134.08
    },
    "shiny_stone": {
     "where": [
@@ -28766,6 +29086,18 @@
     ],
     "rate": 13.68
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.24
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.96
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -30272,6 +30604,18 @@
     ],
     "rate": 13.68
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.24
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.96
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -31777,6 +32121,18 @@
      "1.20.1 forge"
     ],
     "rate": 13.68
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.24
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.96
    },
    "shiny_stone": {
     "where": [
@@ -33369,6 +33725,18 @@
     ],
     "rate": 21.41
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1496.95
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 176.67
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -34814,6 +35182,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.14
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.12
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.43
    },
    "shiny_stone": {
     "where": [
@@ -36321,6 +36701,18 @@
     ],
     "rate": 20.8
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 121.79
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.83
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -37820,6 +38212,18 @@
      "1.20.1 forge"
     ],
     "rate": 35.17
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 205.95
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.53
    },
    "shiny_stone": {
     "where": [
@@ -39608,6 +40012,24 @@
     ],
     "rate": 32.77
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 191.91
+   },
+   "sgjourney_nether_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.04
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 31.25
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -40875,6 +41297,18 @@
     ],
     "rate": 28.3
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 709.77
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 142.27
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -41447,6 +41881,18 @@
     ],
     "rate": 0.23
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 78.22
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.63
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -41908,6 +42354,18 @@
     ],
     "rate": 0.74
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 312.89
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.71
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -42331,6 +42789,18 @@
      "1.20.1 forge"
     ],
     "rate": 6.66
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.47
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.99
    },
    "shiny_stone": {
     "where": [
@@ -45368,6 +45838,18 @@
     ],
     "rate": 204.94
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2422.63
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 515.64
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -46402,6 +46884,18 @@
     ],
     "rate": 597.73
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7066.0
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1503.94
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -47429,6 +47923,18 @@
      "1.20.1 forge"
     ],
     "rate": 204.94
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2422.63
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 515.64
    },
    "shiny_stone": {
     "where": [
@@ -48581,6 +49087,18 @@
     ],
     "rate": 0.46
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.39
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.15
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -49111,6 +49629,18 @@
     ],
     "rate": 5.54
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.33
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.41
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 fabric",
@@ -49520,6 +50050,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.28
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 58.67
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.59
    },
    "shiny_stone": {
     "where": [
@@ -50597,6 +51139,18 @@
      "1.20.1 forge"
     ],
     "rate": 31.29
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 242.12
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.15
    },
    "shiny_stone": {
     "where": [
@@ -51820,6 +52374,18 @@
     ],
     "rate": 43.96
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 257.44
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.92
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -53009,6 +53575,18 @@
      "1.20.1 forge"
     ],
     "rate": 43.96
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 257.44
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.92
    },
    "shiny_stone": {
     "where": [
@@ -54200,6 +54778,18 @@
     ],
     "rate": 43.96
    },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 257.44
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.92
+   },
    "shiny_stone": {
     "where": [
      "1.20.1 forge"
@@ -54778,6 +55368,12 @@
      "1.20.1 forge"
     ],
     "rate": 23.17
+   },
+   "sgjourney_nether_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.73
    },
    "simpleores_onyx": {
     "where": [
@@ -55921,6 +56517,18 @@
      "1.20.1 forge"
     ],
     "rate": 43.62
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.46
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.93
    },
    "shiny_stone": {
     "where": [
@@ -57402,6 +58010,18 @@
      "1.20.1 forge"
     ],
     "rate": 6.21
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.85
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.36
    },
    "shiny_stone": {
     "where": [
@@ -59854,6 +60474,18 @@
      "1.20.1 forge"
     ],
     "rate": 54.72
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 252.38
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.64
    },
    "shiny_stone": {
     "where": [
