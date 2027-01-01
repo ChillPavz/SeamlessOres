@@ -197,7 +197,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "1.21.1", "neoforge"),
             "pixelmon": pick("pixelmon", "1.21.1", "neoforge"),
             "psg": pick("psg", "1.21.1", "neoforge"),
-            "crystals_overhauled": pick("crystals_overhauled", "1.21.1", "neoforge")}
+            "crystals_overhauled": pick("crystals_overhauled", "1.21.1", "neoforge"),
+            "aoa3": pick("aoa3", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -607,6 +608,9 @@ MODS = {
     "crystals_overhauled": {"display": "Crystals Overhauled", "category": "crystals_overhauled",
                        "licence": "All Rights Reserved, used with permission", "author": "superscratch4",
                        "link": "https://modrinth.com/mod/crystals-overhauled"},
+    "aoa3": {"display": "Advent of Ascension", "category": "aoa3",
+                       "licence": "All Rights Reserved, used with permission", "author": "Tslat",
+                       "link": "https://modrinth.com/mod/adventofascension"},
 }
 
 ORE_DEFS = [
@@ -1955,6 +1959,25 @@ ORE_DEFS = [
     {"name": "crystals_overhauled_sapphire", "overlay": "crystals_overhauled_sapphire", "source": "saphire_ore", "base": "deepslate",
      "mod": "crystals_overhauled",
      "tiers": {"deepslate": "saphire_ore"}},
+    # --- Advent of Ascension (mod id aoa3, All Rights Reserved, used with permission): its Overworld and Nether ores; those of its own dimensions stay in their own stones ---
+    {"name": "aoa3_limonite", "overlay": "aoa3_limonite", "source": "limonite_ore", "base": "stone",
+     "mod": "aoa3",
+     "tiers": {"stone": "limonite_ore", "deepslate": "deepslate_limonite_ore"}},
+    {"name": "aoa3_jade", "overlay": "aoa3_jade", "source": "jade_ore", "base": "stone",
+     "mod": "aoa3",
+     "tiers": {"stone": "jade_ore", "deepslate": "deepslate_jade_ore"}},
+    {"name": "aoa3_runium", "overlay": "aoa3_runium", "source": "runium_ore", "base": "stone",
+     "mod": "aoa3",
+     "tiers": {"stone": "runium_ore", "deepslate": "deepslate_runium_ore"}},
+    {"name": "aoa3_bone_fragments", "overlay": "aoa3_bone_fragments", "source": "bone_fragments_ore", "base": "stone",
+     "mod": "aoa3",
+     "tiers": {"stone": "bone_fragments_ore", "deepslate": "deepslate_bone_fragments_ore"}},
+    {"name": "aoa3_nether_runium", "key": "aoa3_nether_runium", "overlay": "aoa3_runium", "source": "nether_runium_ore", "base": "netherrack",
+     "mod": "aoa3",
+     "tiers": {"nether": "nether_runium_ore"}},
+    {"name": "aoa3_emberstone", "overlay": "aoa3_emberstone", "source": "emberstone_ore", "base": "netherrack",
+     "mod": "aoa3",
+     "tiers": {"nether": "emberstone_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2140,6 +2163,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "pixelmon": ('neoforge',),
     "psg": ('neoforge',),
     "crystals_overhauled": ('neoforge',),
+    "aoa3": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -2248,6 +2272,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.aoa3": "Advent of Ascension",
         f"text.autoconfig.{MOD_ID}.category.crystals_overhauled": "Crystals Overhauled",
         f"text.autoconfig.{MOD_ID}.category.psg": "Potassium 'n' Sulfur's Gunpowder",
         f"text.autoconfig.{MOD_ID}.category.pixelmon": "Pixelmon",
@@ -2329,6 +2354,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.aoa3": "Advent of Ascension: variants",
+        f"text.autoconfig.{MOD_ID}.option.aoa3.@Tooltip":
+            "Generate host-matched limonite, jade, runium, emberstone and bone fragment ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled": "Crystals Overhauled: variants",
         f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled.@Tooltip":

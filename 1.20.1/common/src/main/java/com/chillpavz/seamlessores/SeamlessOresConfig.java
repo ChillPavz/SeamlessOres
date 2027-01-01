@@ -436,6 +436,9 @@ public final class SeamlessOresConfig {
     /** Whether Crystals Overhauled variants generate. Pure restyle. */
     public static boolean crystalsOverhauled = true;
 
+    /** Whether Advent of Ascension variants generate. Pure restyle. */
+    public static boolean aoa3 = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -552,6 +555,7 @@ public final class SeamlessOresConfig {
             case "dungeons_and_combat" -> dungeonsAndCombat;
             case "psg" -> psg;
             case "crystals_overhauled" -> crystalsOverhauled;
+            case "aoa3" -> aoa3;
             default -> true;
         };
     }
@@ -822,6 +826,7 @@ public final class SeamlessOresConfig {
         public boolean dungeonsAndCombat = true;
         public boolean psg = true;
         public boolean crystalsOverhauled = true;
+        public boolean aoa3 = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -960,6 +965,7 @@ public final class SeamlessOresConfig {
         dungeonsAndCombat = values.dungeonsAndCombat;
         psg = values.psg;
         crystalsOverhauled = values.crystalsOverhauled;
+        aoa3 = values.aoa3;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

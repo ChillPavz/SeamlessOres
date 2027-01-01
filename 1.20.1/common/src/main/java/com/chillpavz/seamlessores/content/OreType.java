@@ -2275,6 +2275,36 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(4.5F, 6.9F);
 
+    // --- Advent of Ascension (mod id aoa3, All Rights Reserved, used with permission): its Overworld and Nether ores; those of its own dimensions stay in their own stones ---
+    public static final OreType AOA_LIMONITE = ore(
+            "aoa3_limonite", "aoa3_limonite", null, "aoa3",
+            of("aoa3", "limonite_ore"), of("aoa3", "deepslate_limonite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType AOA_JADE = ore(
+            "aoa3_jade", "aoa3_jade", null, "aoa3",
+            of("aoa3", "jade_ore"), of("aoa3", "deepslate_jade_ore"), null,
+            UniformInt.of(3, 8), null, false, Set.of());
+    public static final OreType AOA_RUNIUM = ore(
+            "aoa3_runium", "aoa3_runium", null, "aoa3",
+            of("aoa3", "runium_ore"), of("aoa3", "deepslate_runium_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType AOA_BONE = ore(
+            "aoa3_bone_fragments", "aoa3_bone_fragments", null, "aoa3",
+            of("aoa3", "bone_fragments_ore"), of("aoa3", "deepslate_bone_fragments_ore"), null,
+            UniformInt.of(4, 8), null, false, Set.of());
+    public static final OreType AOA_N_RUNIUM = ore(
+            "aoa3_nether_runium", "aoa3_runium", null, "aoa3",
+            null, null, of("aoa3", "netherrack_runium_ore"),
+            NONE, null, false, Set.of())
+            .withKey("aoa3_nether_runium")
+            .withStrength(3.0F, 3.0F);
+    public static final OreType AOA_EMBERSTONE = ore(
+            "aoa3_emberstone", "aoa3_emberstone", null, "aoa3",
+            null, null, of("aoa3", "emberstone_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2381,7 +2411,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER,
                     DNC_SILVER, DNC_TITANIUM, DNC_EBONY, DNC_IGNEOUS,
                     PSG_POTASSIUM, PSG_SULPHUR, PSG_N_SULPHUR,
-                    COV_AZURITE, COV_CELESTITE, COV_CITRINE, COV_HELIODOR, COV_MALACHITE, COV_ONYX, COV_PERIDOTITE, COV_RHODOCHROSITE, COV_SAPPHIRE);
+                    COV_AZURITE, COV_CELESTITE, COV_CITRINE, COV_HELIODOR, COV_MALACHITE, COV_ONYX, COV_PERIDOTITE, COV_RHODOCHROSITE, COV_SAPPHIRE,
+                    AOA_LIMONITE, AOA_JADE, AOA_RUNIUM, AOA_BONE, AOA_N_RUNIUM, AOA_EMBERSTONE);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

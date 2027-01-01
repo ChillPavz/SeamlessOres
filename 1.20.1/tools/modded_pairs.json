@@ -97,6 +97,40 @@
     "modern_industrialization:deepslate_antimony_ore"
    ]
   },
+  "aoa3_bone_fragments": {
+   "mod": "aoa3",
+   "forms": [
+    "aoa3:bone_fragments_ore",
+    "aoa3:deepslate_bone_fragments_ore"
+   ]
+  },
+  "aoa3_jade": {
+   "mod": "aoa3",
+   "forms": [
+    "aoa3:jade_ore",
+    "aoa3:deepslate_jade_ore"
+   ]
+  },
+  "aoa3_limonite": {
+   "mod": "aoa3",
+   "forms": [
+    "aoa3:limonite_ore",
+    "aoa3:deepslate_limonite_ore"
+   ]
+  },
+  "aoa3_nether_runium": {
+   "mod": "aoa3",
+   "forms": [
+    "aoa3:netherrack_runium_ore"
+   ]
+  },
+  "aoa3_runium": {
+   "mod": "aoa3",
+   "forms": [
+    "aoa3:runium_ore",
+    "aoa3:deepslate_runium_ore"
+   ]
+  },
   "aquamarine": {
    "mod": "mythicupgrades",
    "forms": [
@@ -2735,6 +2769,18 @@
     ],
     "rate": 78.61
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 114.97
+   },
    "arcmetal": {
     "where": [
      "1.20.1 forge"
@@ -3277,6 +3323,12 @@
     ],
     "rate": 0.92
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.96
+   },
    "boh_spinel": {
     "where": [
      "1.20.1 forge"
@@ -3638,6 +3690,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.92
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.96
    },
    "boh_spinel": {
     "where": [
@@ -4001,6 +4059,12 @@
     ],
     "rate": 0.92
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.96
+   },
    "boh_spinel": {
     "where": [
      "1.20.1 forge"
@@ -4362,6 +4426,12 @@
      "1.20.1 forge"
     ],
     "rate": 26.2
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.32
    },
    "arcmetal": {
     "where": [
@@ -4892,6 +4962,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.92
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.96
    },
    "boh_spinel": {
     "where": [
@@ -6039,6 +6115,12 @@
     ],
     "rate": 4.52
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.87
+   },
    "arcmetal": {
     "where": [
      "1.20.1 forge"
@@ -6488,6 +6570,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.89
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.11
    },
    "aquarium": {
     "where": [
@@ -6955,6 +7043,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.04
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.32
    },
    "aquarium": {
     "where": [
@@ -9906,6 +10000,30 @@
     ],
     "rate": 112.28
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.24
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 48.52
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 152.88
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.21
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -11305,6 +11423,30 @@
      "1.20.1 fabric"
     ],
     "rate": 132.82
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 67.06
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.47
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 148.71
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.99
    },
    "aquamarine": {
     "where": [
@@ -13118,6 +13260,30 @@
     ],
     "rate": 132.82
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.74
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.74
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 190.14
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.89
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -14929,6 +15095,30 @@
      "1.20.1 fabric"
     ],
     "rate": 176.46
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 89.1
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 53.76
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 197.57
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.59
    },
    "aquamarine": {
     "where": [
@@ -16742,6 +16932,30 @@
     ],
     "rate": 115.11
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 58.12
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.07
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 128.88
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.13
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -18482,6 +18696,12 @@
    }
   },
   "create:scorchia": {
+   "aoa3_nether_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 72.91
+   },
    "benitoite": {
     "where": [
      "1.20.1 forge"
@@ -19026,6 +19246,36 @@
      "1.20.1 fabric"
     ],
     "rate": 111.4
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 77.0
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.47
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 170.75
+   },
+   "aoa3_nether_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.91
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.06
    },
    "aquamarine": {
     "where": [
@@ -21243,6 +21493,30 @@
     ],
     "rate": 125.57
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.4
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.26
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 140.6
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.23
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -23025,6 +23299,30 @@
     ],
     "rate": 6.55
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.45
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.67
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.6
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.71
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -24358,6 +24656,30 @@
      "1.20.1 forge"
     ],
     "rate": 399.52
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 271.29
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 650.84
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 463.33
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.5
    },
    "aquamarine": {
     "where": [
@@ -25729,6 +26051,30 @@
     ],
     "rate": 26.2
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.79
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.68
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.38
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.85
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -27086,6 +27432,30 @@
      "1.20.1 forge"
     ],
     "rate": 290.81
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 192.65
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 400.64
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 372.18
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.73
    },
    "aquamarine": {
     "where": [
@@ -28499,6 +28869,24 @@
     ],
     "rate": 29.12
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.54
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 141.84
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.75
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -29599,6 +29987,12 @@
     ],
     "rate": 3.52
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.87
+   },
    "arcmetal": {
     "where": [
      "1.20.1 forge"
@@ -29960,6 +30354,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.51
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.74
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.23
    },
    "boh_spinel": {
     "where": [
@@ -30563,6 +30969,12 @@
     ],
     "rate": 21.58
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 131.73
+   },
    "arcmetal": {
     "where": [
      "1.20.1 forge"
@@ -31014,6 +31426,24 @@
      "1.20.1 forge"
     ],
     "rate": 12.21
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.76
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 230.93
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.15
    },
    "arclight": {
     "where": [
@@ -32763,6 +33193,30 @@
     ],
     "rate": 114.12
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 58.65
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 168.33
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 189.06
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 89.8
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -33772,6 +34226,30 @@
      "1.20.1 fabric"
     ],
     "rate": 51.16
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.51
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.08
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.99
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.09
    },
    "aquamarine": {
     "where": [
@@ -35591,6 +36069,30 @@
     ],
     "rate": 51.16
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.51
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.08
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.99
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.09
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -37408,6 +37910,30 @@
      "1.20.1 fabric"
     ],
     "rate": 51.16
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.51
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.08
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.99
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.09
    },
    "aquamarine": {
     "where": [
@@ -39481,6 +40007,30 @@
     ],
     "rate": 80.07
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.77
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.94
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 539.85
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.19
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -41133,6 +41683,30 @@
      "1.20.1 fabric"
     ],
     "rate": 7.99
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.44
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.23
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.66
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.03
    },
    "aquamarine": {
     "where": [
@@ -42908,6 +43482,30 @@
      "1.20.1 fabric"
     ],
     "rate": 77.79
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.28
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.7
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 87.1
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.19
    },
    "aquamarine": {
     "where": [
@@ -44721,6 +45319,30 @@
     ],
     "rate": 49.33
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.42
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.08
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 147.29
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.86
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -46532,6 +47154,36 @@
      "1.20.1 fabric"
     ],
     "rate": 40.36
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.89
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.35
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 137.25
+   },
+   "aoa3_nether_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.44
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.91
    },
    "aquamarine": {
     "where": [
@@ -48793,6 +49445,24 @@
     ],
     "rate": 105.85
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.58
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 274.31
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.43
+   },
    "aquamarine": {
     "where": [
      "1.20.1 fabric",
@@ -50030,6 +50700,12 @@
     ],
     "rate": 0.87
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.55
+   },
    "aquarium": {
     "where": [
      "1.20.1 fabric"
@@ -50577,6 +51253,12 @@
      "1.20.1 fabric"
     ],
     "rate": 2.78
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 102.19
    },
    "aquarium": {
     "where": [
@@ -51143,6 +51825,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.26
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.66
    },
    "aquarium": {
     "where": [
@@ -54308,6 +54996,30 @@
     ],
     "rate": 245.21
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 430.5
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.39
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1243.18
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.18
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -55605,6 +56317,30 @@
      "1.20.1 forge"
     ],
     "rate": 715.2
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1255.62
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.07
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3625.94
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 190.1
    },
    "aquamarine": {
     "where": [
@@ -56910,6 +57646,30 @@
     ],
     "rate": 245.21
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 430.5
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.39
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1243.18
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.18
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -58195,6 +58955,30 @@
      "1.20.1 fabric"
     ],
     "rate": 1.71
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.93
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.92
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.68
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.23
    },
    "aquamarine": {
     "where": [
@@ -59629,6 +60413,12 @@
     ],
     "rate": 0.68
    },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.58
+   },
    "arcmetal": {
     "where": [
      "1.20.1 forge"
@@ -60046,6 +60836,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.07
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.16
    },
    "aquarium": {
     "where": [
@@ -60611,6 +61407,24 @@
      "1.20.1 fabric"
     ],
     "rate": 117.04
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.9
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 146.15
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.77
    },
    "aquamarine": {
     "where": [
@@ -62153,6 +62967,30 @@
     ],
     "rate": 78.57
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 83.03
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.1
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 184.12
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.32
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -63642,6 +64480,30 @@
      "1.20.1 forge"
     ],
     "rate": 78.57
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 83.03
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.1
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 184.12
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.32
    },
    "aquamarine": {
     "where": [
@@ -65133,6 +65995,30 @@
     ],
     "rate": 78.57
    },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 83.03
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.1
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 184.12
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.32
+   },
    "aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -66563,6 +67449,12 @@
    }
   },
   "twigs:bloodstone": {
+   "aoa3_nether_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.11
+   },
    "benitoite": {
     "where": [
      "1.20.1 forge"
@@ -67048,6 +67940,30 @@
      "1.20.1 fabric"
     ],
     "rate": 163.14
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.5
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.38
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 119.14
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.07
    },
    "aquamarine": {
     "where": [
@@ -68773,6 +69689,30 @@
      "1.20.1 fabric"
     ],
     "rate": 23.23
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.57
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.62
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.74
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.6
    },
    "aquamarine": {
     "where": [
@@ -71903,6 +72843,30 @@
      "1.20.1 fabric"
     ],
     "rate": 204.65
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.44
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.68
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 211.51
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.86
    },
    "aquamarine": {
     "where": [

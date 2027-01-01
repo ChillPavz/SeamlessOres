@@ -1113,6 +1113,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean crystalsOverhauled = true;
 
+    // --- Advent of Ascension -------------------------------------------------------------------------
+
+    @ConfigEntry.Category("aoa3")
+    @ConfigEntry.Gui.Tooltip
+    public boolean aoa3 = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1353,6 +1359,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.dungeonsAndCombat = dungeonsAndCombat;
         values.psg = psg;
         values.crystalsOverhauled = crystalsOverhauled;
+        values.aoa3 = aoa3;
 
         SeamlessOresConfig.apply(values);
     }
