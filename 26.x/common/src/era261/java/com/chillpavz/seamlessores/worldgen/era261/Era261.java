@@ -85,6 +85,16 @@ public final class Era261 implements WorldgenEra {
             final Object config = holder.value().config();
             if (config instanceof OreConfiguration) {
                 sites.add(new OreConfigurationSite(holder));
+            } else if (WrappedSite.READ.contains(config.getClass().getName())) {
+                // Fenced on its own, its own list first: a mod that changed shape keeps its plain ore, and nothing else suffers.
+                try {
+                    final WrappedSite site = new WrappedSite(holder);
+                    site.with(site.own());
+                    sites.add(site);
+                } catch (RuntimeException e) {
+                    Constants.LOG.error("Could not read the ore feature {}; its ore keeps its own look for this session",
+                            holder.key().identifier(), e);
+                }
             } else if (LayeredOre.is(config) && !LAYERED_FAILED.get()) {
                 // Fenced on its own: a Create that changed shape costs us its strata, not every other stone.
                 try {
@@ -233,6 +243,63 @@ public final class Era261 implements WorldgenEra {
                 feature = BastionSafeOreFeature.get();
             }
             rebind(holder, feature, new OreConfiguration(List.copyOf(merged), size, current.discardChanceOnAirExposure));
+        }
+    }
+
+    /**
+     * A mod's own configuration type around the game's target list, under the name {@code targets}. Read and
+     * rebuilt through the feature's codec, so the rest of it stays as the mod wrote it. An allowlist, and
+     * adding to it means reading the feature first: the list has to be the game's table, first match wins.
+     */
+    private record WrappedSite(Holder.Reference<ConfiguredFeature<?, ?>> holder) implements OreSite {
+
+        /** NuclearCraft: {@code ConfigurableOreFeature.place} hands the list to Feature.ORE, with a size from its config. */
+        private static final Set<String> READ = Set.of("igentuman.nc.world.ConfigurableOreFeature$Config");
+
+        private JsonObject json() {
+            return ConfiguredFeature.DIRECT_CODEC.encodeStart(JsonOps.INSTANCE, holder.value()).getOrThrow().getAsJsonObject();
+        }
+
+        private List<OreConfiguration.TargetBlockState> own() {
+            return OreConfiguration.TargetBlockState.CODEC.listOf()
+                    .parse(JsonOps.INSTANCE, json().getAsJsonObject("config").get("targets")).getOrThrow();
+        }
+
+        private ConfiguredFeature<?, ?> with(List<OreConfiguration.TargetBlockState> targets) {
+            final JsonObject json = json();
+            json.getAsJsonObject("config").add("targets", OreConfiguration.TargetBlockState.CODEC.listOf()
+                    .encodeStart(JsonOps.INSTANCE, targets).getOrThrow());
+            return ConfiguredFeature.DIRECT_CODEC.parse(JsonOps.INSTANCE, json).getOrThrow();
+        }
+
+        @Override
+        public String name() {
+            return holder.key().identifier().toString();
+        }
+
+        @Override
+        public List<Target> targets() {
+            return own().stream().map(t -> new Target(t.target, t.state)).toList();
+        }
+
+        /** The mod reads its size from its own config; never resized here. */
+        @Override
+        public int size() {
+            return 0;
+        }
+
+        @Override
+        public boolean rebuildable(String injector) {
+            return true;
+        }
+
+        /** Only the rules apply: the size is the mod's, and no such ore reaches the Nether. */
+        @Override
+        public void rebuild(List<Rule> rules, int size, boolean bastionSafe) {
+            final List<OreConfiguration.TargetBlockState> merged = targetsOf(rules);
+            merged.addAll(own());
+            final ConfiguredFeature<?, ?> rebuilt = with(merged);
+            rebind(holder, rebuilt.feature(), rebuilt.config());
         }
     }
 

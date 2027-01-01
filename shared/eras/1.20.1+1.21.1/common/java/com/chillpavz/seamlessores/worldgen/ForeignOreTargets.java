@@ -70,6 +70,10 @@ public final class ForeignOreTargets {
             // about how much ore exists. Its size and air-exposure suppliers read Mekanism's server
             // config and are passed through untouched by withTargets.
             "mekanism.common.world.ResizableOreFeatureConfig",
+            // NuclearCraft's nuclearcraft:configurable_ore (1.21.1). Read from its jar: a record of (String
+            // material, List<TargetBlockState> targets, int fallbackSize), and ConfigurableOreFeature.place
+            // hands that list to Feature.ORE with a size from its own config. So it is vanilla's table too.
+            "igentuman.nc.world.ConfigurableOreFeature$Config",
             // Mining Master's miningmaster:ore_gem_feature. Read from its jar: GemOreFeature.place walks
             // targetStates in order, and on the first test that matches the block at the position it
             // sets one state picked at random from that entry's list, then stops. So it is a
