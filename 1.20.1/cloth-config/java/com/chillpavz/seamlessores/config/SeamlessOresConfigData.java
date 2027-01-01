@@ -1071,6 +1071,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean feywild = true;
 
+    // --- Forestry: Community Edition -----------------------------------------------------------------
+
+    @ConfigEntry.Category("forestry")
+    @ConfigEntry.Gui.Tooltip
+    public boolean forestryMod = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1304,6 +1310,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.mna = mna;
         values.deepresonance = deepresonance;
         values.feywild = feywild;
+        values.forestryMod = forestryMod;
 
         SeamlessOresConfig.apply(values);
     }

@@ -955,6 +955,20 @@
     "cobblemon:nether_fire_stone_ore"
    ]
   },
+  "forestry_apatite": {
+   "mod": "forestry",
+   "forms": [
+    "forestry:apatite_ore",
+    "forestry:deepslate_apatite_ore"
+   ]
+  },
+  "forestry_tin": {
+   "mod": "forestry",
+   "forms": [
+    "forestry:tin_ore",
+    "forestry:deepslate_tin_ore"
+   ]
+  },
   "galena": {
    "mod": "techreborn",
    "forms": [
@@ -2430,6 +2444,18 @@
     ],
     "rate": 27.67
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.46
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.81
+   },
    "growthcraft_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -2828,6 +2854,12 @@
     ],
     "rate": 0.23
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3136,6 +3168,12 @@
     ],
     "rate": 0.23
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3443,6 +3481,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.23
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
    },
    "ice_stone": {
     "where": [
@@ -3805,6 +3849,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.22
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.15
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.94
    },
    "growthcraft_salt": {
     "where": [
@@ -4197,6 +4253,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.23
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
    },
    "ice_stone": {
     "where": [
@@ -5679,6 +5741,12 @@
     ],
     "rate": 15.43
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.7
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric",
@@ -6062,6 +6130,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.23
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
    },
    "ice_stone": {
     "where": [
@@ -6459,6 +6533,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.28
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.09
    },
    "growthcraft_salt": {
     "where": [
@@ -8839,6 +8919,12 @@
     ],
     "rate": 13.46
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 183.33
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -9968,6 +10054,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.82
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.81
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.69
    },
    "garnet": {
     "where": [
@@ -11159,6 +11257,18 @@
     ],
     "rate": 21.51
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.7
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 142.8
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -12349,6 +12459,18 @@
     ],
     "rate": 22.35
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.04
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.38
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -13538,6 +13660,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 14.58
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.9
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 96.8
    },
    "garnet": {
     "where": [
@@ -15181,6 +15315,18 @@
     ],
     "rate": 23.42
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.81
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 128.24
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -16515,6 +16661,18 @@
     ],
     "rate": 15.9
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.59
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -17651,6 +17809,12 @@
     ],
     "rate": 0.62
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.84
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -18738,6 +18902,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 38.1
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 600.33
    },
    "garnet": {
     "where": [
@@ -19838,6 +20008,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.5
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.37
    },
    "garnet": {
     "where": [
@@ -20945,6 +21121,12 @@
     ],
     "rate": 5.87
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.74
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -22015,6 +22197,18 @@
     ],
     "rate": 12.88
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.49
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.37
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -22725,6 +22919,12 @@
     ],
     "rate": 13.29
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.1
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -23104,6 +23304,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.8
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.59
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.02
    },
    "growthcraft_salt": {
     "where": [
@@ -23532,6 +23744,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 35.04
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.8
    },
    "ice_stone": {
     "where": [
@@ -23978,6 +24196,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.11
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.1
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.91
    },
    "garnet": {
     "where": [
@@ -24688,6 +24918,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.76
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 169.47
    },
    "garnet": {
     "where": [
@@ -25706,6 +25942,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.34
    },
    "galena": {
     "where": [
@@ -27129,6 +27377,18 @@
     ],
     "rate": 4.64
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.34
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -28550,6 +28810,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.34
    },
    "galena": {
     "where": [
@@ -30125,6 +30397,18 @@
     ],
     "rate": 65.67
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.1
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.29
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -31217,6 +31501,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.55
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.7
    },
    "galena": {
     "where": [
@@ -32578,6 +32868,18 @@
     ],
     "rate": 9.85
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.99
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.42
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -33767,6 +34069,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.66
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.74
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 110.62
    },
    "garnet": {
     "where": [
@@ -35108,6 +35422,18 @@
     ],
     "rate": 17.36
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.28
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 103.08
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -36434,6 +36760,18 @@
     ],
     "rate": 52.66
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.09
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.7
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -37253,6 +37591,12 @@
     ],
     "rate": 6.19
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.78
+   },
    "growthcraft_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -37703,6 +38047,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 24.74
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.57
    },
    "growthcraft_salt": {
     "where": [
@@ -38172,6 +38522,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.86
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.03
    },
    "ice_stone": {
     "where": [
@@ -38809,6 +39165,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 1286.16
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 891.0
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1670.23
    },
    "garnet": {
     "where": [
@@ -39875,6 +40243,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 25.97
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.77
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 135.06
    },
    "galena": {
     "where": [
@@ -41191,6 +41571,18 @@
     ],
     "rate": 27.3
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.49
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 135.07
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -42450,6 +42842,18 @@
     ],
     "rate": 177.67
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 190.73
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 505.52
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -43484,6 +43888,18 @@
     ],
     "rate": 518.22
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 556.29
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1474.44
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -44517,6 +44933,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 296.12
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 317.88
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 842.54
    },
    "garnet": {
     "where": [
@@ -45572,6 +46000,12 @@
     ],
     "rate": 0.14
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.57
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -46457,6 +46891,12 @@
     ],
     "rate": 2.31
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.31
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric",
@@ -46846,6 +47286,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.23
    },
    "growthcraft_salt": {
     "where": [
@@ -47501,6 +47947,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.71
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.93
    },
    "garnet": {
     "where": [
@@ -48542,6 +49000,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.76
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.52
    },
    "galena": {
     "where": [
@@ -49847,6 +50311,12 @@
     ],
     "rate": 13.58
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 119.42
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -51060,6 +51530,12 @@
     ],
     "rate": 10.29
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 162.1
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -52248,6 +52724,18 @@
     ],
     "rate": 6.21
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.64
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.98
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -53163,6 +53651,12 @@
     ],
     "rate": 0.75
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric",
@@ -53731,6 +54225,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.76
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.53
    },
    "galena": {
     "where": [
@@ -55021,6 +55527,18 @@
     ],
     "rate": 20.83
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 138.28
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -56211,6 +56729,18 @@
     ],
     "rate": 20.83
    },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 138.28
+   },
    "garnet": {
     "where": [
      "1.21.1 neoforge"
@@ -57400,6 +57930,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.83
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 138.28
    },
    "garnet": {
     "where": [
@@ -58975,6 +59517,12 @@
     ],
     "rate": 9.43
    },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 136.28
+   },
    "galena": {
     "where": [
      "1.21.1 fabric"
@@ -60348,6 +60896,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.42
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.74
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.35
    },
    "galena": {
     "where": [
@@ -63642,6 +64202,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.42
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.95
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 174.39
    },
    "galena": {
     "where": [

@@ -921,6 +921,20 @@
     "cobblemon:nether_fire_stone_ore"
    ]
   },
+  "forestry_apatite": {
+   "mod": "forestry",
+   "forms": [
+    "forestry:apatite_ore",
+    "forestry:deepslate_apatite_ore"
+   ]
+  },
+  "forestry_tin": {
+   "mod": "forestry",
+   "forms": [
+    "forestry:tin_ore",
+    "forestry:deepslate_tin_ore"
+   ]
+  },
   "fossil_amber": {
    "mod": "fossil",
    "forms": [
@@ -2622,6 +2636,18 @@
     ],
     "rate": 27.67
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.46
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.81
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -3044,6 +3070,12 @@
     ],
     "rate": 0.23
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.49
+   },
    "growthcraft_salt": {
     "where": [
      "1.20.1 forge"
@@ -3370,6 +3402,12 @@
     ],
     "rate": 0.23
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.49
+   },
    "growthcraft_salt": {
     "where": [
      "1.20.1 forge"
@@ -3695,6 +3733,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.49
    },
    "growthcraft_salt": {
     "where": [
@@ -4069,6 +4113,18 @@
      "1.20.1 forge"
     ],
     "rate": 9.22
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.15
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.94
    },
    "fossil_amber": {
     "where": [
@@ -4485,6 +4541,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.49
    },
    "growthcraft_salt": {
     "where": [
@@ -5570,6 +5632,12 @@
     ],
     "rate": 15.43
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.7
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -6000,6 +6068,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.23
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
    },
    "ice_stone": {
     "where": [
@@ -6442,6 +6516,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.28
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.09
    },
    "fossil_amber": {
     "where": [
@@ -9484,6 +9564,12 @@
     ],
     "rate": 13.46
    },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 183.33
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -10853,6 +10939,18 @@
      "1.20.1 forge"
     ],
     "rate": 16.82
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.81
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 111.69
    },
    "fossil_amber": {
     "where": [
@@ -12533,6 +12631,18 @@
     ],
     "rate": 21.51
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.7
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 142.8
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -14212,6 +14322,18 @@
     ],
     "rate": 22.35
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.04
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 148.38
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -15890,6 +16012,18 @@
      "1.20.1 forge"
     ],
     "rate": 14.58
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.9
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 96.8
    },
    "fossil_amber": {
     "where": [
@@ -18116,6 +18250,18 @@
     ],
     "rate": 23.42
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.81
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 128.24
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -20028,6 +20174,18 @@
     ],
     "rate": 15.9
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 105.59
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -21587,6 +21745,12 @@
     ],
     "rate": 0.62
    },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.84
+   },
    "gemsandcrystals_amethyst": {
     "where": [
      "1.20.1 forge"
@@ -22848,6 +23012,12 @@
      "1.20.1 forge"
     ],
     "rate": 38.1
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 600.33
    },
    "fossil_amber": {
     "where": [
@@ -24134,6 +24304,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.5
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.37
    },
    "fossil_amber": {
     "where": [
@@ -25427,6 +25603,12 @@
     ],
     "rate": 29.35
    },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 448.69
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -26671,6 +26853,18 @@
     ],
     "rate": 17.18
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.93
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.47
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -27429,6 +27623,12 @@
     ],
     "rate": 15.95
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.16
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -27820,6 +28020,18 @@
      "1.20.1 forge"
     ],
     "rate": 3.8
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.59
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.02
    },
    "fossil_amber": {
     "where": [
@@ -28302,6 +28514,12 @@
      "1.20.1 forge"
     ],
     "rate": 31.87
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.11
    },
    "fossil_amber": {
     "where": [
@@ -28922,6 +29140,18 @@
      "1.20.1 forge"
     ],
     "rate": 45.72
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.36
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.74
    },
    "fossil_amber": {
     "where": [
@@ -30359,6 +30589,12 @@
     ],
     "rate": 10.76
    },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 169.47
+   },
    "gemsandcrystals_amethyst": {
     "where": [
      "1.20.1 forge"
@@ -31494,6 +31730,18 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.34
    },
    "fossil_amber": {
     "where": [
@@ -33180,6 +33428,18 @@
     ],
     "rate": 4.64
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.34
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -34864,6 +35124,18 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.34
    },
    "fossil_amber": {
     "where": [
@@ -36708,6 +36980,18 @@
     ],
     "rate": 113.84
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.71
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 58.05
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -38252,6 +38536,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.55
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.7
    },
    "fossil_amber": {
     "where": [
@@ -39919,6 +40209,18 @@
      "1.20.1 forge"
     ],
     "rate": 9.85
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.99
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.42
    },
    "fossil_amber": {
     "where": [
@@ -41598,6 +41900,18 @@
      "1.20.1 forge"
     ],
     "rate": 16.66
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.74
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 110.62
    },
    "fossil_amber": {
     "where": [
@@ -43399,6 +43713,18 @@
      "1.20.1 forge"
     ],
     "rate": 17.36
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 103.08
    },
    "fossil_amber": {
     "where": [
@@ -45253,6 +45579,18 @@
     ],
     "rate": 52.66
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.09
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.7
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -46173,6 +46511,12 @@
     ],
     "rate": 6.19
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.78
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -46683,6 +47027,12 @@
      "1.20.1 forge"
     ],
     "rate": 24.74
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.57
    },
    "fossil_amber": {
     "where": [
@@ -47212,6 +47562,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.86
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.03
    },
    "fossil_amber": {
     "where": [
@@ -50174,6 +50530,18 @@
     ],
     "rate": 177.67
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 190.73
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 505.52
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -51364,6 +51732,18 @@
     ],
     "rate": 518.22
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 556.29
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1474.44
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -52547,6 +52927,18 @@
      "1.20.1 forge"
     ],
     "rate": 177.67
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 190.73
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 505.52
    },
    "fossil_amber": {
     "where": [
@@ -53774,6 +54166,12 @@
     ],
     "rate": 0.14
    },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.57
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -54785,6 +55183,12 @@
     ],
     "rate": 2.31
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.31
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -55201,6 +55605,12 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.23
    },
    "fossil_amber": {
     "where": [
@@ -56001,6 +56411,18 @@
      "1.20.1 forge"
     ],
     "rate": 16.71
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.82
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 73.93
    },
    "fossil_amber": {
     "where": [
@@ -57442,6 +57864,18 @@
     ],
     "rate": 20.83
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 138.28
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -58806,6 +59240,18 @@
     ],
     "rate": 20.83
    },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 138.28
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 forge"
@@ -60169,6 +60615,18 @@
      "1.20.1 forge"
     ],
     "rate": 20.83
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.43
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 138.28
    },
    "fossil_amber": {
     "where": [
@@ -61928,6 +62386,12 @@
     ],
     "rate": 9.43
    },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 136.28
+   },
    "fossil_amber": {
     "where": [
      "1.20.1 fabric",
@@ -63569,6 +64033,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.42
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.74
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.35
    },
    "fossil_amber": {
     "where": [
@@ -66230,6 +66706,18 @@
      "1.20.1 forge"
     ],
     "rate": 21.42
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.95
+   },
+   "forestry_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 174.39
    },
    "fossil_amber": {
     "where": [

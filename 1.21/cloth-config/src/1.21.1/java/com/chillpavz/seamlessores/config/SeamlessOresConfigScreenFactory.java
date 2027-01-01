@@ -140,6 +140,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("mna", "mna");
         MOD_CATEGORIES.put("deepresonance", "deepresonance");
         MOD_CATEGORIES.put("feywild", "feywild");
+        MOD_CATEGORIES.put("forestry", "forestry");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

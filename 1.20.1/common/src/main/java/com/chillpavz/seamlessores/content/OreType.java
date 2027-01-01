@@ -2070,6 +2070,16 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 10.0F, 3.0F, 10.0F);
 
+    // --- Forestry: Community Edition (mod id forestry, LGPL-3.0): apatite and tin ---
+    public static final OreType FOR_APATITE = ore(
+            "forestry_apatite", "forestry_apatite", null, "forestry",
+            of("forestry", "apatite_ore"), of("forestry", "deepslate_apatite_ore"), null,
+            UniformInt.of(0, 4), null, false, Set.of());
+    public static final OreType FOR_TIN = ore(
+            "forestry_tin", "forestry_tin", null, "forestry",
+            of("forestry", "tin_ore"), of("forestry", "deepslate_tin_ore"), null,
+            NONE, null, false, Set.of());
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2169,7 +2179,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     WIT_DARK_IRON, WIT_N_DARK_IRON, WIT_SILVER,
                     MNA_VINTEUM,
                     DRS_RESONATING, DRS_N_RESONATING,
-                    FEY_GEM);
+                    FEY_GEM,
+                    FOR_APATITE, FOR_TIN);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

@@ -415,6 +415,9 @@ public final class SeamlessOresConfig {
     /** Whether Feywild variants generate. Pure restyle. */
     public static boolean feywild = true;
 
+    /** Whether Forestry: Community Edition variants generate. Pure restyle. */
+    public static boolean forestryMod = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -524,6 +527,7 @@ public final class SeamlessOresConfig {
             case "mna" -> mna;
             case "deepresonance" -> deepresonance;
             case "feywild" -> feywild;
+            case "forestry" -> forestryMod;
             default -> true;
         };
     }
@@ -787,6 +791,7 @@ public final class SeamlessOresConfig {
         public boolean mna = true;
         public boolean deepresonance = true;
         public boolean feywild = true;
+        public boolean forestryMod = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -918,6 +923,7 @@ public final class SeamlessOresConfig {
         mna = values.mna;
         deepresonance = values.deepresonance;
         feywild = values.feywild;
+        forestryMod = values.forestryMod;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "
