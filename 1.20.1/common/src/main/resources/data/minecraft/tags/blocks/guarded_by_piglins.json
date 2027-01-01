@@ -14,9 +14,17 @@
       "id": "seamlessores:basalt_rubinated_nether_nether_ruby_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_geolosys_nether_gold_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     {
       "id": "seamlessores:blackstone_rubinated_nether_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -52,11 +60,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_geolosys_nether_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_gold_ore",
       "required": false
     },
     {
       "id": "seamlessores:create_scoria_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -97,6 +113,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_rubinated_nether_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_geolosys_nether_gold_ore",
       "required": false
     },
     {

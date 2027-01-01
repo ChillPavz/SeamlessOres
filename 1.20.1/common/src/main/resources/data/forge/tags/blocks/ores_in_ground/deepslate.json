@@ -593,6 +593,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },

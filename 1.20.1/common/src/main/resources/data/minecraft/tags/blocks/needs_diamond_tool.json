@@ -193,6 +193,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_geolosys_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_carnelian_nether_ore",
       "required": false
     },
@@ -238,6 +242,10 @@
     },
     {
       "id": "seamlessores:blackstone_dungeons_and_combat_ebony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_geolosys_ancient_debris_ore",
       "required": false
     },
     {
@@ -770,6 +778,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_dungeons_and_combat_ebony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_geolosys_ancient_debris_ore",
       "required": false
     },
     {

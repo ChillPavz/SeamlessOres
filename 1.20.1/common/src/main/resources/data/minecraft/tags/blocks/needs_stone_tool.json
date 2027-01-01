@@ -912,6 +912,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_geolosys_nether_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_scguns_nether_sulfur_ore",
       "required": false
     },
@@ -953,6 +957,10 @@
     },
     {
       "id": "seamlessores:blackstone_evolvedmekanism_netherrack_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -1584,6 +1592,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_geolosys_nether_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_iron_ore",
       "required": false
     },
@@ -1753,6 +1765,10 @@
     },
     {
       "id": "seamlessores:create_scoria_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -2761,6 +2777,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_dungeons_and_combat_igneous_netherrack_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_geolosys_nether_gold_ore",
       "required": false
     },
     {

@@ -392,6 +392,7 @@ Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_topaz_overlay.png
 
 Geolosys by oitsjustjose, GPL-3.0: https://modrinth.com/mod/geolosys
+  assets/seamlessores/textures/block/geolosys_ancient_debris_overlay.png
   assets/seamlessores/textures/block/geolosys_anthracite_coal_overlay.png
   assets/seamlessores/textures/block/geolosys_autunite_overlay.png
   assets/seamlessores/textures/block/geolosys_azurite_overlay.png
@@ -408,7 +409,9 @@ Geolosys by oitsjustjose, GPL-3.0: https://modrinth.com/mod/geolosys
   assets/seamlessores/textures/block/geolosys_kimberlite_overlay.png
   assets/seamlessores/textures/block/geolosys_lapis_overlay.png
   assets/seamlessores/textures/block/geolosys_lignite_overlay.png
+  assets/seamlessores/textures/block/geolosys_limonite_overlay.png
   assets/seamlessores/textures/block/geolosys_malachite_overlay.png
+  assets/seamlessores/textures/block/geolosys_nether_gold_overlay.png
   assets/seamlessores/textures/block/geolosys_quartz_overlay.png
   assets/seamlessores/textures/block/geolosys_sphalerite_overlay.png
   assets/seamlessores/textures/block/geolosys_teallite_overlay.png

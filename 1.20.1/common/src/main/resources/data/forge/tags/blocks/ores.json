@@ -225,6 +225,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_geolosys_malachite_ore",
       "required": false
     },
@@ -1437,6 +1441,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_geolosys_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_geolosys_nether_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_growthcraft_salt_nether_ore",
       "required": false
     },
@@ -2524,6 +2536,14 @@
     },
     {
       "id": "seamlessores:blackstone_gemsandcrystals_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_geolosys_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -4653,6 +4673,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_geolosys_malachite_ore",
       "required": false
     },
@@ -5054,6 +5078,10 @@
     },
     {
       "id": "seamlessores:create_scorchia_expores_nether_experience_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -5469,7 +5497,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_nether_gold_ore",
       "required": false
     },
     {
@@ -7137,6 +7173,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_geolosys_malachite_ore",
       "required": false
     },
@@ -7560,6 +7600,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_geolosys_malachite_ore",
       "required": false
     },
@@ -7865,6 +7909,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -10389,6 +10437,10 @@
     },
     {
       "id": "seamlessores:granite_geolosys_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -16244,6 +16296,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_geolosys_malachite_ore",
       "required": false
     },
@@ -16489,6 +16545,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -16829,6 +16889,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -17248,6 +17312,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_geolosys_malachite_ore",
       "required": false
     },
@@ -17664,6 +17732,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_bloodstone_geolosys_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_geolosys_nether_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_iter_rpg_magmanum_ore",
       "required": false
     },
@@ -17993,6 +18069,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -18553,6 +18633,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_limonite_ore",
       "required": false
     },
     {

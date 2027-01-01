@@ -684,6 +684,10 @@
       "id": "seamlessores:granite_geolosys_gold_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_geolosys_limonite_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -1192,6 +1196,10 @@
       "id": "seamlessores:diorite_geolosys_gold_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_geolosys_limonite_ore",
+      "required": false
+    },
     "seamlessores:andesite_coal_ore",
     "seamlessores:andesite_iron_ore",
     "seamlessores:andesite_copper_ore",
@@ -1668,6 +1676,10 @@
       "id": "seamlessores:andesite_geolosys_gold_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_geolosys_limonite_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
@@ -1961,6 +1973,10 @@
     },
     {
       "id": "seamlessores:dripstone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -3156,6 +3172,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -3717,6 +3737,10 @@
     },
     {
       "id": "seamlessores:create_scoria_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -4752,6 +4776,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_iron_ore",
       "required": false
     },
@@ -5057,6 +5085,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -5389,6 +5421,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -5893,6 +5929,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_limonite_ore",
       "required": false
     },
     {
@@ -6520,6 +6560,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_cobblemon_fire_stone_ore",
       "required": false
     },
@@ -6933,6 +6977,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_limonite_ore",
       "required": false
     },
     {

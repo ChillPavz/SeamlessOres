@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_geolosys_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_geolosys_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_geolosys_ancient_debris_ore",
+      "required": false
+    }
+  ]
+}

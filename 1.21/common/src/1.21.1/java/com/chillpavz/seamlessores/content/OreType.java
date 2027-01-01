@@ -2146,12 +2146,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
     public static final OreType GEO_LIMONITE = ore(
-            "geolosys_limonite", "geolosys_limonite", "geolosys_limonite_deepslate", "geolosys",
+            "geolosys_limonite", "geolosys_limonite", null, "geolosys",
             of("geolosys", "limonite_ore"), of("geolosys", "deepslate_limonite_ore"), null,
             NONE, null, false, Set.of())
             .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
     public static final OreType GEO_PLATINUM = ore(
-            "geolosys_platinum", "geolosys_platinum", "geolosys_platinum_deepslate", "geolosys",
+            "geolosys_platinum", "geolosys_platinum", null, "geolosys",
             of("geolosys", "platinum_ore"), of("geolosys", "deepslate_platinum_ore"), null,
             NONE, null, false, Set.of())
             .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
