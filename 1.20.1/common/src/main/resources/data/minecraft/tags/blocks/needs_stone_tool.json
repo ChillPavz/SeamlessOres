@@ -732,6 +732,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_oreganized_lead_ore",
       "required": false
     },
@@ -1080,6 +1084,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_oreganized_lead_ore",
       "required": false
     },
@@ -1232,6 +1256,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_oreganized_lead_ore",
       "required": false
     },
@@ -1376,6 +1408,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_oreganized_lead_ore",
       "required": false
     },
@@ -1453,6 +1501,14 @@
     },
     {
       "id": "seamlessores:smooth_basalt_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_mekanism_lead_ore",
       "required": false
     },
     {
@@ -1556,6 +1612,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_cobblemon_leaf_stone_ore",
       "required": false
     },
@@ -1597,6 +1657,18 @@
     },
     {
       "id": "seamlessores:tfmg_galena_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_mekanism_lead_ore",
       "required": false
     },
     {
@@ -1689,6 +1761,18 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -1785,6 +1869,22 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -1928,6 +2028,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_oreganized_lead_ore",
       "required": false
     },
@@ -2024,6 +2136,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_theurgy_sal_ammoniac_ore",
       "required": false
     },
@@ -2073,6 +2193,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_mekanism_lead_ore",
       "required": false
     },
     {
@@ -2164,6 +2288,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_oreganized_lead_ore",
       "required": false
     },
@@ -2240,6 +2372,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_marble_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_oreganized_lead_ore",
       "required": false
     },
@@ -2313,6 +2453,22 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_mekanism_tin_ore",
       "required": false
     },
     {
@@ -2408,6 +2564,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_jade_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_jade_mekanism_osmium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_denseores_dense_copper_ore",
       "required": false
     },
@@ -2437,6 +2601,14 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_mekanism_lead_ore",
       "required": false
     },
     {
@@ -2509,6 +2681,26 @@
     },
     {
       "id": "seamlessores:quark_limestone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -2620,6 +2812,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_oreganized_lead_ore",
       "required": false
     },
@@ -2669,6 +2869,18 @@
     },
     {
       "id": "seamlessores:quark_shale_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -2729,6 +2941,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_tfmg_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_mekanism_osmium_ore",
       "required": false
     },
     {
@@ -2805,6 +3021,26 @@
     },
     {
       "id": "seamlessores:meadow_limestone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -3076,6 +3312,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_oreganized_lead_ore",
       "required": false
     },
@@ -3196,6 +3448,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_dacite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_oreganized_lead_ore",
       "required": false
     },
@@ -3292,6 +3552,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_white_dacite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_oreganized_lead_ore",
       "required": false
     },
@@ -3369,6 +3637,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_red_rock_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_red_rock_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
@@ -3528,6 +3800,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_arid_sandstone_oreganized_lead_ore",
       "required": false
     },
@@ -3569,6 +3849,14 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_mekanism_lead_ore",
       "required": false
     },
     {
@@ -3621,6 +3909,14 @@
     },
     {
       "id": "seamlessores:atmospheric_ivory_travertine_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_mekanism_tin_ore",
       "required": false
     },
     {
@@ -3696,6 +3992,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_peach_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_peach_travertine_oreganized_lead_ore",
       "required": false
     },
@@ -3768,6 +4072,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_persimmon_travertine_oreganized_lead_ore",
       "required": false
     },
@@ -3837,6 +4149,14 @@
     },
     {
       "id": "seamlessores:atmospheric_saffron_travertine_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_mekanism_tin_ore",
       "required": false
     },
     {
@@ -3928,6 +4248,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_oreganized_lead_ore",
       "required": false
     },
@@ -3981,6 +4313,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_mekanism_lead_ore",
       "required": false
     },
     {
@@ -4068,6 +4404,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_oreganized_lead_ore",
       "required": false
     },
@@ -4128,6 +4472,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_oreganized_lead_ore",
       "required": false
     },
@@ -4181,6 +4533,14 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_mekanism_lead_ore",
       "required": false
     },
     {
@@ -4257,6 +4617,14 @@
     },
     {
       "id": "seamlessores:natures_spirit_travertine_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_mekanism_tin_ore",
       "required": false
     },
     {
@@ -4364,6 +4732,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_oreganized_lead_ore",
       "required": false
     },
@@ -4441,6 +4817,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_modern_industrialization_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_immersiveengineering_aluminum_ore",
       "required": false
     },
     {

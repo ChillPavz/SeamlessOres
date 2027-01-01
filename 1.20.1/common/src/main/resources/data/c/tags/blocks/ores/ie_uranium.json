@@ -19,6 +19,42 @@
     {
       "id": "seamlessores:dripstone_immersiveengineering_uranium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_uranium_ore",
+      "required": false
     }
   ]
 }

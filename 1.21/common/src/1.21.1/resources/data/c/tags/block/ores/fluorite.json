@@ -41,11 +41,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_electrodynamics_fluorite_ore",
       "required": false
     },
     {
       "id": "seamlessores:calcite_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_mekanism_fluorite_ore",
       "required": false
     },
     {
@@ -57,11 +65,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_electrodynamics_fluorite_ore",
       "required": false
     },
     {
       "id": "seamlessores:twigs_rhyolite_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_fluorite_ore",
       "required": false
     },
     {
@@ -73,6 +89,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_fluorite_ore",
       "required": false
     },
@@ -81,11 +101,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_electrodynamics_fluorite_ore",
       "required": false
     },
     {
       "id": "seamlessores:spawn_reefstone_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_mekanism_fluorite_ore",
       "required": false
     },
     {

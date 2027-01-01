@@ -19,6 +19,54 @@
     {
       "id": "seamlessores:dripstone_mekanism_uranium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_mekanism_uranium_ore",
+      "required": false
     }
   ]
 }

@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_railcraft_nickel_ore",
       "required": false
     },
@@ -42,6 +46,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_modern_industrialization_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_immersiveengineering_nickel_ore",
       "required": false
     },
     {

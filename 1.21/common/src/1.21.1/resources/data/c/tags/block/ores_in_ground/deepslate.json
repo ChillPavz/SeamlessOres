@@ -501,6 +501,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_oreganized_lead_ore",
       "required": false
     },
@@ -829,6 +841,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_oreganized_silver_ore",
       "required": false
     },
@@ -998,6 +1030,14 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_mekanism_osmium_ore",
       "required": false
     },
     {
@@ -1261,6 +1301,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_oreganized_lead_ore",
       "required": false
     },
@@ -1497,6 +1549,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_oreganized_lead_ore",
       "required": false
     },
@@ -1698,6 +1770,26 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_mekanism_uranium_ore",
       "required": false
     },
     {

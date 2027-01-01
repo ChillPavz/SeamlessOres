@@ -297,6 +297,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_oreganized_silver_ore",
       "required": false
     },
@@ -369,6 +373,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_oreganized_silver_ore",
       "required": false
     },
@@ -406,6 +414,10 @@
     },
     {
       "id": "seamlessores:create_scoria_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -449,6 +461,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_oreganized_silver_ore",
       "required": false
     },
@@ -486,6 +502,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -529,6 +549,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_oreganized_silver_ore",
       "required": false
     },
@@ -566,6 +590,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -609,6 +637,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_oreganized_silver_ore",
       "required": false
     },
@@ -646,6 +678,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -689,6 +725,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_oreganized_silver_ore",
       "required": false
     },
@@ -726,6 +766,10 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -769,6 +813,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_oreganized_silver_ore",
       "required": false
     },
@@ -809,6 +857,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_superbwarfare_silver_ore",
       "required": false
     },
@@ -846,6 +898,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -909,6 +965,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_superbwarfare_silver_ore",
       "required": false
     },
@@ -941,6 +1001,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_superbwarfare_silver_ore",
       "required": false
     },
@@ -970,6 +1034,10 @@
     },
     {
       "id": "seamlessores:quark_shale_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -1041,6 +1109,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_silver_ore",
       "required": false
     },
@@ -1090,6 +1162,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -1173,6 +1249,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_oreganized_silver_ore",
       "required": false
     },
@@ -1210,6 +1290,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_immersiveengineering_silver_ore",
       "required": false
     },
     {
@@ -1253,6 +1337,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_oreganized_silver_ore",
       "required": false
     },
@@ -1293,6 +1381,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_oreganized_silver_ore",
       "required": false
     },
@@ -1330,6 +1422,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_immersiveengineering_silver_ore",
       "required": false
     },
     {

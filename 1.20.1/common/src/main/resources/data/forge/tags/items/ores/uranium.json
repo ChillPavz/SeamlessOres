@@ -193,6 +193,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_biggerreactors_uranium_ore",
       "required": false
     },
@@ -206,6 +214,14 @@
     },
     {
       "id": "seamlessores:calcite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -225,6 +241,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_biggerreactors_uranium_ore",
       "required": false
     },
@@ -238,6 +262,14 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -257,6 +289,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_biggerreactors_uranium_ore",
       "required": false
     },
@@ -270,6 +310,14 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -301,6 +349,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_biggerreactors_uranium_ore",
       "required": false
     },
@@ -313,6 +365,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_biggerreactors_uranium_ore",
       "required": false
     },
@@ -322,6 +378,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -353,6 +413,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_biggerreactors_uranium_ore",
       "required": false
     },
@@ -369,6 +437,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_biggerreactors_uranium_ore",
       "required": false
     },
@@ -382,6 +458,14 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_mekanism_uranium_ore",
       "required": false
     },
     {

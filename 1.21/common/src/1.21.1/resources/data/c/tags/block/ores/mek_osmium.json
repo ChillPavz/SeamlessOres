@@ -1,23 +1,19 @@
 {
   "values": [
     {
-      "id": "seamlessores:granite_mek_osmium_ore",
+      "id": "seamlessores:embellishcraft_jade_mekanism_osmium_ore",
       "required": false
     },
     {
-      "id": "seamlessores:diorite_mek_osmium_ore",
+      "id": "seamlessores:forbidden_arcanus_darkstone_mekanism_osmium_ore",
       "required": false
     },
     {
-      "id": "seamlessores:andesite_mek_osmium_ore",
+      "id": "seamlessores:regions_unexplored_mossy_stone_mekanism_osmium_ore",
       "required": false
     },
     {
-      "id": "seamlessores:tuff_mek_osmium_ore",
-      "required": false
-    },
-    {
-      "id": "seamlessores:dripstone_mek_osmium_ore",
+      "id": "seamlessores:promenade_blunite_mekanism_osmium_ore",
       "required": false
     }
   ]

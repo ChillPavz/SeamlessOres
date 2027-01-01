@@ -844,6 +844,41 @@
     "iceandfire:deepslate_silver_ore"
    ]
   },
+  "ie_aluminum": {
+   "mod": "immersiveengineering",
+   "forms": [
+    "immersiveengineering:ore_aluminum",
+    "immersiveengineering:deepslate_ore_aluminum"
+   ]
+  },
+  "ie_lead": {
+   "mod": "immersiveengineering",
+   "forms": [
+    "immersiveengineering:ore_lead",
+    "immersiveengineering:deepslate_ore_lead"
+   ]
+  },
+  "ie_nickel": {
+   "mod": "immersiveengineering",
+   "forms": [
+    "immersiveengineering:ore_nickel",
+    "immersiveengineering:deepslate_ore_nickel"
+   ]
+  },
+  "ie_silver": {
+   "mod": "immersiveengineering",
+   "forms": [
+    "immersiveengineering:ore_silver",
+    "immersiveengineering:deepslate_ore_silver"
+   ]
+  },
+  "ie_uranium": {
+   "mod": "immersiveengineering",
+   "forms": [
+    "immersiveengineering:ore_uranium",
+    "immersiveengineering:deepslate_ore_uranium"
+   ]
+  },
   "inferium": {
    "mod": "mysticalagriculture",
    "forms": [
@@ -909,6 +944,41 @@
    "mod": "mythicmetals",
    "forms": [
     "mythicmetals:manganese_ore"
+   ]
+  },
+  "mek_fluorite": {
+   "mod": "mekanism",
+   "forms": [
+    "mekanism:fluorite_ore",
+    "mekanism:deepslate_fluorite_ore"
+   ]
+  },
+  "mek_lead": {
+   "mod": "mekanism",
+   "forms": [
+    "mekanism:lead_ore",
+    "mekanism:deepslate_lead_ore"
+   ]
+  },
+  "mek_osmium": {
+   "mod": "mekanism",
+   "forms": [
+    "mekanism:osmium_ore",
+    "mekanism:deepslate_osmium_ore"
+   ]
+  },
+  "mek_tin": {
+   "mod": "mekanism",
+   "forms": [
+    "mekanism:tin_ore",
+    "mekanism:deepslate_tin_ore"
+   ]
+  },
+  "mek_uranium": {
+   "mod": "mekanism",
+   "forms": [
+    "mekanism:uranium_ore",
+    "mekanism:deepslate_uranium_ore"
    ]
   },
   "mi_bauxite": {
@@ -1816,6 +1886,18 @@
     ],
     "rate": 38.88
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 120.36
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.56
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -1839,6 +1921,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 262.15
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.93
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.71
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.34
    },
    "mi_lead": {
     "where": [
@@ -2088,6 +2188,18 @@
     ],
     "rate": 0.46
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -2111,6 +2223,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.18
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
    },
    "mi_lead": {
     "where": [
@@ -2306,6 +2430,18 @@
     ],
     "rate": 0.46
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -2329,6 +2465,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.18
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
    },
    "mi_lead": {
     "where": [
@@ -2524,6 +2672,18 @@
     ],
     "rate": 0.46
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -2547,6 +2707,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.18
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
    },
    "mi_lead": {
     "where": [
@@ -2808,6 +2980,18 @@
     ],
     "rate": 12.96
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.12
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.19
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -2831,6 +3015,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 87.38
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.31
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.24
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.11
    },
    "mi_lead": {
     "where": [
@@ -3074,6 +3276,18 @@
     ],
     "rate": 0.46
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -3097,6 +3311,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.18
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
    },
    "mi_lead": {
     "where": [
@@ -3764,6 +3990,18 @@
     ],
     "rate": 6.02
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.54
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.82
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -3782,6 +4020,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 145.64
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 85.97
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.37
    },
    "moon_stone": {
     "where": [
@@ -4056,6 +4306,18 @@
     ],
     "rate": 0.62
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.16
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -4074,6 +4336,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.65
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
    },
    "mi_lead": {
     "where": [
@@ -4366,6 +4640,18 @@
     ],
     "rate": 6.5
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.79
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.7
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -4390,6 +4676,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 87.38
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.1
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.67
    },
    "mi_lead": {
     "where": [
@@ -6016,6 +6314,30 @@
     ],
     "rate": 24.68
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.33
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.75
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 143.96
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.54
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -6045,6 +6367,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.65
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.67
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.9
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.64
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 154.9
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.7
    },
    "mi_bauxite": {
     "where": [
@@ -6810,6 +7162,36 @@
     ],
     "rate": 45.42
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.96
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 84.56
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.26
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.87
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.49
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -6845,6 +7227,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.42
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.67
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.82
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.09
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 142.7
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.07
    },
    "mi_bauxite": {
     "where": [
@@ -7628,6 +8040,36 @@
     ],
     "rate": 58.08
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.38
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.12
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.3
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 85.49
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.3
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -7663,6 +8105,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.77
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.1
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.75
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.62
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 182.45
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.55
    },
    "mi_bauxite": {
     "where": [
@@ -8446,6 +8918,36 @@
     ],
     "rate": 60.35
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.42
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 112.35
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.56
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 88.84
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.62
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -8481,6 +8983,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.19
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.43
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.89
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.12
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 189.59
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.36
    },
    "mi_bauxite": {
     "where": [
@@ -9264,6 +9796,36 @@
     ],
     "rate": 39.37
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.5
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.29
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.89
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.95
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.62
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -9299,6 +9861,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.3
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.11
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.11
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.75
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 123.68
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.93
    },
    "mi_bauxite": {
     "where": [
@@ -10282,6 +10874,36 @@
     ],
     "rate": 52.16
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.04
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 97.1
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.0
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 76.78
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.45
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -10317,6 +10939,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.67
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.62
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.17
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 80.48
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 163.86
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.46
    },
    "mi_bauxite": {
     "where": [
@@ -11184,6 +11836,36 @@
     ],
     "rate": 42.95
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.73
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 79.95
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.88
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.22
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.14
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -11219,6 +11901,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.96
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.21
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.48
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.27
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 134.92
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.2
    },
    "mi_bauxite": {
     "where": [
@@ -11948,6 +12660,30 @@
     ],
     "rate": 0.31
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.24
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.18
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.72
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.07
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -11983,6 +12719,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.7
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.98
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.23
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.07
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.44
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.1
    },
    "mi_bauxite": {
     "where": [
@@ -12730,6 +13496,30 @@
     ],
     "rate": 19.12
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 136.75
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 437.73
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 471.09
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 248.41
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -12765,6 +13555,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 164.44
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 364.52
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 319.07
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 248.26
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 209.67
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 433.08
    },
    "mi_bauxite": {
     "where": [
@@ -13506,6 +14326,30 @@
     ],
     "rate": 1.25
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.97
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.7
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.89
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.29
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -13541,6 +14385,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.78
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.9
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.92
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.28
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.75
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.4
    },
    "mi_bauxite": {
     "where": [
@@ -14294,6 +15168,30 @@
     ],
     "rate": 5.06
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.0
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.42
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.46
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.19
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -14329,6 +15227,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.84
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.7
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.44
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.88
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.26
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.79
    },
    "mi_bauxite": {
     "where": [
@@ -15022,6 +15950,30 @@
     ],
     "rate": 44.09
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.31
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.02
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.1
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.96
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -15045,6 +15997,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 150.19
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.63
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.94
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.43
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 113.68
    },
    "mi_bauxite": {
     "where": [
@@ -15480,6 +16456,18 @@
     ],
     "rate": 5.72
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.27
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.89
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -15497,6 +16485,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 125.16
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.71
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.39
    },
    "moon_stone": {
     "where": [
@@ -15764,6 +16764,18 @@
     ],
     "rate": 11.35
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.34
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -15787,6 +16799,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 37.55
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.0
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.18
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.37
    },
    "mi_lead": {
     "where": [
@@ -16066,6 +17096,12 @@
     ],
     "rate": 6.04
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.75
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -16083,6 +17119,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 330.92
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 314.9
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.45
    },
    "moon_stone": {
     "where": [
@@ -16398,6 +17446,18 @@
     ],
     "rate": 18.96
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.4
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.92
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -16421,6 +17481,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 175.22
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.61
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.08
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.22
    },
    "mi_bauxite": {
     "where": [
@@ -16904,6 +17982,18 @@
     ],
     "rate": 10.76
    },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 894.3
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 243.45
+   },
    "iolite": {
     "where": [
      "1.21.1 neoforge"
@@ -16927,6 +18017,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 215.34
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 290.74
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 226.6
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 157.11
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 644.04
    },
    "mi_bauxite": {
     "where": [
@@ -17682,6 +18796,36 @@
     ],
     "rate": 11.63
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.42
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.45
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.57
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.31
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.42
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -17736,6 +18880,36 @@
      "1.21.1 fabric"
     ],
     "rate": 4.86
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.38
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.6
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.96
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.76
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.33
    },
    "mi_bauxite": {
     "where": [
@@ -18691,6 +19865,36 @@
     ],
     "rate": 11.63
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.42
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.45
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.57
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.31
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.42
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -18745,6 +19949,36 @@
      "1.21.1 fabric"
     ],
     "rate": 4.86
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.38
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.6
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.96
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.76
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.33
    },
    "mi_bauxite": {
     "where": [
@@ -19700,6 +20934,36 @@
     ],
     "rate": 11.63
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.42
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.45
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.57
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.31
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.42
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -19754,6 +21018,36 @@
      "1.21.1 fabric"
     ],
     "rate": 4.86
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.38
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.6
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.96
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.76
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.33
    },
    "mi_bauxite": {
     "where": [
@@ -20699,6 +21993,30 @@
     ],
     "rate": 15.33
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.24
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.89
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -20729,6 +22047,24 @@
      "1.21.1 fabric"
     ],
     "rate": 0.51
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 311.43
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.39
    },
    "mi_bauxite": {
     "where": [
@@ -21538,6 +22874,30 @@
     ],
     "rate": 0.99
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.26
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.65
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.63
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -21586,6 +22946,36 @@
      "1.21.1 fabric"
     ],
     "rate": 0.21
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.78
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.05
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.72
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.98
    },
    "mi_bauxite": {
     "where": [
@@ -22485,6 +23875,36 @@
     ],
     "rate": 26.61
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.99
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.53
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.8
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.16
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.8
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -22520,6 +23940,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.93
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.62
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.08
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.05
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.58
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.42
    },
    "mi_bauxite": {
     "where": [
@@ -23303,6 +24753,36 @@
     ],
     "rate": 44.99
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.57
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.76
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.02
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.23
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.43
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -23338,6 +24818,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.34
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.41
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.41
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.42
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 141.34
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.92
    },
    "mi_bauxite": {
     "where": [
@@ -24175,6 +25685,36 @@
     ],
     "rate": 41.92
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.81
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.05
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.31
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.71
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.99
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -24210,6 +25750,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.77
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.52
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 64.69
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 131.71
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.84
    },
    "mi_bauxite": {
     "where": [
@@ -25075,6 +26645,24 @@
     ],
     "rate": 86.98
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 163.86
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 80.49
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.04
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -25111,6 +26699,24 @@
      "1.21.1 fabric"
     ],
     "rate": 28.42
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.72
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 141.63
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 143.35
    },
    "mi_bauxite": {
     "where": [
@@ -25642,6 +27248,18 @@
     ],
     "rate": 5.45
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.09
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.43
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -25666,6 +27284,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 58.26
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.77
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.08
    },
    "mi_lead": {
     "where": [
@@ -25988,6 +27618,18 @@
     ],
     "rate": 17.34
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.77
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -26012,6 +27654,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 233.02
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 88.27
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.79
    },
    "mi_lead": {
     "where": [
@@ -26346,6 +28000,18 @@
     ],
     "rate": 1.63
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.73
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.43
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -26370,6 +28036,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 17.48
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.03
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.92
    },
    "mi_lead": {
     "where": [
@@ -26866,6 +28544,30 @@
     ],
     "rate": 1923.04
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3168.0
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2245.58
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 181.69
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 413.48
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -26889,6 +28591,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 13107.48
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 121.88
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 550.47
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4619.08
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3939.26
    },
    "mi_bauxite": {
     "where": [
@@ -27644,6 +29370,30 @@
     ],
     "rate": 78.89
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.1
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 138.28
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.28
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.97
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -27686,6 +29436,36 @@
      "1.21.1 fabric"
     ],
     "rate": 30.96
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.44
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.6
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.15
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 237.53
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.05
    },
    "mi_bauxite": {
     "where": [
@@ -28605,6 +30385,30 @@
     ],
     "rate": 80.24
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.87
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 138.61
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.28
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.97
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -28647,6 +30451,36 @@
      "1.21.1 fabric"
     ],
     "rate": 30.96
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.44
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.61
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.12
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 238.27
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.05
    },
    "mi_bauxite": {
     "where": [
@@ -29504,6 +31338,30 @@
     ],
     "rate": 482.48
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 722.62
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 620.99
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.61
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 156.87
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -29527,6 +31385,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 1974.86
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.85
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 166.61
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 466.05
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1086.58
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
    },
    "mi_bauxite": {
     "where": [
@@ -30226,6 +32114,30 @@
     ],
     "rate": 1407.25
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2107.66
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1811.21
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 182.62
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 457.54
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -30249,6 +32161,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 5760.01
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 124.98
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 485.94
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1359.3
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3169.2
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.71
    },
    "mi_bauxite": {
     "where": [
@@ -30948,6 +32890,30 @@
     ],
     "rate": 804.14
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1204.37
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1034.98
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.35
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 261.45
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -30971,6 +32937,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 3291.43
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.42
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 277.68
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 776.74
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1810.97
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.98
    },
    "mi_bauxite": {
     "where": [
@@ -31624,6 +33620,30 @@
     ],
     "rate": 0.3
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.87
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.01
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.31
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -31666,6 +33686,36 @@
      "1.21.1 fabric"
     ],
     "rate": 0.12
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.66
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.44
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.51
    },
    "mi_bauxite": {
     "where": [
@@ -32181,6 +34231,18 @@
     ],
     "rate": 0.9
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -32199,6 +34261,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.85
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.9
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
    },
    "moon_stone": {
     "where": [
@@ -32484,6 +34558,18 @@
     ],
     "rate": 6.62
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.2
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.74
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -32508,6 +34594,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 43.69
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.72
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.75
    },
    "mi_lead": {
     "where": [
@@ -33016,6 +35114,30 @@
     ],
     "rate": 56.46
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.65
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.15
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.31
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.4
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -33039,6 +35161,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 201.5
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.6
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.36
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.82
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 156.89
    },
    "mi_bauxite": {
     "where": [
@@ -33780,6 +35926,36 @@
     ],
     "rate": 56.24
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.72
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.7
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.27
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 82.79
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.03
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -33815,6 +35991,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.42
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.02
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.01
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 86.78
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.68
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.9
    },
    "mi_bauxite": {
     "where": [
@@ -34598,6 +36804,36 @@
     ],
     "rate": 56.24
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.72
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.7
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.27
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 82.79
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.03
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -34633,6 +36869,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.42
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.02
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.01
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 86.78
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.68
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.9
    },
    "mi_bauxite": {
     "where": [
@@ -35416,6 +37682,36 @@
     ],
     "rate": 56.24
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.72
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.7
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.27
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 82.79
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.03
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -35451,6 +37747,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.42
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.02
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.01
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 86.78
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.68
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.9
    },
    "mi_bauxite": {
     "where": [
@@ -36559,6 +38885,30 @@
     ],
     "rate": 11.2
    },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.6
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 84.18
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.33
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.08
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -36607,6 +38957,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.37
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.69
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.32
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.22
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 77.35
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 72.81
    },
    "mi_bauxite": {
     "where": [
@@ -37526,6 +39906,36 @@
     ],
     "rate": 5.57
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.31
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.94
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.05
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.07
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.68
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -37580,6 +39990,36 @@
      "1.21.1 fabric"
     ],
     "rate": 2.01
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.27
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.58
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.04
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.45
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.66
    },
    "mi_bauxite": {
     "where": [
@@ -39741,6 +42181,36 @@
     ],
     "rate": 56.36
    },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.47
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 117.36
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.3
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 106.47
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.8
+   },
    "inferium": {
     "where": [
      "1.21.1 neoforge"
@@ -39795,6 +42265,36 @@
      "1.21.1 fabric"
     ],
     "rate": 21.76
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.7
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.63
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 103.32
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 197.47
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.62
    },
    "mi_bauxite": {
     "where": [

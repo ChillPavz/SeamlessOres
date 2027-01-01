@@ -73,6 +73,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_electrodynamics_tin_ore",
       "required": false
     },
@@ -82,6 +86,10 @@
     },
     {
       "id": "seamlessores:create_limestone_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_tin_ore",
       "required": false
     },
     {
@@ -101,6 +109,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_marble_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_electrodynamics_tin_ore",
       "required": false
     },
@@ -110,6 +122,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_mekanism_tin_ore",
       "required": false
     },
     {
@@ -129,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_electrodynamics_tin_ore",
       "required": false
     },
@@ -142,6 +162,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mekanism_tin_ore",
       "required": false
     },
     {
@@ -161,6 +185,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_electrodynamics_tin_ore",
       "required": false
     },
@@ -177,6 +205,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_dacite_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_electrodynamics_tin_ore",
       "required": false
     },
@@ -186,6 +218,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_white_dacite_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_mekanism_tin_ore",
       "required": false
     },
     {
@@ -201,6 +237,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_ivory_travertine_electrodynamics_tin_ore",
       "required": false
     },
@@ -210,6 +250,10 @@
     },
     {
       "id": "seamlessores:atmospheric_peach_travertine_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_mekanism_tin_ore",
       "required": false
     },
     {
@@ -225,6 +269,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_persimmon_travertine_electrodynamics_tin_ore",
       "required": false
     },
@@ -234,6 +282,10 @@
     },
     {
       "id": "seamlessores:atmospheric_saffron_travertine_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_mekanism_tin_ore",
       "required": false
     },
     {
@@ -249,6 +301,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_electrodynamics_tin_ore",
       "required": false
     },
@@ -258,6 +314,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_mekanism_tin_ore",
       "required": false
     },
     {

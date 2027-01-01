@@ -369,6 +369,7 @@ Ice and Fire by Alexthe666, the Community Edition by IAFEnvoy, LGPL-3.0:
 Immersive Engineering by BluSunrize, Damien A.W. Hazard, Blu's License of Common Sense, used with permission: https://modrinth.com/mod/immersiveengineering
   assets/seamlessores/textures/block/ie_aluminum_overlay.png
   assets/seamlessores/textures/block/ie_lead_overlay.png
+  assets/seamlessores/textures/block/ie_nickel_overlay.png
   assets/seamlessores/textures/block/ie_silver_overlay.png
   assets/seamlessores/textures/block/ie_uranium_overlay.png
 
@@ -381,6 +382,7 @@ Malum by Sammy Semicolon, All Rights Reserved, used with permission: https://mod
 Mekanism by Aidan C. Brady, MIT: https://modrinth.com/mod/mekanism
   assets/seamlessores/textures/block/mek_fluorite_overlay.png
   assets/seamlessores/textures/block/mek_lead_overlay.png
+  assets/seamlessores/textures/block/mek_osmium_overlay.png
   assets/seamlessores/textures/block/mek_tin_overlay.png
   assets/seamlessores/textures/block/mek_uranium_overlay.png
 

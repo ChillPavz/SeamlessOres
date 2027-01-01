@@ -19,6 +19,114 @@
     {
       "id": "seamlessores:cinnabar_immersiveengineering_silver_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_immersiveengineering_silver_ore",
+      "required": false
     }
   ]
 }

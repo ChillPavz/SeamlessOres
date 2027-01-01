@@ -277,6 +277,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_denseores_dense_coal_ore",
       "required": false
     },
@@ -369,6 +373,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_denseores_dense_copper_ore",
       "required": false
     },
@@ -449,6 +457,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_denseores_dense_copper_ore",
       "required": false
     },
@@ -506,6 +518,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mekanism_fluorite_ore",
       "required": false
     },
     {
@@ -673,6 +689,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_denseores_dense_copper_ore",
       "required": false
     },
@@ -738,6 +758,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_mekanism_fluorite_ore",
       "required": false
     },
     {
@@ -1014,6 +1038,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_mekanism_fluorite_ore",
       "required": false
     },
     {
