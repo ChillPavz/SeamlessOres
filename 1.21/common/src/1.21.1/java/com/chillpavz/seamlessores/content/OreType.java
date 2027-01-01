@@ -1691,31 +1691,31 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType ALL_ALUMINUM = ore(
             "allomancy_aluminum", "allomancy_aluminum", null, "allomancy",
             of("allomancy", "aluminum_ore"), of("allomancy", "deepslate_aluminum_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
     public static final OreType ALL_CADMIUM = ore(
             "allomancy_cadmium", "allomancy_cadmium", null, "allomancy",
             of("allomancy", "cadmium_ore"), of("allomancy", "deepslate_cadmium_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
     public static final OreType ALL_CHROMIUM = ore(
             "allomancy_chromium", "allomancy_chromium", null, "allomancy",
             of("allomancy", "chromium_ore"), of("allomancy", "deepslate_chromium_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
     public static final OreType ALL_LEAD = ore(
             "allomancy_lead", "allomancy_lead", null, "allomancy",
             of("allomancy", "lead_ore"), of("allomancy", "deepslate_lead_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
     public static final OreType ALL_SILVER = ore(
             "allomancy_silver", "allomancy_silver", null, "allomancy",
             of("allomancy", "silver_ore"), of("allomancy", "deepslate_silver_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
     public static final OreType ALL_TIN = ore(
             "allomancy_tin", "allomancy_tin", null, "allomancy",
             of("allomancy", "tin_ore"), of("allomancy", "deepslate_tin_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
     public static final OreType ALL_ZINC = ore(
             "allomancy_zinc", "allomancy_zinc", null, "allomancy",
             of("allomancy", "zinc_ore"), of("allomancy", "deepslate_zinc_ore"), null,
-            NONE, null, false, Set.of());
+            UniformInt.of(2, 5), null, false, Set.of());
 
     // --- Growthcraft Community Edition (mod id growthcraft, MPL-2.0, art CC BY-SA 4.0): salt in stone, deepslate, netherrack and end stone ---
     public static final OreType GRC_SALT = ore(
