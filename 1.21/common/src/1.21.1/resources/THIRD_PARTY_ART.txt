@@ -88,6 +88,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/dusk_stone_regions_unexplored_argillite_overlay.png
   assets/seamlessores/textures/block/dusk_stone_regions_unexplored_mossy_stone_mirrored_overlay.png
   assets/seamlessores/textures/block/dusk_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/dusk_stone_spelunkers_charm_permafrost_overlay.png
   assets/seamlessores/textures/block/dusk_stone_tfmg_lignite_overlay.png
   assets/seamlessores/textures/block/dusk_stone_tuff_overlay.png
   assets/seamlessores/textures/block/dusk_stone_wilderwild_gabbro_mirrored_overlay.png
@@ -169,6 +170,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/leaf_stone_regions_unexplored_mossy_stone_mirrored_overlay.png
   assets/seamlessores/textures/block/leaf_stone_regions_unexplored_mossy_stone_overlay.png
   assets/seamlessores/textures/block/leaf_stone_spawn_reefstone_overlay.png
+  assets/seamlessores/textures/block/leaf_stone_spelunkers_charm_permafrost_overlay.png
   assets/seamlessores/textures/block/leaf_stone_tfmg_bauxite_0_overlay.png
   assets/seamlessores/textures/block/leaf_stone_tfmg_bauxite_1_overlay.png
   assets/seamlessores/textures/block/leaf_stone_tfmg_bauxite_2_overlay.png

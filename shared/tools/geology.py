@@ -173,7 +173,9 @@ CLASSES = {
     # black shale and argillite (organic-rich sedimentary pelite): Born in Chaos' black argillite
     "SHAL": ["born_in_chaos_v1_black_argillite", "regions_unexplored_argillite", "quark_shale",
              # No Man's Land's siltstone (owner, 23 Dec 2026): its own coal vein uses it as the rock around the coal
-             "nomansland_siltstone", "subterrous_shale"],
+             "nomansland_siltstone", "subterrous_shale",
+             # Spelunker's Charm's permafrost: frozen mud and silt (owner, 1 Jan 2027)
+             "spelunkers_charm_permafrost"],
     # serpentinite and the jadeitite / nephrite that forms from it (owner, 21 Oct 2026): EmbellishCraft's jade
     "SERP": ["embellishcraft_jade"],
     # chert and jasper, silica sedimentary (owner, 22 Oct 2026): Quark's jasper. Banded iron formation
@@ -186,7 +188,9 @@ CLASSES = {
     "RBED": ["biomeswevegone_red_rock", "atmospheric_arid_sandstone", "atmospheric_red_arid_sandstone",
              "yungscavebiomes_ancient_sandstone", "natures_spirit_pink_sandstone",
              # Subterrous' arkose (owner, 1 Jan 2027): feldspar-rich sandstone, the rock of many red beds
-             "subterrous_arkose"],
+             "subterrous_arkose",
+             # Spelunker's Charm's dunestone, the rock under deserts, savannas and badlands (1 Jan 2027)
+             "spelunkers_charm_dunestone"],
     # rock salt, an evaporite (owner, 23 Oct 2026): Galosphere's pink, rose and pastel pink salt. STRICT: it keeps
     # only what a salt bed holds (HOST_KEEPS below), even the ores no other class filters: iron, copper, gold.
     # The Outer End's halite is rock salt too (owner, 25 Oct 2026): no End ore is a salt, so it keeps none.

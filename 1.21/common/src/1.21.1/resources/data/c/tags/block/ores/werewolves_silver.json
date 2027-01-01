@@ -97,6 +97,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_werewolves_silver_ore",
       "required": false
     },

@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_permafrost_hazennstuff_chlorophyte_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_hazennstuff_chlorophyte_ore",
       "required": false
     },

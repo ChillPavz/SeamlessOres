@@ -465,6 +465,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_permafrost_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_cobblemon_dusk_stone_ore",
       "required": false
     },

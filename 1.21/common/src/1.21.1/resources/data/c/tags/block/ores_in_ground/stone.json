@@ -8708,6 +8708,538 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_expandeddelight_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_sylvite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_modern_industrialization_lignite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_hazennstuff_chlorophyte_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_jeg_scrap_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

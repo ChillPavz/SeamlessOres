@@ -113,6 +113,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_silver_ore",
       "required": false
     },

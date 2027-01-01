@@ -895,6 +895,54 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

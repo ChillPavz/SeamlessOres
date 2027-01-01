@@ -266,6 +266,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

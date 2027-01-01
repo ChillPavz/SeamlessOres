@@ -93,6 +93,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_lead_ore",
       "required": false
     },

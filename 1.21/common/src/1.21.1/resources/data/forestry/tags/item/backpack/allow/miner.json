@@ -69,6 +69,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_permafrost_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_forestry_apatite_ore",
       "required": false
     },

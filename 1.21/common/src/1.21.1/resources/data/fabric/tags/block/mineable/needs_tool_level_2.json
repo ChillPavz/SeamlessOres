@@ -249,6 +249,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_crystals_overhauled_celestite_ore",
       "required": false
     },

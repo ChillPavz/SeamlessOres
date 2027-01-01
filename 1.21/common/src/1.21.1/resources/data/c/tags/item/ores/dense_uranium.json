@@ -57,6 +57,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_densemekanism_dense_uranium_ore",
       "required": false
     },

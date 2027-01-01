@@ -85,6 +85,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

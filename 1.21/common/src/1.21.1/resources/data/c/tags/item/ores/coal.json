@@ -138,6 +138,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_permafrost_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_coal_ore",
       "required": false
     },

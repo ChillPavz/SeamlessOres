@@ -291,6 +291,14 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean spelunkersCharmDunestone = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean spelunkersCharmPermafrost = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean forbiddenArcanusDarkstone = true;
 
     @ConfigEntry.Category("modded_stones")
@@ -1088,6 +1096,8 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("subterrous_green_marlstone", subterrousGreenMarlstone);
         values.hosts.put("subterrous_marlstone", subterrousMarlstone);
         values.hosts.put("primalmagick_marble_raw", primalmagickMarbleRaw);
+        values.hosts.put("spelunkers_charm_dunestone", spelunkersCharmDunestone);
+        values.hosts.put("spelunkers_charm_permafrost", spelunkersCharmPermafrost);
         values.hosts.put("forbidden_arcanus_darkstone", forbiddenArcanusDarkstone);
         values.hosts.put("meadow_limestone", meadowLimestone);
         values.hosts.put("mythicupgrades_aquamarine_schist", mythicupgradesAquamarineSchist);

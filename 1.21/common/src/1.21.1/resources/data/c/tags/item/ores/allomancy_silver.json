@@ -89,6 +89,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_allomancy_silver_ore",
       "required": false
     },

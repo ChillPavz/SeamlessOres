@@ -45,6 +45,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_valoria_amber_ore",
       "required": false
     },

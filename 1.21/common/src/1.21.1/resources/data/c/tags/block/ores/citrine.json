@@ -145,6 +145,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mythicupgrades_citrine_ore",
       "required": false
     },

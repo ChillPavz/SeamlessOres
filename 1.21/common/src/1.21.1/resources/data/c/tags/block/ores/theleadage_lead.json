@@ -105,6 +105,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_theleadage_lead_ore",
       "required": false
     },

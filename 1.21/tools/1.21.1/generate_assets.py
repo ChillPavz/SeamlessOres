@@ -292,6 +292,8 @@ HOST_LOOK = {
     "subterrous:marlstone": ("single", "subterrous:block/marlstone"),
     "nomansland:siltstone": ("mirrored_turned", "nomansland:block/underground/siltstone"),
     "primalmagick:marble_raw": ("single", "primalmagick:block/marble_raw"),
+    "spelunkers_charm:dunestone": ("single", "spelunkers_charm:block/dunestone"),
+    "spelunkers_charm:permafrost": ("single", "spelunkers_charm:block/permafrost"),
     "betterend:flavolite": ("single", "betterend:block/flavolite"),
     "betterend:violecite": ("single", "betterend:block/violecite"),
     "betterend:sulphuric_rock": ("turned4", "betterend:block/sulphuric_rock", "betterend:block/sulphuric_rock_top"),
@@ -328,6 +330,7 @@ STONE_MODS = {
     "nomansland": {"display": "No Man's Land", "bands": "NeoForge"},
     "subterrous": {"display": "Subterrous", "bands": "Fabric and NeoForge"},
     "primalmagick": {"display": "Primal Magick", "bands": "NeoForge"},
+    "spelunkers_charm": {"display": "Spelunker's Charm II", "bands": "NeoForge, with its stone replacers option on"},
     "forbidden_arcanus": {"display": "Forbidden and Arcanus", "bands": "NeoForge"},
     "meadow": {"display": "Let's Do Meadow", "bands": "Fabric and NeoForge"},
     "mythicupgrades": {"display": "Mythic Upgrades", "bands": "Fabric and NeoForge"},
@@ -356,6 +359,7 @@ STONE_JARS = {"minecraft": CLIENT_JAR,
               "nomansland": pick("nomansland", "1.21.1", "neoforge"),
               "subterrous": pick("subterrous", "1.21.1", "neoforge"),
               "primalmagick": pick("primalmagick", "1.21.1", "neoforge"),
+              "spelunkers_charm": pick("spelunkers_charm", "1.21.1", "neoforge"),
               "forbidden_arcanus": pick("forbidden_arcanus", "1.21.1", "neoforge"),
               "meadow": pick("meadow", "1.21.1", "neoforge"),
               "mythicupgrades": jar("mythicupgrades-neoforge-1.21.1-5.1.1.jar"),
@@ -2183,6 +2187,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "natures_spirit": ('fabric', 'neoforge'),   # Nature's Spirit: Fabric and NeoForge
     "quark": ('neoforge',),   # Quark: NeoForge only on this band
     "nomansland": ('neoforge',),   # No Man's Land: NeoForge
+    "spelunkers_charm": ('neoforge',),
     "forbidden_arcanus": ('neoforge',),
     "meadow": ('fabric', 'neoforge'),
     "promenade": ('fabric', 'neoforge'),   # 6.0.1, 11 Oct 2026: its first 1.21.1 and first NeoForge build

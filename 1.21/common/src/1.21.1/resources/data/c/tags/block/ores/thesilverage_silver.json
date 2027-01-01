@@ -113,6 +113,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },

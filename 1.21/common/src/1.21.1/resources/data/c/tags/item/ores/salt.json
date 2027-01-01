@@ -37,6 +37,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_modern_industrialization_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_expandeddelight_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_modern_industrialization_salt_ore",
       "required": false
     },

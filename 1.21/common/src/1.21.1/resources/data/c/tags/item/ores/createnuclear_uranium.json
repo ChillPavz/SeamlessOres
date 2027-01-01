@@ -61,6 +61,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
       "required": false
     },

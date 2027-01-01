@@ -165,6 +165,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_malum_brilliant_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_malum_soulstone_ore",
       "required": false
     },

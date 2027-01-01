@@ -109,6 +109,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_occultism_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_occultism_silver_ore",
       "required": false
     },

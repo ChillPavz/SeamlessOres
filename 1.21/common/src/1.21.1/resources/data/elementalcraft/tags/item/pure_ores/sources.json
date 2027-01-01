@@ -193,6 +193,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_dunestone_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_powah_uraninite_poor_ore",
       "required": false
     },

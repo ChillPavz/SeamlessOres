@@ -236,6 +236,18 @@ public final class HostStone {
             OreTier.STONE, MapColor.QUARTZ,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Spelunker's Charm II (NeoForge, 5.1.0), with its option stoneReplacers, which is off by default: a surface rule
+    // turns all stone of hot biomes into dunestone and of snowy ones into permafrost, from y 0 to 8 up, before the
+    // ores, and both are in stone_ore_replaceables: restyles. Its own stone ores exist as blocks, but nothing places
+    // them, so the game's ores are ours here. Hot biomes list no emerald. Its wildstone is no host: the rule asks for
+    // a biome tag its jar does not have, so it never generates. Full copies of the game's stone.
+    public static final HostStone SPELUNKERS_CHARM_DUNESTONE = placed("spelunkers_charm", "dunestone",
+            OreTier.STONE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
+    public static final HostStone SPELUNKERS_CHARM_PERMAFROST = placed("spelunkers_charm", "permafrost",
+            OreTier.STONE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -436,6 +448,7 @@ public final class HostStone {
             SUBTERROUS_DACITE, SUBTERROUS_GABBRO, SUBTERROUS_SHALE, SUBTERROUS_ARKOSE, SUBTERROUS_GREEN_MARLSTONE,
             SUBTERROUS_MARLSTONE,
             PRIMALMAGICK_MARBLE_RAW,
+            SPELUNKERS_CHARM_DUNESTONE, SPELUNKERS_CHARM_PERMAFROST,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,

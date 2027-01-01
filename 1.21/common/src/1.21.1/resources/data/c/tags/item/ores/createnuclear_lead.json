@@ -97,6 +97,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_dunestone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spelunkers_charm_permafrost_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
       "required": false
     },

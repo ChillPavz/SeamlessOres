@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spelunkers_charm_permafrost_evilcraft_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_evilcraft_dark_ore",
       "required": false
     },

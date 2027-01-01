@@ -1,0 +1,34 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "seamlessores:spelunkers_charm_permafrost_jeg_scrap_ore"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spelunkers_charm"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "jeg"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "seamlessores:spelunkers_charm_permafrost_jeg_scrap_ore"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "seamlessores:spelunkers_charm_permafrost_jeg_scrap_ore"
+  },
+  "result": {
+    "id": "jeg:scrap"
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}
