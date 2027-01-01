@@ -235,7 +235,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "allomancy": pick("allomancy", "1.20.1", "forge"),
             "bluepower": pick("bluepower", "1.20.1", "forge"),
             "growthcraft": pick("growthcraft", "1.20.1", "forge"),
-            "salt": jar("salt-1.20.1-1.2.6.jar")}
+            "salt": jar("salt-1.20.1-1.2.6.jar"),
+            "roundabout": pick("roundabout", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -651,6 +652,9 @@ MODS = {
     "salt": {"display": "Salt", "category": "salt",
                        "licence": "MIT", "author": "mortuusars",
                        "link": "https://modrinth.com/mod/salt"},
+    "roundabout": {"display": "Roundabout: The JoJo Mod", "category": "roundabout",
+                       "licence": "its own licence: free to use, credited", "author": "hydraheads42",
+                       "link": "https://modrinth.com/mod/roundabout_the_jojo_mod"},
 }
 
 ORE_DEFS = [
@@ -1987,6 +1991,10 @@ ORE_DEFS = [
     {"name": "salt_rock_salt", "overlay": "salt_rock_salt", "alt_overlays": ["salt_rock_salt_alt1"], "source": "rock_salt_ore", "base": "stone",
      "mod": "salt",
      "tiers": {"stone": "rock_salt_ore", "deepslate": "deepslate_rock_salt_ore"}},
+    # --- Roundabout: The JoJo Mod (mod id roundabout, its own licence: free to use, credited): aja ore ---
+    {"name": "roundabout_aja", "overlay": "roundabout_aja", "source": "aja_ore", "base": "stone",
+     "mod": "roundabout",
+     "tiers": {"stone": "aja_ore", "deepslate": "deepslate_aja_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2192,6 +2200,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "bluepower": ('forge',),
     "growthcraft": ('forge',),
     "salt": ('forge',),
+    "roundabout": ('fabric', 'forge'),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2335,6 +2344,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.roundabout": "Roundabout: The JoJo Mod",
         f"text.autoconfig.{MOD_ID}.category.salt": "Salt",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.bluepower": "Blue Power",
@@ -2421,6 +2431,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.roundabout": "Roundabout: The JoJo Mod: variants",
+        f"text.autoconfig.{MOD_ID}.option.roundabout.@Tooltip":
+            "Generate host-matched aja ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.saltMod": "Salt: variants",
         f"text.autoconfig.{MOD_ID}.option.saltMod.@Tooltip":

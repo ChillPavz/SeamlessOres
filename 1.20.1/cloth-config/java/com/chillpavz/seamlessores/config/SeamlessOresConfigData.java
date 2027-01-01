@@ -1023,6 +1023,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean growthcraft = true;
 
+    // --- Roundabout: The JoJo Mod --------------------------------------------------------------------
+
+    @ConfigEntry.Category("roundabout")
+    @ConfigEntry.Gui.Tooltip
+    public boolean roundabout = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1248,6 +1254,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.allomancy = allomancy;
         values.bluepower = bluepower;
         values.growthcraft = growthcraft;
+        values.roundabout = roundabout;
 
         SeamlessOresConfig.apply(values);
     }

@@ -1773,6 +1773,13 @@
     "railcraft:deepslate_zinc_ore"
    ]
   },
+  "roundabout_aja": {
+   "mod": "roundabout",
+   "forms": [
+    "roundabout:aja_ore",
+    "roundabout:deepslate_aja_ore"
+   ]
+  },
   "rubinated_nether_nether_ruby": {
    "mod": "rubinated_nether",
    "forms": [
@@ -2714,6 +2721,12 @@
     ],
     "rate": 1.71
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.75
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -3040,6 +3053,12 @@
     ],
     "rate": 0.34
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -3342,6 +3361,12 @@
     ],
     "rate": 0.34
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -3639,6 +3664,12 @@
     "rate": 0.77
    },
    "railcraft_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
+   "roundabout_aja": {
     "where": [
      "1.20.1 forge"
     ],
@@ -4054,6 +4085,12 @@
     ],
     "rate": 0.57
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.92
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -4375,6 +4412,12 @@
     "rate": 0.77
    },
    "railcraft_tin": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
+   "roundabout_aja": {
     "where": [
      "1.20.1 forge"
     ],
@@ -5871,6 +5914,13 @@
     ],
     "rate": 0.35
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -6317,6 +6367,13 @@
      "1.20.1 forge"
     ],
     "rate": 3.67
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.87
    },
    "sal_ammoniac": {
     "where": [
@@ -6832,6 +6889,12 @@
      "1.20.1 fabric"
     ],
     "rate": 23.55
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 213.74
    },
    "runite": {
     "where": [
@@ -7386,6 +7449,12 @@
      "1.20.1 fabric"
     ],
     "rate": 30.13
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 413.2
    },
    "runite": {
     "where": [
@@ -7983,6 +8052,12 @@
     ],
     "rate": 30.13
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 412.17
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -8494,6 +8569,12 @@
      "1.20.1 fabric"
     ],
     "rate": 4.71
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 40.53
    },
    "runite": {
     "where": [
@@ -9504,6 +9585,12 @@
      "1.20.1 forge"
     ],
     "rate": 49.63
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 266.42
    },
    "sal_ammoniac": {
     "where": [
@@ -11013,6 +11100,13 @@
      "1.20.1 forge"
     ],
     "rate": 38.13
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 232.89
    },
    "runite": {
     "where": [
@@ -12628,6 +12722,13 @@
     ],
     "rate": 48.75
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 297.76
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -14242,6 +14343,13 @@
     ],
     "rate": 50.66
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 309.4
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -15855,6 +15963,13 @@
      "1.20.1 forge"
     ],
     "rate": 33.04
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 201.83
    },
    "runite": {
     "where": [
@@ -18154,6 +18269,13 @@
     ],
     "rate": 43.78
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 267.41
+   },
    "ruby": {
     "where": [
      "1.20.1 fabric",
@@ -19837,6 +19959,13 @@
     ],
     "rate": 36.05
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 220.18
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -21132,6 +21261,12 @@
     ],
     "rate": 0.91
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.42
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -22358,6 +22493,12 @@
     ],
     "rate": 55.61
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 757.81
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -23583,6 +23724,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.65
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.69
    },
    "sal_ammoniac": {
     "where": [
@@ -24816,6 +24963,12 @@
     ],
     "rate": 59.58
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 580.91
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -25868,6 +26021,12 @@
     ],
     "rate": 38.46
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 206.82
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -26820,6 +26979,12 @@
     ],
     "rate": 1.84
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.84
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -27229,6 +27394,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.61
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.39
    },
    "sal_ammoniac": {
     "where": [
@@ -27951,6 +28122,12 @@
      "1.20.1 forge"
     ],
     "rate": 20.53
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 161.13
    },
    "sal_ammoniac": {
     "where": [
@@ -30813,6 +30990,13 @@
     ],
     "rate": 12.05
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 72.35
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -32433,6 +32617,13 @@
     ],
     "rate": 12.05
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 72.35
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -34052,6 +34243,13 @@
      "1.20.1 forge"
     ],
     "rate": 12.05
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 72.35
    },
    "runite": {
     "where": [
@@ -35764,6 +35962,13 @@
     ],
     "rate": 28.34
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 143.75
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -37305,6 +37510,13 @@
      "1.20.1 forge"
     ],
     "rate": 1.65
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.62
    },
    "runite": {
     "where": [
@@ -38926,6 +39138,13 @@
     ],
     "rate": 22.33
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 136.4
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -40539,6 +40758,13 @@
      "1.20.1 forge"
     ],
     "rate": 37.76
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 230.67
    },
    "runite": {
     "where": [
@@ -42427,6 +42653,13 @@
     ],
     "rate": 35.19
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 214.94
+   },
    "ruby": {
     "where": [
      "1.20.1 fabric",
@@ -43810,6 +44043,13 @@
     ],
     "rate": 29.03
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 190.05
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -44460,6 +44700,13 @@
     ],
     "rate": 3.08
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.57
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -44957,6 +45204,13 @@
     ],
     "rate": 9.79
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.0
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -45428,6 +45682,13 @@
      "1.20.1 forge"
     ],
     "rate": 0.92
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.47
    },
    "sal_ammoniac": {
     "where": [
@@ -46985,6 +47246,12 @@
     ],
     "rate": 12.54
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 164.71
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -47568,6 +47835,12 @@
      "1.20.1 fabric"
     ],
     "rate": 12.54
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 164.71
    },
    "runite": {
     "where": [
@@ -48560,6 +48833,12 @@
      "1.20.1 forge"
     ],
     "rate": 271.13
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1376.18
    },
    "sal_ammoniac": {
     "where": [
@@ -49703,6 +49982,12 @@
     ],
     "rate": 790.8
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4013.87
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -50838,6 +51123,12 @@
      "1.20.1 forge"
     ],
     "rate": 271.13
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1376.18
    },
    "sal_ammoniac": {
     "where": [
@@ -52068,6 +52359,13 @@
     ],
     "rate": 0.43
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.46
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -53109,6 +53407,13 @@
      "1.20.1 forge"
     ],
     "rate": 3.75
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.91
    },
    "sal_ammoniac": {
     "where": [
@@ -54246,6 +54551,13 @@
      "1.20.1 forge"
     ],
     "rate": 41.65
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 210.14
    },
    "runite": {
     "where": [
@@ -55595,6 +55907,12 @@
     ],
     "rate": 47.21
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 288.33
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -56899,6 +57217,12 @@
     ],
     "rate": 47.21
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 288.33
+   },
    "sal_ammoniac": {
     "where": [
      "1.20.1 forge"
@@ -58202,6 +58526,12 @@
      "1.20.1 forge"
     ],
     "rate": 47.21
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 288.33
    },
    "sal_ammoniac": {
     "where": [
@@ -60021,6 +60351,13 @@
     ],
     "rate": 23.5
    },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 179.07
+   },
    "runite": {
     "where": [
      "1.20.1 fabric"
@@ -61615,6 +61952,13 @@
      "1.20.1 forge"
     ],
     "rate": 5.05
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.4
    },
    "runite": {
     "where": [
@@ -64211,6 +64555,13 @@
      "1.20.1 forge"
     ],
     "rate": 54.62
+   },
+   "roundabout_aja": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 338.32
    },
    "runite": {
     "where": [

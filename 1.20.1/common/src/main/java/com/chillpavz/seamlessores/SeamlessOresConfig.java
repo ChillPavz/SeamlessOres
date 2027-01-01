@@ -391,6 +391,9 @@ public final class SeamlessOresConfig {
     /** Whether Growthcraft Community Edition variants generate. Pure restyle. */
     public static boolean growthcraft = true;
 
+    /** Whether Roundabout: The JoJo Mod variants generate. Pure restyle. */
+    public static boolean roundabout = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -492,6 +495,7 @@ public final class SeamlessOresConfig {
             case "allomancy" -> allomancy;
             case "bluepower" -> bluepower;
             case "growthcraft" -> growthcraft;
+            case "roundabout" -> roundabout;
             default -> true;
         };
     }
@@ -747,6 +751,7 @@ public final class SeamlessOresConfig {
         public boolean allomancy = true;
         public boolean bluepower = true;
         public boolean growthcraft = true;
+        public boolean roundabout = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -870,6 +875,7 @@ public final class SeamlessOresConfig {
         allomancy = values.allomancy;
         bluepower = values.bluepower;
         growthcraft = values.growthcraft;
+        roundabout = values.roundabout;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

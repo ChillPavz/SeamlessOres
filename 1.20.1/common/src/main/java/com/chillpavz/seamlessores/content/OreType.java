@@ -1993,6 +1993,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("growthcraft", "salt_ore_end"))
             .withStrength(3.0F, 3.0F);
 
+    // --- Roundabout: The JoJo Mod (mod id roundabout, its own licence: free to use, credited): aja ore ---
+    public static final OreType RND_AJA = ore(
+            "roundabout_aja", "roundabout_aja", null, "roundabout",
+            of("roundabout", "aja_ore"), of("roundabout", "deepslate_aja_ore"), null,
+            NONE, null, false, Set.of());
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2084,7 +2090,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SGJ_NAQUADAH, SGJ_N_NAQUADAH, SGJ_TRINIUM,
                     ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC,
                     BLP_TESLATITE, BLP_RUBY, BLP_SAPPHIRE, BLP_GREEN_SAPPHIRE, BLP_AMETHYST, BLP_SILVER, BLP_TUNGSTEN, BLP_ZINC,
-                    GRC_SALT, GRC_N_SALT, GRC_E_SALT);
+                    GRC_SALT, GRC_N_SALT, GRC_E_SALT,
+                    RND_AJA);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
