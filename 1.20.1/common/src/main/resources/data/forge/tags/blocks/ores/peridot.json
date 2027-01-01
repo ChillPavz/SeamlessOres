@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_mythicupgrades_peridot_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mythicupgrades_peridot_ore",
       "required": false
     },
@@ -66,6 +70,14 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_projectred_exploration_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_silentgems_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_projectred_exploration_peridot_ore",
       "required": false
     },
     {

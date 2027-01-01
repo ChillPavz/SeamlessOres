@@ -169,7 +169,9 @@ CLASSES = {
     "PLUT": ["wilderwild_gabbro", "blockus_bluestone", "subterrous_gabbro"],
     # mafic volcanic
     # mafic volcanic; deep blackstone is the blackstone Terralith lays in its caves
-    "VOLC": ["minecraft_smooth_basalt", "create_scoria", "minecraft_blackstone", "embellishcraft_basalt"],
+    "VOLC": ["minecraft_smooth_basalt", "create_scoria", "minecraft_blackstone", "embellishcraft_basalt",
+             # Fossils and Archeology's volcanic rock (1 Jan 2027)
+             "fossil_volcanic_rock"],
     # felsic volcanic: Twigs' rhyolite
     "FELS": ["twigs_rhyolite", "biomeswevegone_dacite", "biomeswevegone_white_dacite", "subterrous_dacite"],
     # residual laterite: TFMG's bauxite, the weathering crust aluminium is mined from

@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_vanadium_ore",
       "required": false
     },

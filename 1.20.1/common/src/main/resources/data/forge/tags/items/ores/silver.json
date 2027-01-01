@@ -1845,6 +1845,62 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_embers_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_bluepower_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentgems_silver_ore",
       "required": false
     },

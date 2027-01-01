@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_silentgems_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_sapphire_schist_mythicupgrades_ruby_ore",
       "required": false
     },

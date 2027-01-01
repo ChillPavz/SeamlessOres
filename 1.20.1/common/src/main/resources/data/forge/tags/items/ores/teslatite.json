@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_bluepower_teslatite_ore",
       "required": false
     },

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "seamlessores:fossil_volcanic_rock_iceandfire_sapphire_ore"
+  },
+  "result": "iceandfire:sapphire_gem",
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -137,6 +137,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_crystals_overhauled_malachite_ore",
       "required": false
     },

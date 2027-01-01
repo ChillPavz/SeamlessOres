@@ -69,6 +69,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_projectred_exploration_electrotine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_electrotine_ore",
       "required": false
     }

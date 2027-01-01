@@ -481,6 +481,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_railcraft_nickel_ore",
       "required": false
     },

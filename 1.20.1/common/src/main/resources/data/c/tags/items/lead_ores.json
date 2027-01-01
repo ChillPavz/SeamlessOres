@@ -425,6 +425,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_techreborn_lead_ore",
       "required": false
     },

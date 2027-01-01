@@ -141,6 +141,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },
@@ -1730,6 +1734,50 @@
     },
     {
       "id": "seamlessores:createnuclear_autunite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_allomancy_lead_ore",
       "required": false
     },
     {

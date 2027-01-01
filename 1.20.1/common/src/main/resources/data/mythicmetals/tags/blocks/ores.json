@@ -529,6 +529,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_mythicmetals_orichalcum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_prometheum_ore",
       "required": false
     },

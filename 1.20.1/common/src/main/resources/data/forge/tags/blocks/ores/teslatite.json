@@ -51,6 +51,10 @@
     {
       "id": "seamlessores:createnuclear_autunite_bluepower_teslatite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_bluepower_teslatite_ore",
+      "required": false
     }
   ]
 }

@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_redstone_ore",
       "required": false
     },

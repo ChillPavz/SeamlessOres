@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_evilcraft_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_evilcraft_dark_ore",
       "required": false
     },

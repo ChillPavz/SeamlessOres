@@ -80,6 +80,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/dusk_stone_embellishcraft_basalt_overlay.png
   assets/seamlessores/textures/block/dusk_stone_forbidden_arcanus_darkstone_mirrored_overlay.png
   assets/seamlessores/textures/block/dusk_stone_forbidden_arcanus_darkstone_overlay.png
+  assets/seamlessores/textures/block/dusk_stone_fossil_volcanic_rock_overlay.png
   assets/seamlessores/textures/block/dusk_stone_minecraft_blackstone_end_overlay.png
   assets/seamlessores/textures/block/dusk_stone_minecraft_blackstone_overlay.png
   assets/seamlessores/textures/block/dusk_stone_minecraft_smooth_basalt_overlay.png
@@ -107,6 +108,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/fire_stone_darkerdepths_darkslate_end_overlay.png
   assets/seamlessores/textures/block/fire_stone_darkerdepths_darkslate_overlay.png
   assets/seamlessores/textures/block/fire_stone_embellishcraft_basalt_overlay.png
+  assets/seamlessores/textures/block/fire_stone_fossil_volcanic_rock_overlay.png
   assets/seamlessores/textures/block/fire_stone_minecraft_blackstone_end_overlay.png
   assets/seamlessores/textures/block/fire_stone_minecraft_blackstone_overlay.png
   assets/seamlessores/textures/block/fire_stone_minecraft_smooth_basalt_overlay.png
@@ -225,6 +227,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/sun_stone_darkerdepths_darkslate_end_overlay.png
   assets/seamlessores/textures/block/sun_stone_darkerdepths_darkslate_overlay.png
   assets/seamlessores/textures/block/sun_stone_embellishcraft_basalt_overlay.png
+  assets/seamlessores/textures/block/sun_stone_fossil_volcanic_rock_overlay.png
   assets/seamlessores/textures/block/sun_stone_minecraft_blackstone_end_overlay.png
   assets/seamlessores/textures/block/sun_stone_minecraft_blackstone_overlay.png
   assets/seamlessores/textures/block/sun_stone_minecraft_smooth_basalt_overlay.png

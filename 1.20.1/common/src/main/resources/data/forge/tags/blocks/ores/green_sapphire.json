@@ -27,6 +27,10 @@
     {
       "id": "seamlessores:railcraft_quarried_stone_bluepower_green_sapphire_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_bluepower_green_sapphire_ore",
+      "required": false
     }
   ]
 }

@@ -125,6 +125,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_oreganized_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_silver_ore",
       "required": false
     },

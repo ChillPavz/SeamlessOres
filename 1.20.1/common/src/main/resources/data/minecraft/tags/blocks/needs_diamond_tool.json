@@ -1165,6 +1165,42 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_create_tank_defenses_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_create_tank_defenses_titanium_ore",
       "required": false
     },

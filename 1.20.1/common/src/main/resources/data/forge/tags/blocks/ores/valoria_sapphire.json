@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
       "required": false
     }

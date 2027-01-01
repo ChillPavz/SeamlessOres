@@ -117,6 +117,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
       "required": false
     },

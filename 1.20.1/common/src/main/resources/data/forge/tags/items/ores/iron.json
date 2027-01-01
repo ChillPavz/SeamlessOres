@@ -154,6 +154,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
@@ -579,6 +583,14 @@
     },
     {
       "id": "seamlessores:createnuclear_autunite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_geolosys_limonite_ore",
       "required": false
     },
     {

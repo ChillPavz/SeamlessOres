@@ -145,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_occultism_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_occultism_silver_ore",
       "required": false
     },

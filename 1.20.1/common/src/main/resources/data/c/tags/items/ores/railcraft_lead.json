@@ -125,6 +125,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_railcraft_lead_ore",
       "required": false
     },

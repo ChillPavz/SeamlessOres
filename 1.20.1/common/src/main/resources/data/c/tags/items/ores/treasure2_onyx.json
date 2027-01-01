@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_treasure2_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_treasure2_onyx_ore",
       "required": false
     },

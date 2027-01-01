@@ -113,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_embers_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_embers_lead_ore",
       "required": false
     },

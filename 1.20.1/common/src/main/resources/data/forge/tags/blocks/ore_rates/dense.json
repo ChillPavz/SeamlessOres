@@ -1233,6 +1233,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_densemekanism_dense_osmium_ore",
       "required": false
     },

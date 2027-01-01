@@ -264,6 +264,13 @@ public final class HostStone {
             OreTier.STONE, MapColor.COLOR_GREEN,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Fossils and Archeology: Revival (Fabric and Forge): volcanic rock is a minecraft:ore blob on
+    // deepslate_ore_replaceables, added from code at underground_ores, AFTER the game's ores, which stay inside it as
+    // deepslate ore. Every Overworld biome, below y 0. Hardness 1 and map colour read from ModBlocks.
+    public static final HostStone FOSSIL_VOLCANIC_ROCK = placed("fossil", "volcanic_rock",
+            OreTier.STONE, MapColor.COLOR_BLACK,
+            IRON, COPPER, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -467,6 +474,7 @@ public final class HostStone {
             SCGUNS_PHOSPHORITE,
             RAILCRAFT_QUARRIED_STONE,
             CREATENUCLEAR_AUTUNITE,
+            FOSSIL_VOLCANIC_ROCK,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, PROMENADE_ASPHALT, PROMENADE_BLUNITE, SPAWN_REEFSTONE,

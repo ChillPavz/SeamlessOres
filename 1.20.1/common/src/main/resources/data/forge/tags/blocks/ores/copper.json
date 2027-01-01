@@ -150,6 +150,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },
@@ -619,6 +623,18 @@
     },
     {
       "id": "seamlessores:createnuclear_autunite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_geolosys_malachite_ore",
       "required": false
     },
     {

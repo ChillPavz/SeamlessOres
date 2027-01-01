@@ -89,6 +89,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_jeg_brimstone_ore",
       "required": false
     },

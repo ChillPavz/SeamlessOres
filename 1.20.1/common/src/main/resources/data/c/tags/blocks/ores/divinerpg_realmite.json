@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
       "required": false
     }

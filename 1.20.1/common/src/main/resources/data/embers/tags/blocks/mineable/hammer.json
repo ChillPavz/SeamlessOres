@@ -201,6 +201,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_embers_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_embers_silver_ore",
       "required": false
     },

@@ -145,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_tank_defenses_aluminum_ore",
       "required": false
     },

@@ -318,6 +318,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_copper_ore",
       "required": false
     },

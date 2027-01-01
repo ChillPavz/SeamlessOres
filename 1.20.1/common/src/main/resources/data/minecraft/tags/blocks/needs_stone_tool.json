@@ -5696,6 +5696,134 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_cobblemon_fire_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_cobblemon_sun_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_psg_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

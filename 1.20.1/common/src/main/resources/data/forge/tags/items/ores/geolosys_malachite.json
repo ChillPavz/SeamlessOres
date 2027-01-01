@@ -121,6 +121,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_geolosys_malachite_ore",
       "required": false
     },

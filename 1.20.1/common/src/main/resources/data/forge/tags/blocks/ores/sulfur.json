@@ -313,6 +313,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_scguns_sulfur_ore",
       "required": false
     },

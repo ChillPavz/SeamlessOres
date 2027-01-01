@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_clutter_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_clutter_silver_ore",
       "required": false
     },

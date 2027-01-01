@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_oresabovediamonds_amethyst_ore",
       "required": false
     },
@@ -110,6 +114,10 @@
     },
     {
       "id": "seamlessores:createnuclear_autunite_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_bluepower_amethyst_ore",
       "required": false
     },
     {

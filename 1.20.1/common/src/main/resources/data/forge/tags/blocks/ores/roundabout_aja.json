@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_roundabout_aja_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_roundabout_aja_ore",
       "required": false
     },

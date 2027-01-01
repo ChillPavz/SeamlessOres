@@ -57,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_sgjourney_naquadah_ore",
       "required": false
     }

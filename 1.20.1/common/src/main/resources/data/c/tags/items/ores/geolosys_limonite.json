@@ -71,6 +71,10 @@
     {
       "id": "seamlessores:createnuclear_autunite_geolosys_limonite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_geolosys_limonite_ore",
+      "required": false
     }
   ]
 }

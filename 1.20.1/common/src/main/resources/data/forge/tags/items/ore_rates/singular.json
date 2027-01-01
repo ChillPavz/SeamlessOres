@@ -1905,6 +1905,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:fossil_volcanic_rock_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

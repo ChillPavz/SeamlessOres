@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_titanium_ore",
       "required": false
     },

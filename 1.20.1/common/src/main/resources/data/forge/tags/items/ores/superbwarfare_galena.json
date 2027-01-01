@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_superbwarfare_galena_ore",
       "required": false
     },

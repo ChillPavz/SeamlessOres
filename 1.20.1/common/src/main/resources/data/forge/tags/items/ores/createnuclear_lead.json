@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
       "required": false
     },

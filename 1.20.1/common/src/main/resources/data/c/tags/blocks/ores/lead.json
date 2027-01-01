@@ -141,6 +141,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:fossil_volcanic_rock_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },
