@@ -234,7 +234,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "sgjourney": pick("sgjourney", "1.20.1", "forge"),
             "allomancy": pick("allomancy", "1.20.1", "forge"),
             "bluepower": pick("bluepower", "1.20.1", "forge"),
-            "growthcraft": pick("growthcraft", "1.20.1", "forge")}
+            "growthcraft": pick("growthcraft", "1.20.1", "forge"),
+            "salt": jar("salt-1.20.1-1.2.6.jar")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -647,6 +648,9 @@ MODS = {
     "growthcraft": {"display": "Growthcraft Community Edition", "category": "growthcraft",
                        "licence": "MPL-2.0, art CC BY-SA 4.0", "author": "Alatyami and the Growthcraft team",
                        "link": "https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition"},
+    "salt": {"display": "Salt", "category": "salt",
+                       "licence": "MIT", "author": "mortuusars",
+                       "link": "https://modrinth.com/mod/salt"},
 }
 
 ORE_DEFS = [
@@ -1979,6 +1983,10 @@ ORE_DEFS = [
     {"name": "growthcraft_end_salt", "key": "growthcraft_end_salt", "overlay": "growthcraft_salt", "source": "salt_ore_end", "base": "end_stone",
      "mod": "growthcraft",
      "tiers": {"end": "salt_ore_end"}},
+    # --- Salt (mod id salt, MIT): rock salt, placed from code ---
+    {"name": "salt_rock_salt", "overlay": "salt_rock_salt", "alt_overlays": ["salt_rock_salt_alt1"], "source": "rock_salt_ore", "base": "stone",
+     "mod": "salt",
+     "tiers": {"stone": "rock_salt_ore", "deepslate": "deepslate_rock_salt_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2183,6 +2191,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "allomancy": ('forge',),
     "bluepower": ('forge',),
     "growthcraft": ('forge',),
+    "salt": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2326,6 +2335,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.salt": "Salt",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.bluepower": "Blue Power",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
@@ -2411,6 +2421,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.saltMod": "Salt: variants",
+        f"text.autoconfig.{MOD_ID}.option.saltMod.@Tooltip":
+            "Generate host-matched rock salt ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.growthcraft": "Growthcraft Community Edition: variants",
         f"text.autoconfig.{MOD_ID}.option.growthcraft.@Tooltip":

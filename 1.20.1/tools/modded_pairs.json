@@ -1806,6 +1806,13 @@
     "modern_industrialization:deepslate_salt_ore"
    ]
   },
+  "salt_rock_salt": {
+   "mod": "salt",
+   "forms": [
+    "salt:rock_salt_ore",
+    "salt:deepslate_rock_salt_ore"
+   ]
+  },
   "samurai_dynasty_aquamarine": {
    "mod": "samurai_dynasty",
    "forms": [
@@ -2712,6 +2719,12 @@
      "1.20.1 forge"
     ],
     "rate": 111.56
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.37
    },
    "scguns_sulfur": {
     "where": [
@@ -4046,6 +4059,12 @@
      "1.20.1 forge"
     ],
     "rate": 37.19
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.46
    },
    "scguns_sulfur": {
     "where": [
@@ -9492,6 +9511,12 @@
     ],
     "rate": 63.31
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.44
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -11006,6 +11031,12 @@
      "1.20.1 fabric"
     ],
     "rate": 47.81
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.02
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -12615,6 +12646,12 @@
     ],
     "rate": 47.81
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.05
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -14223,6 +14260,12 @@
     ],
     "rate": 63.53
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.85
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -15830,6 +15873,12 @@
      "1.20.1 fabric"
     ],
     "rate": 41.44
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 31.22
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -18130,6 +18179,12 @@
     ],
     "rate": 40.1
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.36
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -19800,6 +19855,12 @@
     ],
     "rate": 45.21
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.05
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -21077,6 +21138,12 @@
     ],
     "rate": 2.94
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.26
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -22297,6 +22364,12 @@
     ],
     "rate": 179.23
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 77.11
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -23516,6 +23589,12 @@
      "1.20.1 forge"
     ],
     "rate": 11.75
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.06
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -24743,6 +24822,12 @@
     ],
     "rate": 138.04
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 73.3
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -25789,6 +25874,12 @@
     ],
     "rate": 80.8
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 31.44
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -26734,6 +26825,12 @@
      "1.20.1 forge"
     ],
     "rate": 17.88
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.48
    },
    "samurai_dynasty_silver": {
     "where": [
@@ -27860,6 +27957,12 @@
      "1.20.1 forge"
     ],
     "rate": 185.61
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.49
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -30728,6 +30831,12 @@
     ],
     "rate": 18.42
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.51
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -32342,6 +32451,12 @@
     ],
     "rate": 18.42
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.51
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -33955,6 +34070,12 @@
      "1.20.1 fabric"
     ],
     "rate": 18.42
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.51
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -35661,6 +35782,12 @@
     ],
     "rate": 28.82
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.73
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -37196,6 +37323,12 @@
      "1.20.1 fabric"
     ],
     "rate": 2.88
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.66
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -38811,6 +38944,12 @@
     ],
     "rate": 28.01
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.1
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -40418,6 +40557,12 @@
      "1.20.1 fabric"
     ],
     "rate": 17.76
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.68
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -42307,6 +42452,12 @@
     ],
     "rate": 14.53
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.24
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -43676,6 +43827,12 @@
      "1.20.1 fabric"
     ],
     "rate": 38.11
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.32
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -48410,6 +48567,12 @@
     ],
     "rate": 812.89
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 231.74
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -49546,6 +49709,12 @@
     ],
     "rate": 2370.93
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 675.92
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -50675,6 +50844,12 @@
      "1.20.1 forge"
     ],
     "rate": 812.89
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 231.74
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -51904,6 +52079,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.61
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.42
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -54084,6 +54265,12 @@
     ],
     "rate": 42.14
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.05
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -55414,6 +55601,12 @@
     ],
     "rate": 97.89
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.59
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -56712,6 +56905,12 @@
     ],
     "rate": 97.89
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.59
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -58009,6 +58208,12 @@
      "1.20.1 forge"
     ],
     "rate": 97.89
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.59
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -59834,6 +60039,12 @@
     ],
     "rate": 58.73
    },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.78
+   },
    "samurai_dynasty_aquamarine": {
     "where": [
      "1.20.1 forge"
@@ -61422,6 +61633,12 @@
      "1.20.1 fabric"
     ],
     "rate": 8.36
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.81
    },
    "samurai_dynasty_aquamarine": {
     "where": [
@@ -64012,6 +64229,12 @@
      "1.20.1 fabric"
     ],
     "rate": 73.67
+   },
+   "salt_rock_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.06
    },
    "samurai_dynasty_aquamarine": {
     "where": [
