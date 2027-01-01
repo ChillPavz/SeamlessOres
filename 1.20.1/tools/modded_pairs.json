@@ -1481,6 +1481,13 @@
     "miningmaster:deepslate_unbreaking_iolite_ore"
    ]
   },
+  "mna_vinteum": {
+   "mod": "mna",
+   "forms": [
+    "mna:vinteum_ore",
+    "mna:vinteum_ore"
+   ]
+  },
   "monazite": {
    "mod": "modern_industrialization",
    "forms": [
@@ -2697,6 +2704,12 @@
     ],
     "rate": 30.34
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 31.34
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -3083,6 +3096,12 @@
     ],
     "rate": 0.34
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -3403,6 +3422,12 @@
     ],
     "rate": 0.34
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -3722,6 +3747,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.34
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
    },
    "moon_stone": {
     "where": [
@@ -4121,6 +4152,12 @@
     ],
     "rate": 10.11
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.45
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -4500,6 +4537,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.34
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
    },
    "moon_stone": {
     "where": [
@@ -5584,6 +5627,12 @@
     ],
     "rate": 2.37
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.65
+   },
    "moon_stone": {
     "where": [
      "1.20.1 fabric",
@@ -6013,6 +6062,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.14
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.32
    },
    "moon_stone": {
     "where": [
@@ -6480,6 +6535,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.5
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.43
    },
    "moon_stone": {
     "where": [
@@ -9721,6 +9782,12 @@
     ],
     "rate": 3.85
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 91.48
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -11199,6 +11266,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.67
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 122.99
    },
    "monazite": {
     "where": [
@@ -12861,6 +12934,12 @@
     ],
     "rate": 2.13
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 157.25
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -14522,6 +14601,12 @@
     ],
     "rate": 2.21
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 163.4
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -16182,6 +16267,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.44
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 106.59
    },
    "monazite": {
     "where": [
@@ -18463,6 +18554,12 @@
     ],
     "rate": 2.01
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 141.22
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -20272,6 +20369,12 @@
     ],
     "rate": 1.58
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 116.28
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -21680,6 +21783,12 @@
     ],
     "rate": 0.21
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.09
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -22935,6 +23044,12 @@
      "1.20.1 forge"
     ],
     "rate": 12.89
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.79
    },
    "moon_stone": {
     "where": [
@@ -24203,6 +24318,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.85
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.38
    },
    "moon_stone": {
     "where": [
@@ -25478,6 +25599,12 @@
     ],
     "rate": 9.32
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 91.91
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -26596,6 +26723,12 @@
     ],
     "rate": 151.8
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 157.64
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -27198,6 +27331,12 @@
     ],
     "rate": 2.2
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -27631,6 +27770,12 @@
      "1.20.1 forge"
     ],
     "rate": 15.37
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.72
    },
    "moon_stone": {
     "where": [
@@ -28077,6 +28222,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.61
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.87
    },
    "moon_stone": {
     "where": [
@@ -28787,6 +28938,12 @@
      "1.20.1 forge"
     ],
     "rate": 116.19
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 127.62
    },
    "moon_stone": {
     "where": [
@@ -31595,6 +31752,12 @@
     ],
     "rate": 0.58
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.67
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -33262,6 +33425,12 @@
     ],
     "rate": 0.58
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.67
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -34928,6 +35097,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.58
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.67
    },
    "monazite": {
     "where": [
@@ -36687,6 +36862,12 @@
     ],
     "rate": 0.39
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 105.32
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -38274,6 +38455,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.11
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.72
    },
    "monazite": {
     "where": [
@@ -39936,6 +40123,12 @@
     ],
     "rate": 0.98
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 72.04
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -41596,6 +41789,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.65
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 121.82
    },
    "monazite": {
     "where": [
@@ -43459,6 +43658,12 @@
     ],
     "rate": 1.58
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.51
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -45018,6 +45223,12 @@
     ],
     "rate": 152.43
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 155.65
+   },
    "moon_stone": {
     "where": [
      "1.20.1 fabric",
@@ -45791,6 +46002,12 @@
     ],
     "rate": 1.26
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.87
+   },
    "moon_stone": {
     "where": [
      "1.20.1 fabric",
@@ -46295,6 +46512,12 @@
      "1.20.1 fabric"
     ],
     "rate": 4.01
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.14
    },
    "moon_stone": {
     "where": [
@@ -46818,6 +47041,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.38
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.86
    },
    "moon_stone": {
     "where": [
@@ -49943,6 +50172,12 @@
     ],
     "rate": 2.09
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1057.95
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -51121,6 +51356,12 @@
     ],
     "rate": 6.1
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3085.68
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -52292,6 +52533,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.09
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1057.95
    },
    "moon_stone": {
     "where": [
@@ -53522,6 +53769,12 @@
     ],
     "rate": 2.46
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.1
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -54288,6 +54541,12 @@
     ],
     "rate": 0.36
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.25
+   },
    "moon_stone": {
     "where": [
      "1.20.1 fabric",
@@ -54741,6 +55000,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.53
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
    },
    "moon_stone": {
     "where": [
@@ -55782,6 +56047,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.2
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 156.86
    },
    "monazite": {
     "where": [
@@ -57199,6 +57470,12 @@
     ],
     "rate": 2.06
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 152.27
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -58545,6 +58822,12 @@
     ],
     "rate": 2.06
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 152.27
+   },
    "moon_stone": {
     "where": [
      "1.20.1 forge"
@@ -59890,6 +60173,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.06
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 152.27
    },
    "moon_stone": {
     "where": [
@@ -61704,6 +61993,12 @@
     ],
     "rate": 2.59
    },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.42
+   },
    "monazite": {
     "where": [
      "1.20.1 fabric"
@@ -63339,6 +63634,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.24
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.57
    },
    "monazite": {
     "where": [
@@ -65982,6 +66283,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.61
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 166.63
    },
    "monazite": {
     "where": [

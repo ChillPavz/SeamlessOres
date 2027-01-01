@@ -188,7 +188,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "growthcraft": pick("growthcraft", "1.21.1", "neoforge"),
             "primalmagick": pick("primalmagick", "1.21.1", "neoforge"),
             "soulsweapons": pick("soulsweapons", "1.21.1", "fabric"),
-            "witcher_rpg": pick("witcher_rpg", "1.21.1", "neoforge")}
+            "witcher_rpg": pick("witcher_rpg", "1.21.1", "neoforge"),
+            "mna": pick("mna", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -571,6 +572,9 @@ MODS = {
     "witcher_rpg": {"display": "Witcher (RPG Series Plus)", "category": "witcher_rpg",
                        "licence": "All Rights Reserved, used with permission", "author": "Fichte",
                        "link": "https://modrinth.com/mod/witcher-rpg-class"},
+    "mna": {"display": "Mana and Artifice", "category": "mna",
+                       "licence": "All Rights Reserved, used with permission", "author": "Mithion",
+                       "link": "https://modrinth.com/mod/mana-and-artifice"},
 }
 
 ORE_DEFS = [
@@ -1769,6 +1773,10 @@ ORE_DEFS = [
     {"name": "witcher_rpg_silver", "overlay": "witcher_rpg_silver", "deepslate_overlay": "witcher_rpg_silver_deepslate", "source": "silver_ore", "base": "stone",
      "mod": "witcher_rpg",
      "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
+    # --- Mana and Artifice (mod id mna, All Rights Reserved, used with permission): vinteum, one block for stone and deepslate, 3.5 ---
+    {"name": "mna_vinteum", "overlay": "mna_vinteum", "source": "vinteum_ore", "base": "stone",
+     "mod": "mna",
+     "tiers": {"stone": "vinteum_ore", "deepslate": "vinteum_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1945,6 +1953,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "primalmagick": ('neoforge',),
     "soulsweapons": ('fabric',),
     "witcher_rpg": ('fabric', 'neoforge'),
+    "mna": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -2053,6 +2062,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.mna": "Mana and Artifice",
         f"text.autoconfig.{MOD_ID}.category.witcher_rpg": "Witcher (RPG Series Plus)",
         f"text.autoconfig.{MOD_ID}.category.soulsweapons": "Marium's Soulslike Weaponry",
         f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
@@ -2125,6 +2135,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.mna": "Mana and Artifice: variants",
+        f"text.autoconfig.{MOD_ID}.option.mna.@Tooltip":
+            "Generate host-matched vinteum ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.witcherRpg": "Witcher (RPG Series Plus): variants",
         f"text.autoconfig.{MOD_ID}.option.witcherRpg.@Tooltip":

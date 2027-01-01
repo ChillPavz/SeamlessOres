@@ -1416,6 +1416,13 @@
     "mythicmetals:midas_gold_ore"
    ]
   },
+  "mna_vinteum": {
+   "mod": "mna",
+   "forms": [
+    "mna:vinteum_ore",
+    "mna:vinteum_ore"
+   ]
+  },
   "monazite": {
    "mod": "modern_industrialization",
    "forms": [
@@ -2523,6 +2530,12 @@
     ],
     "rate": 33.49
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.34
+   },
    "moon_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -2885,6 +2898,12 @@
     ],
     "rate": 0.27
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
    "moon_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3187,6 +3206,12 @@
     ],
     "rate": 0.27
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
    "moon_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3488,6 +3513,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.27
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
    },
    "moon_stone": {
     "where": [
@@ -3875,6 +3906,12 @@
     ],
     "rate": 11.16
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.45
+   },
    "moon_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -4230,6 +4267,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.27
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
    },
    "moon_stone": {
     "where": [
@@ -5686,6 +5729,12 @@
     ],
     "rate": 2.37
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.65
+   },
    "moon_stone": {
     "where": [
      "1.21.1 fabric",
@@ -6075,6 +6124,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.14
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.32
    },
    "moon_stone": {
     "where": [
@@ -6490,6 +6545,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.5
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.43
    },
    "moon_stone": {
     "where": [
@@ -9046,6 +9107,12 @@
     ],
     "rate": 213.68
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.48
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -10193,6 +10260,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 191.26
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 122.99
    },
    "monazite": {
     "where": [
@@ -11366,6 +11439,12 @@
     ],
     "rate": 244.54
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 157.25
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -12538,6 +12617,12 @@
     ],
     "rate": 254.1
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 163.4
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -13709,6 +13794,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 165.76
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 106.59
    },
    "monazite": {
     "where": [
@@ -15370,6 +15461,12 @@
     ],
     "rate": 219.61
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 141.22
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -16638,6 +16735,12 @@
     ],
     "rate": 180.83
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 116.28
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -17720,6 +17823,12 @@
     ],
     "rate": 18.42
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.09
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -18795,6 +18904,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1123.53
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.79
    },
    "monazite": {
     "where": [
@@ -19877,6 +19992,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 73.67
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
    },
    "monazite": {
     "where": [
@@ -20966,6 +21087,12 @@
     ],
     "rate": 147.73
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.38
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -21970,6 +22097,12 @@
     ],
     "rate": 123.76
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 118.05
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -22494,6 +22627,12 @@
     ],
     "rate": 2.39
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.79
+   },
    "moon_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -22934,6 +23073,12 @@
     ],
     "rate": 21.53
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.72
+   },
    "moon_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -23283,6 +23428,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.45
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
    },
    "moon_stone": {
     "where": [
@@ -23867,6 +24018,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 30.28
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.9
    },
    "moon_stone": {
     "where": [
@@ -25744,6 +25901,12 @@
     ],
     "rate": 73.67
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.67
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -27148,6 +27311,12 @@
     ],
     "rate": 73.67
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.67
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -28551,6 +28720,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 73.67
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.67
    },
    "monazite": {
     "where": [
@@ -29987,6 +30162,12 @@
     ],
     "rate": 3.38
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.41
+   },
    "moon_stone": {
     "where": [
      "1.21.1 fabric",
@@ -31170,6 +31351,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.51
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.72
    },
    "monazite": {
     "where": [
@@ -32473,6 +32660,12 @@
     ],
     "rate": 112.02
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 72.04
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -33644,6 +33837,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 189.44
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 121.82
    },
    "monazite": {
     "where": [
@@ -35009,6 +35208,12 @@
     ],
     "rate": 176.52
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 113.51
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -36198,6 +36403,12 @@
     ],
     "rate": 152.43
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 155.65
+   },
    "moon_stone": {
     "where": [
      "1.21.1 fabric",
@@ -36864,6 +37075,12 @@
     ],
     "rate": 1.26
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.87
+   },
    "moon_stone": {
     "where": [
      "1.21.1 fabric",
@@ -37308,6 +37525,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.01
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.14
    },
    "moon_stone": {
     "where": [
@@ -37765,6 +37988,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.38
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.86
    },
    "moon_stone": {
     "where": [
@@ -38548,6 +38777,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 3978.42
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3930.54
    },
    "monazite": {
     "where": [
@@ -39662,6 +39897,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 253.8
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 224.44
    },
    "monazite": {
     "where": [
@@ -40966,6 +41207,12 @@
     ],
     "rate": 254.07
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 225.11
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -42159,6 +42406,12 @@
     ],
     "rate": 1103.79
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1057.95
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -43181,6 +43434,12 @@
     ],
     "rate": 3219.39
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3085.68
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -44202,6 +44461,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1839.65
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1763.24
    },
    "monazite": {
     "where": [
@@ -45279,6 +45544,12 @@
     ],
     "rate": 2.46
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -45924,6 +46195,12 @@
     ],
     "rate": 0.36
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
    "moon_stone": {
     "where": [
      "1.21.1 fabric",
@@ -46343,6 +46620,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.53
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
    },
    "moon_stone": {
     "where": [
@@ -47138,6 +47421,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 168.54
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 156.86
    },
    "monazite": {
     "where": [
@@ -48245,6 +48534,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 42.21
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.16
    },
    "monazite": {
     "where": [
@@ -49526,6 +49821,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 168.84
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 145.65
    },
    "monazite": {
     "where": [
@@ -51885,6 +52186,12 @@
     ],
     "rate": 15.06
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.29
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -53374,6 +53681,12 @@
     ],
     "rate": 7.76
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -54640,6 +54953,12 @@
     ],
     "rate": 236.8
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 152.27
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -55812,6 +56131,12 @@
     ],
     "rate": 236.8
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 152.27
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -56983,6 +57308,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 236.8
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 152.27
    },
    "monazite": {
     "where": [
@@ -58580,6 +58911,12 @@
     ],
     "rate": 234.91
    },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.42
+   },
    "monazite": {
     "where": [
      "1.21.1 neoforge"
@@ -59947,6 +60284,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 33.46
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.57
    },
    "monazite": {
     "where": [
@@ -63223,6 +63566,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 294.7
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 166.63
    },
    "monazite": {
     "where": [

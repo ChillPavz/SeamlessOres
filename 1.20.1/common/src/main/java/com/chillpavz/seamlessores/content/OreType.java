@@ -2044,6 +2044,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(3, 7), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.0F, 3.0F);
 
+    // --- Mana and Artifice (mod id mna, All Rights Reserved, used with permission): vinteum, one block for stone and deepslate, 3.5 ---
+    public static final OreType MNA_VINTEUM = ore(
+            "mna_vinteum", "mna_vinteum", null, "mna",
+            of("mna", "vinteum_ore"), of("mna", "vinteum_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.5F, 3.5F, 3.5F, 3.5F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2140,7 +2147,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     PMG_ROCK_SALT, PMG_QUARTZ,
                     SSW_MOONSTONE, SSW_VERGLAS,
                     LMO_ENDERITIUM,
-                    WIT_DARK_IRON, WIT_N_DARK_IRON, WIT_SILVER);
+                    WIT_DARK_IRON, WIT_N_DARK_IRON, WIT_SILVER,
+                    MNA_VINTEUM);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

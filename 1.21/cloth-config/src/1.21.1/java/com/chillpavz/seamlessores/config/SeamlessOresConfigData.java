@@ -948,6 +948,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean witcherRpg = true;
 
+    // --- Mana and Artifice ---------------------------------------------------------------------------
+
+    @ConfigEntry.Category("mna")
+    @ConfigEntry.Gui.Tooltip
+    public boolean mna = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1161,6 +1167,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.soulsweapons = soulsweapons;
         values.legendaryMonsters = legendaryMonsters;
         values.witcherRpg = witcherRpg;
+        values.mna = mna;
 
         SeamlessOresConfig.apply(values);
     }
