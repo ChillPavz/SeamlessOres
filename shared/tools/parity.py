@@ -21,7 +21,6 @@ import json
 import os
 import re
 import sys
-import zipfile
 
 from assetgen import jar_tags, open_jar
 
@@ -63,7 +62,7 @@ class SourceTags:
         for path in jars:
             if not path or not os.path.exists(path):
                 continue
-            with zipfile.ZipFile(path) as jar:
+            with open_jar(path) as jar:
                 for kind, table in self.members.items():
                     for tag, members in jar_tags(jar, kind).items():
                         table.setdefault(tag, set()).update(members)

@@ -1260,8 +1260,7 @@ def write_material_tags(conv, conv_block, conv_item, entry_mod):
     packs = os.path.join(repo_root(), "fabric", "src", "main", "resources", "resourcepacks")
     # These trees are written only here, so clearing them is what keeps a renamed tag from lingering.
     for stale in [packs, os.path.join(fabric_c, "tags")] + [os.path.join(d, "tags") for d in full_c]:
-        if os.path.isdir(stale):
-            shutil.rmtree(stale)
+        assetgen.clear(stale)
     for kind, table in (("block", conv_block), ("item", conv_item)):
         for ore, values in table.items():
             # An ore name is c:ores/<name>; a key with a slash is a whole path (c:ore_rates/dense).
@@ -1330,12 +1329,9 @@ def generate_json():
     root = assets_dir()
     count = 0
     # Every file of these folders is written here, so one this run does not write is a variant that no
-    # longer exists: cleared first, so a host or ore taken out of the tables leaves nothing behind.
+    # longer exists: cleared (assetgen.clear), so a host or ore taken out of the tables leaves nothing behind.
     for sub in (("blockstates",), ("models", "block"), ("items",)):
-        folder = os.path.join(root, *sub)
-        for name in os.listdir(folder) if os.path.isdir(folder) else []:
-            if name.endswith(".json"):
-                os.remove(os.path.join(folder, name))
+        assetgen.clear(os.path.join(root, *sub))
     # A translucent ore on a host with no hand-made overlay (deep blackstone) gets one painted over that
     # stone, read from the newest client jar.
     painted = placed.translucent_overlays(HOSTS, os.path.join(root, "textures", "block"),
@@ -1821,7 +1817,7 @@ def generate_data():
     copied_tags = {}    # (kind, tag) -> entries: every other tag the source ore is in (parity.py)
     tags_of_sources = all_source_tags()
 
-    with zipfile.ZipFile(CLIENT_JAR) as jar:
+    with assetgen.open_jar(CLIENT_JAR) as jar:
 
         # Read the real vanilla tool tags once, then mirror membership per variant. NOT hardcoded
         # per ore, because it is not uniform by ore: overworld gold_ore is in needs_iron_tool but
@@ -2006,7 +2002,7 @@ def generate_textures():
         needed[ore["overlay"]] = (ore["source"], ore["base"], ore.get("mod"))
 
     with tempfile.TemporaryDirectory() as tmp:
-        with zipfile.ZipFile(CLIENT_JAR) as jar:
+        with assetgen.open_jar(CLIENT_JAR) as jar:
             wanted = {f"{s}.png" for s, _, m in needed.values() if not m} | {f"{b}.png" for _, b, _ in needed.values()}
             for filename in sorted(wanted):
                 member = f"assets/minecraft/textures/block/{filename}"
@@ -2256,7 +2252,7 @@ def read_source(version, namespace, path):
         {**COMMON_JARS, **PROFILES[version]["jars"]}.get(namespace)
     if not jar_path or not os.path.exists(jar_path):
         return None
-    with zipfile.ZipFile(jar_path) as jar:
+    with assetgen.open_jar(jar_path) as jar:
         try:
             source = json.loads(jar.read(f"data/{namespace}/worldgen/placed_feature/{path}.json"))
         except KeyError:
@@ -2412,8 +2408,7 @@ def generate_versioned_data():
         for folder in [""] + [profile["overlay"] for profile in PROFILES.values()]:
             for tree in ("loot_table", "recipe"):
                 loot = os.path.join(resources, folder, "data", MOD_ID, tree)
-                if os.path.isdir(loot):
-                    shutil.rmtree(loot)
+                assetgen.clear(loot)
 
     for path, (_version, data) in base.items():
         write_json(path, data)
@@ -2469,6 +2464,7 @@ def main():
     print(f"  retired ids: {retired.write(os.path.join(os.path.dirname(os.path.abspath(__file__)), "retired_ids.json"), HOSTS, assets_dir(), resources_dir(), item_definitions=True)} placeholders")
     # Every variant's id for the Java side, and the shipped ids 6.0.0 renamed (aliased on load).
     print(f"  renamed ids: {renamed.write(HOSTS, list(variants()), os.path.join(os.path.dirname(os.path.abspath(__file__)), "retired_ids.json"), resources_dir())} aliased")
+    assetgen.drop_old()
     print("Updating README...")
     generate_readme()
     print(f"  THIRD_PARTY_ART.txt: {assetgen.write_art_notice(os.path.join(resources_dir(), 'THIRD_PARTY_ART.txt'), ORE_DEFS, MODS)} mods")

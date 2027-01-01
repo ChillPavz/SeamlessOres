@@ -14,9 +14,8 @@ CinnabarVeins.SOURCES (shared/eras/1.20.1+1.21.1).
 import json
 import os
 import sys
-import zipfile
 
-from assetgen import write_json
+from assetgen import open_jar, write_json
 
 MOD_ID = "seamlessores"
 
@@ -116,7 +115,7 @@ def read_source(jar_path, namespace, path):
     """(feature size, discard chance, placement list) of one source placed feature, or None."""
     if not jar_path or not os.path.exists(jar_path):
         return None
-    with zipfile.ZipFile(jar_path) as jar:
+    with open_jar(jar_path) as jar:
         try:
             source = json.loads(jar.read(f"data/{namespace}/worldgen/placed_feature/{path}.json"))
         except KeyError:

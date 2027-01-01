@@ -1721,12 +1721,9 @@ def generate_json():
     root = assets_dir()
     count = 0
     # Every file of these folders is written here, so one this run does not write is a variant that no
-    # longer exists: cleared first, so a host or ore taken out of the tables leaves nothing behind.
+    # longer exists: cleared (assetgen.clear), so a host or ore taken out of the tables leaves nothing behind.
     for sub in (("blockstates",), ("models", "block"), ("models", "item"), ("items",)):
-        folder = os.path.join(root, *sub)
-        for name in os.listdir(folder) if os.path.isdir(folder) else []:
-            if name.endswith(".json"):
-                os.remove(os.path.join(folder, name))
+        assetgen.clear(os.path.join(root, *sub))
     painted = placed.translucent_overlays(HOSTS, os.path.join(root, "textures", "block"), STONE_JARS)
     if painted:
         print(f"  {painted} translucent overlays painted over the stones other mods place")
@@ -2278,14 +2275,13 @@ def generate_data():
     """Loot tables and tags. Loot is TRANSFORMED from vanilla's own tables, never reconstructed."""
 
     # Every loot table of ours is written here, so one this run does not write is a variant that no
-    # longer exists: cleared first, as 26.x does, so a host or ore taken out leaves nothing behind.
+    # longer exists: cleared (assetgen.clear), as 26.x does, so a host or ore taken out leaves nothing behind.
     trees = [os.path.join(data_dir(MOD_ID), "loot_table")] + [
         os.path.join(conditional_data_dir(m, MOD_ID), "loot_table") for m in ("fabric", "neoforge")]
     # The cooking recipes beside them (parity.cooking_copies), cleared the same way.
     trees += [os.path.join(os.path.dirname(tree), "recipe") for tree in list(trees)]
     for tree in trees:
-        if os.path.isdir(tree):
-            shutil.rmtree(tree)
+        assetgen.clear(tree)
 
     if not os.path.exists(CLIENT_JAR):
         sys.exit(f"Client jar not found at {CLIENT_JAR} - needed to copy vanilla loot tables")
@@ -2305,7 +2301,7 @@ def generate_data():
     copied_tags = {}    # (kind, tag) -> entries: every other tag the source ore is in (parity.py)
     tags_of_sources = parity.SourceTags([CLIENT_JAR] + sorted(set(MOD_JARS.values())))
 
-    with zipfile.ZipFile(CLIENT_JAR) as jar:
+    with assetgen.open_jar(CLIENT_JAR) as jar:
 
         # Read the real vanilla tool tags once, then mirror membership per variant. NOT hardcoded
         # per ore, because it is not uniform by ore: overworld gold_ore is in needs_iron_tool but
@@ -2527,7 +2523,7 @@ def generate_textures():
         return f"{mod}__{os.path.basename(source)}.png" if mod else f"{source}.png"
 
     with tempfile.TemporaryDirectory() as tmp:
-        with zipfile.ZipFile(CLIENT_JAR) as jar:
+        with assetgen.open_jar(CLIENT_JAR) as jar:
             wanted = ({f"{s}.png" for s, _, m, _d in needed.values() if not m}
                       | {f"{b}.png" for _, b, _, _d in needed.values()})
             for filename in sorted(wanted):
@@ -2783,6 +2779,7 @@ def main():
     print(f"  retired ids: {retired.write(os.path.join(os.path.dirname(os.path.abspath(__file__)), "retired_ids.json"), HOSTS, assets_dir(), resources_dir())} placeholders")
     # Every variant's id for the Java side, and the shipped ids 6.0.0 renamed (aliased on load).
     print(f"  renamed ids: {renamed.write(HOSTS, list(variants()), os.path.join(os.path.dirname(os.path.abspath(__file__)), "retired_ids.json"), resources_dir())} aliased")
+    assetgen.drop_old()
     print("Updating README...")
     generate_readme()
     print(f"  THIRD_PARTY_ART.txt: {assetgen.write_art_notice(os.path.join(resources_dir(), 'THIRD_PARTY_ART.txt'), ORE_DEFS, MODS)} mods")

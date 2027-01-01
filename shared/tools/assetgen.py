@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import zipfile
 
 MOD_ID = "seamlessores"
@@ -119,11 +120,52 @@ def write_json(path, data):
     write_text(path, json.dumps(data, indent=2) + "\n")
 
 
+# Files of an earlier run that this one has not written yet. A generator that owns a folder calls clear() on it
+# before writing and drop_old() after: what was not written again is gone, and what was is never deleted and made
+# anew. Deleting first took most of a run, and now and then failed on a file Windows still held.
+_OLD = {}
+
+
+def _name(path):
+    return os.path.normcase(os.path.abspath(path))
+
+
+def clear(tree):
+    """Every file under `tree` goes at drop_old(), unless this run writes it."""
+    for folder, _dirs, files in os.walk(tree):
+        for name in files:
+            path = os.path.join(folder, name)
+            _OLD[_name(path)] = path
+
+
+def drop_old(under=None):
+    """Deletes what clear() named and this run did not write (only below `under`, if given), and the folders that
+    leaves empty."""
+    root = _name(under) + os.sep if under else ""
+    for name in [n for n in _OLD if n.startswith(root)]:
+        path = _OLD.pop(name)
+        for wait in (0.05, 0.2, 1, 3, None):
+            try:
+                os.remove(path)
+                break
+            except FileNotFoundError:
+                break
+            except PermissionError:     # a virus scanner or the indexer is reading it
+                if wait is None:
+                    raise
+                time.sleep(wait)
+        folder = os.path.dirname(path)
+        while os.path.isdir(folder) and not os.listdir(folder):
+            os.rmdir(folder)
+            folder = os.path.dirname(folder)
+
+
 def write_text(path, text):
     """LF on every platform: the jar carries these bytes, and the repository stores LF. A file that already
     holds them is left alone, so generators of several bands may run side by side: what they share
     (OreGeology.java) is only ever read."""
     data = text.encode("utf-8")
+    _OLD.pop(_name(path), None)
     try:
         with open(path, "rb") as handle:
             if handle.read() == data:
@@ -479,7 +521,7 @@ def read_mod_tags(mod_jars, ore_defs):
                     tool_tags.setdefault("needs_iron_tool", set()).update(
                         f"{mod_id}:{tier_ore}" for tier_ore in ore["tiers"].values())
             continue
-        with zipfile.ZipFile(mod_jar) as jar:
+        with open_jar(mod_jar) as jar:
             for kind in ("block", "item"):
                 for tag, members in jar_tags(jar, kind).items():
                     namespace, path = tag.split(":", 1)
