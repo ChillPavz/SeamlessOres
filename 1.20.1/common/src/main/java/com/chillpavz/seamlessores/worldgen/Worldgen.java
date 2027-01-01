@@ -25,6 +25,7 @@ public final class Worldgen {
         // Vanilla Backport's Sulfur Caves first: the ore side asks whether they are on.
         run("Sulfur Caves", () -> SulfurCaves.prepare(registries));
         run(OreSideInjector.NAME, () -> OreSideInjector.inject(registries, ERA));
+        run(SaltDeposits.NAME, () -> SaltDeposits.inject(registries, ERA));
         run(StoneSideInjector.NAME, () -> StoneSideInjector.inject(registries, ERA));
         // Copper is thinned separately: it edits placement COUNTS on placed features rather than
         // what a feature places, so it is about amounts rather than appearance.
