@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_sapphire_ore",
       "required": false
     }

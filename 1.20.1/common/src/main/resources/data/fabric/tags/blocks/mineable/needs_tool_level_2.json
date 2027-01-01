@@ -317,6 +317,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_crystals_overhauled_heliodor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_crystals_overhauled_celestite_ore",
       "required": false
     },

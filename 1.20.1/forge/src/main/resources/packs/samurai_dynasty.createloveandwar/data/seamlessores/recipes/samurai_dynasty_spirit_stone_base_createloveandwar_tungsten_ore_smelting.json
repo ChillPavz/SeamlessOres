@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "tungsten",
+  "ingredient": {
+    "item": "seamlessores:samurai_dynasty_spirit_stone_base_createloveandwar_tungsten_ore"
+  },
+  "result": "createloveandwar:tungsten"
+}

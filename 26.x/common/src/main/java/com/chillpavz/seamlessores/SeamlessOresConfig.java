@@ -250,6 +250,9 @@ public final class SeamlessOresConfig {
     /** Whether Crystals Overhauled variants generate. Pure restyle. */
     public static boolean crystalsOverhauled = true;
 
+    /** Whether Samurai Dynasty variants generate. Pure restyle. */
+    public static boolean samuraiDynasty = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -310,6 +313,7 @@ public final class SeamlessOresConfig {
             case "deepresonance" -> deepresonance;
             case "nuclearcraft" -> nuclearcraft;
             case "crystals_overhauled" -> crystalsOverhauled;
+            case "samurai_dynasty" -> samuraiDynasty;
             default -> true;
         };
     }
@@ -523,6 +527,7 @@ public final class SeamlessOresConfig {
         public boolean deepresonance = true;
         public boolean nuclearcraft = true;
         public boolean crystalsOverhauled = true;
+        public boolean samuraiDynasty = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -604,6 +609,7 @@ public final class SeamlessOresConfig {
         deepresonance = values.deepresonance;
         nuclearcraft = values.nuclearcraft;
         crystalsOverhauled = values.crystalsOverhauled;
+        samuraiDynasty = values.samuraiDynasty;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

@@ -289,6 +289,10 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean samuraiDynastySpiritStoneBase = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean forbiddenArcanusDarkstone = true;
 
     @ConfigEntry.Category("modded_stones")
@@ -1216,6 +1220,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("primalmagick_marble_raw", primalmagickMarbleRaw);
         values.hosts.put("valoria_limestone", valoriaLimestone);
         values.hosts.put("valoria_ancient_stone", valoriaAncientStone);
+        values.hosts.put("samurai_dynasty_spirit_stone_base", samuraiDynastySpiritStoneBase);
         values.hosts.put("forbidden_arcanus_darkstone", forbiddenArcanusDarkstone);
         values.hosts.put("meadow_limestone", meadowLimestone);
         values.hosts.put("mythicupgrades_aquamarine_schist", mythicupgradesAquamarineSchist);

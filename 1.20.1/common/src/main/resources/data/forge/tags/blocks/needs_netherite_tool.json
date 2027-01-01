@@ -109,6 +109,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_silentcompat_arcmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentcompat_voidmetal_ore",
       "required": false
     },

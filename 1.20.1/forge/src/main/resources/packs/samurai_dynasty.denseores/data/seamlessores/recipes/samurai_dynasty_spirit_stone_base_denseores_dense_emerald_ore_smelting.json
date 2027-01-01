@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 4.0,
+  "group": "emerald",
+  "ingredient": {
+    "item": "seamlessores:samurai_dynasty_spirit_stone_base_denseores_dense_emerald_ore"
+  },
+  "result": "minecraft:emerald"
+}

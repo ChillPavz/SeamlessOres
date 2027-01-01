@@ -156,6 +156,7 @@ PROFILES = {
             "deepresonance": pick("deepresonance", "26.1.2", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "26.1.2", "neoforge"),
             "crystals_overhauled": pick("crystals_overhauled", "26.1.2", "neoforge"),
+            "samurai_dynasty": pick("samurai_dynasty", "26.3", "neoforge"),   # no 26.1 build: stands in, inert
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -249,6 +250,7 @@ PROFILES = {
             "deepresonance": pick("deepresonance", "26.2", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "26.2", "neoforge"),
             "crystals_overhauled": pick("crystals_overhauled", "26.2", "neoforge"),
+            "samurai_dynasty": pick("samurai_dynasty", "26.3", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -330,6 +332,7 @@ PROFILES = {
             "deepresonance": pick("deepresonance", "26.3", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "26.2", "neoforge"),   # no 26.3 build: stands in, inert
             "crystals_overhauled": pick("crystals_overhauled", "26.3", "neoforge"),
+            "samurai_dynasty": pick("samurai_dynasty", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -351,6 +354,7 @@ PROFILES = {
             "allomancy": ('neoforge',),
             "deepresonance": ('fabric', 'neoforge'),
             "crystals_overhauled": ('fabric', 'neoforge'),
+            "samurai_dynasty": ('neoforge',),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -468,6 +472,7 @@ HOST_LOOK = {
     "natures_spirit:white_chalk": ("single", "natures_spirit:block/white_chalk"),
     "natures_spirit:pink_sandstone": ("bottom_top", "natures_spirit:block/pink_sandstone", "natures_spirit:block/pink_sandstone_top", "natures_spirit:block/pink_sandstone_bottom"),
     "primalmagick:marble": ("single", "primalmagick:block/marble"),
+    "samurai_dynasty:spirit_stone": ("single", "samurai_dynasty:block/spirit_stone"),
     "betterend:flavolite": ("single", "betterend:block/flavolite"),
     "betterend:violecite": ("single", "betterend:block/violecite"),
     "betterend:sulphuric_rock": ("turned4", "betterend:block/sulphuric_rock", "betterend:block/sulphuric_rock_top"),
@@ -496,6 +501,7 @@ STONE_MODS = {
     "yungscavebiomes": {"display": "YUNG's Cave Biomes", "bands": "Fabric and NeoForge, 26.1.x"},
     "natures_spirit": {"display": "Nature's Spirit", "bands": "Fabric and NeoForge, 26.1.x"},
     "primalmagick": {"display": "Primal Magick", "bands": "NeoForge, 26.1.x"},
+    "samurai_dynasty": {"display": "Samurai Dynasty", "bands": "NeoForge, 26.3"},
     "betterend": {"display": "BetterEnd", "bands": "Fabric 26.1.x to 26.4.1, NeoForge 26.3"},
 }
 
@@ -674,6 +680,9 @@ MODS = {
     "crystals_overhauled": {"display": "Crystals Overhauled", "category": "crystals_overhauled",
                        "licence": "All Rights Reserved, used with permission", "author": "superscratch4",
                        "link": "https://modrinth.com/mod/crystals-overhauled"},
+    "samurai_dynasty": {"display": "Samurai Dynasty", "category": "samuraidynasty",
+                       "licence": "LGPL-3.0, used with permission",
+                       "link": "https://modrinth.com/mod/epic-samurais", "author": "VeroxUniverse"},
 }
 
 ORE_DEFS = [
@@ -1493,6 +1502,10 @@ ORE_DEFS = [
     {"name": "crystals_overhauled_sapphire", "overlay": "crystals_overhauled_sapphire", "source": "saphire_ore", "base": "deepslate",
      "mod": "crystals_overhauled",
      "tiers": {"deepslate": "saphire_ore"}},
+    # --- Samurai Dynasty (mod id samurai_dynasty, LGPL-3.0, its author's yes, 19 Nov 2026): jade, a copy of diamond ore with 3 to 7 XP, on every line; aquamarine, onyx, ruby and silver on its 1.20.1 line only. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    {"name": "samurai_dynasty_jade", "overlay": "samurai_dynasty_jade", "source": "jade_ore", "base": "stone",
+     "mod": "samurai_dynasty",
+     "tiers": {"stone": "jade_ore", "deepslate": "deepslate_jade_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1607,6 +1620,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "deepresonance": ('fabric', 'neoforge'),
     "nuclearcraft": ('neoforge',),
     "crystals_overhauled": ('fabric', 'neoforge'),
+    "samurai_dynasty": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1769,6 +1783,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.crystals_overhauled": "Crystals Overhauled",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
@@ -1816,6 +1831,9 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
 
+        f"text.autoconfig.{MOD_ID}.option.samuraiDynasty": "Samurai Dynasty: variants",
+        f"text.autoconfig.{MOD_ID}.option.samuraiDynasty.@Tooltip":
+            "Generate host-matched jade ore. Does nothing unless the mod is installed.",
         f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled": "Crystals Overhauled: variants",
         f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled.@Tooltip":
             "Generate host-matched gem ore. Does nothing unless the mod is installed.",

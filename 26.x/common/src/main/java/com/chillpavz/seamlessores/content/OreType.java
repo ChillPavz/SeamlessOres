@@ -1235,6 +1235,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(4.5F, 6.915809F);
 
+    // --- Samurai Dynasty (mod id samurai_dynasty, LGPL-3.0, its author's yes, 19 Nov 2026): jade, a copy of diamond ore with 3 to 7 XP, on every line; aquamarine, onyx, ruby and silver on its 1.20.1 line only. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    public static final OreType SMD_JADE = ore(
+            "samurai_dynasty_jade", "samurai_dynasty_jade", null, "samurai_dynasty",
+            of("samurai_dynasty", "jade_ore"), of("samurai_dynasty", "deepslate_jade_ore"), null,
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1285,7 +1292,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     PMG_ROCK_SALT, PMG_QUARTZ,
                     DRS_RESONATING, DRS_N_RESONATING,
                     NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM,
-                    COV_AZURITE, COV_CELESTITE, COV_CITRINE, COV_HELIODOR, COV_MALACHITE, COV_ONYX, COV_PERIDOTITE, COV_RHODOCHROSITE, COV_SAPPHIRE);
+                    COV_AZURITE, COV_CELESTITE, COV_CITRINE, COV_HELIODOR, COV_MALACHITE, COV_ONYX, COV_PERIDOTITE, COV_RHODOCHROSITE, COV_SAPPHIRE,
+                    SMD_JADE);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

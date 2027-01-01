@@ -173,6 +173,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_embers_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_embers_silver_ore",
       "required": false
     },

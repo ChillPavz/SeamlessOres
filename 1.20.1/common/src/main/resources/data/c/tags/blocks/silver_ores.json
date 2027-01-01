@@ -357,6 +357,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },

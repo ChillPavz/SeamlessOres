@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_create_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
@@ -582,6 +586,18 @@
     },
     {
       "id": "seamlessores:valoria_ancient_stone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_geolosys_sphalerite_ore",
       "required": false
     },
     {

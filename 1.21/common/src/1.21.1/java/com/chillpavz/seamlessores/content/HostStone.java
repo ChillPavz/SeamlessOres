@@ -259,6 +259,14 @@ public final class HostStone {
             OreTier.STONE, MapColor.TERRACOTTA_BROWN,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Samurai Dynasty (Forge at 1.20.1, NeoForge above): spirit stone is a minecraft:ore blob on
+    // stone_ore_replaceables at underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome,
+    // any height up to 120. Hardness 4 (BlocksRegistry), so the deepslate form. Its id is spirit_stone_base at
+    // 1.20.1.
+    public static final HostStone SAMURAI_DYNASTY_SPIRIT_STONE = placed("samurai_dynasty", "spirit_stone",
+            OreTier.DEEPSLATE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -461,6 +469,7 @@ public final class HostStone {
             PRIMALMAGICK_MARBLE_RAW,
             SPELUNKERS_CHARM_DUNESTONE, SPELUNKERS_CHARM_PERMAFROST,
             VALORIA_LIMESTONE, VALORIA_ANCIENT_STONE,
+            SAMURAI_DYNASTY_SPIRIT_STONE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,

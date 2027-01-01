@@ -47,6 +47,10 @@
     {
       "id": "seamlessores:valoria_ancient_stone_boh_spinel_ore_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_boh_spinel_ore_ore",
+      "required": false
     }
   ]
 }

@@ -5,6 +5,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_samurai_dynasty_jade_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_flavolite_mythicupgrades_jade_ore",
       "required": false
     },

@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_terramity_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_terramity_sapphire_ore",
       "required": false
     }

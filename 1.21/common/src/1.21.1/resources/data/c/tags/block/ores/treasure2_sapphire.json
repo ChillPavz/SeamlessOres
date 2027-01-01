@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_treasure2_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_treasure2_sapphire_ore",
       "required": false
     }

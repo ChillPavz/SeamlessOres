@@ -113,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mythicupgrades_citrine_ore",
       "required": false
     },

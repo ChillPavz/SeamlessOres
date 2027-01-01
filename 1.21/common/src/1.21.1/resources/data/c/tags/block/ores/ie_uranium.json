@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_immersiveengineering_uranium_ore",
       "required": false
     },

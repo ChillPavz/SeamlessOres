@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_mythicupgrades_necoium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_mythicupgrades_necoium_ore",
       "required": false
     },

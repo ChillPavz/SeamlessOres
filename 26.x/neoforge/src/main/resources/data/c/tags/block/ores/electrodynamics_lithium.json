@@ -7,6 +7,10 @@
     {
       "id": "seamlessores:tuff_electrodynamics_lithium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_lithium_ore",
+      "required": false
     }
   ]
 }

@@ -1658,6 +1658,38 @@
     {
       "id": "seamlessores:primalmagick_marble_allomancy_zinc_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_zinc_ore",
+      "required": false
     }
   ]
 }

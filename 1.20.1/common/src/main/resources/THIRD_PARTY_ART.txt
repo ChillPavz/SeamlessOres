@@ -39,6 +39,7 @@ Bronze by Khazoda, GPL-3.0:
   assets/seamlessores/textures/block/bronze_tin_overlay.png
 
 Buddycards by Wildcard, All Rights Reserved, used with permission: https://modrinth.com/mod/buddycards
+  assets/seamlessores/textures/block/buddycards_luminis_deepslate_overlay.png
   assets/seamlessores/textures/block/buddycards_luminis_overlay.png
 
 Butchery by Jmods, All Rights Reserved, used with permission: https://modrinth.com/mod/butchery
@@ -127,6 +128,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/ice_stone_primalmagick_marble_raw_overlay.png
   assets/seamlessores/textures/block/ice_stone_promenade_blunite_overlay.png
   assets/seamlessores/textures/block/ice_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/ice_stone_samurai_dynasty_spirit_stone_base_overlay.png
   assets/seamlessores/textures/block/ice_stone_twigs_schist_overlay.png
   assets/seamlessores/textures/block/leaf_stone_atmospheric_ivory_travertine_end_overlay.png
   assets/seamlessores/textures/block/leaf_stone_atmospheric_ivory_travertine_overlay.png
@@ -177,6 +179,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/moon_stone_forbidden_arcanus_darkstone_overlay.png
   assets/seamlessores/textures/block/moon_stone_granite_overlay.png
   assets/seamlessores/textures/block/moon_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/moon_stone_samurai_dynasty_spirit_stone_base_overlay.png
   assets/seamlessores/textures/block/moon_stone_twigs_rhyolite_end_overlay.png
   assets/seamlessores/textures/block/moon_stone_twigs_rhyolite_overlay.png
   assets/seamlessores/textures/block/moon_stone_twigs_schist_overlay.png
@@ -191,6 +194,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/shiny_stone_minecraft_calcite_overlay.png
   assets/seamlessores/textures/block/shiny_stone_primalmagick_marble_raw_overlay.png
   assets/seamlessores/textures/block/shiny_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/shiny_stone_samurai_dynasty_spirit_stone_base_overlay.png
   assets/seamlessores/textures/block/shiny_stone_twigs_schist_overlay.png
   assets/seamlessores/textures/block/shiny_stone_valoria_ancient_stone_overlay.png
   assets/seamlessores/textures/block/sun_stone_andesite_overlay.png
@@ -222,6 +226,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/thunder_stone_embellishcraft_slate_overlay.png
   assets/seamlessores/textures/block/thunder_stone_granite_overlay.png
   assets/seamlessores/textures/block/thunder_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/thunder_stone_samurai_dynasty_spirit_stone_base_overlay.png
   assets/seamlessores/textures/block/thunder_stone_tfmg_galena_0_overlay.png
   assets/seamlessores/textures/block/thunder_stone_tfmg_galena_1_overlay.png
   assets/seamlessores/textures/block/thunder_stone_tfmg_galena_2_overlay.png
@@ -493,6 +498,7 @@ Mekanism by Aidan C. Brady, MIT: https://modrinth.com/mod/mekanism
   assets/seamlessores/textures/block/mek_uranium_overlay.png
 
 Mining Master by Infernal Studios, Apache-2.0:
+  assets/seamlessores/textures/block/miningmaster_dive_aquamarine_deepslate_overlay.png
   assets/seamlessores/textures/block/miningmaster_dive_aquamarine_overlay.png
   assets/seamlessores/textures/block/miningmaster_divine_beryl_overlay.png
   assets/seamlessores/textures/block/miningmaster_fire_ruby_deepslate_overlay.png
@@ -507,7 +513,9 @@ Mining Master by Infernal Studios, Apache-2.0:
   assets/seamlessores/textures/block/miningmaster_lucky_citrine_overlay.png
   assets/seamlessores/textures/block/miningmaster_power_pyrite_overlay.png
   assets/seamlessores/textures/block/miningmaster_spider_kunzite_overlay.png
+  assets/seamlessores/textures/block/miningmaster_spirit_garnet_deepslate_overlay.png
   assets/seamlessores/textures/block/miningmaster_spirit_garnet_overlay.png
+  assets/seamlessores/textures/block/miningmaster_unbreaking_iolite_deepslate_overlay.png
   assets/seamlessores/textures/block/miningmaster_unbreaking_iolite_overlay.png
 
 Modern Industrialization by Azerococo, Technici4n, MIT:

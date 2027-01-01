@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_cobblemon_ice_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_cobblemon_ice_stone_ore",
       "required": false
     },

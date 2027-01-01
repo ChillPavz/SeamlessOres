@@ -226,6 +226,14 @@ public final class HostStone {
             OreTier.STONE, MapColor.QUARTZ,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND);
 
+    // Samurai Dynasty (Forge at 1.20.1, NeoForge above): spirit stone is a minecraft:ore blob on
+    // stone_ore_replaceables at underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome,
+    // any height up to 120. Hardness 4 (BlocksRegistry), so the deepslate form. Its id is spirit_stone_base at
+    // 1.20.1.
+    public static final HostStone SAMURAI_DYNASTY_SPIRIT_STONE = placed("samurai_dynasty", "spirit_stone",
+            OreTier.DEEPSLATE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND);
+
     // BetterEnd (Fabric only, every band): its End biomes' surface rules lay these, before every feature, in no
     // ore tag, so the End's ores never form in them and a variant ADDS ore (switches Off by default). Brimstone
     // takes its inactive look, the one it is laid in. Umbralith picks one of seven textures by weight, as
@@ -257,6 +265,7 @@ public final class HostStone {
             YUNGSCAVEBIOMES_ANCIENT_SANDSTONE, NATURES_SPIRIT_CHERT, NATURES_SPIRIT_TRAVERTINE, NATURES_SPIRIT_WHITE_CHALK,
             NATURES_SPIRIT_PINK_SANDSTONE,
             PRIMALMAGICK_MARBLE,
+            SAMURAI_DYNASTY_SPIRIT_STONE,
             BETTEREND_FLAVOLITE, BETTEREND_VIOLECITE, BETTEREND_SULPHURIC_ROCK, BETTEREND_BRIMSTONE,
             BETTEREND_UMBRALITH, BETTEREND_AZURE_JADESTONE, BETTEREND_SANDY_JADESTONE, BETTEREND_VIRID_JADESTONE);
 

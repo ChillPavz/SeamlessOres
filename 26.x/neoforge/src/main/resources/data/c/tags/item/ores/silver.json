@@ -579,6 +579,22 @@
     {
       "id": "seamlessores:primalmagick_marble_allomancy_silver_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_silver_ore",
+      "required": false
     }
   ]
 }

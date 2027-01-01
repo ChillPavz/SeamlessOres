@@ -153,6 +153,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_emerald_ore",
       "required": false
     },

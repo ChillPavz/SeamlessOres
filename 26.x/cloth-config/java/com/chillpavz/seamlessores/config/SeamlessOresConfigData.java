@@ -274,6 +274,10 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean samuraiDynastySpiritStone = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean betterendFlavolite = false;
 
     @ConfigEntry.Category("modded_stones")
@@ -595,6 +599,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean crystalsOverhauled = true;
 
+    // --- Samurai Dynasty -----------------------------------------------------------------------------
+
+    @ConfigEntry.Category("samuraidynasty")
+    @ConfigEntry.Gui.Tooltip
+    public boolean samuraiDynasty = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -662,6 +672,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("natures_spirit_white_chalk", naturesSpiritWhiteChalk);
         values.hosts.put("natures_spirit_pink_sandstone", naturesSpiritPinkSandstone);
         values.hosts.put("primalmagick_marble", primalmagickMarble);
+        values.hosts.put("samurai_dynasty_spirit_stone", samuraiDynastySpiritStone);
         values.hosts.put("betterend_flavolite", betterendFlavolite);
         values.hosts.put("betterend_violecite", betterendViolecite);
         values.hosts.put("betterend_sulphuric_rock", betterendSulphuricRock);
@@ -733,6 +744,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.deepresonance = deepresonance;
         values.nuclearcraft = nuclearcraft;
         values.crystalsOverhauled = crystalsOverhauled;
+        values.samuraiDynasty = samuraiDynasty;
 
         SeamlessOresConfig.apply(values);
     }

@@ -101,6 +101,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_lead_ore",
       "required": false
     },

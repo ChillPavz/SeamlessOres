@@ -77,6 +77,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_uranium_ore",
       "required": false
     },

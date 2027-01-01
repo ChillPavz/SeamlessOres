@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_irons_spellbooks_mithril_ore",
       "required": false
     }

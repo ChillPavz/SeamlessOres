@@ -19,6 +19,10 @@
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_titanium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_titanium_ore",
+      "required": false
     }
   ]
 }

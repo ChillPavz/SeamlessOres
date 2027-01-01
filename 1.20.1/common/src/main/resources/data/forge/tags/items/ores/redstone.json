@@ -54,6 +54,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_redstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_redstone_ore",
       "required": false
     },
@@ -223,6 +227,14 @@
     },
     {
       "id": "seamlessores:valoria_ancient_stone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_geolosys_cinnabar_ore",
       "required": false
     },
     {

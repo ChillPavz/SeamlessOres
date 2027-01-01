@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_silentgems_sapphire_ore",
       "required": false
     },
@@ -114,6 +118,10 @@
     },
     {
       "id": "seamlessores:primalmagick_marble_raw_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_projectred_exploration_sapphire_ore",
       "required": false
     },
     {

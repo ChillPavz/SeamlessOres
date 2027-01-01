@@ -160,7 +160,9 @@ CLASSES = {
     # metamorphic pelite
     # EmbellishCraft's slate is the same pelite at low grade
     "SCH": ["mythicupgrades_%s_schist" % g for g in ("aquamarine", "citrine", "peridot", "topaz")] + ["twigs_schist",
-                                                                                                    "embellishcraft_slate"],
+                                                                                                    "embellishcraft_slate",
+             # Samurai Dynasty's spirit stone, read as the green schist of Japanese gardens (owner, 1 Jan 2027)
+             "samurai_dynasty_spirit_stone", "samurai_dynasty_spirit_stone_base"],
     # mafic intrusive; bluestone read as dolerite
     "PLUT": ["wilderwild_gabbro", "blockus_bluestone", "subterrous_gabbro"],
     # mafic volcanic

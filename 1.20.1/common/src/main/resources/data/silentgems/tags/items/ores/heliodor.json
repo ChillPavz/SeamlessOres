@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_silentgems_heliodor_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:outer_end_violite_silentgems_heliodor_end_ore",
       "required": false
     },

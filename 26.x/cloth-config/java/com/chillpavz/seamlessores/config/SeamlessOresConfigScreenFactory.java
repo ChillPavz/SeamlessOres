@@ -111,6 +111,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("deepresonance", "deepresonance");
         MOD_CATEGORIES.put("nuclearcraft", "nuclearcraft");
         MOD_CATEGORIES.put("crystals_overhauled", "crystals_overhauled");
+        MOD_CATEGORIES.put("samurai_dynasty", "samuraidynasty");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

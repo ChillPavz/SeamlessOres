@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    {
+      "item": "seamlessores:samurai_dynasty_spirit_stone_base_biggerreactors_uranium_ore"
+    }
+  ],
+  "result": "biggerreactors:uranium_ingot",
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -58636,6 +58636,1556 @@
     "rate": 4.64
    }
   },
+  "samurai_dynasty:spirit_stone": {
+   "alexandrite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "allomancy_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.16
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.94
+   },
+   "allomancy_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.26
+   },
+   "allomancy_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.49
+   },
+   "allomancy_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.67
+   },
+   "allomancy_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.16
+   },
+   "allomancy_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.53
+   },
+   "antimony": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.76
+   },
+   "aoa3_bone_fragments": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.32
+   },
+   "aoa3_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.31
+   },
+   "aoa3_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.73
+   },
+   "aoa3_runium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.49
+   },
+   "aquamarine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "arclight": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.45
+   },
+   "black_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.26
+   },
+   "bort": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.66
+   },
+   "brilliant": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.06
+   },
+   "bronze_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.5
+   },
+   "buddycards_luminis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.39
+   },
+   "butchery_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.04
+   },
+   "cgs_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.43
+   },
+   "chaos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.64
+   },
+   "chlorophyte": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.64
+   },
+   "citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.44
+   },
+   "createnuclear_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.66
+   },
+   "createnuclear_nitrate": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.33
+   },
+   "createnuclear_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "createnuclear_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.15
+   },
+   "createpropulsion_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.41
+   },
+   "cryorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.45
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.94
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.6
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.17
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.18
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.06
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.83
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.79
+   },
+   "dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.19
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.3
+   },
+   "dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.31
+   },
+   "dense_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.54
+   },
+   "dense_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.86
+   },
+   "dense_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.3
+   },
+   "dense_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.6
+   },
+   "dense_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.81
+   },
+   "denseores_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.78
+   },
+   "denseores_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.68
+   },
+   "denseores_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.78
+   },
+   "denseores_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.73
+   },
+   "denseores_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.03
+   },
+   "denseores_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.03
+   },
+   "denseores_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.32
+   },
+   "dimensional_shard": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.22
+   },
+   "divinerpg_arlemite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.17
+   },
+   "divinerpg_realmite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.09
+   },
+   "divinerpg_rupee": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.35
+   },
+   "dreadstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.61
+   },
+   "dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.39
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.18
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.09
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.19
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.9
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.2
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.22
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.61
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.69
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.61
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.11
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.44
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.59
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.22
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.98
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.35
+   },
+   "energized_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.7
+   },
+   "epicpaladins_bloodstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.45
+   },
+   "expandeddelight_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.8
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.81
+   },
+   "fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "forestry_apatite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.9
+   },
+   "forestry_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.78
+   },
+   "garnet": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.81
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.53
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.18
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.7
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.7
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.16
+   },
+   "geolosys_anthracite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.93
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.73
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.83
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.78
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.9
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.32
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.31
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.8
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.87
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "geolosys_teallite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.63
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.77
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.46
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.6
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.09
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.26
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.04
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.09
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.13
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.26
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.13
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.59
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.53
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.33
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.44
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.88
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.53
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.88
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.88
+   },
+   "heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "ice_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "iceandfire_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.47
+   },
+   "iceandfire_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.35
+   },
+   "ie_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.53
+   },
+   "ie_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.53
+   },
+   "ie_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.18
+   },
+   "ie_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.27
+   },
+   "ie_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.8
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "inferium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.7
+   },
+   "iolite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.94
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.69
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.8
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.46
+   },
+   "lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.28
+   },
+   "lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.33
+   },
+   "leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "lignite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 124.58
+   },
+   "lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "mek_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.29
+   },
+   "mek_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.09
+   },
+   "mek_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.57
+   },
+   "mek_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.9
+   },
+   "mek_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.17
+   },
+   "mi_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 85.09
+   },
+   "mi_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 129.94
+   },
+   "mi_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.64
+   },
+   "mi_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.09
+   },
+   "mna_vinteum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.77
+   },
+   "monazite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.04
+   },
+   "moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "natural_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.28
+   },
+   "necoium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.91
+   },
+   "nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.71
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.33
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.5
+   },
+   "occultism_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.5
+   },
+   "opal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.21
+   },
+   "oreganized_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.88
+   },
+   "oreganized_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.91
+   },
+   "oritech_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.33
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.58
+   },
+   "peridot": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.78
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.9
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.9
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.9
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.87
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.15
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.19
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.08
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.08
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.9
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.84
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.9
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.15
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.05
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.48
+   },
+   "projectred_exploration_electrotine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.18
+   },
+   "projectred_exploration_peridot": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.5
+   },
+   "projectred_exploration_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.0
+   },
+   "projectred_exploration_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.0
+   },
+   "projectred_exploration_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.79
+   },
+   "projectred_exploration_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.35
+   },
+   "prosperity": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.53
+   },
+   "psg_potassium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "psg_sulphur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.29
+   },
+   "railcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "railcraft_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.66
+   },
+   "railcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.24
+   },
+   "railcraft_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.65
+   },
+   "railcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.9
+   },
+   "railcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.73
+   },
+   "redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.29
+   },
+   "sal_ammoniac": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.56
+   },
+   "salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.27
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.84
+   },
+   "sgjourney_naquadah": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 103.84
+   },
+   "sgjourney_trinium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.53
+   },
+   "shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "silents_aquamarine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.81
+   },
+   "silents_peridot": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "silents_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.62
+   },
+   "silents_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
+   "silents_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.74
+   },
+   "silents_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "simpleores_adamantium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.15
+   },
+   "simpleores_mythril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.24
+   },
+   "simpleores_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.12
+   },
+   "soulstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.13
+   },
+   "sun_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "superbwarfare_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.33
+   },
+   "superbwarfare_scheelite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.25
+   },
+   "superbwarfare_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
+   },
+   "theleadage_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.57
+   },
+   "thesilverage_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.63
+   },
+   "thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.13
+   },
+   "thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "treasure2_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "treasure2_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "treasure2_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.17
+   },
+   "turquoise": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "uraninite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.07
+   },
+   "uraninite_dense": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.27
+   },
+   "uraninite_poor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.15
+   },
+   "uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.22
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.04
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.08
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.03
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.03
+   },
+   "water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.65
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.21
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.68
+   },
+   "yellorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.05
+   }
+  },
   "spawn:reefstone": {
    "allomancy_aluminum": {
     "where": [

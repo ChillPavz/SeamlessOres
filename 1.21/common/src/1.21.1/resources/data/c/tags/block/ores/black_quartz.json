@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_actuallyadditions_black_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_actuallyadditions_black_quartz_ore",
       "required": false
     }

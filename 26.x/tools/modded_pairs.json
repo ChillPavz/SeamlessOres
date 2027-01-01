@@ -3680,6 +3680,27 @@
     8.0
    ],
    "deepslate_overlay": null
+  },
+  "samurai_dynasty_jade": {
+   "mod": "samurai_dynasty",
+   "seamless_ores_name": "samurai_dynasty_jade",
+   "forms": [
+    "samurai_dynasty:jade_ore",
+    "samurai_dynasty:deepslate_jade_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
   }
  },
  "hosts": {
@@ -17142,6 +17163,296 @@
      "26.1.x neoforge"
     ],
     "rate": 0.21
+   }
+  },
+  "samurai_dynasty:spirit_stone": {
+   "allomancy_aluminum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 25.27
+   },
+   "allomancy_cadmium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 7.15
+   },
+   "allomancy_chromium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 9.2
+   },
+   "allomancy_lead": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 27.59
+   },
+   "allomancy_silver": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 14.31
+   },
+   "allomancy_tin": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 33.72
+   },
+   "allomancy_zinc": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "aquamarine": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "citrine": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "dark": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 15.19
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 14.31
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 10.22
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 6.39
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 8.18
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 4.09
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 15.19
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 6.9
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 9.2
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 10.22
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 16.61
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 18.4
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 13.69
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 16.61
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 5.11
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 20.44
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 27.59
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 10.22
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 3.98
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 16.35
+   },
+   "energized_tin": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 32.7
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 7.46
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 5.1
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 3.57
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 10.6
+   },
+   "jeg_brimstone": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 45.8
+   },
+   "jeg_scrap": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 27.46
+   },
+   "necoium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 7.91
+   },
+   "occultism_silver": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 34.49
+   },
+   "peridot": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "sal_ammoniac": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 37.56
+   },
+   "samurai_dynasty_jade": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 6.84
+   },
+   "simpleores_adamantium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 8.15
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 12.24
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 52.12
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 26.57
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 43.63
+   },
+   "topaz": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 0.35
    }
   },
   "wilderwild:gabbro": {

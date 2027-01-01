@@ -169,6 +169,14 @@
     {
       "id": "seamlessores:primalmagick_marble_gold_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_redstone_ore",
+      "required": false
     }
   ]
 }

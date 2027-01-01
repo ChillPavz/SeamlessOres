@@ -63,6 +63,10 @@
     {
       "id": "seamlessores:primalmagick_marble_allomancy_aluminum_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_aluminum_ore",
+      "required": false
     }
   ]
 }

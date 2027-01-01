@@ -61,6 +61,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_create_new_age_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_create_new_age_thorium_ore",
       "required": false
     }

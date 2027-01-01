@@ -3,6 +3,10 @@
     {
       "id": "seamlessores:granite_electrodynamics_monazite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_monazite_ore",
+      "required": false
     }
   ]
 }

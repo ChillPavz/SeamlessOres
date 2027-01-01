@@ -343,6 +343,18 @@
     {
       "id": "seamlessores:primalmagick_marble_allomancy_lead_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_allomancy_lead_ore",
+      "required": false
     }
   ]
 }

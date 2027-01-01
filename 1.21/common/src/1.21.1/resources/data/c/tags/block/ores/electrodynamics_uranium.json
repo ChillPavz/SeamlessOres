@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
       "required": false
     },

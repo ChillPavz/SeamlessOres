@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_tfmg_lithium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -58,6 +62,10 @@
     },
     {
       "id": "seamlessores:valoria_ancient_stone_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_base_electrodynamics_lithium_ore",
       "required": false
     },
     {

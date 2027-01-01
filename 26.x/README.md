@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**1268 blocks** in the `seamlessores` namespace.
+**1297 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -497,7 +497,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**855 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**884 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, every 26.x version, both loaders)
 
@@ -1089,6 +1089,42 @@ Stones: Marble `primalmagick_marble`
 | Citrine | `crystals_overhauled_citrine` | Crystals Overhauled `crystals_overhauled` | Marble |
 | Malachite | `crystals_overhauled_malachite` | Crystals Overhauled `crystals_overhauled` | Marble |
 
+**Samurai Dynasty, requires `samurai_dynasty`** (NeoForge, 26.3)
+
+Stones: Spirit Stone `samurai_dynasty_spirit_stone`
+
+| Ore | `<ore>` | Also requires | In |
+|---|---|---|---|
+| Iron | `iron` |  | Spirit Stone |
+| Copper | `copper` |  | Spirit Stone |
+| Gold | `gold` |  | Spirit Stone |
+| Emerald | `emerald` |  | Spirit Stone |
+| Redstone | `redstone` |  | Spirit Stone |
+| Aquamarine | `aquamarine` | Mythic Upgrades `mythicupgrades` | Spirit Stone |
+| Citrine | `citrine` | Mythic Upgrades `mythicupgrades` | Spirit Stone |
+| Necoium | `necoium` | Mythic Upgrades `mythicupgrades` | Spirit Stone |
+| Silver | `occultism_silver` | Occultism `occultism` | Spirit Stone |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Spirit Stone |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Spirit Stone |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Spirit Stone |
+| Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Spirit Stone |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Lithium | `electrodynamics_lithium` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Monazite | `electrodynamics_monazite` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Thorium | `electrodynamics_thorium` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Titanium | `electrodynamics_titanium` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Uranium | `electrodynamics_uranium` | Electrodynamics `electrodynamics` | Spirit Stone |
+| Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Spirit Stone |
+| Aluminum | `allomancy_aluminum` | Allomancy `allomancy` | Spirit Stone |
+| Cadmium | `allomancy_cadmium` | Allomancy `allomancy` | Spirit Stone |
+| Lead | `allomancy_lead` | Allomancy `allomancy` | Spirit Stone |
+| Silver | `allomancy_silver` | Allomancy `allomancy` | Spirit Stone |
+| Zinc | `allomancy_zinc` | Allomancy `allomancy` | Spirit Stone |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Spirit Stone |
+| Jade | `samurai_dynasty_jade` |  | Spirit Stone |
+
 **BetterEnd, requires `betterend`** (Fabric 26.1.x to 26.4.1, NeoForge 26.3)
 
 Stones: Flavolite `betterend_flavolite`, Violecite `betterend_violecite`, Sulphuric Rock `betterend_sulphuric_rock`, Brimstone `betterend_brimstone`, Umbralith `betterend_umbralith`, Azure Jadestone `betterend_azure_jadestone`, Sandy Jadestone `betterend_sandy_jadestone`, Virid Jadestone `betterend_virid_jadestone`
@@ -1123,7 +1159,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 1268 blocks takes **182 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 1297 blocks takes **183 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -1131,7 +1167,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `allomancy_aluminum` `allomancy_cadmium` `allomancy_chromium` `allomancy_lead` `allomancy_silver` `allomancy_tin` `allomancy_zinc` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `crystals_overhauled_azurite` `crystals_overhauled_celestite` `crystals_overhauled_citrine` `crystals_overhauled_heliodor` `crystals_overhauled_malachite` `crystals_overhauled_onyx` `crystals_overhauled_rhodochrosite` `dark` `darkblades_dark` `deepresonance_nether_resonating` `deepresonance_resonating` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `growthcraft_salt` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `primalmagick_quartz` `primalmagick_rock_salt` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
+`adamantite` `allomancy_aluminum` `allomancy_cadmium` `allomancy_chromium` `allomancy_lead` `allomancy_silver` `allomancy_tin` `allomancy_zinc` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `crystals_overhauled_azurite` `crystals_overhauled_celestite` `crystals_overhauled_citrine` `crystals_overhauled_heliodor` `crystals_overhauled_malachite` `crystals_overhauled_onyx` `crystals_overhauled_rhodochrosite` `dark` `darkblades_dark` `deepresonance_nether_resonating` `deepresonance_resonating` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `growthcraft_salt` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `primalmagick_quartz` `primalmagick_rock_salt` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `samurai_dynasty_jade` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its
@@ -1256,6 +1292,7 @@ is theirs and is used under the licence shown:
 | [Primal Magick](https://modrinth.com/mod/primal-magick) | daedalus4096 | MIT |
 | [Deep Resonance](https://modrinth.com/mod/deep-resonance) | McJty | MIT |
 | [Crystals Overhauled](https://modrinth.com/mod/crystals-overhauled) | superscratch4 | All Rights Reserved, used with permission |
+| [Samurai Dynasty](https://modrinth.com/mod/epic-samurais) | VeroxUniverse | LGPL-3.0, used with permission |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.

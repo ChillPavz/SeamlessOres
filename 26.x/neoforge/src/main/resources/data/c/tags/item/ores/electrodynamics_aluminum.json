@@ -51,6 +51,10 @@
     {
       "id": "seamlessores:primalmagick_marble_electrodynamics_aluminum_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:samurai_dynasty_spirit_stone_electrodynamics_aluminum_ore",
+      "required": false
     }
   ]
 }
