@@ -85,6 +85,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_powah_uraninite_ore",
       "required": false
     },
@@ -278,6 +282,14 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_dense_ore",
       "required": false
     },
     {

@@ -19,6 +19,10 @@
     {
       "id": "seamlessores:valoria_limestone_geolosys_bituminous_coal_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_bituminous_coal_ore",
+      "required": false
     }
   ]
 }

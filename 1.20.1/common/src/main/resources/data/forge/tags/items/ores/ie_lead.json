@@ -129,6 +129,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_lead_ore",
       "required": false
     },

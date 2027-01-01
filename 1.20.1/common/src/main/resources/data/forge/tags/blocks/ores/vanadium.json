@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_vanadium_ore",
       "required": false
     },

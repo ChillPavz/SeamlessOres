@@ -142,6 +142,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

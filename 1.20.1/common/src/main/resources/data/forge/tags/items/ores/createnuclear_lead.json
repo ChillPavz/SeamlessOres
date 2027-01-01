@@ -121,6 +121,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
       "required": false
     },

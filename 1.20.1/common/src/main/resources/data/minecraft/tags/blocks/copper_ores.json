@@ -294,6 +294,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_copper_ore",
       "required": false
     },

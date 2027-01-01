@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_biggerreactors_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_biggerreactors_uranium_ore",
       "required": false
     },

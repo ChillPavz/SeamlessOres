@@ -105,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },

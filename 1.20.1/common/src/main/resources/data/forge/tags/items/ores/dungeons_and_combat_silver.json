@@ -105,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_silver_ore",
       "required": false
     },

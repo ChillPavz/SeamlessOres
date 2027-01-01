@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_emerald_ore",
       "required": false
     },
@@ -190,6 +194,10 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_geolosys_beryl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_emerald_ore",
       "required": false
     },
     {

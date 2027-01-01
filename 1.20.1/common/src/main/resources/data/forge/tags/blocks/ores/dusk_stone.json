@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_cobblemon_dusk_stone_ore",
       "required": false
     },

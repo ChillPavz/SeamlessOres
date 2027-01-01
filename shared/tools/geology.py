@@ -179,7 +179,9 @@ CLASSES = {
              # No Man's Land's siltstone (owner, 23 Dec 2026): its own coal vein uses it as the rock around the coal
              "nomansland_siltstone", "subterrous_shale",
              # Spelunker's Charm's permafrost: frozen mud and silt (owner, 1 Jan 2027)
-             "spelunkers_charm_permafrost"],
+             "spelunkers_charm_permafrost",
+             # Scorched Guns' phosphorite, a sea-floor rock bedded with black shale (owner, 1 Jan 2027)
+             "scguns_phosphorite"],
     # serpentinite and the jadeitite / nephrite that forms from it (owner, 21 Oct 2026): EmbellishCraft's jade
     "SERP": ["embellishcraft_jade"],
     # chert and jasper, silica sedimentary (owner, 22 Oct 2026): Quark's jasper. Banded iron formation

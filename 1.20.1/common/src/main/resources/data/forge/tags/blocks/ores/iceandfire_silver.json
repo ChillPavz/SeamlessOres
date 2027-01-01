@@ -145,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_iceandfire_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_iceandfire_silver_ore",
       "required": false
     },

@@ -46,6 +46,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_coal_ore",
       "required": false
     },
@@ -195,6 +199,26 @@
     },
     {
       "id": "seamlessores:valoria_limestone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_anthracite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_lignite_ore",
       "required": false
     },
     {

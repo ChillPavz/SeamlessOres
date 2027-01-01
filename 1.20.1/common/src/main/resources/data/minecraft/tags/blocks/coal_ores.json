@@ -86,6 +86,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_coal_ore",
       "required": false
     },

@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_fossil_amber_ore",
       "required": false
     },

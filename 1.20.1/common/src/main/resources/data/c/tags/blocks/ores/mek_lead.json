@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mekanism_lead_ore",
       "required": false
     },

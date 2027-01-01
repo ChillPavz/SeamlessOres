@@ -1089,6 +1089,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_create_tank_defenses_titanium_ore",
       "required": false
     },

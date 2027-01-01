@@ -15724,6 +15724,394 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_biggerreactors_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_embers_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_scguns_anthralite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_jeg_scrap_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_miningmaster_lucky_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_anthracite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

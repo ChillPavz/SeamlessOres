@@ -57,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
       "required": false
     },

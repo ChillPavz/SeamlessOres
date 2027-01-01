@@ -129,6 +129,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },
@@ -1578,6 +1582,54 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_galena_ore",
       "required": false
     },
     {

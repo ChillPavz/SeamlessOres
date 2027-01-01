@@ -63,6 +63,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_geolosys_limonite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_limonite_ore",
+      "required": false
     }
   ]
 }

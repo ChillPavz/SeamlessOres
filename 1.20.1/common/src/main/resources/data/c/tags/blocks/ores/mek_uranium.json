@@ -73,6 +73,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mekanism_uranium_ore",
       "required": false
     },

@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_occultism_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_occultism_silver_ore",
       "required": false
     },

@@ -2581,6 +2581,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

@@ -105,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_powah_uraninite_poor_ore",
       "required": false
     },

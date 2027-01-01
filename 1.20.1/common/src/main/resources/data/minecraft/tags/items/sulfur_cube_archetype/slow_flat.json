@@ -257,6 +257,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },

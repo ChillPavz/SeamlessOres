@@ -1725,6 +1725,62 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

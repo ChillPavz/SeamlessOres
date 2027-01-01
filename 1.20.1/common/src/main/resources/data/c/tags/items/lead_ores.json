@@ -393,6 +393,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_techreborn_lead_ore",
       "required": false
     },

@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_nitrate_ore",
       "required": false
     },

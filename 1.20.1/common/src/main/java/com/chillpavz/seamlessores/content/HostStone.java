@@ -244,6 +244,12 @@ public final class HostStone {
             OreTier.DEEPSLATE, MapColor.STONE,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Scorched Guns 2 (Forge): phosphorite is a minecraft:ore blob of 64 on stone_ore_replaceables at
+    // underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome, y -64 to 100. Hardness 1.5.
+    public static final HostStone SCGUNS_PHOSPHORITE = placed("scguns", "phosphorite",
+            OreTier.STONE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -444,6 +450,7 @@ public final class HostStone {
             PRIMALMAGICK_MARBLE_RAW,
             VALORIA_LIMESTONE, VALORIA_ANCIENT_STONE,
             SAMURAI_DYNASTY_SPIRIT_STONE_BASE,
+            SCGUNS_PHOSPHORITE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, PROMENADE_ASPHALT, PROMENADE_BLUNITE, SPAWN_REEFSTONE,

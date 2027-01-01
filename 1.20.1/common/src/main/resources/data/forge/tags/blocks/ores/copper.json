@@ -138,6 +138,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:scguns_phosphorite_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },
@@ -575,6 +579,18 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:scguns_phosphorite_geolosys_malachite_ore",
       "required": false
     },
     {
