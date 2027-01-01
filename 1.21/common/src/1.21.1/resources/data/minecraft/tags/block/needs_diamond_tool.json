@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_things_gleaming_ore",
       "required": false
     },
@@ -38,6 +42,10 @@
     },
     {
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -125,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_nether_carnelian_ore",
       "required": false
     },
@@ -150,6 +162,10 @@
     },
     {
       "id": "seamlessores:blackstone_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_deepresonance_resonating_nether_ore",
       "required": false
     },
     {
@@ -249,6 +265,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_silentgems_chaos_ore",
       "required": false
     },
@@ -317,6 +337,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_electrodynamics_uranium_ore",
       "required": false
     },
@@ -326,6 +350,10 @@
     },
     {
       "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -397,6 +425,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
@@ -441,6 +473,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_things_gleaming_ore",
       "required": false
     },
@@ -466,6 +502,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -525,6 +565,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_bloodstone_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
@@ -561,6 +605,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_thorium_ore",
       "required": false
     },
@@ -570,6 +618,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -621,6 +673,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
       "required": false
     },
@@ -666,6 +722,10 @@
     },
     {
       "id": "seamlessores:promenade_blunite_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_deepresonance_resonating_ore",
       "required": false
     },
     {

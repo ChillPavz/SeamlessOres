@@ -209,6 +209,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_denseores_dense_nether_gold_ore",
       "required": false
     },
@@ -218,6 +222,10 @@
     },
     {
       "id": "seamlessores:blackstone_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_fluorite_ore",
       "required": false
     },
     {

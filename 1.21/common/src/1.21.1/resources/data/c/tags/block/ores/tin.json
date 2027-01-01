@@ -49,6 +49,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_mythicmetals_tin_ore",
       "required": false
     },
@@ -129,6 +141,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_densemekanism_dense_tin_ore",
       "required": false
     },
@@ -158,6 +174,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_forestry_tin_ore",
       "required": false
     },
     {
@@ -233,6 +253,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_densemekanism_dense_tin_ore",
       "required": false
     },
@@ -270,6 +294,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_forestry_tin_ore",
       "required": false
     },
     {
@@ -326,6 +354,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_forestry_tin_ore",
       "required": false
     },
     {
@@ -450,6 +482,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_forestry_tin_ore",
       "required": false
     },
     {

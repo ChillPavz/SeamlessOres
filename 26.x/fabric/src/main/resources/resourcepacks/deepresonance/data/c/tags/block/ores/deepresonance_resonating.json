@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_deepresonance_resonating_ore",
+      "required": false
+    }
+  ]
+}

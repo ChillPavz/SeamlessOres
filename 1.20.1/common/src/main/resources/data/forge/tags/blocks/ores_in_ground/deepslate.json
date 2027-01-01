@@ -529,6 +529,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_psg_sulphur_ore",
       "required": false
     },
@@ -978,6 +982,14 @@
     },
     {
       "id": "seamlessores:blackstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_dungeons_and_combat_titanium_ore",
       "required": false
     },
     {
@@ -1449,6 +1461,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_silentcompat_voidmetal_ore",
       "required": false
     },
@@ -1718,6 +1734,18 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_titanium_ore",
       "required": false
     },
     {
@@ -2173,6 +2201,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_psg_sulphur_ore",
       "required": false
     },
@@ -2461,6 +2497,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_iron_ore",
       "required": false
     },
@@ -2710,6 +2750,14 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_dungeons_and_combat_titanium_ore",
       "required": false
     },
     {

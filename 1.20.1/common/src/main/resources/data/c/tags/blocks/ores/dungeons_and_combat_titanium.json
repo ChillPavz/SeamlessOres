@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:diorite_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_dungeons_and_combat_titanium_ore",
+      "required": false
+    }
+  ]
+}

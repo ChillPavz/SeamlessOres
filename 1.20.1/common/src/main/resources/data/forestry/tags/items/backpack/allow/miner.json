@@ -1,0 +1,112 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_forestry_apatite_ore",
+      "required": false
+    }
+  ]
+}

@@ -27,7 +27,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**719 blocks** in the game's own rock, in the `seamlessores` namespace.
+**745 blocks** in the game's own rock, in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -820,6 +820,49 @@ touching ore of the same type across different host stones.
 |---|---|---|
 | Nether Dark Iron | `basalt_witcher_rpg_nether_dark_iron_ore` | `blackstone_witcher_rpg_nether_dark_iron_ore` |
 
+**Deep Resonance, Overworld, requires `deepresonance`**
+
+| | granite | diorite |
+|---|---|---|
+| Resonating | `granite_deepresonance_resonating_ore` | `diorite_deepresonance_resonating_ore` |
+
+**Deep Resonance, Nether, requires `deepresonance`**
+
+| | basalt | blackstone |
+|---|---|---|
+| Nether Resonating | `basalt_deepresonance_resonating_nether_ore` | `blackstone_deepresonance_resonating_nether_ore` |
+
+**Forestry: Community Edition, Overworld, requires `forestry`**
+
+| | granite | diorite |
+|---|---|---|
+| Apatite | `granite_forestry_apatite_ore` | `diorite_forestry_apatite_ore` |
+| Tin | `granite_forestry_tin_ore` |   |
+
+**Evolved Mekanism, Nether, requires `evolvedmekanism`**
+
+| | basalt | blackstone |
+|---|---|---|
+| Nether Fluorite | `basalt_evolvedmekanism_netherrack_fluorite_ore` | `blackstone_evolvedmekanism_netherrack_fluorite_ore` |
+| Nether Lead | `basalt_evolvedmekanism_netherrack_lead_ore` | `blackstone_evolvedmekanism_netherrack_lead_ore` |
+| Nether Osmium | `basalt_evolvedmekanism_netherrack_osmium_ore` | `blackstone_evolvedmekanism_netherrack_osmium_ore` |
+| Nether Tin | `basalt_evolvedmekanism_netherrack_tin_ore` | `blackstone_evolvedmekanism_netherrack_tin_ore` |
+| Nether Uranium | `basalt_evolvedmekanism_netherrack_uranium_ore` | `blackstone_evolvedmekanism_netherrack_uranium_ore` |
+
+**Dungeons and Combat, Overworld, requires `dungeons_and_combat`**
+
+| | granite | diorite | andesite | tuff |
+|---|---|---|---|---|
+| Silver | `granite_dungeons_and_combat_silver_ore` | `diorite_dungeons_and_combat_silver_ore` | `andesite_dungeons_and_combat_silver_ore` | `tuff_dungeons_and_combat_silver_ore` |
+| Titanium |   | `diorite_dungeons_and_combat_titanium_ore` | `andesite_dungeons_and_combat_titanium_ore` |   |
+
+**Dungeons and Combat, Nether, requires `dungeons_and_combat`**
+
+| | basalt | blackstone |
+|---|---|---|
+| Ebony | `basalt_dungeons_and_combat_ebony_ore` | `blackstone_dungeons_and_combat_ebony_ore` |
+| Igneous | `basalt_dungeons_and_combat_igneous_netherrack_ore` |   |
+
 **Potassium 'n' Sulfur's Gunpowder, Overworld, requires `psg`**
 
 | | andesite | tuff | dripstone |
@@ -841,7 +884,7 @@ Minecraft version:
 |---|---|---|
 | Fabric | 298 | Basic Nether Ores, Bronze, Clutter, Cobblemon, Create, Create Nuclear, Create: New Age, DarkBlades, Energized Power, Exp Ores, Expanded Delight, Fossils and Archeology: Revival, Ice and Fire, Malum, Marium's Soulslike Weaponry, Modern Industrialization, Mythic Metals, Mythic Upgrades, Oreganized, Powah, Roundabout: The JoJo Mod, Rubinated Nether, SimpleOres, Tech Reborn, The Lead Age, The Silver Age, Things, Witcher (RPG Series Plus) |
 | NeoForge | 46 | none at this Minecraft version |
-| Forge | 609 | Allomancy, Basic Nether Ores, Bigger Reactors, Blue Power, Born in Chaos, Buddycards, Butchery, Cobblemon, Create, Create Nuclear, Create: Gunsmithing, Create: Love and War, Create: New Age, Create: TFMG, Create: Tank Defenses, DarkBlades, Dense Mekanism, Dense Ores, DivineRPG, Electrodynamics, Elemental Craft, Embers Rekindled, Energized Power, Epic Paladins, EvilCraft, Extreme Reactors, Fossils and Archeology: Revival, Gems and Crystals, Growthcraft Community Edition, Ice and Fire, Immersive Engineering, Iron's Spells 'n Spellbooks, Iter RPG, Just Enough Guns, Malum, Marium's Soulslike Weaponry, Mekanism, Mining Master, Mystical Agriculture, Mythic Upgrades, Occultism, Oreganized, Ores Above Diamonds, Potassium 'n' Sulfur's Gunpowder, Powah, Primal Magick, Project Red Exploration, RFTools Base, Railcraft Reborn, Roundabout: The JoJo Mod, Rubinated Nether, Salt, Samurai Dynasty, Scaling Health, Scorched Guns, Silent Gear, Silent Gear Compat, Silent's Gems, SimpleOres, Sky's Overworld Netherite, Stargate Journey, Superb Warfare, Survival Instinct, Terramity, The Box of Horrors, The Deep Void, The Lead Age, The Silver Age, Theurgy, Tinkers' Construct, Treasure2, Valoria, Werewolves: Become a Beast, Witcher (RPG Series Plus) |
+| Forge | 635 | Allomancy, Basic Nether Ores, Bigger Reactors, Blue Power, Born in Chaos, Buddycards, Butchery, Cobblemon, Create, Create Nuclear, Create: Gunsmithing, Create: Love and War, Create: New Age, Create: TFMG, Create: Tank Defenses, DarkBlades, Deep Resonance, Dense Mekanism, Dense Ores, DivineRPG, Dungeons and Combat, Electrodynamics, Elemental Craft, Embers Rekindled, Energized Power, Epic Paladins, EvilCraft, Evolved Mekanism, Extreme Reactors, Forestry: Community Edition, Fossils and Archeology: Revival, Gems and Crystals, Growthcraft Community Edition, Ice and Fire, Immersive Engineering, Iron's Spells 'n Spellbooks, Iter RPG, Just Enough Guns, Malum, Marium's Soulslike Weaponry, Mekanism, Mining Master, Mystical Agriculture, Mythic Upgrades, Occultism, Oreganized, Ores Above Diamonds, Potassium 'n' Sulfur's Gunpowder, Powah, Primal Magick, Project Red Exploration, RFTools Base, Railcraft Reborn, Roundabout: The JoJo Mod, Rubinated Nether, Salt, Samurai Dynasty, Scaling Health, Scorched Guns, Silent Gear, Silent Gear Compat, Silent's Gems, SimpleOres, Sky's Overworld Netherite, Stargate Journey, Superb Warfare, Survival Instinct, Terramity, The Box of Horrors, The Deep Void, The Lead Age, The Silver Age, Theurgy, Tinkers' Construct, Treasure2, Valoria, Werewolves: Become a Beast, Witcher (RPG Series Plus) |
 
 The registered block set is derived from which mods are loaded rather than from config, so
 a client and a server running the same mods always agree and nobody is kicked on join.
@@ -873,7 +916,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**3982 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**4060 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, Fabric and Forge)
 
@@ -999,6 +1042,8 @@ Stones: Deep Blackstone `minecraft_blackstone`
 | Aja | `roundabout_aja` | Roundabout: The JoJo Mod `roundabout` | Deep Blackstone |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Deep Blackstone |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Deep Blackstone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Deep Blackstone |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Deep Blackstone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Deep Blackstone |
 
 **Blockus, requires `blockus`** (Fabric)
@@ -1330,6 +1375,14 @@ Stones: Asurine `create_asurine`, Crimsite `create_crimsite`, Limestone `create_
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Scoria, Smooth Basalt |
 | Nether Dark Iron | `witcher_rpg_nether_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Scorchia, Scoria, Smooth Basalt |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Limestone, Scoria, Calcite, Smooth Basalt |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Calcite |
+| Nether Resonating | `deepresonance_nether_resonating` | Deep Resonance `deepresonance` | Scorchia, Scoria, Smooth Basalt |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Limestone |
+| Tin | `forestry_tin` | Forestry: Community Edition `forestry` | Limestone |
+| Nether Lead | `evolvedmekanism_nether_lead` | Evolved Mekanism `evolvedmekanism` | Scorchia, Scoria, Smooth Basalt |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Limestone, Scoria, Calcite, Smooth Basalt |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Scoria, Smooth Basalt |
+| Igneous | `dungeons_and_combat_igneous` | Dungeons and Combat `dungeons_and_combat` | Scorchia, Scoria, Smooth Basalt |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Limestone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Limestone, Scoria, Smooth Basalt |
 | Nether Sulphur | `psg_nether_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Scorchia, Scoria, Smooth Basalt |
@@ -1435,6 +1488,7 @@ Stones: Bauxite `tfmg_bauxite`, Galena `tfmg_galena`, Lignite `tfmg_lignite`
 | Zinc | `bluepower_zinc` | Blue Power `bluepower` | Galena, Lignite |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Lignite |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | every stone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | every stone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Galena |
 
 **Twigs, requires `twigs`** (Fabric and Forge)
@@ -1675,6 +1729,14 @@ Stones: Rhyolite `twigs_rhyolite`, Schist `twigs_schist`, Bloodstone `twigs_bloo
 | Verglas | `soulsweapons_verglas` | Marium's Soulslike Weaponry `soulsweapons` | Schist |
 | Nether Dark Iron | `witcher_rpg_nether_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Bloodstone |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Rhyolite, Schist |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Rhyolite, Schist |
+| Nether Resonating | `deepresonance_nether_resonating` | Deep Resonance `deepresonance` | Bloodstone |
+| Tin | `forestry_tin` | Forestry: Community Edition `forestry` | Rhyolite |
+| Nether Lead | `evolvedmekanism_nether_lead` | Evolved Mekanism `evolvedmekanism` | Bloodstone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Rhyolite, Schist |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Schist |
+| Ebony | `dungeons_and_combat_ebony` | Dungeons and Combat `dungeons_and_combat` | Bloodstone |
+| Igneous | `dungeons_and_combat_igneous` | Dungeons and Combat `dungeons_and_combat` | Bloodstone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Rhyolite |
 | Nether Sulphur | `psg_nether_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Bloodstone |
 
@@ -1756,6 +1818,7 @@ Stones: Black Argillite `born_in_chaos_v1_black_argillite`
 | Silver | `bluepower_silver` | Blue Power `bluepower` | Black Argillite |
 | Zinc | `bluepower_zinc` | Blue Power `bluepower` | Black Argillite |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Black Argillite |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Black Argillite |
 
 **EmbellishCraft, requires `embellishcraft`** (Forge)
 
@@ -1924,6 +1987,11 @@ Stones: Basalt `embellishcraft_basalt`, Slate `embellishcraft_slate`, Marble `em
 | Verglas | `soulsweapons_verglas` | Marium's Soulslike Weaponry `soulsweapons` | Slate, Marble, Larvikite |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Basalt |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Basalt |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Slate, Gneiss |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Marble, Gneiss, Larvikite |
+| Tin | `forestry_tin` | Forestry: Community Edition `forestry` | Gneiss |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Basalt, Slate, Gneiss |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Basalt |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Basalt |
 
 **Quark, requires `quark`** (Forge)
@@ -2037,6 +2105,9 @@ Stones: Limestone `quark_limestone`, Jasper `quark_jasper`, Shale `quark_shale`
 | Rock Salt | `salt_rock_salt` | Salt `salt` | Limestone |
 | Rock Salt | `primalmagick_rock_salt` | Primal Magick `primalmagick` | Limestone |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Shale |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | every stone |
+| Tin | `forestry_tin` | Forestry: Community Edition `forestry` | Limestone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | every stone |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Limestone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Limestone |
 
@@ -2186,6 +2257,8 @@ Stones: Mossy Stone `regions_unexplored_mossy_stone`, Argillite `regions_unexplo
 | Verglas | `soulsweapons_verglas` | Marium's Soulslike Weaponry `soulsweapons` | Mossy Stone |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Argillite |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Argillite |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Mossy Stone, Chalk |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Argillite |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Mossy Stone, Chalk |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Mossy Stone |
 
@@ -2245,6 +2318,9 @@ Stones: Darkstone `forbidden_arcanus_darkstone`
 | Moonstone | `soulsweapons_moonstone` | Marium's Soulslike Weaponry `soulsweapons` | Darkstone |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Darkstone |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Darkstone |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Darkstone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Darkstone |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Darkstone |
 
 **Let's Do Meadow, requires `meadow`** (Fabric and Forge)
 
@@ -2370,6 +2446,9 @@ Stones: Limestone `meadow_limestone`
 | Salt | `growthcraft_salt` | Growthcraft Community Edition `growthcraft` | Limestone |
 | Rock Salt | `salt_rock_salt` | Salt `salt` | Limestone |
 | Rock Salt | `primalmagick_rock_salt` | Primal Magick `primalmagick` | Limestone |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Limestone |
+| Tin | `forestry_tin` | Forestry: Community Edition `forestry` | Limestone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Limestone |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Limestone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Limestone |
 
@@ -2570,6 +2649,9 @@ Stones: Reefstone `spawn_reefstone`
 | Salt | `growthcraft_salt` | Growthcraft Community Edition `growthcraft` | Reefstone |
 | Rock Salt | `salt_rock_salt` | Salt `salt` | Reefstone |
 | Rock Salt | `primalmagick_rock_salt` | Primal Magick `primalmagick` | Reefstone |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Reefstone |
+| Tin | `forestry_tin` | Forestry: Community Edition `forestry` | Reefstone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Reefstone |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Reefstone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Reefstone |
 
@@ -2714,6 +2796,7 @@ Stones: Arid Sandstone `atmospheric_arid_sandstone`, Red Arid Sandstone `atmosph
 | Salt | `growthcraft_salt` | Growthcraft Community Edition `growthcraft` | every stone |
 | Rock Salt | `salt_rock_salt` | Salt `salt` | Arid Sandstone, Red Arid Sandstone |
 | Rock Salt | `primalmagick_rock_salt` | Primal Magick `primalmagick` | Arid Sandstone, Red Arid Sandstone |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Ivory Travertine, Peach Travertine, Persimmon Travertine, Saffron Travertine |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | every stone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Ivory Travertine, Peach Travertine, Persimmon Travertine, Saffron Travertine |
 
@@ -2805,6 +2888,8 @@ Stones: Ancient Sandstone `yungscavebiomes_ancient_sandstone`
 | Rock Salt | `salt_rock_salt` | Salt `salt` | Ancient Sandstone |
 | Rock Salt | `primalmagick_rock_salt` | Primal Magick `primalmagick` | Ancient Sandstone |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | Ancient Sandstone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Ancient Sandstone |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Ancient Sandstone |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Ancient Sandstone |
 
 **Darker Depths, requires `darkerdepths`** (Forge)
@@ -2936,6 +3021,8 @@ Stones: Darkslate `darkerdepths_darkslate`, Grimestone `darkerdepths_grimestone`
 | Aja | `roundabout_aja` | Roundabout: The JoJo Mod `roundabout` | Darkslate |
 | Dark Iron | `witcher_rpg_dark_iron` | Witcher (RPG Series Plus) `witcher_rpg` | Darkslate, Grimestone |
 | Silver | `witcher_rpg_silver` | Witcher (RPG Series Plus) `witcher_rpg` | every stone |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | every stone |
+| Titanium | `dungeons_and_combat_titanium` | Dungeons and Combat `dungeons_and_combat` | Darkslate, Aridrock |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Darkslate |
 
 **Nature's Spirit, requires `natures_spirit`** (Fabric and Forge)
@@ -3027,6 +3114,8 @@ Stones: Chert `natures_spirit_chert`, Travertine `natures_spirit_travertine`, Wh
 | Zinc | `bluepower_zinc` | Blue Power `bluepower` | Chert |
 | Salt | `growthcraft_salt` | Growthcraft Community Edition `growthcraft` | Travertine, White Chalk, Pink Sandstone |
 | Rock Salt | `primalmagick_rock_salt` | Primal Magick `primalmagick` | Travertine, White Chalk, Pink Sandstone |
+| Apatite | `forestry_apatite` | Forestry: Community Edition `forestry` | Chert, Travertine, White Chalk |
+| Silver | `dungeons_and_combat_silver` | Dungeons and Combat `dungeons_and_combat` | Chert |
 | Potassium | `psg_potassium` | Potassium 'n' Sulfur's Gunpowder `psg` | Travertine, White Chalk, Pink Sandstone |
 | Sulphur | `psg_sulphur` | Potassium 'n' Sulfur's Gunpowder `psg` | Travertine, White Chalk |
 
@@ -3239,7 +3328,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 4701 blocks takes **526 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 4805 blocks takes **539 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -3247,7 +3336,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `alexandrite` `allomancy_aluminum` `allomancy_cadmium` `allomancy_lead` `allomancy_silver` `allomancy_tin` `allomancy_zinc` `amethyst` `ametrine` `ammolite` `anglesite` `anthralite` `anthralite_deepslate` `antimony` `aquamarine` `aquarium` `arclight` `arcmetal` `armageddon_voiderite` `azure_silver` `banglum` `biggerreactors_uranium` `black_diamond` `black_opal` `blazing_quartz` `bluepower_amethyst` `bluepower_green_sapphire` `bluepower_ruby` `bluepower_sapphire` `bluepower_silver` `bluepower_teslatite` `bluepower_tungsten` `bluepower_zinc` `bno_aluminum` `bno_lead` `bno_silver` `bno_zinc` `boh_spinel` `bort` `brilliant` `bronze_tin` `buddycards_luminis` `butchery_sulfur` `carmot` `carnelian` `cgs_lead` `cgs_lead_deepslate` `cgs_sulfur` `cinnabar` `citrine` `clutter_silver` `coal` `copper` `createloveandwar_nether_sulphur` `createloveandwar_sulphur` `createloveandwar_sulphur_deepslate` `createloveandwar_tungsten` `createnuclear_lead` `createnuclear_nitrate` `createnuclear_thorium` `createnuclear_uranium` `cryorium` `dark` `darkblades_dark` `dawn_stone_biomeswevegone_dacite` `dawn_stone_biomeswevegone_white_dacite` `dawn_stone_blockus_marble` `dawn_stone_dripstone` `dawn_stone_embellishcraft_gneiss` `dawn_stone_embellishcraft_marble` `dawn_stone_granite` `dawn_stone_minecraft_calcite` `dawn_stone_regions_unexplored_mossy_stone` `dawn_stone_twigs_rhyolite` `dawn_stone_twigs_rhyolite_end` `dense_fluorite` `dense_lead` `dense_osmium` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `divinerpg_arlemite` `divinerpg_arlemite_deepslate` `divinerpg_bloodgem` `divinerpg_realmite` `divinerpg_realmite_deepslate` `divinerpg_rupee` `divinerpg_rupee_deepslate` `divinerpg_torridite` `dusk_stone_andesite` `dusk_stone_blockus_bluestone` `dusk_stone_blockus_viridite` `dusk_stone_born_in_chaos_v1_black_argillite` `dusk_stone_create_scoria` `dusk_stone_darkerdepths_darkslate` `dusk_stone_darkerdepths_darkslate_end` `dusk_stone_darkerdepths_grimestone` `dusk_stone_darkerdepths_grimestone_end` `dusk_stone_embellishcraft_basalt` `dusk_stone_forbidden_arcanus_darkstone` `dusk_stone_forbidden_arcanus_darkstone_mirrored` `dusk_stone_minecraft_blackstone` `dusk_stone_minecraft_blackstone_end` `dusk_stone_minecraft_smooth_basalt` `dusk_stone_promenade_asphalt` `dusk_stone_quark_shale` `dusk_stone_regions_unexplored_argillite` `dusk_stone_regions_unexplored_argillite_mirrored` `dusk_stone_regions_unexplored_mossy_stone` `dusk_stone_tfmg_lignite` `dusk_stone_tuff` `electrodynamics_aluminum` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `elementalcraft_inert_crystal` `embers_lead` `embers_silver` `emerald` `energized_tin` `epicpaladins_bloodstone` `epicpaladins_jade` `expandeddelight_salt` `experience` `fire_stone_andesite` `fire_stone_basalt_side` `fire_stone_basalt_top` `fire_stone_biomeswevegone_dacite` `fire_stone_biomeswevegone_white_dacite` `fire_stone_blackstone` `fire_stone_blackstone_top` `fire_stone_create_crimsite_0` `fire_stone_create_crimsite_1` `fire_stone_create_crimsite_2` `fire_stone_create_crimsite_3` `fire_stone_create_scorchia` `fire_stone_create_scoria` `fire_stone_darkerdepths_darkslate` `fire_stone_darkerdepths_darkslate_end` `fire_stone_embellishcraft_basalt` `fire_stone_minecraft_blackstone` `fire_stone_minecraft_blackstone_end` `fire_stone_minecraft_smooth_basalt` `fire_stone_regions_unexplored_mossy_stone` `fire_stone_tfmg_galena_0` `fire_stone_tfmg_galena_1` `fire_stone_tfmg_galena_2` `fire_stone_tfmg_galena_3` `fire_stone_tuff` `fire_stone_twigs_bloodstone` `fire_stone_twigs_rhyolite` `fire_stone_twigs_rhyolite_end` `fossil_amber` `galena` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `growthcraft_salt` `heart_crystal` `heliodor` `ice_stone_blockus_marble` `ice_stone_create_asurine_0` `ice_stone_create_asurine_1` `ice_stone_create_asurine_2` `ice_stone_create_asurine_3` `ice_stone_diorite` `ice_stone_dripstone` `ice_stone_embellishcraft_larvikite` `ice_stone_embellishcraft_marble` `ice_stone_embellishcraft_slate` `ice_stone_minecraft_calcite` `ice_stone_promenade_blunite` `ice_stone_regions_unexplored_mossy_stone` `ice_stone_twigs_schist` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `ie_aluminum` `ie_lead` `ie_nickel` `ie_silver` `ie_uranium` `inferium` `iolite` `iridium` `iron` `irons_spellbooks_mithril` `iter_rpg_magmanum` `iter_rpg_sanguarnet` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyanite` `kyber` `lapis` `lead` `leaf_stone_atmospheric_ivory_travertine` `leaf_stone_atmospheric_ivory_travertine_end` `leaf_stone_atmospheric_peach_travertine` `leaf_stone_atmospheric_peach_travertine_end` `leaf_stone_atmospheric_persimmon_travertine` `leaf_stone_atmospheric_persimmon_travertine_end` `leaf_stone_atmospheric_saffron_travertine` `leaf_stone_atmospheric_saffron_travertine_end` `leaf_stone_blockus_limestone` `leaf_stone_blockus_viridite` `leaf_stone_born_in_chaos_v1_black_argillite` `leaf_stone_create_limestone` `leaf_stone_create_veridium_0` `leaf_stone_create_veridium_1` `leaf_stone_create_veridium_2` `leaf_stone_create_veridium_3` `leaf_stone_darkerdepths_grimestone` `leaf_stone_darkerdepths_grimestone_end` `leaf_stone_meadow_limestone` `leaf_stone_natures_spirit_travertine` `leaf_stone_natures_spirit_white_chalk` `leaf_stone_promenade_asphalt` `leaf_stone_quark_limestone` `leaf_stone_quark_shale` `leaf_stone_regions_unexplored_argillite` `leaf_stone_regions_unexplored_argillite_mirrored` `leaf_stone_regions_unexplored_chalk` `leaf_stone_regions_unexplored_chalk_mirrored` `leaf_stone_regions_unexplored_mossy_stone` `leaf_stone_spawn_reefstone` `leaf_stone_tfmg_bauxite_0` `leaf_stone_tfmg_bauxite_1` `leaf_stone_tfmg_bauxite_2` `leaf_stone_tfmg_bauxite_3` `leaf_stone_tfmg_lignite` `leaf_stone_tuff` `legendary_monsters_enderitium` `lignite_coal` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_osmium` `mek_tin` `mek_uranium` `mi_bauxite` `mi_iridium` `mi_lead` `mi_nickel` `mi_tin` `midas_gold` `miningmaster_dive_aquamarine` `miningmaster_divine_beryl` `miningmaster_fire_ruby` `miningmaster_fire_ruby_deepslate` `miningmaster_haste_peridot` `miningmaster_haste_peridot_deepslate` `miningmaster_heart_rhodonite` `miningmaster_ice_sapphire` `miningmaster_ice_sapphire_deepslate` `miningmaster_kinetic_opal` `miningmaster_lucky_citrine` `miningmaster_lucky_citrine_deepslate` `miningmaster_power_pyrite` `miningmaster_spider_kunzite` `miningmaster_spirit_garnet` `miningmaster_unbreaking_iolite` `moldavite` `monazite` `moon_stone_biomeswevegone_dacite` `moon_stone_biomeswevegone_white_dacite` `moon_stone_blockus_bluestone` `moon_stone_diorite` `moon_stone_embellishcraft_gneiss` `moon_stone_embellishcraft_larvikite` `moon_stone_embellishcraft_slate` `moon_stone_forbidden_arcanus_darkstone` `moon_stone_forbidden_arcanus_darkstone_mirrored` `moon_stone_granite` `moon_stone_regions_unexplored_mossy_stone` `moon_stone_twigs_rhyolite` `moon_stone_twigs_rhyolite_end` `moon_stone_twigs_schist` `moonlight` `morkite` `mythril` `natural_quartz` `necoium` `nether_banglum` `nether_experience` `nether_gold` `nickel` `occultism_silver` `oreganized_lead` `oreganized_silver` `orichalcum` `osmium` `overworld_netherite_ore_ancient_debris` `overworld_netherite_ore_ancient_debris_top` `palladium` `peridot` `plasteel` `platinum` `power_crystal` `primalmagick_quartz` `primalmagick_rock_salt` `projectred_exploration_electrotine` `projectred_exploration_peridot` `projectred_exploration_ruby` `projectred_exploration_sapphire` `projectred_exploration_silver` `projectred_exploration_tin` `prometheum` `prosperity` `psg_nether_sulphur` `psg_potassium` `psg_sulphur` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `rose_quartz` `roundabout_aja` `rubinated_nether_nether_ruby` `ruby` `runite` `sal_ammoniac` `salt` `salt_rock_salt` `salt_rock_salt_alt1` `samurai_dynasty_aquamarine` `samurai_dynasty_jade` `samurai_dynasty_onyx` `samurai_dynasty_ruby` `samurai_dynasty_silver` `sapphire` `scguns_nether_sulfur` `scguns_sulfur` `scguns_sulfur_deepslate` `sgjourney_naquadah` `sgjourney_trinium` `sheldonite` `shiny_stone_blockus_marble` `shiny_stone_dripstone` `shiny_stone_embellishcraft_gneiss` `shiny_stone_embellishcraft_marble` `shiny_stone_embellishcraft_slate` `shiny_stone_granite` `shiny_stone_minecraft_calcite` `shiny_stone_regions_unexplored_mossy_stone` `shiny_stone_twigs_schist` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `soulstone` `soulsweapons_moonstone` `soulsweapons_verglas` `sphalerite` `starrite` `stormyx` `sullysmod_jade` `sun_stone_andesite` `sun_stone_biomeswevegone_dacite` `sun_stone_biomeswevegone_white_dacite` `sun_stone_create_ochrum_0` `sun_stone_create_ochrum_1` `sun_stone_create_ochrum_2` `sun_stone_create_ochrum_3` `sun_stone_create_scoria` `sun_stone_darkerdepths_darkslate` `sun_stone_darkerdepths_darkslate_end` `sun_stone_embellishcraft_basalt` `sun_stone_minecraft_blackstone` `sun_stone_minecraft_blackstone_end` `sun_stone_minecraft_smooth_basalt` `sun_stone_regions_unexplored_mossy_stone` `sun_stone_tuff` `sun_stone_twigs_rhyolite` `sun_stone_twigs_rhyolite_end` `superbwarfare_galena` `superbwarfare_scheelite` `superbwarfare_silver` `survival_instinct_steellium` `survival_instinct_sulfur` `tankdefenses_aluminum` `tankdefenses_titanium` `tconstruct_cobalt` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `terramity_daemonium` `terramity_dimlite` `terramity_iridium` `terramity_onyx` `terramity_ruby` `terramity_sapphire` `terramity_topaz` `the_deep_void_bismuth` `the_deep_void_lavendite` `the_deep_void_onyx` `the_deep_void_sulfur` `the_deep_void_voidrium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `thunder_stone_blockus_bluestone` `thunder_stone_create_ochrum_0` `thunder_stone_create_ochrum_1` `thunder_stone_create_ochrum_2` `thunder_stone_create_ochrum_3` `thunder_stone_diorite` `thunder_stone_embellishcraft_gneiss` `thunder_stone_embellishcraft_larvikite` `thunder_stone_embellishcraft_slate` `thunder_stone_granite` `thunder_stone_regions_unexplored_mossy_stone` `thunder_stone_tfmg_galena_0` `thunder_stone_tfmg_galena_1` `thunder_stone_tfmg_galena_2` `thunder_stone_tfmg_galena_3` `thunder_stone_twigs_schist` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `tungsten` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `uranium` `valoria_amber` `valoria_amber_alt1` `valoria_cobalt` `valoria_ruby` `valoria_sapphire` `vehement_coal` `voidmetal` `water_stone_atmospheric_ivory_travertine` `water_stone_atmospheric_ivory_travertine_end` `water_stone_atmospheric_peach_travertine` `water_stone_atmospheric_peach_travertine_end` `water_stone_atmospheric_persimmon_travertine` `water_stone_atmospheric_persimmon_travertine_end` `water_stone_atmospheric_saffron_travertine` `water_stone_atmospheric_saffron_travertine_end` `water_stone_blockus_limestone` `water_stone_blockus_marble` `water_stone_create_asurine_0` `water_stone_create_asurine_1` `water_stone_create_asurine_2` `water_stone_create_asurine_3` `water_stone_create_limestone` `water_stone_dripstone` `water_stone_embellishcraft_marble` `water_stone_meadow_limestone` `water_stone_minecraft_calcite` `water_stone_natures_spirit_travertine` `water_stone_natures_spirit_white_chalk` `water_stone_promenade_blunite` `water_stone_quark_limestone` `water_stone_regions_unexplored_chalk` `water_stone_regions_unexplored_chalk_mirrored` `water_stone_regions_unexplored_mossy_stone` `water_stone_spawn_reefstone` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `witcher_rpg_dark_iron` `witcher_rpg_nether_dark_iron` `witcher_rpg_silver` `witcher_rpg_silver_deepslate` `yellorite` `zinc`
+`adamantite` `alexandrite` `allomancy_aluminum` `allomancy_cadmium` `allomancy_lead` `allomancy_silver` `allomancy_tin` `allomancy_zinc` `amethyst` `ametrine` `ammolite` `anglesite` `anthralite` `anthralite_deepslate` `antimony` `aquamarine` `aquarium` `arclight` `arcmetal` `armageddon_voiderite` `azure_silver` `banglum` `biggerreactors_uranium` `black_diamond` `black_opal` `blazing_quartz` `bluepower_amethyst` `bluepower_green_sapphire` `bluepower_ruby` `bluepower_sapphire` `bluepower_silver` `bluepower_teslatite` `bluepower_tungsten` `bluepower_zinc` `bno_aluminum` `bno_lead` `bno_silver` `bno_zinc` `boh_spinel` `bort` `brilliant` `bronze_tin` `buddycards_luminis` `butchery_sulfur` `carmot` `carnelian` `cgs_lead` `cgs_lead_deepslate` `cgs_sulfur` `cinnabar` `citrine` `clutter_silver` `coal` `copper` `createloveandwar_nether_sulphur` `createloveandwar_sulphur` `createloveandwar_sulphur_deepslate` `createloveandwar_tungsten` `createnuclear_lead` `createnuclear_nitrate` `createnuclear_thorium` `createnuclear_uranium` `cryorium` `dark` `darkblades_dark` `dawn_stone_biomeswevegone_dacite` `dawn_stone_biomeswevegone_white_dacite` `dawn_stone_blockus_marble` `dawn_stone_dripstone` `dawn_stone_embellishcraft_gneiss` `dawn_stone_embellishcraft_marble` `dawn_stone_granite` `dawn_stone_minecraft_calcite` `dawn_stone_regions_unexplored_mossy_stone` `dawn_stone_twigs_rhyolite` `dawn_stone_twigs_rhyolite_end` `deepresonance_nether_resonating` `deepresonance_resonating` `dense_fluorite` `dense_lead` `dense_osmium` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `divinerpg_arlemite` `divinerpg_arlemite_deepslate` `divinerpg_bloodgem` `divinerpg_realmite` `divinerpg_realmite_deepslate` `divinerpg_rupee` `divinerpg_rupee_deepslate` `divinerpg_torridite` `dungeons_and_combat_ebony` `dungeons_and_combat_igneous` `dungeons_and_combat_silver` `dungeons_and_combat_titanium` `dusk_stone_andesite` `dusk_stone_blockus_bluestone` `dusk_stone_blockus_viridite` `dusk_stone_born_in_chaos_v1_black_argillite` `dusk_stone_create_scoria` `dusk_stone_darkerdepths_darkslate` `dusk_stone_darkerdepths_darkslate_end` `dusk_stone_darkerdepths_grimestone` `dusk_stone_darkerdepths_grimestone_end` `dusk_stone_embellishcraft_basalt` `dusk_stone_forbidden_arcanus_darkstone` `dusk_stone_forbidden_arcanus_darkstone_mirrored` `dusk_stone_minecraft_blackstone` `dusk_stone_minecraft_blackstone_end` `dusk_stone_minecraft_smooth_basalt` `dusk_stone_promenade_asphalt` `dusk_stone_quark_shale` `dusk_stone_regions_unexplored_argillite` `dusk_stone_regions_unexplored_argillite_mirrored` `dusk_stone_regions_unexplored_mossy_stone` `dusk_stone_tfmg_lignite` `dusk_stone_tuff` `electrodynamics_aluminum` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `elementalcraft_inert_crystal` `embers_lead` `embers_silver` `emerald` `energized_tin` `epicpaladins_bloodstone` `epicpaladins_jade` `evolvedmekanism_nether_fluorite` `evolvedmekanism_nether_lead` `evolvedmekanism_nether_osmium` `evolvedmekanism_nether_tin` `evolvedmekanism_nether_uranium` `expandeddelight_salt` `experience` `fire_stone_andesite` `fire_stone_basalt_side` `fire_stone_basalt_top` `fire_stone_biomeswevegone_dacite` `fire_stone_biomeswevegone_white_dacite` `fire_stone_blackstone` `fire_stone_blackstone_top` `fire_stone_create_crimsite_0` `fire_stone_create_crimsite_1` `fire_stone_create_crimsite_2` `fire_stone_create_crimsite_3` `fire_stone_create_scorchia` `fire_stone_create_scoria` `fire_stone_darkerdepths_darkslate` `fire_stone_darkerdepths_darkslate_end` `fire_stone_embellishcraft_basalt` `fire_stone_minecraft_blackstone` `fire_stone_minecraft_blackstone_end` `fire_stone_minecraft_smooth_basalt` `fire_stone_regions_unexplored_mossy_stone` `fire_stone_tfmg_galena_0` `fire_stone_tfmg_galena_1` `fire_stone_tfmg_galena_2` `fire_stone_tfmg_galena_3` `fire_stone_tuff` `fire_stone_twigs_bloodstone` `fire_stone_twigs_rhyolite` `fire_stone_twigs_rhyolite_end` `forestry_apatite` `forestry_tin` `fossil_amber` `galena` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `growthcraft_salt` `heart_crystal` `heliodor` `ice_stone_blockus_marble` `ice_stone_create_asurine_0` `ice_stone_create_asurine_1` `ice_stone_create_asurine_2` `ice_stone_create_asurine_3` `ice_stone_diorite` `ice_stone_dripstone` `ice_stone_embellishcraft_larvikite` `ice_stone_embellishcraft_marble` `ice_stone_embellishcraft_slate` `ice_stone_minecraft_calcite` `ice_stone_promenade_blunite` `ice_stone_regions_unexplored_mossy_stone` `ice_stone_twigs_schist` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `ie_aluminum` `ie_lead` `ie_nickel` `ie_silver` `ie_uranium` `inferium` `iolite` `iridium` `iron` `irons_spellbooks_mithril` `iter_rpg_magmanum` `iter_rpg_sanguarnet` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyanite` `kyber` `lapis` `lead` `leaf_stone_atmospheric_ivory_travertine` `leaf_stone_atmospheric_ivory_travertine_end` `leaf_stone_atmospheric_peach_travertine` `leaf_stone_atmospheric_peach_travertine_end` `leaf_stone_atmospheric_persimmon_travertine` `leaf_stone_atmospheric_persimmon_travertine_end` `leaf_stone_atmospheric_saffron_travertine` `leaf_stone_atmospheric_saffron_travertine_end` `leaf_stone_blockus_limestone` `leaf_stone_blockus_viridite` `leaf_stone_born_in_chaos_v1_black_argillite` `leaf_stone_create_limestone` `leaf_stone_create_veridium_0` `leaf_stone_create_veridium_1` `leaf_stone_create_veridium_2` `leaf_stone_create_veridium_3` `leaf_stone_darkerdepths_grimestone` `leaf_stone_darkerdepths_grimestone_end` `leaf_stone_meadow_limestone` `leaf_stone_natures_spirit_travertine` `leaf_stone_natures_spirit_white_chalk` `leaf_stone_promenade_asphalt` `leaf_stone_quark_limestone` `leaf_stone_quark_shale` `leaf_stone_regions_unexplored_argillite` `leaf_stone_regions_unexplored_argillite_mirrored` `leaf_stone_regions_unexplored_chalk` `leaf_stone_regions_unexplored_chalk_mirrored` `leaf_stone_regions_unexplored_mossy_stone` `leaf_stone_spawn_reefstone` `leaf_stone_tfmg_bauxite_0` `leaf_stone_tfmg_bauxite_1` `leaf_stone_tfmg_bauxite_2` `leaf_stone_tfmg_bauxite_3` `leaf_stone_tfmg_lignite` `leaf_stone_tuff` `legendary_monsters_enderitium` `lignite_coal` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_osmium` `mek_tin` `mek_uranium` `mi_bauxite` `mi_iridium` `mi_lead` `mi_nickel` `mi_tin` `midas_gold` `miningmaster_dive_aquamarine` `miningmaster_divine_beryl` `miningmaster_fire_ruby` `miningmaster_fire_ruby_deepslate` `miningmaster_haste_peridot` `miningmaster_haste_peridot_deepslate` `miningmaster_heart_rhodonite` `miningmaster_ice_sapphire` `miningmaster_ice_sapphire_deepslate` `miningmaster_kinetic_opal` `miningmaster_lucky_citrine` `miningmaster_lucky_citrine_deepslate` `miningmaster_power_pyrite` `miningmaster_spider_kunzite` `miningmaster_spirit_garnet` `miningmaster_unbreaking_iolite` `moldavite` `monazite` `moon_stone_biomeswevegone_dacite` `moon_stone_biomeswevegone_white_dacite` `moon_stone_blockus_bluestone` `moon_stone_diorite` `moon_stone_embellishcraft_gneiss` `moon_stone_embellishcraft_larvikite` `moon_stone_embellishcraft_slate` `moon_stone_forbidden_arcanus_darkstone` `moon_stone_forbidden_arcanus_darkstone_mirrored` `moon_stone_granite` `moon_stone_regions_unexplored_mossy_stone` `moon_stone_twigs_rhyolite` `moon_stone_twigs_rhyolite_end` `moon_stone_twigs_schist` `moonlight` `morkite` `mythril` `natural_quartz` `necoium` `nether_banglum` `nether_experience` `nether_gold` `nickel` `occultism_silver` `oreganized_lead` `oreganized_silver` `orichalcum` `osmium` `overworld_netherite_ore_ancient_debris` `overworld_netherite_ore_ancient_debris_top` `palladium` `peridot` `plasteel` `platinum` `power_crystal` `primalmagick_quartz` `primalmagick_rock_salt` `projectred_exploration_electrotine` `projectred_exploration_peridot` `projectred_exploration_ruby` `projectred_exploration_sapphire` `projectred_exploration_silver` `projectred_exploration_tin` `prometheum` `prosperity` `psg_nether_sulphur` `psg_potassium` `psg_sulphur` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `rose_quartz` `roundabout_aja` `rubinated_nether_nether_ruby` `ruby` `runite` `sal_ammoniac` `salt` `salt_rock_salt` `salt_rock_salt_alt1` `samurai_dynasty_aquamarine` `samurai_dynasty_jade` `samurai_dynasty_onyx` `samurai_dynasty_ruby` `samurai_dynasty_silver` `sapphire` `scguns_nether_sulfur` `scguns_sulfur` `scguns_sulfur_deepslate` `sgjourney_naquadah` `sgjourney_trinium` `sheldonite` `shiny_stone_blockus_marble` `shiny_stone_dripstone` `shiny_stone_embellishcraft_gneiss` `shiny_stone_embellishcraft_marble` `shiny_stone_embellishcraft_slate` `shiny_stone_granite` `shiny_stone_minecraft_calcite` `shiny_stone_regions_unexplored_mossy_stone` `shiny_stone_twigs_schist` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `soulstone` `soulsweapons_moonstone` `soulsweapons_verglas` `sphalerite` `starrite` `stormyx` `sullysmod_jade` `sun_stone_andesite` `sun_stone_biomeswevegone_dacite` `sun_stone_biomeswevegone_white_dacite` `sun_stone_create_ochrum_0` `sun_stone_create_ochrum_1` `sun_stone_create_ochrum_2` `sun_stone_create_ochrum_3` `sun_stone_create_scoria` `sun_stone_darkerdepths_darkslate` `sun_stone_darkerdepths_darkslate_end` `sun_stone_embellishcraft_basalt` `sun_stone_minecraft_blackstone` `sun_stone_minecraft_blackstone_end` `sun_stone_minecraft_smooth_basalt` `sun_stone_regions_unexplored_mossy_stone` `sun_stone_tuff` `sun_stone_twigs_rhyolite` `sun_stone_twigs_rhyolite_end` `superbwarfare_galena` `superbwarfare_scheelite` `superbwarfare_silver` `survival_instinct_steellium` `survival_instinct_sulfur` `tankdefenses_aluminum` `tankdefenses_titanium` `tconstruct_cobalt` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `terramity_daemonium` `terramity_dimlite` `terramity_iridium` `terramity_onyx` `terramity_ruby` `terramity_sapphire` `terramity_topaz` `the_deep_void_bismuth` `the_deep_void_lavendite` `the_deep_void_onyx` `the_deep_void_sulfur` `the_deep_void_voidrium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `thunder_stone_blockus_bluestone` `thunder_stone_create_ochrum_0` `thunder_stone_create_ochrum_1` `thunder_stone_create_ochrum_2` `thunder_stone_create_ochrum_3` `thunder_stone_diorite` `thunder_stone_embellishcraft_gneiss` `thunder_stone_embellishcraft_larvikite` `thunder_stone_embellishcraft_slate` `thunder_stone_granite` `thunder_stone_regions_unexplored_mossy_stone` `thunder_stone_tfmg_galena_0` `thunder_stone_tfmg_galena_1` `thunder_stone_tfmg_galena_2` `thunder_stone_tfmg_galena_3` `thunder_stone_twigs_schist` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `tungsten` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `uranium` `valoria_amber` `valoria_amber_alt1` `valoria_cobalt` `valoria_ruby` `valoria_sapphire` `vehement_coal` `voidmetal` `water_stone_atmospheric_ivory_travertine` `water_stone_atmospheric_ivory_travertine_end` `water_stone_atmospheric_peach_travertine` `water_stone_atmospheric_peach_travertine_end` `water_stone_atmospheric_persimmon_travertine` `water_stone_atmospheric_persimmon_travertine_end` `water_stone_atmospheric_saffron_travertine` `water_stone_atmospheric_saffron_travertine_end` `water_stone_blockus_limestone` `water_stone_blockus_marble` `water_stone_create_asurine_0` `water_stone_create_asurine_1` `water_stone_create_asurine_2` `water_stone_create_asurine_3` `water_stone_create_limestone` `water_stone_dripstone` `water_stone_embellishcraft_marble` `water_stone_meadow_limestone` `water_stone_minecraft_calcite` `water_stone_natures_spirit_travertine` `water_stone_natures_spirit_white_chalk` `water_stone_promenade_blunite` `water_stone_quark_limestone` `water_stone_regions_unexplored_chalk` `water_stone_regions_unexplored_chalk_mirrored` `water_stone_regions_unexplored_mossy_stone` `water_stone_spawn_reefstone` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `witcher_rpg_dark_iron` `witcher_rpg_nether_dark_iron` `witcher_rpg_silver` `witcher_rpg_silver_deepslate` `yellorite` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its
@@ -3398,6 +3487,10 @@ is theirs and is used under the licence shown:
 | [Primal Magick](https://modrinth.com/mod/primal-magick) | daedalus4096 | MIT |
 | [Marium's Soulslike Weaponry](https://modrinth.com/mod/mariums-soulslike-weaponry) | mariumbacchus | CC0-1.0 |
 | [Witcher (RPG Series Plus)](https://modrinth.com/mod/witcher-rpg-class) | Fichte | All Rights Reserved, used with permission |
+| [Deep Resonance](https://modrinth.com/mod/deep-resonance) | McJty | MIT |
+| [Forestry: Community Edition](https://modrinth.com/mod/forestry-community-edition) | SirSengir and the Forestry team, thedarkcolour | LGPL-3.0 |
+| [Evolved Mekanism](https://modrinth.com/mod/evolved-mekanism) | iglee42 | MIT |
+| [Dungeons and Combat](https://modrinth.com/mod/dungeons-and-combat) | Tohirogosu | All Rights Reserved, used with permission |
 | [Potassium 'n' Sulfur's Gunpowder](https://modrinth.com/mod/potassium-sulfur-gunpowder-psg) | Alessandra | All Rights Reserved, used with permission |
 | [Legendary Monsters](https://modrinth.com/mod/legendary-monsters) | Miauczel | All Rights Reserved, used with permission |
 <!-- END GENERATED credits -->

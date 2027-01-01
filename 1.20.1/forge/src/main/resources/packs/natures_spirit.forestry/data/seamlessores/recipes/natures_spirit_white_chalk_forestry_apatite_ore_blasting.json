@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.5,
+  "ingredient": [
+    {
+      "item": "seamlessores:natures_spirit_white_chalk_forestry_apatite_ore"
+    }
+  ],
+  "result": "forestry:apatite"
+}

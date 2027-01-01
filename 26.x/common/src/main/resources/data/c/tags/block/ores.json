@@ -257,6 +257,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_denseores_ancient_nether_ore",
       "required": false
     },
@@ -488,6 +492,10 @@
     },
     {
       "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_deepresonance_resonating_nether_ore",
       "required": false
     },
     {
@@ -761,6 +769,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_bluestone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_bluestone_denseores_dense_copper_ore",
       "required": false
     },
@@ -965,6 +977,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_marble_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_marble_denseores_dense_copper_ore",
       "required": false
     },
@@ -1122,6 +1138,10 @@
     },
     {
       "id": "seamlessores:calcite_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -1437,6 +1457,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_denseores_ancient_nether_ore",
       "required": false
     },
@@ -1518,6 +1542,10 @@
     },
     {
       "id": "seamlessores:create_scoria_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_deepresonance_resonating_nether_ore",
       "required": false
     },
     {
@@ -1736,6 +1764,10 @@
     "seamlessores:diorite_copper_ore",
     {
       "id": "seamlessores:diorite_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -2101,6 +2133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_iron_ore",
       "required": false
     },
@@ -2204,6 +2240,10 @@
     },
     {
       "id": "seamlessores:granite_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -3153,6 +3193,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_denseores_dense_copper_ore",
       "required": false
     },
@@ -3717,6 +3761,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_denseores_ancient_nether_ore",
       "required": false
     },
@@ -4206,6 +4254,10 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_deepresonance_resonating_ore",
       "required": false
     },
     {

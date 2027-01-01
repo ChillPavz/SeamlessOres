@@ -293,6 +293,10 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
 DarkBlades by GamerPotion, All Rights Reserved, used with permission: https://modrinth.com/mod/darkblades
   assets/seamlessores/textures/block/darkblades_dark_overlay.png
 
+Deep Resonance by McJty, MIT: https://modrinth.com/mod/deep-resonance
+  assets/seamlessores/textures/block/deepresonance_nether_resonating_overlay.png
+  assets/seamlessores/textures/block/deepresonance_resonating_overlay.png
+
 Dense Mekanism, MIT:
   assets/seamlessores/textures/block/dense_fluorite_overlay.png
   assets/seamlessores/textures/block/dense_lead_overlay.png
@@ -362,12 +366,23 @@ Epic Paladins by epicpaladinssareus, VeroxUniverse, continued by Bandit-Bytes, L
 EvilCraft by rubensworks, CC BY 4.0 (art):
   assets/seamlessores/textures/block/dark_overlay.png
 
+Evolved Mekanism by iglee42, MIT: https://modrinth.com/mod/evolved-mekanism
+  assets/seamlessores/textures/block/evolvedmekanism_nether_fluorite_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_lead_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_osmium_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_tin_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_uranium_overlay.png
+
 Expanded Delight by ianm1647, MIT:
   assets/seamlessores/textures/block/expandeddelight_salt_overlay.png
 
 Extreme Reactors by ZeroNoRyouki, MIT:
   assets/seamlessores/textures/block/anglesite_overlay.png
   assets/seamlessores/textures/block/yellorite_overlay.png
+
+Forestry: Community Edition by SirSengir and the Forestry team, thedarkcolour, LGPL-3.0: https://modrinth.com/mod/forestry-community-edition
+  assets/seamlessores/textures/block/forestry_apatite_overlay.png
+  assets/seamlessores/textures/block/forestry_tin_overlay.png
 
 Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_amethyst_overlay.png

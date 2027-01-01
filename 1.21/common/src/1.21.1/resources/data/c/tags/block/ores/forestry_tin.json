@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_forestry_tin_ore",
+      "required": false
+    }
+  ]
+}

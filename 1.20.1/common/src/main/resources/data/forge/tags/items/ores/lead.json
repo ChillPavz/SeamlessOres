@@ -421,7 +421,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_bno_nether_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -537,6 +545,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_immersiveengineering_lead_ore",
       "required": false
     },
@@ -578,6 +590,10 @@
     },
     {
       "id": "seamlessores:create_scoria_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -666,6 +682,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -842,6 +862,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {

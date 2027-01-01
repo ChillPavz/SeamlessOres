@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": [
+    {
+      "item": "seamlessores:atmospheric_persimmon_travertine_forestry_apatite_ore"
+    }
+  ],
+  "result": "forestry:apatite"
+}

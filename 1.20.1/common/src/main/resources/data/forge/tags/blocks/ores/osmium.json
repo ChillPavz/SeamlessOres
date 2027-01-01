@@ -9,6 +9,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_mekanism_osmium_ore",
       "required": false
     },

@@ -520,6 +520,18 @@
       "id": "seamlessores:granite_witcher_rpg_silver_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_forestry_tin_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -902,6 +914,14 @@
     },
     {
       "id": "seamlessores:diorite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_forestry_apatite_ore",
       "required": false
     },
     "seamlessores:andesite_coal_ore",
@@ -2150,6 +2170,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_psg_nether_sulphur_ore",
       "required": false
     },
@@ -2285,6 +2329,30 @@
     },
     {
       "id": "seamlessores:blackstone_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_uranium_ore",
       "required": false
     },
     {
@@ -3504,6 +3572,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_psg_potassium_ore",
       "required": false
     },
@@ -3665,6 +3741,14 @@
     },
     {
       "id": "seamlessores:create_scorchia_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -4128,6 +4212,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_psg_sulphur_ore",
       "required": false
     },
@@ -4421,6 +4513,10 @@
     },
     {
       "id": "seamlessores:calcite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -4877,6 +4973,14 @@
     },
     {
       "id": "seamlessores:smooth_basalt_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -5916,6 +6020,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_psg_sulphur_ore",
       "required": false
     },
@@ -6404,6 +6516,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_nether_gold_ore",
       "required": false
     },
@@ -6577,6 +6693,14 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -7396,6 +7520,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_iron_ore",
       "required": false
     },
@@ -7513,6 +7641,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_marble_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_forestry_apatite_ore",
       "required": false
     },
     {
@@ -7888,6 +8020,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_iron_ore",
       "required": false
     },
@@ -8085,6 +8229,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_forestry_apatite_ore",
       "required": false
     },
     {
@@ -8440,6 +8588,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_psg_potassium_ore",
       "required": false
     },
@@ -8609,6 +8765,10 @@
     },
     {
       "id": "seamlessores:quark_jasper_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_forestry_apatite_ore",
       "required": false
     },
     {
@@ -8884,6 +9044,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:nomansland_siltstone_coal_ore",
       "required": false
     },
@@ -9141,6 +9305,10 @@
     },
     {
       "id": "seamlessores:nomansland_siltstone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_forestry_apatite_ore",
       "required": false
     },
     {
@@ -9572,6 +9740,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },
@@ -9905,6 +10077,14 @@
     },
     {
       "id": "seamlessores:meadow_limestone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_forestry_tin_ore",
       "required": false
     },
     {
@@ -10317,6 +10497,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_forestry_apatite_ore",
       "required": false
     },
     {
@@ -10777,6 +10961,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_chalk_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_forestry_apatite_ore",
       "required": false
     },
     {
@@ -11368,6 +11556,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_coal_ore",
       "required": false
     },
@@ -11701,6 +11897,14 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_forestry_tin_ore",
       "required": false
     },
     {
@@ -12860,6 +13064,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_ivory_travertine_psg_potassium_ore",
       "required": false
     },
@@ -13017,6 +13225,10 @@
     },
     {
       "id": "seamlessores:atmospheric_peach_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_forestry_apatite_ore",
       "required": false
     },
     {
@@ -13180,6 +13392,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_persimmon_travertine_psg_potassium_ore",
       "required": false
     },
@@ -13337,6 +13553,10 @@
     },
     {
       "id": "seamlessores:atmospheric_saffron_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_forestry_apatite_ore",
       "required": false
     },
     {
@@ -14608,6 +14828,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_chert_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_coal_ore",
       "required": false
     },
@@ -14808,6 +15032,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_psg_potassium_ore",
       "required": false
     },
@@ -14997,6 +15225,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_forestry_apatite_ore",
       "required": false
     },
     {

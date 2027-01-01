@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.5,
+  "ingredient": [
+    {
+      "item": "seamlessores:create_limestone_forestry_tin_ore"
+    }
+  ],
+  "result": "forestry:ingot_tin"
+}

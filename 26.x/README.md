@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**1156 blocks** in the `seamlessores` namespace.
+**1169 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -423,18 +423,30 @@ touching ore of the same type across different host stones.
 | Quartz | `granite_primalmagick_quartz_ore` |   |
 | Rock Salt |   | `dripstone_primalmagick_rock_salt_ore` |
 
+**Deep Resonance, Overworld, requires `deepresonance`**
+
+| | granite | diorite |
+|---|---|---|
+| Resonating | `granite_deepresonance_resonating_ore` | `diorite_deepresonance_resonating_ore` |
+
+**Deep Resonance, Nether, requires `deepresonance`**
+
+| | basalt | blackstone |
+|---|---|---|
+| Nether Resonating | `basalt_deepresonance_resonating_nether_ore` | `blackstone_deepresonance_resonating_nether_ore` |
+
 A variant is registered only when the mod that owns its ore is installed, so how many of
 these (in the game's own rock) you can actually see depends on which mods have a build for
 your loader at your Minecraft version:
 
 | Minecraft | Loader | Blocks | Supported mods available here |
 |---|---|---|---|
-| 26.1 to 26.1.2 | Fabric | 185 | BetterNether, Bronze, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Metals, RFTools Base, SimpleOres, Stellaris, Tech Reborn, The Lead Age, The Silver Age |
-| 26.1 to 26.1.2 | NeoForge | 257 | Allomancy, Bronze, Butchery, DarkBlades, Dense Ores, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Growthcraft Community Edition, Ice and Fire, Mystical Agriculture, Occultism, Powah, Primal Magick, RFTools Base, Railcraft Reborn, Silent Gear, Silent's Gems, SimpleOres, Stellaris, The Lead Age, The Silver Age, Theurgy, Treasure2, Werewolves: Become a Beast |
-| 26.2 | Fabric | 165 | BetterNether, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Upgrades, RFTools Base, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
-| 26.2 | NeoForge | 234 | Allomancy, DarkBlades, Dense Ores, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, RFTools Base, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
-| 26.3 | Fabric | 129 | BetterNether, Energized Power, Gems and Crystals, Mythic Upgrades, RFTools Base, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
-| 26.3 | NeoForge | 183 | Allomancy, BetterNether, DarkBlades, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Just Enough Guns, Mythic Upgrades, Occultism, Powah, RFTools Base, SimpleOres, The Lead Age, The Silver Age, Theurgy |
+| 26.1 to 26.1.2 | Fabric | 189 | BetterNether, Bronze, Create, Deep Resonance, Dense Ores, Energized Power, Gems and Crystals, Mythic Metals, RFTools Base, SimpleOres, Stellaris, Tech Reborn, The Lead Age, The Silver Age |
+| 26.1 to 26.1.2 | NeoForge | 261 | Allomancy, Bronze, Butchery, DarkBlades, Deep Resonance, Dense Ores, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Growthcraft Community Edition, Ice and Fire, Mystical Agriculture, Occultism, Powah, Primal Magick, RFTools Base, Railcraft Reborn, Silent Gear, Silent's Gems, SimpleOres, Stellaris, The Lead Age, The Silver Age, Theurgy, Treasure2, Werewolves: Become a Beast |
+| 26.2 | Fabric | 169 | BetterNether, Create, Deep Resonance, Dense Ores, Energized Power, Gems and Crystals, Mythic Upgrades, RFTools Base, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
+| 26.2 | NeoForge | 238 | Allomancy, DarkBlades, Deep Resonance, Dense Ores, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, RFTools Base, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
+| 26.3 | Fabric | 133 | BetterNether, Deep Resonance, Energized Power, Gems and Crystals, Mythic Upgrades, RFTools Base, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
+| 26.3 | NeoForge | 187 | Allomancy, BetterNether, DarkBlades, Deep Resonance, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Just Enough Guns, Mythic Upgrades, Occultism, Powah, RFTools Base, SimpleOres, The Lead Age, The Silver Age, Theurgy |
 | 26.4 | Fabric | 84 | Energized Power, Tech Reborn |
 | 26.4 | NeoForge | 87 | Allomancy, Energized Power, Mekanism |
 
@@ -470,7 +482,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**758 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**767 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, every 26.x version, both loaders)
 
@@ -587,6 +599,7 @@ Stones: Limestone `blockus_limestone`, Marble `blockus_marble`, Bluestone `block
 | Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Marble, Bluestone |
 | Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Bluestone |
 | Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Marble, Bluestone |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Marble, Bluestone |
 
 **Create, requires `create`** (Create Fly, Fabric, 26.1.2 and 26.2)
 
@@ -663,6 +676,8 @@ Stones: Asurine `create_asurine`, Crimsite `create_crimsite`, Limestone `create_
 | Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Crimsite |
 | Onyx | `simpleores_onyx` | SimpleOres `simpleores` | Scorchia, Scoria, Smooth Basalt |
 | Nether Dimensional Shard | `nether_dimensional_shard` | RFTools Base `rftoolsbase` | Scorchia, Scoria, Smooth Basalt |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Calcite |
+| Nether Resonating | `deepresonance_nether_resonating` | Deep Resonance `deepresonance` | Scorchia, Scoria, Smooth Basalt |
 
 **Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge, 26.1.2 to 26.3)
 
@@ -688,6 +703,7 @@ Stones: Darkstone `forbidden_arcanus_darkstone`
 | Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Darkstone |
 | Dark | `darkblades_dark` | DarkBlades `darkblades` | Darkstone |
 | Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Darkstone |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Darkstone |
 
 **Mythic Upgrades, requires `mythicupgrades`** (Fabric and NeoForge, 26.2 and 26.3)
 
@@ -835,6 +851,7 @@ Stones: Asphalt `promenade_asphalt`, Blunite `promenade_blunite`
 | Lead | `allomancy_lead` | Allomancy `allomancy` | Asphalt |
 | Silver | `allomancy_silver` | Allomancy `allomancy` | every stone |
 | Zinc | `allomancy_zinc` | Allomancy `allomancy` | Asphalt |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Blunite |
 
 **Wilder Wild, requires `wilderwild`** (Fabric 26.1.x to 26.3, NeoForge 26.2 and 26.3)
 
@@ -877,6 +894,7 @@ Stones: Gabbro `wilderwild_gabbro`
 | Aluminum | `allomancy_aluminum` | Allomancy `allomancy` | Gabbro |
 | Chromium | `allomancy_chromium` | Allomancy `allomancy` | Gabbro |
 | Silver | `allomancy_silver` | Allomancy `allomancy` | Gabbro |
+| Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Gabbro |
 
 **YUNG's Cave Biomes, requires `yungscavebiomes`** (Fabric and NeoForge, 26.1.x)
 
@@ -1013,7 +1031,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 1156 blocks takes **173 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 1169 blocks takes **175 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -1021,7 +1039,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `allomancy_aluminum` `allomancy_cadmium` `allomancy_chromium` `allomancy_lead` `allomancy_silver` `allomancy_tin` `allomancy_zinc` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `darkblades_dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `growthcraft_salt` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `primalmagick_quartz` `primalmagick_rock_salt` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
+`adamantite` `allomancy_aluminum` `allomancy_cadmium` `allomancy_chromium` `allomancy_lead` `allomancy_silver` `allomancy_tin` `allomancy_zinc` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `darkblades_dark` `deepresonance_nether_resonating` `deepresonance_resonating` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `growthcraft_salt` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `primalmagick_quartz` `primalmagick_rock_salt` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its
@@ -1144,6 +1162,7 @@ is theirs and is used under the licence shown:
 | [Allomancy](https://modrinth.com/mod/allomancy) | legobmw99 | GPL-3.0 |
 | [Growthcraft Community Edition](https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition) | Alatyami and the Growthcraft team | MPL-2.0, art CC BY-SA 4.0 |
 | [Primal Magick](https://modrinth.com/mod/primal-magick) | daedalus4096 | MIT |
+| [Deep Resonance](https://modrinth.com/mod/deep-resonance) | McJty | MIT |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.

@@ -115,6 +115,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_psg_nether_sulphur_ore",
       "required": false
     },
@@ -253,6 +277,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_psg_nether_sulphur_ore",
       "required": false
     },
@@ -382,6 +430,14 @@
     },
     {
       "id": "seamlessores:create_scorchia_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -517,6 +573,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_psg_nether_sulphur_ore",
       "required": false
     },
@@ -646,6 +710,14 @@
     },
     {
       "id": "seamlessores:smooth_basalt_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -818,6 +890,14 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {

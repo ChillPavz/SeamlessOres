@@ -293,7 +293,39 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_tconstruct_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_uranium_ore",
       "required": false
     },
     {
@@ -441,6 +473,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -486,6 +522,10 @@
     },
     {
       "id": "seamlessores:create_scoria_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -590,6 +630,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -846,6 +890,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_tconstruct_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {

@@ -37,6 +37,10 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
 DarkBlades by GamerPotion, All Rights Reserved, used with permission: https://modrinth.com/mod/darkblades
   assets/seamlessores/textures/block/darkblades_dark_overlay.png
 
+Deep Resonance by McJty, MIT: https://modrinth.com/mod/deep-resonance
+  assets/seamlessores/textures/block/deepresonance_nether_resonating_overlay.png
+  assets/seamlessores/textures/block/deepresonance_resonating_overlay.png
+
 Dense Mekanism, MIT:
   assets/seamlessores/textures/block/dense_fluorite_overlay.png
   assets/seamlessores/textures/block/dense_lead_overlay.png

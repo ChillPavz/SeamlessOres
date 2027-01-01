@@ -429,6 +429,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_evolvedmekanism_netherrack_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_cobblemon_nether_fire_stone_ore",
       "required": false
     },
@@ -438,6 +454,22 @@
     },
     {
       "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_evolvedmekanism_netherrack_uranium_ore",
       "required": false
     },
     {
@@ -661,6 +693,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -730,6 +766,10 @@
     },
     {
       "id": "seamlessores:create_scoria_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -882,6 +922,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {
@@ -1246,6 +1290,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_evolvedmekanism_netherrack_lead_ore",
       "required": false
     },
     {

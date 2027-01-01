@@ -20,6 +20,10 @@
       "id": "seamlessores:granite_rftoolsbase_dimensionalshard_overworld_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_deepresonance_resonating_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -38,6 +42,10 @@
     },
     {
       "id": "seamlessores:diorite_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_deepresonance_resonating_ore",
       "required": false
     },
     "seamlessores:andesite_coal_ore",
@@ -110,6 +118,10 @@
       "id": "seamlessores:basalt_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -122,6 +134,10 @@
     },
     {
       "id": "seamlessores:blackstone_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_deepresonance_resonating_nether_ore",
       "required": false
     },
     {
@@ -209,6 +225,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_marble_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_bluestone_iron_ore",
       "required": false
     },
@@ -230,6 +250,10 @@
     },
     {
       "id": "seamlessores:blockus_bluestone_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -305,6 +329,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_iron_ore",
       "required": false
     },
@@ -349,6 +377,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_copper_ore",
       "required": false
     },
@@ -378,6 +410,10 @@
     },
     {
       "id": "seamlessores:calcite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -425,6 +461,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
@@ -438,6 +478,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_deepresonance_resonating_ore",
       "required": false
     },
     {
@@ -625,6 +669,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_iron_ore",
       "required": false
     },
@@ -646,6 +694,10 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_deepresonance_resonating_ore",
       "required": false
     },
     {

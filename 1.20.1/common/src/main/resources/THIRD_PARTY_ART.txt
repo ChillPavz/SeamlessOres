@@ -279,6 +279,10 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
 DarkBlades by GamerPotion, All Rights Reserved, used with permission: https://modrinth.com/mod/darkblades
   assets/seamlessores/textures/block/darkblades_dark_overlay.png
 
+Deep Resonance by McJty, MIT: https://modrinth.com/mod/deep-resonance
+  assets/seamlessores/textures/block/deepresonance_nether_resonating_overlay.png
+  assets/seamlessores/textures/block/deepresonance_resonating_overlay.png
+
 Dense Mekanism, MIT:
   assets/seamlessores/textures/block/dense_fluorite_overlay.png
   assets/seamlessores/textures/block/dense_lead_overlay.png
@@ -309,6 +313,12 @@ DivineRPG by the DivineRPG team, Custom licence, ore textures used with written 
   assets/seamlessores/textures/block/divinerpg_rupee_deepslate_overlay.png
   assets/seamlessores/textures/block/divinerpg_rupee_overlay.png
   assets/seamlessores/textures/block/divinerpg_torridite_overlay.png
+
+Dungeons and Combat by Tohirogosu, All Rights Reserved, used with permission: https://modrinth.com/mod/dungeons-and-combat
+  assets/seamlessores/textures/block/dungeons_and_combat_ebony_overlay.png
+  assets/seamlessores/textures/block/dungeons_and_combat_igneous_overlay.png
+  assets/seamlessores/textures/block/dungeons_and_combat_silver_overlay.png
+  assets/seamlessores/textures/block/dungeons_and_combat_titanium_overlay.png
 
 Electrodynamics by Sebastian Siljuholtet Johansen (aurilisdev), skip999, Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page: https://www.curseforge.com/minecraft/mc-mods/electrodynamics
   https://www.curseforge.com/minecraft/mc-mods/electrodynamics
@@ -351,6 +361,13 @@ Epic Paladins by epicpaladinssareus, VeroxUniverse, continued by Bandit-Bytes, L
 EvilCraft by rubensworks, CC BY 4.0 (art):
   assets/seamlessores/textures/block/dark_overlay.png
 
+Evolved Mekanism by iglee42, MIT: https://modrinth.com/mod/evolved-mekanism
+  assets/seamlessores/textures/block/evolvedmekanism_nether_fluorite_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_lead_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_osmium_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_tin_overlay.png
+  assets/seamlessores/textures/block/evolvedmekanism_nether_uranium_overlay.png
+
 Exp Ores by TriQue, MIT:
   assets/seamlessores/textures/block/experience_overlay.png
   assets/seamlessores/textures/block/nether_experience_overlay.png
@@ -361,6 +378,10 @@ Expanded Delight by ianm1647, MIT:
 Extreme Reactors by ZeroNoRyouki, MIT:
   assets/seamlessores/textures/block/anglesite_overlay.png
   assets/seamlessores/textures/block/yellorite_overlay.png
+
+Forestry: Community Edition by SirSengir and the Forestry team, thedarkcolour, LGPL-3.0: https://modrinth.com/mod/forestry-community-edition
+  assets/seamlessores/textures/block/forestry_apatite_overlay.png
+  assets/seamlessores/textures/block/forestry_tin_overlay.png
 
 Fossils and Archeology: Revival by DDinoDan and the Fossils team, Code MIT, assets All Rights Reserved, used with permission: https://modrinth.com/mod/fossils-and-archeology-revival
   assets/seamlessores/textures/block/fossil_amber_overlay.png

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": [
+    {
+      "item": "seamlessores:create_limestone_forestry_apatite_ore"
+    }
+  ],
+  "result": "forestry:apatite"
+}

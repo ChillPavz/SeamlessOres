@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_dungeons_and_combat_ebony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_dungeons_and_combat_ebony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_dungeons_and_combat_ebony_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 2,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "seamlessores:blackstone_dungeons_and_combat_ebony_ore"
+  },
+  "result": "dungeons_and_combat:ebony_scrap"
+}

@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_deepresonance_resonating_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_deepresonance_resonating_nether_ore",
+      "required": false
+    }
+  ]
+}
