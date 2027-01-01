@@ -229,7 +229,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "armageddon_mod": pick("armageddon_mod", "1.20.1", "forge"),
             "hazennstuff": pick("hazennstuff", "1.20.1", "forge"),
             "overworldnetheriteoremodfabric": pick("overworldnetheriteoremodfabric", "1.20.1", "fabric"),
-            "hbm": pick("hbm", "1.20.1", "forge")}
+            "hbm": pick("hbm", "1.20.1", "forge"),
+            "irons_spellbooks": pick("irons_spellbooks", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -627,6 +628,9 @@ MODS = {
     "hbm": {"display": "HBM's Nuclear Tech: Continuum", "category": "hbm",
                        "licence": "GPL-3.0", "author": "HbMinecraft, TheOriginalGolem and contributors",
                        "link": "https://www.curseforge.com/minecraft/mc-mods/ntm-continuum"},
+    "irons_spellbooks": {"display": "Iron's Spells 'n Spellbooks", "category": "irons_spellbooks",
+                       "licence": "All Rights Reserved, used with permission", "author": "iron431",
+                       "link": "https://modrinth.com/mod/irons-spells-n-spellbooks"},
 }
 
 ORE_DEFS = [
@@ -1888,6 +1892,10 @@ ORE_DEFS = [
     {"name": "hbm_nether_plutonium", "overlay": "hbm_nether_plutonium", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_plutonium", "base": "netherrack",
      "mod": "hbm",
      "tiers": {"nether": "ore_nether_plutonium"}},
+    # --- Iron's Spells 'n Spellbooks (mod id irons_spellbooks, All Rights Reserved, used with permission): mithril, rare, below y -38, strength 20, 1200 ---
+    {"name": "irons_spellbooks_mithril", "overlay": "irons_spellbooks_mithril", "source": "mithril_ore", "base": "stone",
+     "mod": "irons_spellbooks",
+     "tiers": {"stone": "mithril_ore", "deepslate": "deepslate_mithril_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2087,6 +2095,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "hazennstuff": ('forge',),
     "overworldnetheriteoremodfabric": ('fabric',),
     "hbm": ('fabric', 'forge'),
+    "irons_spellbooks": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2230,6 +2239,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.irons_spellbooks": "Iron's Spells 'n Spellbooks",
         f"text.autoconfig.{MOD_ID}.category.hbm": "HBM's Nuclear Tech: Continuum",
         f"text.autoconfig.{MOD_ID}.category.overworldnetheritefabric": "Overworld Netherite Ore Fabric",
         f"text.autoconfig.{MOD_ID}.category.hazen_n_stuff": "Hazen 'N Stuff",
@@ -2310,6 +2320,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.ironsSpellbooks": "Iron's Spells 'n Spellbooks: variants",
+        f"text.autoconfig.{MOD_ID}.option.ironsSpellbooks.@Tooltip":
+            "Generate host-matched mithril ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.hbm": "HBM's Nuclear Tech: Continuum: variants",
         f"text.autoconfig.{MOD_ID}.option.hbm.@Tooltip":

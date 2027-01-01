@@ -1879,6 +1879,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of("basalt", "blackstone"))
             .withStrength(0.4F, 6.0F);
 
+    // --- Iron's Spells 'n Spellbooks (mod id irons_spellbooks, All Rights Reserved, used with permission): mithril, rare, below y -38, strength 20, 1200 ---
+    public static final OreType ISS_MITHRIL = ore(
+            "irons_spellbooks_mithril", "irons_spellbooks_mithril", null, "irons_spellbooks",
+            of("irons_spellbooks", "mithril_ore"), of("irons_spellbooks", "deepslate_mithril_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(20.0F, 1200.0F, 20.0F, 1200.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1965,7 +1972,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     ARM_VOIDERITE,
                     HNS_ZENALITE,
                     ONF_NETHERITE,
-                    HBM_URANIUM, HBM_THORIUM, HBM_TITANIUM, HBM_SULFUR, HBM_ALUMINIUM, HBM_FLUORITE, HBM_NITER, HBM_TUNGSTEN, HBM_LEAD, HBM_BERYLLIUM, HBM_RARE_EARTH, HBM_LIGNITE, HBM_ASBESTOS, HBM_CINNABAR, HBM_COBALT, HBM_IRON_CLUSTER, HBM_TITANIUM_CLUSTER, HBM_ALUMINIUM_CLUSTER, HBM_COPPER_CLUSTER, HBM_N_URANIUM, HBM_N_TUNGSTEN, HBM_N_SULFUR, HBM_N_PHOSPHORUS, HBM_N_COAL, HBM_N_COBALT, HBM_N_PLUTONIUM);
+                    HBM_URANIUM, HBM_THORIUM, HBM_TITANIUM, HBM_SULFUR, HBM_ALUMINIUM, HBM_FLUORITE, HBM_NITER, HBM_TUNGSTEN, HBM_LEAD, HBM_BERYLLIUM, HBM_RARE_EARTH, HBM_LIGNITE, HBM_ASBESTOS, HBM_CINNABAR, HBM_COBALT, HBM_IRON_CLUSTER, HBM_TITANIUM_CLUSTER, HBM_ALUMINIUM_CLUSTER, HBM_COPPER_CLUSTER, HBM_N_URANIUM, HBM_N_TUNGSTEN, HBM_N_SULFUR, HBM_N_PHOSPHORUS, HBM_N_COAL, HBM_N_COBALT, HBM_N_PLUTONIUM,
+                    ISS_MITHRIL);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
@@ -2063,6 +2071,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // Armageddon's voiderite (5). Cobblemon 1.5.2's ores
     // emit none at this version (its evolutionStoneOre helper takes no light level here).
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("irons_spellbooks_mithril", 9),
             Map.entry("hbm_nether_coal", 10),
             Map.entry("blazing_quartz", 6), Map.entry("dimensional_shard", 7), Map.entry("nether_dimensional_shard", 7),
             Map.entry("armageddon_voiderite", 5));

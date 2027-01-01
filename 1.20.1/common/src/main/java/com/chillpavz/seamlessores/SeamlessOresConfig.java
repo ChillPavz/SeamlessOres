@@ -376,6 +376,9 @@ public final class SeamlessOresConfig {
     /** Whether HBM's Nuclear Tech: Continuum variants generate. Pure restyle. */
     public static boolean hbm = true;
 
+    /** Whether Iron's Spells 'n Spellbooks variants generate. Pure restyle. */
+    public static boolean ironsSpellbooks = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -472,6 +475,7 @@ public final class SeamlessOresConfig {
             case "hazennstuff" -> hazenNStuff;
             case "overworldnetheriteoremodfabric" -> overworldNetheriteFabric;
             case "hbm" -> hbm;
+            case "irons_spellbooks" -> ironsSpellbooks;
             default -> true;
         };
     }
@@ -722,6 +726,7 @@ public final class SeamlessOresConfig {
         public boolean hazenNStuff = true;
         public boolean overworldNetheriteFabric = true;
         public boolean hbm = true;
+        public boolean ironsSpellbooks = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -840,6 +845,7 @@ public final class SeamlessOresConfig {
         hazenNStuff = values.hazenNStuff;
         overworldNetheriteFabric = values.overworldNetheriteFabric;
         hbm = values.hbm;
+        ironsSpellbooks = values.ironsSpellbooks;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

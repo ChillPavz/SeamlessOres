@@ -1122,6 +1122,13 @@
     "techreborn:deepslate_iridium_ore"
    ]
   },
+  "irons_spellbooks_mithril": {
+   "mod": "irons_spellbooks",
+   "forms": [
+    "irons_spellbooks:mithril_ore",
+    "irons_spellbooks:deepslate_mithril_ore"
+   ]
+  },
   "iter_rpg_magmanum": {
    "mod": "iter_rpg",
    "forms": [
@@ -9967,6 +9974,12 @@
     ],
     "rate": 5.21
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.31
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -11460,6 +11473,12 @@
      "1.20.1 fabric"
     ],
     "rate": 5.21
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -12955,6 +12974,12 @@
     ],
     "rate": 6.92
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -14448,6 +14473,12 @@
      "1.20.1 fabric"
     ],
     "rate": 4.51
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.27
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -16507,6 +16538,12 @@
     ],
     "rate": 4.37
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.35
+   },
    "iter_rpg_magmanum": {
     "where": [
      "1.20.1 forge"
@@ -18166,6 +18203,12 @@
     ],
     "rate": 4.92
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -19474,6 +19517,12 @@
     ],
     "rate": 0.36
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.76
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -20598,6 +20647,12 @@
     ],
     "rate": 22.26
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 107.28
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -21721,6 +21776,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.46
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.03
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -22857,6 +22918,12 @@
      "1.20.1 forge"
     ],
     "rate": 11.84
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.68
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -27136,6 +27203,12 @@
     ],
     "rate": 58.94
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 342.06
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -28265,6 +28338,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.07
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.14
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -29766,6 +29845,12 @@
     ],
     "rate": 3.07
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.14
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -31265,6 +31350,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.07
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.14
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -34309,6 +34400,12 @@
     ],
     "rate": 0.64
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.78
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -35796,6 +35893,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.05
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -37290,6 +37393,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.93
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.31
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -38949,6 +39058,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.58
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.28
    },
    "iter_rpg_magmanum": {
     "where": [
@@ -51399,6 +51514,12 @@
     ],
     "rate": 0.28
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.38
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -52583,6 +52704,12 @@
     ],
     "rate": 0.28
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.38
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -53766,6 +53893,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.28
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.38
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -55374,6 +55507,12 @@
     ],
     "rate": 15.55
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.98
+   },
    "iter_rpg_sanguarnet": {
     "where": [
      "1.20.1 forge"
@@ -56836,6 +56975,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.42
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.72
    },
    "iter_rpg_sanguarnet": {
     "where": [
@@ -59282,6 +59427,12 @@
      "1.20.1 fabric"
     ],
     "rate": 9.89
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.22
    },
    "iter_rpg_sanguarnet": {
     "where": [

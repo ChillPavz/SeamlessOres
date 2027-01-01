@@ -1213,6 +1213,13 @@
     "techreborn:deepslate_iridium_ore"
    ]
   },
+  "irons_spellbooks_mithril": {
+   "mod": "irons_spellbooks",
+   "forms": [
+    "irons_spellbooks:mithril_ore",
+    "irons_spellbooks:deepslate_mithril_ore"
+   ]
+  },
   "jade": {
    "mod": "mythicupgrades",
    "forms": [
@@ -9379,6 +9386,12 @@
     ],
     "rate": 0.22
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.31
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -10460,6 +10473,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.29
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
    },
    "jeg_brimstone": {
     "where": [
@@ -11543,6 +11562,12 @@
     ],
     "rate": 0.3
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -12624,6 +12649,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.19
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
    },
    "jeg_brimstone": {
     "where": [
@@ -14171,6 +14202,12 @@
     ],
     "rate": 0.26
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -15337,6 +15374,12 @@
     ],
     "rate": 0.21
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.29
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -16346,6 +16389,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.36
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
    },
    "jeg_brimstone": {
     "where": [
@@ -17363,6 +17412,12 @@
     ],
     "rate": 22.26
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 107.28
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -18372,6 +18427,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.46
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
    },
    "jeg_brimstone": {
     "where": [
@@ -19394,6 +19455,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.37
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.94
    },
    "jeg_brimstone": {
     "where": [
@@ -22731,6 +22798,12 @@
     ],
     "rate": 58.94
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 342.06
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -23799,6 +23872,12 @@
      "1.21.1 fabric"
     ],
     "rate": 3.07
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.14
    },
    "jeg_brimstone": {
     "where": [
@@ -25100,6 +25179,12 @@
     ],
     "rate": 3.07
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.14
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -26399,6 +26484,12 @@
      "1.21.1 fabric"
     ],
     "rate": 3.07
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.14
    },
    "jeg_brimstone": {
     "where": [
@@ -28861,6 +28952,12 @@
     ],
     "rate": 0.64
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.78
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -30066,6 +30163,12 @@
     ],
     "rate": 0.13
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -31147,6 +31250,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.22
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.31
    },
    "jeg_brimstone": {
     "where": [
@@ -32415,6 +32524,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.21
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.28
    },
    "jeg_brimstone": {
     "where": [
@@ -44622,6 +44737,12 @@
     ],
     "rate": 2.95
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.8
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -46911,6 +47032,12 @@
      "1.21.1 fabric"
     ],
     "rate": 38.18
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 72.68
    },
    "jeg_brimstone": {
     "where": [
@@ -49372,6 +49499,12 @@
     ],
     "rate": 0.64
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.89
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -50541,6 +50674,12 @@
     ],
     "rate": 0.28
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -51623,6 +51762,12 @@
     ],
     "rate": 0.28
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -52704,6 +52849,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.28
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
    },
    "jeg_brimstone": {
     "where": [
@@ -54203,6 +54354,12 @@
     ],
     "rate": 15.55
    },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.98
+   },
    "jeg_brimstone": {
     "where": [
      "1.21.1 neoforge"
@@ -55460,6 +55617,12 @@
      "1.21.1 fabric"
     ],
     "rate": 1.42
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.72
    },
    "jeg_brimstone": {
     "where": [
@@ -58578,6 +58741,12 @@
      "1.21.1 fabric"
     ],
     "rate": 9.89
+   },
+   "irons_spellbooks_mithril": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.22
    },
    "jeg_brimstone": {
     "where": [
