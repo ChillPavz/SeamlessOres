@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/forbidden_arcanus_darkstone_the_deep_void_lavendite_ore"
+      },
+      {
+        "model": "seamlessores:block/forbidden_arcanus_darkstone_the_deep_void_lavendite_ore_mirrored"
+      },
+      {
+        "model": "seamlessores:block/forbidden_arcanus_darkstone_the_deep_void_lavendite_ore",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/forbidden_arcanus_darkstone_the_deep_void_lavendite_ore_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

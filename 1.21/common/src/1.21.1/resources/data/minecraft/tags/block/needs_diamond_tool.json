@@ -145,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_marble_things_gleaming_ore",
       "required": false
     },
@@ -158,6 +162,10 @@
     },
     {
       "id": "seamlessores:create_limestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -265,11 +273,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_divinerpg_torridite_ore",
       "required": false
     },
     {
       "id": "seamlessores:calcite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -329,7 +345,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -337,7 +361,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -350,6 +382,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -370,6 +406,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -433,6 +473,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
       "required": false
     },
@@ -445,6 +489,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_createnuclear_thorium_ore",
       "required": false
     },
@@ -453,7 +505,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -461,7 +521,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -469,11 +541,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -489,7 +577,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_valoria_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -509,6 +605,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
       "required": false
     },
@@ -521,7 +621,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -537,7 +645,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {

@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_lithium_ore",
       "required": false
     },

@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_electrodynamics_vanadium_ore",
       "required": false
     },

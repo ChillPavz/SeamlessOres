@@ -3,6 +3,30 @@
     {
       "id": "seamlessores:tuff_the_deep_void_voidrium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_voidrium_ore",
+      "required": false
     }
   ]
 }

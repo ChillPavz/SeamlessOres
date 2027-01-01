@@ -39,7 +39,7 @@ HELD_OVERLAYS = set()
 # rock and ores, and pairs with the mods over a hundred million only. Moving a mod out of SMALL once it passes a
 # million adds the missing pairs; no id changes. A pair left out is left alone: the plain ore stays in that
 # stone. It is not a refusal of the geology rule, which would turn the ore into the stone.
-SMALL = {"hbm", "subterrous"}
+SMALL = {"hbm", "subterrous", "gemsandcrystals"}
 # Over a hundred million, 1 Jan 2027. Ice and Fire is not here: only its 1.20.1 build has the downloads, and no
 # small mod meets it there.
 LARGE = {"quark", "create", "immersiveengineering", "tconstruct", "mekanism", "mysticalagriculture", "deeperdarker",

@@ -621,6 +621,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_create_tank_defenses_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_oresabovediamonds_amethyst_ore",
       "required": false
     },
@@ -686,6 +694,10 @@
     },
     {
       "id": "seamlessores:blackstone_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_werewolves_silver_ore",
       "required": false
     },
     {
@@ -765,7 +777,39 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_gemsandcrystals_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_voidrium_ore",
       "required": false
     },
     {
@@ -774,6 +818,10 @@
     },
     {
       "id": "seamlessores:blackstone_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -810,6 +858,10 @@
     },
     {
       "id": "seamlessores:blackstone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_terramity_sapphire_ore",
       "required": false
     },
     {
@@ -881,11 +933,107 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_createloveandwar_tungsten_ore",
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_silentcompat_plasteel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_iter_rpg_sanguarnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_the_deep_void_lavendite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_iter_rpg_sanguarnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_the_deep_void_lavendite_ore",
       "required": false
     },
     {
@@ -1021,6 +1169,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_scguns_anthralite_ore",
       "required": false
     },
@@ -1077,6 +1229,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_railcraft_lead_ore",
       "required": false
     },
@@ -1113,7 +1269,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -1141,7 +1305,31 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_the_deep_void_lavendite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_the_deep_void_bismuth_ore",
       "required": false
     },
     {
@@ -1149,7 +1337,39 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_the_deep_void_sulfur_ore",
       "required": false
     },
     {
@@ -1221,6 +1441,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_create_tank_defenses_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_oresabovediamonds_amethyst_ore",
       "required": false
     },
@@ -1281,7 +1505,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_the_deep_void_lavendite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_valoria_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -1301,11 +1541,79 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_the_deep_void_bismuth_ore",
       "required": false
     },
     {
@@ -1413,6 +1721,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_create_tank_defenses_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_oresabovediamonds_amethyst_ore",
       "required": false
     },
@@ -1474,6 +1790,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_werewolves_silver_ore",
       "required": false
     },
     {
@@ -1553,11 +1873,31 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_valoria_ruby_ore",
       "required": false
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -1594,6 +1934,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_terramity_sapphire_ore",
       "required": false
     },
     {
@@ -1721,6 +2065,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_scguns_anthralite_ore",
       "required": false
     },
@@ -1777,6 +2125,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_railcraft_lead_ore",
       "required": false
     },
@@ -1813,7 +2165,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -1941,6 +2301,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_create_tank_defenses_titanium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_superbwarfare_galena_ore",
       "required": false
     },
@@ -1985,6 +2353,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_railcraft_lead_ore",
       "required": false
     },
@@ -2017,7 +2389,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -2034,6 +2414,14 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_the_deep_void_sulfur_ore",
       "required": false
     }
   ]

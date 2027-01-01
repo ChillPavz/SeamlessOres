@@ -25,6 +25,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_limestone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_iceandfire_silver_ore",
       "required": false
     },
@@ -130,6 +142,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_iceandfire_silver_ore",
       "required": false
     },
     {

@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**989 blocks** in the `seamlessores` namespace.
+**1076 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -440,7 +440,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**621 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**708 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, every 26.x version, both loaders)
 
@@ -483,6 +483,14 @@ Stones: Deep Blackstone `minecraft_blackstone`
 | Silver | `railcraft_silver` | Railcraft Reborn `railcraft` | Deep Blackstone |
 | Sulfur | `railcraft_sulfur` | Railcraft Reborn `railcraft` | Deep Blackstone |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Deep Blackstone |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Deep Blackstone |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Deep Blackstone |
+| Quartz | `gemsandcrystals_quartz` | Gems and Crystals `gemsandcrystals` | Deep Blackstone |
+| Ruby | `gemsandcrystals_ruby` | Gems and Crystals `gemsandcrystals` | Deep Blackstone |
+| Sapphire | `gemsandcrystals_sapphire` | Gems and Crystals `gemsandcrystals` | Deep Blackstone |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Deep Blackstone |
+| Sulfur | `butchery_sulfur` | Butchery `butchery` | Deep Blackstone |
+| Dark | `darkblades_dark` | DarkBlades `darkblades` | Deep Blackstone |
 | Onyx | `treasure2_onyx` | Treasure2 `treasure2` | Deep Blackstone |
 | Ruby | `treasure2_ruby` | Treasure2 `treasure2` | Deep Blackstone |
 | Sapphire | `treasure2_sapphire` | Treasure2 `treasure2` | Deep Blackstone |
@@ -539,6 +547,12 @@ Stones: Limestone `blockus_limestone`, Marble `blockus_marble`, Bluestone `block
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Bluestone |
 | Dense Emerald | `denseores_emerald` | Dense Ores `denseores` | Limestone, Marble |
 | Tin | `bronze_tin` | Bronze `bronze` | Limestone, Marble |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | every stone |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Limestone, Marble |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Bluestone |
+| Tin | `simpleores_tin` | SimpleOres `simpleores` | Limestone, Marble |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Marble, Bluestone |
+| Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Bluestone |
 | Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Marble, Bluestone |
 
 **Create, requires `create`** (Create Fly, Fabric, 26.1.2 and 26.2)
@@ -604,6 +618,17 @@ Stones: Asurine `create_asurine`, Crimsite `create_crimsite`, Limestone `create_
 | Dense Nether Quartz | `denseores_nether_quartz` | Dense Ores `denseores` | Scorchia, Scoria, Smooth Basalt |
 | Ancient Nether | `denseores_ancient_nether` | Dense Ores `denseores` | Scorchia, Scoria, Smooth Basalt |
 | Tin | `bronze_tin` | Bronze `bronze` | Limestone |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Limestone, Scoria, Calcite, Smooth Basalt |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Limestone, Scoria, Calcite, Smooth Basalt |
+| Amethyst | `gemsandcrystals_amethyst` | Gems and Crystals `gemsandcrystals` | Limestone, Scoria, Smooth Basalt |
+| Quartz | `gemsandcrystals_quartz` | Gems and Crystals `gemsandcrystals` | Limestone, Scoria, Calcite, Smooth Basalt |
+| Ruby | `gemsandcrystals_ruby` | Gems and Crystals `gemsandcrystals` | Scoria, Smooth Basalt |
+| Sapphire | `gemsandcrystals_sapphire` | Gems and Crystals `gemsandcrystals` | Scoria, Smooth Basalt |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Scoria, Smooth Basalt |
+| Tin | `simpleores_tin` | SimpleOres `simpleores` | Limestone |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Asurine |
+| Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Crimsite |
+| Onyx | `simpleores_onyx` | SimpleOres `simpleores` | Scorchia, Scoria, Smooth Basalt |
 | Nether Dimensional Shard | `nether_dimensional_shard` | RFTools Base `rftoolsbase` | Scorchia, Scoria, Smooth Basalt |
 
 **Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge, 26.1.2 to 26.3)
@@ -624,6 +649,11 @@ Stones: Darkstone `forbidden_arcanus_darkstone`
 | Nickel | `railcraft_nickel` | Railcraft Reborn `railcraft` | Darkstone |
 | Silver | `railcraft_silver` | Railcraft Reborn `railcraft` | Darkstone |
 | Nickel | `oritech_nickel` | Oritech `oritech` | Darkstone |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Darkstone |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Darkstone |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Darkstone |
+| Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Darkstone |
+| Dark | `darkblades_dark` | DarkBlades `darkblades` | Darkstone |
 | Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Darkstone |
 
 **Mythic Upgrades, requires `mythicupgrades`** (Fabric and NeoForge, 26.2 and 26.3)
@@ -692,6 +722,11 @@ Stones: Mossy Stone `regions_unexplored_mossy_stone`, Argillite `regions_unexplo
 | Tin | `railcraft_tin` | Railcraft Reborn `railcraft` | Mossy Stone, Chalk |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Argillite |
 | Tin | `bronze_tin` | Bronze `bronze` | Mossy Stone, Chalk |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Argillite |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Mossy Stone, Argillite |
+| Tin | `simpleores_tin` | SimpleOres `simpleores` | Mossy Stone, Chalk |
+| Sulfur | `butchery_sulfur` | Butchery `butchery` | Mossy Stone |
+| Dark | `darkblades_dark` | DarkBlades `darkblades` | Mossy Stone, Argillite |
 | Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Argillite |
 | Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Argillite |
 | Niter | `electrodynamics_niter` | Electrodynamics `electrodynamics` | Argillite |
@@ -739,6 +774,11 @@ Stones: Asphalt `promenade_asphalt`, Blunite `promenade_blunite`
 | Dense Copper | `denseores_copper` | Dense Ores `denseores` | every stone |
 | Dense Iron | `denseores_iron` | Dense Ores `denseores` | every stone |
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Blunite |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | every stone |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Asphalt |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Blunite |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Blunite |
+| Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Blunite |
 | Scrap | `jeg_scrap` | Just Enough Guns `jeg` | Asphalt |
 | Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | every stone |
 | Chromium | `electrodynamics_chromium` | Electrodynamics `electrodynamics` | Blunite |
@@ -774,6 +814,11 @@ Stones: Gabbro `wilderwild_gabbro`
 | Dense Copper | `denseores_copper` | Dense Ores `denseores` | Gabbro |
 | Dense Iron | `denseores_iron` | Dense Ores `denseores` | Gabbro |
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Gabbro |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Gabbro |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Gabbro |
+| Mythril | `simpleores_mythril` | SimpleOres `simpleores` | Gabbro |
+| Adamantium | `simpleores_adamantium` | SimpleOres `simpleores` | Gabbro |
+| Dark | `darkblades_dark` | DarkBlades `darkblades` | Gabbro |
 | Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Gabbro |
 | Chromium | `electrodynamics_chromium` | Electrodynamics `electrodynamics` | Gabbro |
 | Molybdenum | `electrodynamics_molybdenum` | Electrodynamics `electrodynamics` | Gabbro |
@@ -809,6 +854,9 @@ Stones: Ancient Sandstone `yungscavebiomes_ancient_sandstone`
 | Lead | `railcraft_lead` | Railcraft Reborn `railcraft` | Ancient Sandstone |
 | Silver | `railcraft_silver` | Railcraft Reborn `railcraft` | Ancient Sandstone |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Ancient Sandstone |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Ancient Sandstone |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | Ancient Sandstone |
+| Titanium | `stellaris_titanium` | Stellaris `stellaris` | Ancient Sandstone |
 | Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Ancient Sandstone |
 | Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Ancient Sandstone |
 | Niter | `electrodynamics_niter` | Electrodynamics `electrodynamics` | Ancient Sandstone |
@@ -856,6 +904,10 @@ Stones: Chert `natures_spirit_chert`, Travertine `natures_spirit_travertine`, Wh
 | Tin | `railcraft_tin` | Railcraft Reborn `railcraft` | Travertine, White Chalk |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Chert |
 | Tin | `bronze_tin` | Bronze `bronze` | Travertine, White Chalk |
+| Silver | `thesilverage_silver` | The Silver Age `thesilverage` | Chert |
+| Lead | `theleadage_lead` | The Lead Age `theleadage` | every stone |
+| Tin | `simpleores_tin` | SimpleOres `simpleores` | Travertine, White Chalk |
+| Sulfur | `butchery_sulfur` | Butchery `butchery` | Travertine |
 | Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Chert |
 | Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Chert |
 | Salt | `electrodynamics_salt` | Electrodynamics `electrodynamics` | Travertine, White Chalk, Pink Sandstone |
@@ -875,6 +927,7 @@ Stones: Flavolite `betterend_flavolite`, Violecite `betterend_violecite`, Sulphu
 | Sodalite | `sodalite` | Tech Reborn `techreborn` | Flavolite, Violecite, Azure Jadestone, Sandy Jadestone, Virid Jadestone |
 | Tungsten | `techreborn_tungsten` | Tech Reborn `techreborn` | Flavolite, Sulphuric Rock, Brimstone, Umbralith |
 | Jade | `jade` | Mythic Upgrades `mythicupgrades` | Flavolite, Violecite, Azure Jadestone, Sandy Jadestone, Virid Jadestone |
+| Starrite | `end_starrite` | Mythic Metals `mythicmetals` | Flavolite, Violecite, Azure Jadestone, Sandy Jadestone, Virid Jadestone |
 <!-- END GENERATED modded-stone-list -->
 
 </details>
@@ -895,7 +948,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 989 blocks takes **161 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 1076 blocks takes **164 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -903,7 +956,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `darkblades_dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
+`adamantite` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `darkblades_dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_ruby` `gemsandcrystals_sapphire` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stellaris_titanium_deepslate` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its

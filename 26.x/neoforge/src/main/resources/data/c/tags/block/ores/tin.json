@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_limestone_simpleores_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_marble_mythicmetals_tin_ore",
       "required": false
     },
@@ -69,6 +73,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_marble_simpleores_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_mythicmetals_tin_ore",
       "required": false
     },
@@ -82,6 +90,10 @@
     },
     {
       "id": "seamlessores:create_limestone_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_simpleores_tin_ore",
       "required": false
     },
     {
@@ -102,6 +114,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_simpleores_tin_ore",
       "required": false
     },
     {
@@ -129,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_chalk_simpleores_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_electrodynamics_tin_ore",
       "required": false
     },
@@ -153,6 +173,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_simpleores_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_electrodynamics_tin_ore",
       "required": false
     },
@@ -174,6 +198,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_simpleores_tin_ore",
       "required": false
     },
     {

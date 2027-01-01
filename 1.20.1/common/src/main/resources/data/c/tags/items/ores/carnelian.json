@@ -15,6 +15,22 @@
     {
       "id": "seamlessores:blackstone_silentgems_carnelian_nether_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_carnelian_nether_ore",
+      "required": false
     }
   ]
 }

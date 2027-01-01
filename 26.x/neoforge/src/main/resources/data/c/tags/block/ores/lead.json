@@ -153,6 +153,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_electrodynamics_lead_ore",
       "required": false
     },
@@ -165,7 +169,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_limestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_marble_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_theleadage_lead_ore",
       "required": false
     },
     {
@@ -173,7 +185,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_theleadage_lead_ore",
       "required": false
     },
     {
@@ -181,7 +201,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_theleadage_lead_ore",
       "required": false
     },
     {
@@ -193,11 +225,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_electrodynamics_lead_ore",
       "required": false
     },
     {
       "id": "seamlessores:promenade_asphalt_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_theleadage_lead_ore",
       "required": false
     },
     {
@@ -213,6 +253,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_lead_ore",
       "required": false
     },
@@ -225,7 +269,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_chert_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_theleadage_lead_ore",
       "required": false
     }
   ]

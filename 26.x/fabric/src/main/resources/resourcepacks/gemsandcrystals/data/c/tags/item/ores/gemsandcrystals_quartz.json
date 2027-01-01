@@ -15,6 +15,26 @@
     {
       "id": "seamlessores:tuff_gemsandcrystals_quartz_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_gemsandcrystals_quartz_ore",
+      "required": false
     }
   ]
 }

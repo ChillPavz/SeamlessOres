@@ -425,6 +425,13 @@
     "evilcraft:dark_ore_deepslate"
    ]
   },
+  "darkblades_dark": {
+   "mod": "darkblades",
+   "forms": [
+    "darkblades:dark_ore",
+    "darkblades:dark_ore"
+   ]
+  },
   "dawn_stone": {
    "mod": "cobblemon",
    "forms": [
@@ -893,6 +900,41 @@
     "silentgems:deepslate_garnet_ore"
    ]
   },
+  "gemsandcrystals_amethyst": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:amethyst_ore",
+    "gemsandcrystals:deepslate_amethyst_ore"
+   ]
+  },
+  "gemsandcrystals_quartz": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:quartz_ore",
+    "gemsandcrystals:deepslate_quartz_ore"
+   ]
+  },
+  "gemsandcrystals_ruby": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:ruby_ore",
+    "gemsandcrystals:deepslate_ruby_ore"
+   ]
+  },
+  "gemsandcrystals_sapphire": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:sapphire_ore",
+    "gemsandcrystals:deepslate_sapphire_ore"
+   ]
+  },
+  "gemsandcrystals_topaz": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:topaz_ore",
+    "gemsandcrystals:deepslate_topaz_ore"
+   ]
+  },
   "gleaming": {
    "mod": "things",
    "forms": [
@@ -967,6 +1009,12 @@
    "forms": [
     "immersiveengineering:ore_uranium",
     "immersiveengineering:deepslate_ore_uranium"
+   ]
+  },
+  "infected_diamond": {
+   "mod": "born_in_chaos_v1",
+   "forms": [
+    "born_in_chaos_v1:infected_deepslate_diamond_ore"
    ]
   },
   "inferium": {
@@ -1291,6 +1339,13 @@
    "mod": "mythicmetals",
    "forms": [
     "mythicmetals:osmium_ore"
+   ]
+  },
+  "overworld_netherite_ore_ancient_debris": {
+   "mod": "overworld_netherite_ore",
+   "forms": [
+    "overworld_netherite_ore:ancient_debris_ore",
+    "overworld_netherite_ore:deepslate_ancient_debris_ore"
    ]
   },
   "palladium": {
@@ -1839,6 +1894,13 @@
     "cobblemon:deepslate_water_stone_ore"
    ]
   },
+  "werewolves_silver": {
+   "mod": "werewolves",
+   "forms": [
+    "werewolves:silver_ore",
+    "werewolves:deepslate_silver_ore"
+   ]
+  },
   "yellorite": {
    "mod": "bigreactors",
    "forms": [
@@ -1902,6 +1964,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.6
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.3
    },
    "dawn_stone": {
     "where": [
@@ -1967,19 +2035,19 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.27
+    "rate": 29.45
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.09
+    "rate": 32.73
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.07
+    "rate": 72.84
    },
    "energized_tin": {
     "where": [
@@ -2307,6 +2375,18 @@
     ],
     "rate": 0.23
    },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
+   },
    "energized_tin": {
     "where": [
      "1.21.1 neoforge"
@@ -2560,6 +2640,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.23
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
    },
    "energized_tin": {
     "where": [
@@ -2815,6 +2907,18 @@
     ],
     "rate": 0.23
    },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
+   },
    "energized_tin": {
     "where": [
      "1.21.1 neoforge"
@@ -3045,6 +3149,12 @@
     ],
     "rate": 2.2
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.1
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3109,19 +3219,19 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.09
+    "rate": 9.82
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.36
+    "rate": 10.91
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.02
+    "rate": 24.28
    },
    "energized_tin": {
     "where": [
@@ -3442,6 +3552,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.23
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
    },
    "energized_tin": {
     "where": [
@@ -4878,7 +5000,7 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.26
+    "rate": 15.11
    },
    "energized_tin": {
     "where": [
@@ -4903,12 +5025,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 1.28
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 6.02
@@ -5196,11 +5320,17 @@
     ],
     "rate": 1.23
    },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
+   },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.11
+    "rate": 1.33
    },
    "energized_tin": {
     "where": [
@@ -5225,12 +5355,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.13
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.62
@@ -5480,6 +5612,13 @@
     ],
     "rate": 0.49
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.42
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -5534,13 +5673,13 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.18
+    "rate": 1.47
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 14.1
    },
    "energized_tin": {
     "where": [
@@ -5565,12 +5704,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 1.38
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 6.5
@@ -5849,6 +5990,12 @@
     ],
     "rate": 38.27
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 91.83
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric"
@@ -5873,6 +6020,36 @@
     ],
     "rate": 111.69
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 58.47
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 122.0
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 15.14
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 15.14
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 28.23
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -5884,6 +6061,18 @@
      "1.21.1 fabric"
     ],
     "rate": 10.81
+   },
+   "iceandfire_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.18
+   },
+   "iceandfire_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 5.57
    },
    "iridium": {
     "where": [
@@ -6085,6 +6274,12 @@
     ],
     "rate": 44.6
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 92.06
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric"
@@ -6115,6 +6310,12 @@
     ],
     "rate": 114.48
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.28
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -6126,6 +6327,18 @@
      "1.21.1 fabric"
     ],
     "rate": 35.28
+   },
+   "iceandfire_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 22.51
+   },
+   "iceandfire_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.94
    },
    "iridium": {
     "where": [
@@ -6399,6 +6612,12 @@
     ],
     "rate": 41.77
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 91.83
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric"
@@ -6429,6 +6648,12 @@
     ],
     "rate": 114.48
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.28
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -6440,6 +6665,18 @@
      "1.21.1 fabric"
     ],
     "rate": 31.73
+   },
+   "iceandfire_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 21.74
+   },
+   "iceandfire_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 102.33
    },
    "iridium": {
     "where": [
@@ -6701,6 +6938,12 @@
     ],
     "rate": 3.9
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 25.57
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric"
@@ -6724,6 +6967,36 @@
      "1.21.1 fabric"
     ],
     "rate": 24.67
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 20.93
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 39.8
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 5.71
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 5.71
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 10.55
    },
    "gleaming": {
     "where": [
@@ -7015,6 +7288,12 @@
     ],
     "rate": 35.07
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 59.36
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -7133,85 +7412,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.83
+    "rate": 4.14
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.25
+    "rate": 56.98
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.47
+    "rate": 29.88
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.92
+    "rate": 59.2
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 13.25
+    "rate": 39.76
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.93
+    "rate": 59.67
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 22.07
+    "rate": 110.33
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.62
+    "rate": 45.74
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 21.83
+    "rate": 109.15
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.39
+    "rate": 26.96
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.78
+    "rate": 117.8
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.45
+    "rate": 77.38
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.34
+    "rate": 26.68
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.78
+    "rate": 94.24
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -7236,6 +7515,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 14.84
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.03
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.81
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.29
    },
    "gold": {
     "where": [
@@ -7284,6 +7581,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.54
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
    },
    "inferium": {
     "where": [
@@ -7434,6 +7737,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 86.1
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.3
    },
    "peridot": {
     "where": [
@@ -7735,6 +8044,12 @@
     ],
     "rate": 13.46
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 322.14
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -7869,6 +8184,12 @@
     ],
     "rate": 32.09
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.13
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -7987,103 +8308,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.55
+    "rate": 22.75
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.28
+    "rate": 29.11
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.64
+    "rate": 14.56
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.55
+    "rate": 35.45
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.66
+    "rate": 22.98
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.6
+    "rate": 32.4
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.28
+    "rate": 36.39
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.83
+    "rate": 59.14
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.98
+    "rate": 63.84
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.72
+    "rate": 34.35
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.37
+    "rate": 56.86
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.63
+    "rate": 18.17
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.81
+    "rate": 68.08
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.52
+    "rate": 66.27
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.08
+    "rate": 20.42
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.58
+    "rate": 1.16
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.81
+    "rate": 54.47
    },
    "energized_tin": {
     "where": [
@@ -8114,6 +8435,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.89
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.1
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.92
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.57
    },
    "gold": {
     "where": [
@@ -8174,6 +8525,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.49
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
    },
    "inferium": {
     "where": [
@@ -8336,6 +8693,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 44.88
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.19
    },
    "peridot": {
     "where": [
@@ -8649,6 +9012,12 @@
     ],
     "rate": 16.82
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 191.04
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -8783,6 +9152,12 @@
     ],
     "rate": 41.02
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.93
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -8901,103 +9276,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.82
+    "rate": 29.08
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.31
+    "rate": 37.22
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.65
+    "rate": 18.61
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.53
+    "rate": 45.33
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.79
+    "rate": 29.38
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.6
+    "rate": 41.42
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.31
+    "rate": 46.53
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 15.12
+    "rate": 75.61
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.2
+    "rate": 81.62
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.32
+    "rate": 43.92
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.54
+    "rate": 72.69
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.65
+    "rate": 23.23
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.7
+    "rate": 87.05
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.06
+    "rate": 84.73
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.22
+    "rate": 26.1
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.74
+    "rate": 1.49
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.7
+    "rate": 69.64
    },
    "energized_tin": {
     "where": [
@@ -9028,6 +9403,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.36
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.53
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.92
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.5
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.5
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.01
    },
    "gold": {
     "where": [
@@ -9088,6 +9493,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.3
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
    },
    "inferium": {
     "where": [
@@ -9250,6 +9661,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 57.38
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.75
    },
    "peridot": {
     "where": [
@@ -9563,6 +9980,12 @@
     ],
     "rate": 21.51
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 244.25
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -9697,6 +10120,12 @@
     ],
     "rate": 42.63
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.58
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -9815,103 +10244,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.04
+    "rate": 30.22
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.67
+    "rate": 38.68
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.83
+    "rate": 19.34
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.71
+    "rate": 47.1
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.18
+    "rate": 30.53
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.78
+    "rate": 43.04
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.67
+    "rate": 48.35
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 15.71
+    "rate": 78.57
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.6
+    "rate": 84.81
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.61
+    "rate": 45.63
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 15.11
+    "rate": 75.54
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.83
+    "rate": 24.13
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.05
+    "rate": 90.45
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.34
+    "rate": 88.04
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.42
+    "rate": 27.12
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.77
+    "rate": 1.55
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.05
+    "rate": 72.36
    },
    "energized_tin": {
     "where": [
@@ -9942,6 +10371,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.81
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.78
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.81
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.09
    },
    "gold": {
     "where": [
@@ -10002,6 +10461,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.62
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.78
    },
    "inferium": {
     "where": [
@@ -10164,6 +10629,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 59.63
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.21
    },
    "peridot": {
     "where": [
@@ -10477,6 +10948,12 @@
     ],
     "rate": 22.35
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 253.81
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -10611,6 +11088,12 @@
     ],
     "rate": 27.81
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.04
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -10729,103 +11212,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.94
+    "rate": 19.71
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.31
+    "rate": 25.23
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.15
+    "rate": 12.62
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.07
+    "rate": 30.73
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.64
+    "rate": 19.91
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.12
+    "rate": 28.08
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.31
+    "rate": 31.54
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.25
+    "rate": 51.25
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.92
+    "rate": 55.33
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.96
+    "rate": 29.77
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.85
+    "rate": 49.27
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.15
+    "rate": 15.74
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.9
+    "rate": 59.0
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.79
+    "rate": 57.43
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.54
+    "rate": 17.69
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.5
+    "rate": 1.01
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.9
+    "rate": 47.2
    },
    "energized_tin": {
     "where": [
@@ -10856,6 +11339,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.7
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.42
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.53
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.36
    },
    "gold": {
     "where": [
@@ -10916,6 +11429,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.62
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.51
    },
    "inferium": {
     "where": [
@@ -11078,6 +11597,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 38.9
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.97
    },
    "peridot": {
     "where": [
@@ -11391,6 +11916,12 @@
     ],
     "rate": 14.58
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 165.57
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -11410,6 +11941,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 205.93
+   },
+   "bno_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 126.73
+   },
+   "bno_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1697.93
+   },
+   "bno_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 269.3
+   },
+   "bno_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.62
+   },
+   "bno_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.59
+   },
+   "bno_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1922.9
+   },
+   "bno_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 84.02
+   },
+   "bno_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 192.29
+   },
+   "bno_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.14
+   },
+   "bno_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 222.41
+   },
+   "bno_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 174.89
+   },
+   "bno_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 216.06
+   },
+   "bno_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 144.22
+   },
+   "bno_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.21
+   },
+   "bno_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 667.23
    },
    "cgs_sulfur": {
     "where": [
@@ -11587,6 +12208,96 @@
     ],
     "rate": 135.33
    },
+   "bno_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.28
+   },
+   "bno_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1115.82
+   },
+   "bno_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.97
+   },
+   "bno_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.21
+   },
+   "bno_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.36
+   },
+   "bno_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1263.66
+   },
+   "bno_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.22
+   },
+   "bno_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 126.37
+   },
+   "bno_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.72
+   },
+   "bno_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 146.16
+   },
+   "bno_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 114.93
+   },
+   "bno_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 141.99
+   },
+   "bno_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 94.77
+   },
+   "bno_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.74
+   },
+   "bno_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 438.48
+   },
    "bort": {
     "where": [
      "1.21.1 neoforge"
@@ -11688,6 +12399,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 36.84
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.0
    },
    "dawn_stone": {
     "where": [
@@ -11843,103 +12560,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.22
+    "rate": 26.12
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.36
+    "rate": 33.43
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.18
+    "rate": 16.71
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.07
+    "rate": 40.71
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.79
+    "rate": 26.38
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.13
+    "rate": 37.2
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.36
+    "rate": 41.79
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 13.58
+    "rate": 67.9
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.16
+    "rate": 73.3
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.57
+    "rate": 39.44
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 13.06
+    "rate": 65.28
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.17
+    "rate": 20.86
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.82
+    "rate": 78.17
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.34
+    "rate": 76.09
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.69
+    "rate": 23.44
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.67
+    "rate": 1.34
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.82
+    "rate": 62.54
    },
    "energized_tin": {
     "where": [
@@ -11970,6 +12687,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.2
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.86
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.58
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.45
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.45
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.8
    },
    "gold": {
     "where": [
@@ -12030,6 +12777,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.45
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.68
    },
    "inferium": {
     "where": [
@@ -12252,6 +13005,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 51.53
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.56
    },
    "peridot": {
     "where": [
@@ -12589,6 +13348,12 @@
     ],
     "rate": 19.32
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 219.35
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -12723,6 +13488,12 @@
     ],
     "rate": 30.34
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.23
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -12841,103 +13612,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.3
+    "rate": 21.5
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.88
+    "rate": 27.53
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.44
+    "rate": 13.76
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.35
+    "rate": 33.52
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.24
+    "rate": 21.72
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.4
+    "rate": 30.63
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.88
+    "rate": 34.41
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.18
+    "rate": 55.91
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.54
+    "rate": 60.36
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.41
+    "rate": 32.47
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.75
+    "rate": 53.75
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.43
+    "rate": 17.17
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.44
+    "rate": 64.37
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.22
+    "rate": 62.65
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.86
+    "rate": 19.3
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.55
+    "rate": 1.1
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.44
+    "rate": 51.49
    },
    "energized_tin": {
     "where": [
@@ -12968,6 +13739,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.4
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.83
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.95
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.48
    },
    "gold": {
     "where": [
@@ -13028,6 +13829,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.14
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
    },
    "inferium": {
     "where": [
@@ -13190,6 +13997,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 42.43
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.69
    },
    "peridot": {
     "where": [
@@ -13503,6 +14316,12 @@
     ],
     "rate": 15.9
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 180.62
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -13631,6 +14450,12 @@
     ],
     "rate": 4.32
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.12
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -13743,73 +14568,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.28
+    "rate": 1.11
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.15
+    "rate": 0.58
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.51
+    "rate": 5.1
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.62
+    "rate": 1.85
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.3
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.66
+    "rate": 3.94
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.89
+    "rate": 4.47
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.16
+    "rate": 0.8
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.55
+    "rate": 5.49
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.16
+    "rate": 1.92
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.08
+    "rate": 5.41
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.95
+    "rate": 1.9
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.55
+    "rate": 4.39
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -13834,6 +14671,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.28
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.1
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.62
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.47
    },
    "gold": {
     "where": [
@@ -13882,6 +14749,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.07
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.42
    },
    "inferium": {
     "where": [
@@ -14044,6 +14917,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.13
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
    },
    "peridot": {
     "where": [
@@ -14345,6 +15224,12 @@
     ],
     "rate": 0.62
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.06
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -14479,6 +15364,12 @@
     ],
     "rate": 263.49
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 312.09
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -14597,85 +15488,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 16.88
+    "rate": 67.53
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.85
+    "rate": 35.41
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 31.13
+    "rate": 311.29
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 37.7
+    "rate": 113.09
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.0
+    "rate": 10.0
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.7
+    "rate": 18.49
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 40.08
+    "rate": 240.49
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 54.57
+    "rate": 272.83
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.76
+    "rate": 48.8
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 33.51
+    "rate": 335.08
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.78
+    "rate": 117.42
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 66.0
+    "rate": 330.0
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 58.0
+    "rate": 116.0
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 33.51
+    "rate": 268.06
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -14700,6 +15591,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 78.03
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 189.37
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 403.77
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.76
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.76
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.73
    },
    "gold": {
     "where": [
@@ -14754,6 +15675,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 248.41
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.38
    },
    "inferium": {
     "where": [
@@ -14916,6 +15843,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 373.95
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.89
    },
    "peridot": {
     "where": [
@@ -15223,6 +16156,12 @@
     ],
     "rate": 38.1
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 308.8
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -15351,6 +16290,12 @@
     ],
     "rate": 17.28
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.47
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -15463,85 +16408,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.11
+    "rate": 4.43
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.58
+    "rate": 2.32
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.04
+    "rate": 20.41
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.47
+    "rate": 7.42
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.13
+    "rate": 0.66
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.24
+    "rate": 1.21
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.63
+    "rate": 15.77
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.58
+    "rate": 17.89
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.64
+    "rate": 3.2
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.2
+    "rate": 21.97
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.64
+    "rate": 7.7
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.33
+    "rate": 21.64
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 7.61
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.2
+    "rate": 17.58
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -15566,6 +16511,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.12
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.42
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.48
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.88
    },
    "gold": {
     "where": [
@@ -15620,6 +16595,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.29
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.66
    },
    "inferium": {
     "where": [
@@ -15782,6 +16763,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 24.52
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.91
    },
    "peridot": {
     "where": [
@@ -16089,6 +17076,12 @@
     ],
     "rate": 2.5
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.25
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -16223,6 +17216,12 @@
     ],
     "rate": 31.61
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.04
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -16341,85 +17340,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.6
+    "rate": 14.39
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.89
+    "rate": 7.55
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.09
+    "rate": 40.93
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.78
+    "rate": 17.34
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.22
+    "rate": 11.11
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.11
+    "rate": 20.54
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.27
+    "rate": 31.62
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.59
+    "rate": 42.95
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.66
+    "rate": 8.32
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.14
+    "rate": 51.37
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.78
+    "rate": 21.31
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.14
+    "rate": 40.72
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.17
+    "rate": 12.34
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.14
+    "rate": 41.1
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -16444,6 +17443,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.26
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.31
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.63
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.63
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.32
    },
    "gold": {
     "where": [
@@ -16498,6 +17527,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 29.19
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.69
    },
    "inferium": {
     "where": [
@@ -16660,6 +17695,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 51.96
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.49
    },
    "peridot": {
     "where": [
@@ -16967,6 +18008,12 @@
     ],
     "rate": 5.87
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 72.31
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -17071,6 +18118,12 @@
     ],
     "rate": 20.64
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.38
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -17159,91 +18212,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.59
+    "rate": 27.96
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.66
+    "rate": 14.64
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.69
+    "rate": 6.78
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.22
+    "rate": 12.17
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.72
+    "rate": 8.17
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.63
+    "rate": 41.67
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.77
+    "rate": 23.85
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.75
+    "rate": 33.73
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.07
+    "rate": 80.54
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.04
+    "rate": 18.25
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.43
+    "rate": 17.16
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.28
+    "rate": 11.41
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.42
+    "rate": 24.22
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.96
+    "rate": 47.49
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.42
+    "rate": 19.38
    },
    "energized_tin": {
     "where": [
@@ -17436,6 +18489,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.5
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.0
    },
    "peridot": {
     "where": [
@@ -17713,6 +18772,12 @@
     ],
     "rate": 12.88
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 118.37
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -17791,7 +18856,7 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 14.04
    },
    "energized_tin": {
     "where": [
@@ -18023,6 +19088,12 @@
     ],
     "rate": 3.95
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.98
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -18081,25 +19152,37 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.14
+    "rate": 0.72
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.2
+    "rate": 19.8
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.63
+    "rate": 21.04
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.45
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.5
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.99
+    "rate": 11.87
    },
    "energized_tin": {
     "where": [
@@ -18376,6 +19459,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.8
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.86
    }
   },
   "embellishcraft:marble": {
@@ -18449,7 +19538,7 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.63
+    "rate": 19.51
    },
    "energized_tin": {
     "where": [
@@ -18675,6 +19764,12 @@
     ],
     "rate": 5.27
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.41
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -18751,49 +19846,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.06
+    "rate": 5.29
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.13
+    "rate": 0.51
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.42
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.28
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.64
+    "rate": 14.8
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.17
+    "rate": 0.83
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.57
+    "rate": 28.6
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.56
+    "rate": 3.34
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.44
+    "rate": 2.2
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.84
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.32
+    "rate": 27.87
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.67
    },
    "energized_tin": {
     "where": [
@@ -19143,6 +20274,12 @@
     ],
     "rate": 18.11
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.88
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -19247,6 +20384,12 @@
     ],
     "rate": 597.07
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 392.78
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -19341,19 +20484,19 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 39.18
+    "rate": 391.77
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 50.44
+    "rate": 302.67
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 153.54
+    "rate": 307.08
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -19372,6 +20515,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 98.2
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 476.24
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 801.69
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 174.38
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 174.38
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 269.61
    },
    "heliodor": {
     "where": [
@@ -19396,6 +20569,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 243.45
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.29
    },
    "iolite": {
     "where": [
@@ -19528,6 +20707,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 125.35
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.38
    },
    "peridot": {
     "where": [
@@ -19942,6 +21127,13 @@
     ],
     "rate": 14.18
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.47
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -20062,103 +21254,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.46
+    "rate": 7.3
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 9.35
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 4.67
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.61
+    "rate": 16.08
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.63
+    "rate": 7.88
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.74
+    "rate": 6.69
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 11.68
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 18.98
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.99
+    "rate": 15.93
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.44
+    "rate": 14.65
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 18.98
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 5.84
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 23.36
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.49
+    "rate": 17.85
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 11.68
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.77
+    "rate": 3.54
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 18.69
    },
    "energized_tin": {
     "where": [
@@ -20198,6 +21390,41 @@
     ],
     "rate": 4.03
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.47
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.66
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -20225,12 +21452,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 2.47
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 11.63
@@ -20264,6 +21493,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.42
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
    },
    "inferium": {
     "where": [
@@ -20472,6 +21707,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.8
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.94
    },
    "peridot": {
     "where": [
@@ -20879,6 +22120,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.33
    },
    "yellorite": {
     "where": [
@@ -21047,6 +22294,13 @@
     ],
     "rate": 14.18
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.47
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -21167,103 +22421,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.46
+    "rate": 7.3
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 9.35
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 4.67
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.61
+    "rate": 16.08
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.63
+    "rate": 7.88
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.74
+    "rate": 6.69
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 11.68
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 18.98
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.99
+    "rate": 15.93
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.44
+    "rate": 14.65
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 18.98
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 5.84
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 23.36
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.49
+    "rate": 17.85
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 11.68
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.77
+    "rate": 3.54
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 18.69
    },
    "energized_tin": {
     "where": [
@@ -21303,6 +22557,41 @@
     ],
     "rate": 4.03
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.47
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.66
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -21330,12 +22619,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 2.47
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 11.63
@@ -21369,6 +22660,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.42
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
    },
    "inferium": {
     "where": [
@@ -21577,6 +22874,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.8
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.94
    },
    "peridot": {
     "where": [
@@ -21984,6 +23287,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.33
    },
    "yellorite": {
     "where": [
@@ -22152,6 +23461,13 @@
     ],
     "rate": 14.18
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.47
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -22272,103 +23588,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.46
+    "rate": 7.3
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 9.35
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 4.67
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.61
+    "rate": 16.08
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.63
+    "rate": 7.88
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.74
+    "rate": 6.69
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 11.68
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 18.98
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.99
+    "rate": 15.93
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.44
+    "rate": 14.65
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 18.98
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 5.84
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 23.36
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.49
+    "rate": 17.85
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 11.68
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.77
+    "rate": 3.54
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.34
+    "rate": 18.69
    },
    "energized_tin": {
     "where": [
@@ -22408,6 +23724,41 @@
     ],
     "rate": 4.03
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.47
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.66
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -22435,12 +23786,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 2.47
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 11.63
@@ -22474,6 +23827,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.42
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
    },
    "inferium": {
     "where": [
@@ -22682,6 +24041,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.8
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.94
    },
    "peridot": {
     "where": [
@@ -23089,6 +24454,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.33
    },
    "yellorite": {
     "where": [
@@ -23475,6 +24846,13 @@
     ],
     "rate": 0.58
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.94
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -23547,37 +24925,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.15
+    "rate": 0.76
    },
-   "electrodynamics_molybdenum": {
+   "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.12
+    "rate": 0.39
    },
-   "electrodynamics_monazite": {
-    "where": [
-     "1.21.1 neoforge"
-    ],
-    "rate": 0.13
-   },
-   "electrodynamics_niter": {
+   "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
     "rate": 0.18
    },
+   "electrodynamics_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.32
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.11
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.9
+   },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.28
+    "rate": 2.22
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.46
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.3
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.65
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.34
+    "rate": 64.04
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
    },
    "energized_tin": {
     "where": [
@@ -23620,12 +25052,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 3.26
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 15.33
@@ -24087,6 +25521,12 @@
     ],
     "rate": 65.67
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.16
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -24248,6 +25688,13 @@
     ],
     "rate": 2.55
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.2
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -24368,91 +25815,97 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.14
+    "rate": 0.68
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 1.7
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.21
+    "rate": 0.85
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.32
+    "rate": 3.19
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.48
+    "rate": 1.44
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 2.13
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.69
+    "rate": 3.46
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.41
+    "rate": 2.46
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.69
+    "rate": 3.46
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.16
+    "rate": 0.79
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 4.25
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.18
+    "rate": 2.18
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 2.13
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 0.85
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 3.4
    },
    "energized_tin": {
     "where": [
@@ -24492,6 +25945,41 @@
     ],
     "rate": 0.8
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.4
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.01
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.68
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -24513,12 +26001,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.21
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.99
@@ -24546,6 +26036,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.63
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
    },
    "inferium": {
     "where": [
@@ -24742,6 +26238,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.36
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.74
    },
    "peridot": {
     "where": [
@@ -25150,6 +26652,12 @@
     ],
     "rate": 0.55
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.69
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -25284,6 +26792,12 @@
     ],
     "rate": 18.79
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.12
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -25402,103 +26916,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.66
+    "rate": 13.32
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.26
+    "rate": 17.05
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.13
+    "rate": 8.53
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.08
+    "rate": 20.77
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.49
+    "rate": 13.46
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.11
+    "rate": 18.97
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.26
+    "rate": 21.32
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.93
+    "rate": 34.64
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.67
+    "rate": 37.39
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.35
+    "rate": 20.12
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.66
+    "rate": 33.3
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.13
+    "rate": 10.64
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.99
+    "rate": 39.88
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.23
+    "rate": 38.81
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.39
+    "rate": 11.96
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.34
+    "rate": 0.68
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.99
+    "rate": 31.9
    },
    "energized_tin": {
     "where": [
@@ -25529,6 +27043,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.21
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.99
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.5
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.92
    },
    "gold": {
     "where": [
@@ -25589,6 +27133,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.8
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
    },
    "inferium": {
     "where": [
@@ -25751,6 +27301,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 26.29
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
    },
    "peridot": {
     "where": [
@@ -26064,6 +27620,12 @@
     ],
     "rate": 9.85
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.89
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -26198,6 +27760,12 @@
     ],
     "rate": 31.78
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.62
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -26316,103 +27884,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.51
+    "rate": 22.53
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.21
+    "rate": 28.84
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.6
+    "rate": 14.42
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.51
+    "rate": 35.12
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.59
+    "rate": 22.76
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.57
+    "rate": 32.09
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.21
+    "rate": 36.05
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.71
+    "rate": 58.57
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.9
+    "rate": 63.23
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.67
+    "rate": 34.02
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.26
+    "rate": 56.31
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.6
+    "rate": 17.99
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.74
+    "rate": 67.43
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.47
+    "rate": 65.64
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.04
+    "rate": 20.22
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.58
+    "rate": 1.15
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.74
+    "rate": 53.95
    },
    "energized_tin": {
     "where": [
@@ -26443,6 +28011,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.8
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.06
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.75
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.56
    },
    "gold": {
     "where": [
@@ -26503,6 +28101,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.43
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
    },
    "inferium": {
     "where": [
@@ -26665,6 +28269,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 44.45
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.11
    },
    "peridot": {
     "where": [
@@ -26978,6 +28588,12 @@
     ],
     "rate": 16.66
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 189.22
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -27027,6 +28643,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 60.56
+   },
+   "bno_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.27
+   },
+   "bno_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.3
+   },
+   "bno_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 79.19
+   },
+   "bno_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.36
+   },
+   "bno_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.64
+   },
+   "bno_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 565.46
+   },
+   "bno_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.71
+   },
+   "bno_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.55
+   },
+   "bno_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.8
+   },
+   "bno_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.4
+   },
+   "bno_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.43
+   },
+   "bno_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.54
+   },
+   "bno_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.41
+   },
+   "bno_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.12
+   },
+   "bno_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 196.21
    },
    "bort": {
     "where": [
@@ -27129,6 +28835,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 29.61
+   },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.03
    },
    "dawn_stone": {
     "where": [
@@ -27284,103 +28996,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.2
+    "rate": 20.99
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.72
+    "rate": 26.87
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.36
+    "rate": 13.44
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.27
+    "rate": 32.72
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.07
+    "rate": 21.21
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.32
+    "rate": 29.9
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.72
+    "rate": 33.59
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.92
+    "rate": 54.58
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.36
+    "rate": 58.92
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.28
+    "rate": 31.7
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.49
+    "rate": 52.47
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.35
+    "rate": 16.77
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.28
+    "rate": 62.84
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.1
+    "rate": 61.16
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.77
+    "rate": 18.84
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.54
+    "rate": 1.07
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.28
+    "rate": 50.27
    },
    "energized_tin": {
     "where": [
@@ -27411,6 +29123,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.2
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.71
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.54
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.45
    },
    "gold": {
     "where": [
@@ -27471,6 +29213,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.99
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.55
    },
    "inferium": {
     "where": [
@@ -27693,6 +29441,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 41.42
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.48
    },
    "peridot": {
     "where": [
@@ -28030,6 +29784,12 @@
     ],
     "rate": 15.53
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.32
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -28217,6 +29977,13 @@
     ],
     "rate": 26.27
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.34
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -28295,91 +30062,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.21
+    "rate": 31.03
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.54
+    "rate": 10.16
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.0
+    "rate": 4.0
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.84
+    "rate": 8.45
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.89
+    "rate": 5.67
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.83
+    "rate": 61.45
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.31
+    "rate": 16.55
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.06
+    "rate": 15.3
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 15.36
+    "rate": 122.9
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.26
+    "rate": 19.58
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.56
+    "rate": 7.79
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.5
+    "rate": 12.5
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.68
+    "rate": 16.81
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.48
+    "rate": 125.75
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.68
+    "rate": 13.45
    },
    "energized_tin": {
     "where": [
@@ -28428,12 +30195,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 18.48
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 86.98
@@ -28590,6 +30359,12 @@
      "1.21.1 fabric"
     ],
     "rate": 47.37
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.21
    },
    "peridot": {
     "where": [
@@ -28907,6 +30682,12 @@
     ],
     "rate": 52.66
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 97.08
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -28964,6 +30745,13 @@
     ],
     "rate": 0.41
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -29018,13 +30806,13 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.15
+    "rate": 1.23
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.98
+    "rate": 11.81
    },
    "energized_tin": {
     "where": [
@@ -29049,12 +30837,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 1.16
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 5.45
@@ -29346,6 +31136,13 @@
     ],
     "rate": 1.32
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.11
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -29400,13 +31197,13 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.49
+    "rate": 3.92
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.13
+    "rate": 37.59
    },
    "energized_tin": {
     "where": [
@@ -29431,12 +31228,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 3.69
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 17.34
@@ -29746,6 +31545,13 @@
     ],
     "rate": 0.12
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -29796,11 +31602,17 @@
     ],
     "rate": 1.86
    },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.3
+    "rate": 3.54
    },
    "energized_tin": {
     "where": [
@@ -29825,12 +31637,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.35
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 1.63
@@ -30163,6 +31977,12 @@
     ],
     "rate": 677.13
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1105.12
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -30257,91 +32077,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 165.0
+    "rate": 825.0
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 135.07
+    "rate": 540.28
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 64.39
+    "rate": 257.56
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 44.91
+    "rate": 449.07
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 100.52
+    "rate": 301.57
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 132.0
+    "rate": 1188.0
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 176.0
+    "rate": 880.0
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 266.28
+    "rate": 1331.38
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 297.0
+    "rate": 2376.0
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 99.88
+    "rate": 599.26
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 135.47
+    "rate": 677.37
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 74.37
+    "rate": 371.83
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 89.35
+    "rate": 893.54
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 234.84
+    "rate": 2818.05
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 89.35
+    "rate": 714.83
    },
    "energized_tin": {
     "where": [
@@ -30372,6 +32192,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 112.57
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.83
    },
    "ice_stone": {
     "where": [
@@ -30546,6 +32372,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 343.14
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 90.25
    },
    "peridot": {
     "where": [
@@ -30823,6 +32655,12 @@
     ],
     "rate": 1286.16
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4277.78
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -30978,6 +32816,13 @@
     ],
     "rate": 41.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.5
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -31092,91 +32937,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.3
+    "rate": 46.49
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.42
+    "rate": 45.67
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.62
+    "rate": 22.5
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 37.96
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.5
+    "rate": 25.49
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.69
+    "rate": 60.24
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.38
+    "rate": 71.88
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 23.25
+    "rate": 116.24
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.77
+    "rate": 118.19
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.26
+    "rate": 43.54
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 12.3
+    "rate": 61.5
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.34
+    "rate": 26.72
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.55
+    "rate": 75.53
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.41
+    "rate": 100.94
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.55
+    "rate": 60.42
    },
    "energized_tin": {
     "where": [
@@ -31216,6 +33061,13 @@
     ],
     "rate": 9.52
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.96
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -31231,12 +33083,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 16.76
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 78.89
@@ -31460,6 +33314,12 @@
      "1.21.1 fabric"
     ],
     "rate": 1.69
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.56
    },
    "peridot": {
     "where": [
@@ -31874,6 +33734,12 @@
     ],
     "rate": 25.97
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 326.24
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -32029,6 +33895,13 @@
     ],
     "rate": 41.81
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.57
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -32143,91 +34016,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.3
+    "rate": 46.49
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.42
+    "rate": 45.67
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.62
+    "rate": 22.5
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.8
+    "rate": 37.96
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.5
+    "rate": 25.49
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.7
+    "rate": 60.26
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.38
+    "rate": 71.88
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 23.25
+    "rate": 116.24
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.81
+    "rate": 118.46
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.26
+    "rate": 43.54
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 12.3
+    "rate": 61.5
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.34
+    "rate": 26.72
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.55
+    "rate": 75.53
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.66
+    "rate": 103.92
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.55
+    "rate": 60.42
    },
    "energized_tin": {
     "where": [
@@ -32267,6 +34140,13 @@
     ],
     "rate": 9.52
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.96
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -32282,12 +34162,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 17.05
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 80.24
@@ -32511,6 +34393,12 @@
      "1.21.1 fabric"
     ],
     "rate": 1.93
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.56
    },
    "peridot": {
     "where": [
@@ -32925,6 +34813,12 @@
     ],
     "rate": 27.3
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 326.24
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -33047,6 +34941,12 @@
     ],
     "rate": 187.3
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 306.61
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -33147,91 +35047,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 41.9
+    "rate": 209.49
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 42.09
+    "rate": 168.38
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 20.44
+    "rate": 81.75
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.0
+    "rate": 139.95
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 31.33
+    "rate": 93.98
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 33.52
+    "rate": 301.67
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 54.85
+    "rate": 274.25
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 86.4
+    "rate": 431.99
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 75.42
+    "rate": 603.34
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 28.7
+    "rate": 172.19
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 43.96
+    "rate": 219.79
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 21.24
+    "rate": 106.22
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 27.85
+    "rate": 278.47
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 52.03
+    "rate": 624.39
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 27.85
+    "rate": 222.77
    },
    "energized_tin": {
     "where": [
@@ -33262,6 +35162,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 35.08
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.44
    },
    "ice_stone": {
     "where": [
@@ -33442,6 +35348,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 118.05
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.08
    },
    "peridot": {
     "where": [
@@ -33731,6 +35643,12 @@
     ],
     "rate": 177.67
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1283.15
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -33853,6 +35771,12 @@
     ],
     "rate": 546.28
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 894.28
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -33959,91 +35883,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 122.21
+    "rate": 611.03
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 122.77
+    "rate": 491.09
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 59.61
+    "rate": 238.45
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 40.82
+    "rate": 408.19
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 91.37
+    "rate": 274.12
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 97.76
+    "rate": 879.88
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 159.98
+    "rate": 799.89
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 252.0
+    "rate": 1259.98
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 219.97
+    "rate": 1759.75
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 83.71
+    "rate": 502.23
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 128.21
+    "rate": 641.04
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 61.96
+    "rate": 309.82
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 81.22
+    "rate": 812.19
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 151.76
+    "rate": 1821.14
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 81.22
+    "rate": 649.75
    },
    "energized_tin": {
     "where": [
@@ -34074,6 +35998,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 102.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.54
    },
    "ice_stone": {
     "where": [
@@ -34254,6 +36184,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 344.33
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.57
    },
    "peridot": {
     "where": [
@@ -34543,6 +36479,12 @@
     ],
     "rate": 518.22
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3742.53
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -34665,6 +36607,12 @@
     ],
     "rate": 312.16
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 511.01
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -34771,91 +36719,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 69.83
+    "rate": 349.16
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 70.16
+    "rate": 280.63
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 34.06
+    "rate": 136.26
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 23.33
+    "rate": 233.25
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 52.21
+    "rate": 156.64
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 55.87
+    "rate": 502.79
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 91.42
+    "rate": 457.08
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 144.0
+    "rate": 719.99
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 125.7
+    "rate": 1005.57
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 47.83
+    "rate": 286.99
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 73.26
+    "rate": 366.31
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 35.41
+    "rate": 177.04
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 46.41
+    "rate": 464.11
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 86.72
+    "rate": 1040.65
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 46.41
+    "rate": 371.29
    },
    "energized_tin": {
     "where": [
@@ -34886,6 +36834,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 58.47
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.74
    },
    "ice_stone": {
     "where": [
@@ -35066,6 +37020,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 196.76
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.47
    },
    "peridot": {
     "where": [
@@ -35355,6 +37315,12 @@
     ],
     "rate": 296.12
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2138.59
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -35486,6 +37452,13 @@
     ],
     "rate": 0.45
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.68
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -35596,23 +37569,101 @@
     ],
     "rate": 0.14
    },
+   "electrodynamics_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.62
+   },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.11
+    "rate": 0.33
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.16
+    "rate": 0.79
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.53
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.16
+    "rate": 0.79
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.21
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.97
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.58
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
    },
    "energized_tin": {
     "where": [
@@ -35652,6 +37703,20 @@
     ],
     "rate": 0.16
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.47
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -35667,6 +37732,7 @@
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.3
@@ -35860,6 +37926,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.74
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
    },
    "peridot": {
     "where": [
@@ -36196,6 +38268,12 @@
     ],
     "rate": 0.14
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.43
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -36283,7 +38361,7 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.19
+    "rate": 2.27
    },
    "energized_tin": {
     "where": [
@@ -36308,12 +38386,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.19
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 0.9
@@ -36556,6 +38636,13 @@
     ],
     "rate": 0.5
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.43
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -36610,13 +38697,13 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.19
+    "rate": 1.5
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.15
+    "rate": 13.81
    },
    "energized_tin": {
     "where": [
@@ -36641,12 +38728,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 1.41
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 6.62
@@ -36997,6 +39086,12 @@
     ],
     "rate": 27.88
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.82
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -37085,91 +39180,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.05
+    "rate": 35.23
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.03
+    "rate": 24.12
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.89
+    "rate": 11.55
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.0
+    "rate": 20.05
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.49
+    "rate": 13.46
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.64
+    "rate": 50.73
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.86
+    "rate": 39.29
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 12.0
+    "rate": 60.01
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 12.13
+    "rate": 97.07
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.38
+    "rate": 26.26
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.11
+    "rate": 30.53
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.26
+    "rate": 16.28
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.99
+    "rate": 39.89
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.31
+    "rate": 63.71
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.99
+    "rate": 31.91
    },
    "energized_tin": {
     "where": [
@@ -37200,6 +39295,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.03
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
    },
    "ice_stone": {
     "where": [
@@ -37368,6 +39469,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 15.69
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.16
    },
    "peridot": {
     "where": [
@@ -37645,6 +39752,12 @@
     ],
     "rate": 16.71
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 189.3
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -37800,6 +39913,13 @@
     ],
     "rate": 8.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.72
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -37920,85 +40040,85 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.14
+    "rate": 4.55
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.6
+    "rate": 2.38
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.17
+    "rate": 11.69
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.73
+    "rate": 5.2
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.78
+    "rate": 3.88
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.43
+    "rate": 7.17
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.51
+    "rate": 9.03
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.59
+    "rate": 12.94
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.51
+    "rate": 2.54
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.54
+    "rate": 15.39
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.55
+    "rate": 6.57
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.33
+    "rate": 11.63
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.62
+    "rate": 3.24
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.54
+    "rate": 12.31
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -38030,6 +40150,41 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.93
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.59
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.17
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.17
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.43
    },
    "gleaming": {
     "where": [
@@ -38093,6 +40248,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.05
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.71
    },
    "inferium": {
     "where": [
@@ -38283,6 +40444,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 15.1
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.05
    },
    "peridot": {
     "where": [
@@ -38661,6 +40828,12 @@
     ],
     "rate": 1.76
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.61
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -38810,6 +40983,13 @@
     ],
     "rate": 27.71
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.9
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -38930,85 +41110,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.37
+    "rate": 31.83
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.57
+    "rate": 46.27
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.74
+    "rate": 22.95
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.85
+    "rate": 38.46
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.61
+    "rate": 25.83
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 13.41
+    "rate": 67.04
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 21.78
+    "rate": 108.89
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.13
+    "rate": 33.0
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.02
+    "rate": 36.14
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 12.65
+    "rate": 63.24
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.26
+    "rate": 21.3
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.65
+    "rate": 76.53
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.28
+    "rate": 63.31
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.45
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.65
+    "rate": 61.22
    },
    "energized_tin": {
     "where": [
@@ -39047,6 +41233,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.64
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.77
    },
    "gleaming": {
     "where": [
@@ -39288,6 +41488,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 38.96
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.11
    },
    "peridot": {
     "where": [
@@ -39690,6 +41896,12 @@
     ],
     "rate": 13.58
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 298.18
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -39827,6 +42039,13 @@
     ],
     "rate": 129.59
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 128.24
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -39935,49 +42154,49 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 12.79
+    "rate": 127.91
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.96
+    "rate": 20.89
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 16.47
+    "rate": 98.82
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.37
+    "rate": 31.87
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.19
+    "rate": 61.91
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 27.26
+    "rate": 136.31
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 39.29
+    "rate": 78.58
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.19
+    "rate": 49.53
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -40003,6 +42222,41 @@
      "1.21.1 neoforge"
     ],
     "rate": 32.06
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.99
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 208.27
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.7
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.7
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.82
    },
    "gold": {
     "where": [
@@ -40046,6 +42300,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 157.34
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.56
    },
    "inferium": {
     "where": [
@@ -40224,6 +42484,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 110.98
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.23
    },
    "peridot": {
     "where": [
@@ -40721,6 +42987,13 @@
     ],
     "rate": 2.54
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.18
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -40823,91 +43096,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.49
+    "rate": 2.44
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.67
+    "rate": 2.69
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.33
+    "rate": 1.34
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.22
+    "rate": 2.24
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.5
+    "rate": 1.5
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.39
+    "rate": 3.52
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.78
+    "rate": 3.91
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.27
+    "rate": 6.36
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.88
+    "rate": 7.04
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.41
+    "rate": 2.48
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.74
+    "rate": 3.68
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.3
+    "rate": 1.52
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.45
+    "rate": 4.45
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.8
+    "rate": 9.58
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.45
+    "rate": 3.56
    },
    "energized_tin": {
     "where": [
@@ -40946,6 +43219,13 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.56
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
    },
    "gleaming": {
     "where": [
@@ -41163,6 +43443,12 @@
      "1.21.1 fabric"
     ],
     "rate": 2.71
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
    },
    "peridot": {
     "where": [
@@ -41547,6 +43833,12 @@
     ],
     "rate": 6.21
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.35
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -41617,6 +43909,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.75
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
    },
    "fire_stone": {
     "where": [
@@ -41920,6 +44218,13 @@
     ],
     "rate": 1.99
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.16
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -42030,53 +44335,71 @@
     ],
     "rate": 0.76
    },
+   "electrodynamics_chromium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.22
+    "rate": 2.15
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.22
+    "rate": 0.65
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.28
+    "rate": 1.66
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.3
+    "rate": 1.5
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.19
+    "rate": 1.92
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.98
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.48
+    "rate": 2.42
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.48
+    "rate": 0.96
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.19
+    "rate": 1.54
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -42108,6 +44431,41 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.54
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.56
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.1
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
    },
    "gleaming": {
     "where": [
@@ -42164,6 +44522,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.9
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.21
    },
    "inferium": {
     "where": [
@@ -42360,6 +44724,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.32
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.46
    },
    "peridot": {
     "where": [
@@ -42732,6 +45102,12 @@
     ],
     "rate": 0.76
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.97
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -42866,6 +45242,12 @@
     ],
     "rate": 39.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.78
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -42984,103 +45366,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.63
+    "rate": 28.16
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.01
+    "rate": 36.05
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.51
+    "rate": 18.02
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.39
+    "rate": 43.9
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.48
+    "rate": 28.45
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.46
+    "rate": 40.11
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.01
+    "rate": 45.06
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.64
+    "rate": 73.22
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.88
+    "rate": 79.04
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.09
+    "rate": 42.53
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.08
+    "rate": 70.39
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.5
+    "rate": 22.49
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.43
+    "rate": 84.29
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.84
+    "rate": 82.05
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.06
+    "rate": 25.28
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.72
+    "rate": 1.44
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.43
+    "rate": 67.43
    },
    "energized_tin": {
     "where": [
@@ -43111,6 +45493,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.0
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.19
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.94
    },
    "gold": {
     "where": [
@@ -43171,6 +45583,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.03
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.73
    },
    "inferium": {
     "where": [
@@ -43333,6 +45751,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 55.57
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
    },
    "peridot": {
     "where": [
@@ -43645,6 +46069,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.83
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 236.52
    },
    "yellorite": {
     "where": [
@@ -43780,6 +46210,12 @@
     ],
     "rate": 39.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.78
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -43898,103 +46334,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.63
+    "rate": 28.16
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.01
+    "rate": 36.05
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.51
+    "rate": 18.02
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.39
+    "rate": 43.9
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.48
+    "rate": 28.45
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.46
+    "rate": 40.11
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.01
+    "rate": 45.06
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.64
+    "rate": 73.22
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.88
+    "rate": 79.04
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.09
+    "rate": 42.53
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.08
+    "rate": 70.39
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.5
+    "rate": 22.49
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.43
+    "rate": 84.29
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.84
+    "rate": 82.05
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.06
+    "rate": 25.28
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.72
+    "rate": 1.44
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.43
+    "rate": 67.43
    },
    "energized_tin": {
     "where": [
@@ -44025,6 +46461,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.0
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.19
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.94
    },
    "gold": {
     "where": [
@@ -44085,6 +46551,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.03
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.73
    },
    "inferium": {
     "where": [
@@ -44247,6 +46719,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 55.57
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
    },
    "peridot": {
     "where": [
@@ -44559,6 +47037,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.83
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 236.52
    },
    "yellorite": {
     "where": [
@@ -44694,6 +47178,12 @@
     ],
     "rate": 39.73
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.78
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -44812,103 +47302,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.63
+    "rate": 28.16
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.01
+    "rate": 36.05
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.51
+    "rate": 18.02
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.39
+    "rate": 43.9
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.48
+    "rate": 28.45
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.46
+    "rate": 40.11
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.01
+    "rate": 45.06
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.64
+    "rate": 73.22
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.88
+    "rate": 79.04
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.09
+    "rate": 42.53
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 14.08
+    "rate": 70.39
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 4.5
+    "rate": 22.49
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.43
+    "rate": 84.29
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.84
+    "rate": 82.05
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.06
+    "rate": 25.28
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.72
+    "rate": 1.44
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.43
+    "rate": 67.43
    },
    "energized_tin": {
     "where": [
@@ -44939,6 +47429,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.0
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.19
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.94
    },
    "gold": {
     "where": [
@@ -44999,6 +47519,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.03
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.73
    },
    "inferium": {
     "where": [
@@ -45161,6 +47687,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 55.57
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
    },
    "peridot": {
     "where": [
@@ -45474,6 +48006,12 @@
     ],
     "rate": 20.83
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 236.52
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -45514,91 +48052,106 @@
    },
    "bno_aluminum": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 9.22
    },
    "bno_coal": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 97.95
    },
    "bno_copper": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 13.83
    },
    "bno_diamond": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 6.91
    },
    "bno_emerald": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 4.61
    },
    "bno_iron": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 92.19
    },
    "bno_lapis": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 4.03
    },
    "bno_lead": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 9.22
    },
    "bno_nickel": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 4.61
    },
    "bno_osmium": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 9.22
    },
    "bno_redstone": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 18.44
    },
    "bno_silver": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 10.37
    },
    "bno_tin": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 6.91
    },
    "bno_uranium": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 2.3
    },
    "bno_zinc": {
     "where": [
-     "1.21.1 fabric"
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
     ],
     "rate": 27.66
    },
@@ -45935,6 +48488,13 @@
     ],
     "rate": 53.99
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.25
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -46055,91 +48615,91 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.28
+    "rate": 1.42
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.6
+    "rate": 26.38
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.46
+    "rate": 13.83
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.51
+    "rate": 65.09
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.91
+    "rate": 26.72
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.41
+    "rate": 27.05
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.01
+    "rate": 50.03
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.38
+    "rate": 50.28
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 13.47
+    "rate": 67.37
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.74
+    "rate": 13.68
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.92
+    "rate": 79.18
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 3.02
+    "rate": 36.27
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.5
+    "rate": 52.52
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.23
+    "rate": 20.46
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.92
+    "rate": 63.34
    },
    "epicpaladins_bloodstone": {
     "where": [
@@ -46172,6 +48732,41 @@
     ],
     "rate": 16.31
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.53
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 72.86
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.75
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.75
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.24
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -46199,12 +48794,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 2.38
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 11.2
@@ -46232,6 +48829,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 40.08
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.53
    },
    "inferium": {
     "where": [
@@ -46428,6 +49031,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 75.06
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.37
    },
    "peridot": {
     "where": [
@@ -46806,6 +49415,12 @@
     ],
     "rate": 9.43
    },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.77
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -46973,6 +49588,13 @@
     ],
     "rate": 6.89
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.29
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -47093,103 +49715,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.61
+    "rate": 3.03
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.97
+    "rate": 3.87
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.48
+    "rate": 1.94
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.72
+    "rate": 7.16
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.09
+    "rate": 3.27
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.43
+    "rate": 3.83
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.97
+    "rate": 4.84
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.57
+    "rate": 7.87
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.96
+    "rate": 7.71
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.08
+    "rate": 6.46
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 1.57
+    "rate": 7.87
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.48
+    "rate": 2.42
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.97
+    "rate": 9.68
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.72
+    "rate": 8.6
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.97
+    "rate": 4.84
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.93
+    "rate": 1.86
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 0.97
+    "rate": 7.74
    },
    "energized_tin": {
     "where": [
@@ -47229,6 +49851,41 @@
     ],
     "rate": 1.79
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.04
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.64
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.79
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.79
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.47
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -47256,12 +49913,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 1.18
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 5.57
@@ -47295,6 +49954,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.68
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
    },
    "inferium": {
     "where": [
@@ -47503,6 +50168,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.95
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.69
    },
    "peridot": {
     "where": [
@@ -47916,6 +50587,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.42
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.41
    },
    "yellorite": {
     "where": [
@@ -49321,6 +51998,12 @@
     ],
     "rate": 3.41
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 7.42
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric"
@@ -49351,6 +52034,36 @@
     ],
     "rate": 9.76
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.88
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 4.45
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.41
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.41
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.85
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -49362,6 +52075,18 @@
      "1.21.1 fabric"
     ],
     "rate": 1.83
+   },
+   "iceandfire_sapphire": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.0
+   },
+   "iceandfire_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 4.69
    },
    "iridium": {
     "where": [
@@ -49734,6 +52459,13 @@
     ],
     "rate": 49.66
    },
+   "darkblades_dark": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.86
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -49854,103 +52586,103 @@
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 6.53
+    "rate": 32.67
    },
    "electrodynamics_chromium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.46
+    "rate": 41.82
    },
    "electrodynamics_fluorite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.23
+    "rate": 20.91
    },
    "electrodynamics_lead": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.9
+    "rate": 59.01
    },
    "electrodynamics_lithium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 11.76
+    "rate": 35.29
    },
    "electrodynamics_molybdenum": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.23
+    "rate": 47.05
    },
    "electrodynamics_monazite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.46
+    "rate": 52.28
    },
    "electrodynamics_niter": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 16.99
+    "rate": 84.95
    },
    "electrodynamics_salt": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.34
+    "rate": 82.69
    },
    "electrodynamics_silver": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 9.26
+    "rate": 55.59
    },
    "electrodynamics_sulfur": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 16.99
+    "rate": 84.95
    },
    "electrodynamics_sylvite": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 5.23
+    "rate": 26.14
    },
    "electrodynamics_thorium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.46
+    "rate": 104.55
    },
    "electrodynamics_tin": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 7.02
+    "rate": 84.25
    },
    "electrodynamics_titanium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 8.42
+    "rate": 42.08
    },
    "electrodynamics_uranium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 2.85
+    "rate": 5.7
    },
    "electrodynamics_vanadium": {
     "where": [
      "1.21.1 neoforge"
     ],
-    "rate": 10.46
+    "rate": 83.64
    },
    "energized_tin": {
     "where": [
@@ -49990,6 +52722,41 @@
     ],
     "rate": 14.79
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.76
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.88
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.61
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.61
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.76
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -50017,12 +52784,14 @@
    },
    "iceandfire_sapphire": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 11.98
    },
    "iceandfire_silver": {
     "where": [
+     "1.21.1 fabric",
      "1.21.1 neoforge"
     ],
     "rate": 56.36
@@ -50056,6 +52825,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.8
+   },
+   "infected_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.58
    },
    "inferium": {
     "where": [
@@ -50264,6 +53039,12 @@
      "1.21.1 fabric"
     ],
     "rate": 5.62
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.9
    },
    "peridot": {
     "where": [
@@ -50671,6 +53452,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.42
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 274.46
    },
    "yellorite": {
     "where": [

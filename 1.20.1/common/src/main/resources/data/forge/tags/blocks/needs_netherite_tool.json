@@ -49,7 +49,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_silentcompat_arcmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_terramity_dimlite_ore",
       "required": false
     },
     {
@@ -70,6 +78,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentcompat_voidmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_terramity_dimlite_ore",
       "required": false
     },
     {

@@ -3,6 +3,46 @@
     {
       "id": "seamlessores:tuff_the_deep_void_onyx_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_onyx_ore",
+      "required": false
     }
   ]
 }

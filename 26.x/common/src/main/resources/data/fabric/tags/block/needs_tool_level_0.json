@@ -7,6 +7,26 @@
     {
       "id": "seamlessores:tuff_darkblades_dark_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_darkblades_dark_ore",
+      "required": false
     }
   ]
 }

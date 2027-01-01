@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "ruby",
+  "ingredient": {
+    "item": "seamlessores:smooth_basalt_gemsandcrystals_ruby_ore"
+  },
+  "result": "gemsandcrystals:ruby"
+}

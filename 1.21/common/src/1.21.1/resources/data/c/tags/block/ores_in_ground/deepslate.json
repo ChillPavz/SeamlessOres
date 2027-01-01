@@ -605,6 +605,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_treasure2_onyx_ore",
       "required": false
     },
@@ -669,7 +673,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_gemsandcrystals_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {
@@ -678,6 +702,10 @@
     },
     {
       "id": "seamlessores:blackstone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -957,6 +985,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_railcraft_lead_ore",
       "required": false
     },
@@ -985,6 +1017,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_lead_ore",
       "required": false
     },
@@ -994,6 +1030,10 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_darkblades_dark_ore",
       "required": false
     },
     {
@@ -1145,6 +1185,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_arlemite_ore",
       "required": false
     },
@@ -1197,6 +1245,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:wilderwild_gabbro_iceandfire_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_techreborn_bauxite_ore",
       "required": false
     },
@@ -1238,6 +1290,10 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_darkblades_dark_ore",
       "required": false
     },
     {
@@ -1421,6 +1477,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_treasure2_onyx_ore",
       "required": false
     },
@@ -1481,11 +1541,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_butchery_sulfur_ore",
       "required": false
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_darkblades_dark_ore",
       "required": false
     },
     {
@@ -1689,6 +1757,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_railcraft_lead_ore",
       "required": false
     },
@@ -1717,6 +1789,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_createnuclear_lead_ore",
       "required": false
     },
@@ -1726,6 +1802,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -1865,6 +1945,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_electrodynamics_silver_ore",
       "required": false
     },
@@ -1893,6 +1977,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_railcraft_lead_ore",
       "required": false
     },
@@ -1918,6 +2006,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },
     {

@@ -363,6 +363,8 @@ Extreme Reactors by ZeroNoRyouki, MIT:
 Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_amethyst_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_quartz_overlay.png
+  assets/seamlessores/textures/block/gemsandcrystals_ruby_overlay.png
+  assets/seamlessores/textures/block/gemsandcrystals_sapphire_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_topaz_overlay.png
 
 Hazen 'N Stuff by Hazen, PolyForm Shield 1.0.0. Required Notice: Copyright Hazen:

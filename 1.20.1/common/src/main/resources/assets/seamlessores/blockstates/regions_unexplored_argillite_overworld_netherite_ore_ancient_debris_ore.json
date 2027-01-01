@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_overworld_netherite_ore_ancient_debris_ore"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_overworld_netherite_ore_ancient_debris_ore_mirrored"
+      }
+    ]
+  }
+}

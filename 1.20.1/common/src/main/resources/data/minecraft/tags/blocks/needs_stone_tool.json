@@ -760,6 +760,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_railcraft_lead_ore",
       "required": false
     },
@@ -1152,6 +1156,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_railcraft_lead_ore",
       "required": false
     },
@@ -1312,6 +1320,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_railcraft_lead_ore",
       "required": false
     },
@@ -1460,6 +1472,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_railcraft_lead_ore",
       "required": false
     },
@@ -1560,6 +1576,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_railcraft_lead_ore",
       "required": false
     },
@@ -1625,6 +1645,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_werewolves_silver_ore",
       "required": false
     },
     {
@@ -1701,6 +1725,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_werewolves_silver_ore",
       "required": false
     },
     {
@@ -1797,6 +1825,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_werewolves_silver_ore",
       "required": false
     },
     {
@@ -1936,6 +1968,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_railcraft_lead_ore",
       "required": false
     },
@@ -2068,6 +2104,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_railcraft_lead_ore",
       "required": false
     },
@@ -2160,6 +2200,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_railcraft_lead_ore",
       "required": false
     },
@@ -2233,6 +2277,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_werewolves_silver_ore",
       "required": false
     },
     {
@@ -2321,6 +2369,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_werewolves_silver_ore",
       "required": false
     },
     {
@@ -2516,6 +2568,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_railcraft_lead_ore",
       "required": false
     },
@@ -2636,6 +2692,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_larvikite_railcraft_lead_ore",
       "required": false
     },
@@ -2752,6 +2812,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_railcraft_lead_ore",
       "required": false
     },
@@ -2832,6 +2896,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_railcraft_lead_ore",
       "required": false
     },
@@ -2909,6 +2977,10 @@
     },
     {
       "id": "seamlessores:quark_shale_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_werewolves_silver_ore",
       "required": false
     },
     {
@@ -3184,6 +3256,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_railcraft_lead_ore",
       "required": false
     },
@@ -3445,6 +3521,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_werewolves_silver_ore",
       "required": false
     },
     {
@@ -3729,6 +3809,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_werewolves_silver_ore",
       "required": false
     },
     {
@@ -4640,6 +4724,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_railcraft_lead_ore",
       "required": false
     },
@@ -4697,6 +4785,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_werewolves_silver_ore",
       "required": false
     },
     {
@@ -4788,6 +4880,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_railcraft_lead_ore",
       "required": false
     },
@@ -4856,6 +4952,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_railcraft_lead_ore",
       "required": false
     },
@@ -4909,6 +5009,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_werewolves_silver_ore",
       "required": false
     },
     {

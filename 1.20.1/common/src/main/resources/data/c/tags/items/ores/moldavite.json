@@ -1,31 +1,19 @@
 {
   "values": [
     {
-      "id": "seamlessores:granite_moldavite_ore",
+      "id": "seamlessores:create_scorchia_silentgems_moldavite_nether_ore",
       "required": false
     },
     {
-      "id": "seamlessores:diorite_moldavite_ore",
+      "id": "seamlessores:create_scoria_silentgems_moldavite_nether_ore",
       "required": false
     },
     {
-      "id": "seamlessores:andesite_moldavite_ore",
+      "id": "seamlessores:smooth_basalt_silentgems_moldavite_nether_ore",
       "required": false
     },
     {
-      "id": "seamlessores:tuff_moldavite_ore",
-      "required": false
-    },
-    {
-      "id": "seamlessores:dripstone_moldavite_ore",
-      "required": false
-    },
-    {
-      "id": "seamlessores:basalt_moldavite_ore",
-      "required": false
-    },
-    {
-      "id": "seamlessores:blackstone_moldavite_ore",
+      "id": "seamlessores:twigs_bloodstone_silentgems_moldavite_nether_ore",
       "required": false
     }
   ]

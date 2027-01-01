@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/meadow_limestone_the_deep_void_onyx_ore"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_the_deep_void_onyx_ore",
+        "y": 180
+      }
+    ]
+  }
+}

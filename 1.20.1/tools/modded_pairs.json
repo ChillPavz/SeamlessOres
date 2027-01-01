@@ -92,6 +92,12 @@
     "mythicmetals:banglum_ore"
    ]
   },
+  "benitoite": {
+   "mod": "bigreactors",
+   "forms": [
+    "bigreactors:benitoite_ore"
+   ]
+  },
   "beo_coal": {
    "mod": "beo",
    "forms": [
@@ -194,6 +200,12 @@
    "mod": "bno",
    "forms": [
     "bno:nether_redstone_ore"
+   ]
+  },
+  "boh_spinel": {
+   "mod": "boh",
+   "forms": [
+    "boh:spinel_ore_ore"
    ]
   },
   "bort": {
@@ -468,6 +480,12 @@
     "divinerpg:arlemite_ore_deepslate"
    ]
   },
+  "divinerpg_bloodgem": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:bloodgem_ore"
+   ]
+  },
   "divinerpg_realmite": {
    "mod": "divinerpg",
    "forms": [
@@ -480,6 +498,12 @@
    "forms": [
     "divinerpg:rupee_ore",
     "divinerpg:rupee_ore_deepslate"
+   ]
+  },
+  "divinerpg_torridite": {
+   "mod": "divinerpg",
+   "forms": [
+    "divinerpg:torridite_ore"
    ]
   },
   "dusk_stone": {
@@ -785,6 +809,41 @@
     "techreborn:deepslate_galena_ore"
    ]
   },
+  "gemsandcrystals_amethyst": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:amethyst_ore",
+    "gemsandcrystals:deepslate_amethyst_ore"
+   ]
+  },
+  "gemsandcrystals_quartz": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:quartz_ore",
+    "gemsandcrystals:deepslate_quartz_ore"
+   ]
+  },
+  "gemsandcrystals_ruby": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:ruby_ore",
+    "gemsandcrystals:deepslate_ruby_ore"
+   ]
+  },
+  "gemsandcrystals_sapphire": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:sapphire_ore",
+    "gemsandcrystals:deepslate_sapphire_ore"
+   ]
+  },
+  "gemsandcrystals_topaz": {
+   "mod": "gemsandcrystals",
+   "forms": [
+    "gemsandcrystals:topaz_ore",
+    "gemsandcrystals:deepslate_topaz_ore"
+   ]
+  },
   "gleaming": {
    "mod": "things",
    "forms": [
@@ -861,6 +920,12 @@
     "immersiveengineering:deepslate_ore_uranium"
    ]
   },
+  "infected_diamond": {
+   "mod": "born_in_chaos_v1",
+   "forms": [
+    "born_in_chaos_v1:infected_deepslate_diamond_ore"
+   ]
+  },
   "inferium": {
    "mod": "mysticalagriculture",
    "forms": [
@@ -886,6 +951,12 @@
    "mod": "iter_rpg",
    "forms": [
     "iter_rpg:magmanum_ore"
+   ]
+  },
+  "iter_rpg_sanguarnet": {
+   "mod": "iter_rpg",
+   "forms": [
+    "iter_rpg:sanguarnet_ore"
    ]
   },
   "jade": {
@@ -1152,10 +1223,28 @@
     "mythicupgrades:deepslate_necoium_ore"
    ]
   },
+  "nether_alexandrite": {
+   "mod": "silentgems",
+   "forms": [
+    "silentgems:alexandrite_nether_ore"
+   ]
+  },
   "nether_banglum": {
    "mod": "mythicmetals",
    "forms": [
     "mythicmetals:nether_banglum_ore"
+   ]
+  },
+  "nether_black_diamond": {
+   "mod": "silentgems",
+   "forms": [
+    "silentgems:black_diamond_nether_ore"
+   ]
+  },
+  "nether_carnelian": {
+   "mod": "silentgems",
+   "forms": [
+    "silentgems:carnelian_nether_ore"
    ]
   },
   "nether_dimensional_shard": {
@@ -1168,6 +1257,24 @@
    "mod": "expores",
    "forms": [
     "expores:nether_experience_ore"
+   ]
+  },
+  "nether_iolite": {
+   "mod": "silentgems",
+   "forms": [
+    "silentgems:iolite_nether_ore"
+   ]
+  },
+  "nether_moldavite": {
+   "mod": "silentgems",
+   "forms": [
+    "silentgems:moldavite_nether_ore"
+   ]
+  },
+  "nether_silents_citrine": {
+   "mod": "silentgems",
+   "forms": [
+    "silentgems:citrine_nether_ore"
    ]
   },
   "nickel": {
@@ -1209,6 +1316,20 @@
    "mod": "mythicmetals",
    "forms": [
     "mythicmetals:osmium_ore"
+   ]
+  },
+  "overworld_netherite_ore_ancient_debris": {
+   "mod": "overworld_netherite_ore",
+   "forms": [
+    "overworld_netherite_ore:ancient_debris_ore",
+    "overworld_netherite_ore:deepslate_ancient_debris_ore"
+   ]
+  },
+  "overworldnetheriteoremodfabric_netherite": {
+   "mod": "overworldnetheriteoremodfabric",
+   "forms": [
+    "overworldnetheriteoremodfabric:netherite_ore",
+    "overworldnetheriteoremodfabric:deepslate_netherite_ore"
    ]
   },
   "palladium": {
@@ -1593,6 +1714,20 @@
     "survival_instinct:deepslate_sulfur_ore"
    ]
   },
+  "tankdefenses_aluminum": {
+   "mod": "create_tank_defenses",
+   "forms": [
+    "create_tank_defenses:aluminum_ore",
+    "create_tank_defenses:aluminum_deepslate_ore"
+   ]
+  },
+  "tankdefenses_titanium": {
+   "mod": "create_tank_defenses",
+   "forms": [
+    "create_tank_defenses:titanium_ore",
+    "create_tank_defenses:titanium_deepslate_ore"
+   ]
+  },
   "tconstruct_cobalt": {
    "mod": "tconstruct",
    "forms": [
@@ -1659,6 +1794,13 @@
     "terramity:daemonium_ore"
    ]
   },
+  "terramity_dimlite": {
+   "mod": "terramity",
+   "forms": [
+    "terramity:deepslate_dimlite_ore",
+    "terramity:deepslate_dimlite_ore"
+   ]
+  },
   "terramity_iridium": {
    "mod": "terramity",
    "forms": [
@@ -1676,6 +1818,50 @@
    "mod": "terramity",
    "forms": [
     "terramity:nether_ruby_ore"
+   ]
+  },
+  "terramity_sapphire": {
+   "mod": "terramity",
+   "forms": [
+    "terramity:sapphire_ore",
+    "terramity:deepslate_sapphire_ore"
+   ]
+  },
+  "terramity_topaz": {
+   "mod": "terramity",
+   "forms": [
+    "terramity:topaz_ore",
+    "terramity:deepslate_topaz_ore"
+   ]
+  },
+  "the_deep_void_bismuth": {
+   "mod": "the_deep_void",
+   "forms": [
+    "the_deep_void:bismuth_ore"
+   ]
+  },
+  "the_deep_void_lavendite": {
+   "mod": "the_deep_void",
+   "forms": [
+    "the_deep_void:lavendite_ore"
+   ]
+  },
+  "the_deep_void_onyx": {
+   "mod": "the_deep_void",
+   "forms": [
+    "the_deep_void:onyx_ore"
+   ]
+  },
+  "the_deep_void_sulfur": {
+   "mod": "the_deep_void",
+   "forms": [
+    "the_deep_void:sulfur_ore"
+   ]
+  },
+  "the_deep_void_voidrium": {
+   "mod": "the_deep_void",
+   "forms": [
+    "the_deep_void:voidrium_ore"
    ]
   },
   "theleadage_lead": {
@@ -1842,6 +2028,13 @@
     "cobblemon:deepslate_water_stone_ore"
    ]
   },
+  "werewolves_silver": {
+   "mod": "werewolves",
+   "forms": [
+    "werewolves:silver_ore",
+    "werewolves:deepslate_silver_ore"
+   ]
+  },
   "yellorite": {
    "mod": "bigreactors",
    "forms": [
@@ -1863,6 +2056,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.15
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.5
    },
    "butchery_sulfur": {
     "where": [
@@ -2188,6 +2387,30 @@
     ],
     "rate": 27.67
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.62
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.43
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.43
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 147.73
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -2220,6 +2443,12 @@
    }
   },
   "atmospheric:ivory_travertine": {
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -2429,6 +2658,30 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.23
    },
    "theleadage_lead": {
     "where": [
@@ -2456,6 +2709,12 @@
    }
   },
   "atmospheric:peach_travertine": {
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -2665,6 +2924,30 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.23
    },
    "theleadage_lead": {
     "where": [
@@ -2692,6 +2975,12 @@
    }
   },
   "atmospheric:persimmon_travertine": {
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -2901,6 +3190,30 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.23
    },
    "theleadage_lead": {
     "where": [
@@ -2933,6 +3246,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.72
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.5
    },
    "cgs_lead": {
     "where": [
@@ -3246,6 +3565,30 @@
     ],
     "rate": 9.22
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.54
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.48
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.48
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.24
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -3278,6 +3621,12 @@
    }
   },
   "atmospheric:saffron_travertine": {
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
    "cgs_lead": {
     "where": [
      "1.20.1 forge"
@@ -3487,6 +3836,30 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.12
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.23
    },
    "theleadage_lead": {
     "where": [
@@ -4530,6 +4903,12 @@
     ],
     "rate": 15.43
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.04
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -4547,6 +4926,24 @@
      "1.20.1 fabric"
     ],
     "rate": 10.56
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.96
    },
    "theleadage_lead": {
     "where": [
@@ -4874,6 +5271,12 @@
     ],
     "rate": 1.23
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.67
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -4891,6 +5294,24 @@
      "1.20.1 fabric"
     ],
     "rate": 1.31
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.11
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.11
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.14
    },
    "theleadage_lead": {
     "where": [
@@ -4951,6 +5372,12 @@
      "1.20.1 fabric"
     ],
     "rate": 2.17
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
    },
    "bronze_tin": {
     "where": [
@@ -5280,6 +5707,12 @@
     ],
     "rate": 9.28
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.04
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -5297,6 +5730,24 @@
      "1.20.1 fabric"
     ],
     "rate": 13.85
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.17
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.17
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.16
    },
    "theleadage_lead": {
     "where": [
@@ -5592,6 +6043,12 @@
      "1.20.1 fabric"
     ],
     "rate": 10.2
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 17.39
    },
    "peridot": {
     "where": [
@@ -6014,6 +6471,12 @@
      "1.20.1 fabric"
     ],
     "rate": 17.96
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 10.99
    },
    "peridot": {
     "where": [
@@ -6491,6 +6954,12 @@
     ],
     "rate": 13.64
    },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 10.99
+   },
    "peridot": {
     "where": [
      "1.20.1 fabric"
@@ -6919,6 +7388,12 @@
     ],
     "rate": 2.7
    },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.97
+   },
    "peridot": {
     "where": [
      "1.20.1 fabric"
@@ -7100,6 +7575,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.57
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.82
    },
    "bort": {
     "where": [
@@ -7413,6 +7894,24 @@
     ],
     "rate": 8.68
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.03
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.81
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -7461,11 +7960,23 @@
     ],
     "rate": 0.54
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
     ],
     "rate": 126.3
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.3
    },
    "jeg_brimstone": {
     "where": [
@@ -7616,6 +8127,12 @@
      "1.20.1 forge"
     ],
     "rate": 31.18
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.3
    },
    "peridot": {
     "where": [
@@ -7851,6 +8368,60 @@
     ],
     "rate": 332.12
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 112.55
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 79.31
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.41
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.41
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.08
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 98.7
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.19
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 142.83
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.16
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -7947,6 +8518,12 @@
     ],
     "rate": 13.46
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 322.14
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -8021,6 +8598,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.58
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.39
    },
    "bort": {
     "where": [
@@ -8406,6 +8989,36 @@
     ],
     "rate": 77.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.1
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.92
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.57
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -8476,6 +9089,12 @@
     ],
     "rate": 6.49
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.59
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -8493,6 +9112,12 @@
      "1.20.1 fabric"
     ],
     "rate": 5.21
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.26
    },
    "jeg_brimstone": {
     "where": [
@@ -8733,6 +9358,18 @@
      "1.20.1 fabric"
     ],
     "rate": 7.47
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.19
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 8.14
    },
    "peridot": {
     "where": [
@@ -9011,6 +9648,18 @@
     ],
     "rate": 145.08
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 57.85
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 48.02
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -9046,6 +9695,48 @@
      "1.20.1 fabric"
     ],
     "rate": 95.41
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.67
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.67
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.42
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.3
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.64
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 137.12
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.89
    },
    "theleadage_lead": {
     "where": [
@@ -9188,6 +9879,12 @@
     ],
     "rate": 16.82
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 191.04
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -9262,6 +9959,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.74
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 88.72
    },
    "bort": {
     "where": [
@@ -9647,6 +10350,36 @@
     ],
     "rate": 77.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.53
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.92
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.5
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.5
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.01
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -9717,6 +10450,12 @@
     ],
     "rate": 8.3
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.76
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -9734,6 +10473,12 @@
      "1.20.1 fabric"
     ],
     "rate": 5.21
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.62
    },
    "jeg_brimstone": {
     "where": [
@@ -9974,6 +10719,18 @@
      "1.20.1 fabric"
     ],
     "rate": 7.47
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.75
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 8.14
    },
    "peridot": {
     "where": [
@@ -10252,6 +11009,18 @@
     ],
     "rate": 185.5
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 73.96
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.4
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -10287,6 +11056,48 @@
      "1.20.1 fabric"
     ],
     "rate": 95.41
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.56
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.56
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 58.07
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.87
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.01
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 175.32
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.69
    },
    "theleadage_lead": {
     "where": [
@@ -10429,6 +11240,12 @@
     ],
     "rate": 21.51
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 244.25
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -10503,6 +11320,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.77
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 92.19
    },
    "bort": {
     "where": [
@@ -10888,6 +11711,36 @@
     ],
     "rate": 102.64
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.78
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.81
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.52
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.52
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.09
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -10958,6 +11811,12 @@
     ],
     "rate": 8.62
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.78
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -10975,6 +11834,12 @@
      "1.20.1 fabric"
     ],
     "rate": 6.92
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.68
    },
    "jeg_brimstone": {
     "where": [
@@ -11215,6 +12080,18 @@
      "1.20.1 fabric"
     ],
     "rate": 9.92
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.21
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 10.82
    },
    "peridot": {
     "where": [
@@ -11493,6 +12370,18 @@
     ],
     "rate": 192.76
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 76.85
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.8
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -11528,6 +12417,48 @@
      "1.20.1 fabric"
     ],
     "rate": 126.76
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.7
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.7
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.34
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 69.48
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.7
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 182.18
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.84
    },
    "theleadage_lead": {
     "where": [
@@ -11670,6 +12601,12 @@
     ],
     "rate": 22.35
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 253.81
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -11744,6 +12681,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.5
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.14
    },
    "bort": {
     "where": [
@@ -12129,6 +13072,36 @@
     ],
     "rate": 66.95
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.42
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.53
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.36
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -12199,6 +13172,12 @@
     ],
     "rate": 5.62
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.51
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -12216,6 +13195,12 @@
      "1.20.1 fabric"
     ],
     "rate": 4.51
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.1
    },
    "jeg_brimstone": {
     "where": [
@@ -12456,6 +13441,18 @@
      "1.20.1 fabric"
     ],
     "rate": 6.47
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.97
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 7.06
    },
    "peridot": {
     "where": [
@@ -12734,6 +13731,18 @@
     ],
     "rate": 125.74
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.13
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.62
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -12769,6 +13778,48 @@
      "1.20.1 fabric"
     ],
     "rate": 82.69
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.98
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.98
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.36
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.33
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.16
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 118.84
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.5
    },
    "theleadage_lead": {
     "where": [
@@ -12911,6 +13962,12 @@
     ],
     "rate": 14.58
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 165.57
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -12919,6 +13976,12 @@
    }
   },
   "create:scorchia": {
+   "benitoite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 214.14
+   },
    "blazing_quartz": {
     "where": [
      "1.20.1 fabric",
@@ -13017,6 +14080,18 @@
     ],
     "rate": 130.79
    },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.25
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.25
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -13114,11 +14189,29 @@
     ],
     "rate": 153.59
    },
+   "nether_alexandrite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 95.55
+   },
    "nether_banglum": {
     "where": [
      "1.20.1 fabric"
     ],
     "rate": 111.15
+   },
+   "nether_black_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.25
+   },
+   "nether_carnelian": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.55
    },
    "nether_dimensional_shard": {
     "where": [
@@ -13131,6 +14224,24 @@
      "1.20.1 fabric"
     ],
     "rate": 182.4
+   },
+   "nether_iolite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 95.55
+   },
+   "nether_moldavite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.55
+   },
+   "nether_silents_citrine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.55
    },
    "palladium": {
     "where": [
@@ -13270,6 +14381,12 @@
     ],
     "rate": 13.57
    },
+   "benitoite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 140.72
+   },
    "biggerreactors_uranium": {
     "where": [
      "1.20.1 forge"
@@ -13337,6 +14454,12 @@
      "1.20.1 forge"
     ],
     "rate": 114.93
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 79.67
    },
    "bort": {
     "where": [
@@ -13586,6 +14709,12 @@
     ],
     "rate": 7.73
    },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.31
+   },
    "divinerpg_realmite": {
     "where": [
      "1.20.1 forge"
@@ -13597,6 +14726,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.4
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.31
    },
    "dusk_stone": {
     "where": [
@@ -13764,6 +14899,36 @@
     ],
     "rate": 64.79
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.86
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.58
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.45
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.45
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.8
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -13834,6 +14999,12 @@
     ],
     "rate": 7.45
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.68
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -13857,6 +15028,12 @@
      "1.20.1 forge"
     ],
     "rate": 18.52
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.45
    },
    "jeg_brimstone": {
     "where": [
@@ -14090,11 +15267,29 @@
     ],
     "rate": 14.01
    },
+   "nether_alexandrite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.79
+   },
    "nether_banglum": {
     "where": [
      "1.20.1 fabric"
     ],
     "rate": 118.09
+   },
+   "nether_black_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.57
+   },
+   "nether_carnelian": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.56
    },
    "nether_dimensional_shard": {
     "where": [
@@ -14107,6 +15302,24 @@
      "1.20.1 fabric"
     ],
     "rate": 193.8
+   },
+   "nether_iolite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.79
+   },
+   "nether_moldavite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.56
+   },
+   "nether_silents_citrine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.56
    },
    "nickel": {
     "where": [
@@ -14145,6 +15358,18 @@
      "1.20.1 fabric"
     ],
     "rate": 6.26
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.56
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 6.83
    },
    "palladium": {
     "where": [
@@ -14474,6 +15699,18 @@
     ],
     "rate": 166.59
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.42
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.14
+   },
    "tconstruct_cobalt": {
     "where": [
      "1.20.1 forge"
@@ -14527,6 +15764,48 @@
      "1.20.1 forge"
     ],
     "rate": 47.78
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.0
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.0
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.15
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.05
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.63
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 157.45
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.31
    },
    "theleadage_lead": {
     "where": [
@@ -14675,6 +15954,12 @@
     ],
     "rate": 19.32
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 219.35
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -14749,6 +16034,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.55
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.6
    },
    "bort": {
     "where": [
@@ -15134,6 +16425,36 @@
     ],
     "rate": 73.04
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.83
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.95
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.48
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -15204,6 +16525,12 @@
     ],
     "rate": 6.14
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.56
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -15221,6 +16548,12 @@
      "1.20.1 fabric"
     ],
     "rate": 4.92
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.2
    },
    "jeg_brimstone": {
     "where": [
@@ -15461,6 +16794,18 @@
      "1.20.1 fabric"
     ],
     "rate": 7.06
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.69
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 7.7
    },
    "peridot": {
     "where": [
@@ -15739,6 +17084,18 @@
     ],
     "rate": 137.17
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.69
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.4
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -15774,6 +17131,48 @@
      "1.20.1 fabric"
     ],
     "rate": 90.21
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.35
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.35
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.94
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.45
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 31.81
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 129.64
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.73
    },
    "theleadage_lead": {
     "where": [
@@ -15915,6 +17314,12 @@
      "1.20.1 forge"
     ],
     "rate": 15.9
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 180.62
    },
    "yellorite": {
     "where": [
@@ -16266,6 +17671,36 @@
     ],
     "rate": 0.62
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.1
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.62
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.47
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -16314,6 +17749,12 @@
     ],
     "rate": 4.07
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.42
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -16325,6 +17766,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.36
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.4
    },
    "jeg_brimstone": {
     "where": [
@@ -16481,6 +17928,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.17
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.23
    },
    "peridot": {
     "where": [
@@ -16710,6 +18163,66 @@
     ],
     "rate": 18.06
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.41
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.85
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.63
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.3
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.3
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.25
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.43
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.69
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.31
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.07
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -16817,6 +18330,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.62
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.06
    },
    "yellorite": {
     "where": [
@@ -17180,6 +18699,36 @@
     ],
     "rate": 4.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 189.37
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 403.77
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.76
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.76
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 89.73
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -17234,6 +18783,12 @@
     ],
     "rate": 248.41
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.38
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -17245,6 +18800,12 @@
      "1.20.1 forge"
     ],
     "rate": 22.26
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.52
    },
    "jeg_brimstone": {
     "where": [
@@ -17401,6 +18962,12 @@
      "1.20.1 forge"
     ],
     "rate": 71.66
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 74.89
    },
    "peridot": {
     "where": [
@@ -17636,6 +19203,66 @@
     ],
     "rate": 1101.89
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 330.08
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 174.02
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 160.29
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 262.57
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 262.57
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 503.07
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 392.46
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 286.02
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 750.96
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 65.29
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -17743,6 +19370,12 @@
      "1.20.1 forge"
     ],
     "rate": 38.1
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 308.8
    },
    "yellorite": {
     "where": [
@@ -18100,6 +19733,36 @@
     ],
     "rate": 0.28
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.42
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.48
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.07
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.07
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.88
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -18154,6 +19817,12 @@
     ],
     "rate": 16.29
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.66
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -18165,6 +19834,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.46
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.61
    },
    "jeg_brimstone": {
     "where": [
@@ -18321,6 +19996,12 @@
      "1.20.1 forge"
     ],
     "rate": 4.7
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.91
    },
    "peridot": {
     "where": [
@@ -18556,6 +20237,66 @@
     ],
     "rate": 72.25
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.64
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.41
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.51
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.22
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.22
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.99
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.74
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.76
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.24
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.28
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -18664,6 +20405,12 @@
     ],
     "rate": 2.5
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.25
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -18713,6 +20460,12 @@
      "1.20.1 forge"
     ],
     "rate": 10.29
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.77
    },
    "bort": {
     "where": [
@@ -19026,6 +20779,36 @@
     ],
     "rate": 7.67
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.38
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 231.57
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.16
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.16
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.59
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -19080,6 +20863,12 @@
     ],
     "rate": 145.96
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.44
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -19091,6 +20880,12 @@
      "1.20.1 forge"
     ],
     "rate": 11.84
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.72
    },
    "jeg_brimstone": {
     "where": [
@@ -19247,6 +21042,12 @@
      "1.20.1 forge"
     ],
     "rate": 57.72
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.47
    },
    "peridot": {
     "where": [
@@ -19482,6 +21283,66 @@
     ],
     "rate": 859.28
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 205.93
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 153.57
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.62
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 177.49
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 177.49
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 334.15
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 277.76
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 198.46
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 493.72
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.0
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -19590,6 +21451,12 @@
     ],
     "rate": 29.35
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 361.53
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -19621,6 +21488,12 @@
      "1.20.1 forge"
     ],
     "rate": 10.7
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 89.74
    },
    "brilliant": {
     "where": [
@@ -20018,6 +21891,12 @@
     ],
     "rate": 59.74
    },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.62
+   },
    "peridot": {
     "where": [
      "1.20.1 forge"
@@ -20246,6 +22125,54 @@
     ],
     "rate": 26.46
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.31
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.1
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.88
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.88
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.58
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.85
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.62
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 112.85
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -20317,6 +22244,12 @@
      "1.20.1 forge"
     ],
     "rate": 17.18
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 157.77
    },
    "yellorite": {
     "where": [
@@ -20554,6 +22487,18 @@
     ],
     "rate": 15.95
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.34
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.87
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -20585,6 +22530,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.51
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.09
    },
    "butchery_sulfur": {
     "where": [
@@ -20946,6 +22897,30 @@
     ],
     "rate": 0.18
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.77
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.59
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.59
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.16
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -20981,6 +22956,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.8
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.86
    }
   },
   "embellishcraft:marble": {
@@ -20989,6 +22970,12 @@
      "1.20.1 forge"
     ],
     "rate": 95.42
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.89
    },
    "cgs_lead": {
     "where": [
@@ -21260,6 +23247,30 @@
     ],
     "rate": 31.87
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.31
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.6
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.6
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 82.73
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -21315,6 +23326,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.38
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.61
    },
    "brilliant": {
     "where": [
@@ -21670,6 +23687,12 @@
     ],
     "rate": 140.34
    },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.26
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.20.1 forge"
@@ -21874,6 +23897,48 @@
     ],
     "rate": 7.97
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.31
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.8
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.74
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.74
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.44
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.98
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 251.0
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -21915,6 +23980,12 @@
      "1.20.1 forge"
     ],
     "rate": 45.72
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.95
    },
    "yellorite": {
     "where": [
@@ -22722,6 +24793,36 @@
     ],
     "rate": 10.76
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 476.24
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 801.69
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 174.38
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 174.38
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 269.61
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -22746,11 +24847,23 @@
     ],
     "rate": 243.45
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.29
+   },
    "iolite": {
     "where": [
      "1.20.1 forge"
     ],
     "rate": 58.94
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.7
    },
    "jeg_brimstone": {
     "where": [
@@ -22829,6 +24942,12 @@
      "1.20.1 forge"
     ],
     "rate": 147.81
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.38
    },
    "peridot": {
     "where": [
@@ -23004,6 +25123,60 @@
     ],
     "rate": 1351.17
    },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 208.94
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 723.84
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 330.45
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 330.45
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 176.79
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 116.24
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 88.27
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 945.12
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.77
+   },
    "thesilverage_silver": {
     "where": [
      "1.20.1 forge"
@@ -23169,6 +25342,12 @@
     ],
     "rate": 0.59
    },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.99
+   },
    "bort": {
     "where": [
      "1.20.1 forge"
@@ -23553,6 +25732,36 @@
     ],
     "rate": 28.04
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.47
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.66
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -23623,6 +25832,12 @@
     ],
     "rate": 8.42
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -23640,6 +25855,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.07
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
    },
    "jeg_brimstone": {
     "where": [
@@ -23880,6 +26101,18 @@
      "1.20.1 fabric"
     ],
     "rate": 0.8
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.94
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.41
    },
    "peridot": {
     "where": [
@@ -24158,6 +26391,18 @@
     ],
     "rate": 62.77
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.25
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.92
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -24193,6 +26438,54 @@
      "1.20.1 fabric"
     ],
     "rate": 21.36
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.34
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.65
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.78
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.83
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.24
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.25
    },
    "theleadage_lead": {
     "where": [
@@ -24334,6 +26627,12 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.33
    },
    "yellorite": {
     "where": [
@@ -24410,6 +26709,12 @@
     ],
     "rate": 0.59
    },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.99
+   },
    "bort": {
     "where": [
      "1.20.1 forge"
@@ -24794,6 +27099,36 @@
     ],
     "rate": 28.04
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.47
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.66
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -24864,6 +27199,12 @@
     ],
     "rate": 8.42
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -24881,6 +27222,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.07
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
    },
    "jeg_brimstone": {
     "where": [
@@ -25121,6 +27468,18 @@
      "1.20.1 fabric"
     ],
     "rate": 0.8
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.94
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.41
    },
    "peridot": {
     "where": [
@@ -25399,6 +27758,18 @@
     ],
     "rate": 62.77
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.25
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.92
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -25434,6 +27805,54 @@
      "1.20.1 fabric"
     ],
     "rate": 21.36
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.34
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.65
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.78
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.83
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.24
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.25
    },
    "theleadage_lead": {
     "where": [
@@ -25575,6 +27994,12 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.33
    },
    "yellorite": {
     "where": [
@@ -25651,6 +28076,12 @@
     ],
     "rate": 0.59
    },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.99
+   },
    "bort": {
     "where": [
      "1.20.1 forge"
@@ -26035,6 +28466,36 @@
     ],
     "rate": 28.04
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.47
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.66
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -26105,6 +28566,12 @@
     ],
     "rate": 8.42
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -26122,6 +28589,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.07
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
    },
    "jeg_brimstone": {
     "where": [
@@ -26362,6 +28835,18 @@
      "1.20.1 fabric"
     ],
     "rate": 0.8
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.94
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.41
    },
    "peridot": {
     "where": [
@@ -26640,6 +29125,18 @@
     ],
     "rate": 62.77
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.25
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.92
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -26675,6 +29172,54 @@
      "1.20.1 fabric"
     ],
     "rate": 21.36
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.34
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.28
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.65
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.78
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.83
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.24
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.25
    },
    "theleadage_lead": {
     "where": [
@@ -26816,6 +29361,12 @@
      "1.20.1 forge"
     ],
     "rate": 4.64
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.33
    },
    "yellorite": {
     "where": [
@@ -27073,6 +29624,12 @@
      "1.20.1 forge"
     ],
     "rate": 12.03
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.29
    },
    "bort": {
     "where": [
@@ -27434,6 +29991,12 @@
     ],
     "rate": 39.09
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.14
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -27731,6 +30294,18 @@
     ],
     "rate": 60.76
    },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.08
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.75
+   },
    "peridot": {
     "where": [
      "1.20.1 fabric",
@@ -28014,6 +30589,18 @@
     ],
     "rate": 72.13
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.07
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.02
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -28049,6 +30636,42 @@
      "1.20.1 fabric"
     ],
     "rate": 101.7
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.72
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.72
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.32
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.17
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.07
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 338.9
    },
    "theleadage_lead": {
     "where": [
@@ -28167,6 +30790,12 @@
     ],
     "rate": 113.84
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 139.17
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -28235,6 +30864,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.14
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.08
    },
    "bort": {
     "where": [
@@ -28614,6 +31249,36 @@
     ],
     "rate": 4.59
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.4
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.01
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.68
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -28678,6 +31343,12 @@
     ],
     "rate": 1.63
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.19
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -28695,6 +31366,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.64
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.16
    },
    "jeg_brimstone": {
     "where": [
@@ -28923,6 +31600,18 @@
      "1.20.1 fabric"
     ],
     "rate": 0.27
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.74
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 0.64
    },
    "peridot": {
     "where": [
@@ -29201,6 +31890,18 @@
     ],
     "rate": 12.33
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.41
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.4
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -29236,6 +31937,54 @@
      "1.20.1 fabric"
     ],
     "rate": 0.97
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.63
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.63
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.83
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.71
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.53
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.69
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.43
    },
    "theleadage_lead": {
     "where": [
@@ -29378,6 +32127,12 @@
     ],
     "rate": 0.55
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.69
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -29452,6 +32207,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.34
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.64
    },
    "bort": {
     "where": [
@@ -29837,6 +32598,36 @@
     ],
     "rate": 45.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.99
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.5
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.23
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.23
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.92
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -29907,6 +32698,12 @@
     ],
     "rate": 3.8
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.35
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -29924,6 +32721,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.05
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.74
    },
    "jeg_brimstone": {
     "where": [
@@ -30164,6 +32967,18 @@
      "1.20.1 fabric"
     ],
     "rate": 4.37
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.38
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 4.77
    },
    "peridot": {
     "where": [
@@ -30442,6 +33257,18 @@
     ],
     "rate": 84.98
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.88
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.13
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -30477,6 +33304,48 @@
      "1.20.1 fabric"
     ],
     "rate": 55.88
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.99
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.99
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.6
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.63
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.7
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 80.31
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.69
    },
    "theleadage_lead": {
     "where": [
@@ -30619,6 +33488,12 @@
     ],
     "rate": 9.85
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 111.89
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -30693,6 +33568,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.57
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.73
    },
    "bort": {
     "where": [
@@ -31078,6 +33959,36 @@
     ],
     "rate": 28.69
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.06
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.75
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.56
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -31148,6 +34059,12 @@
     ],
     "rate": 6.43
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.59
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -31165,6 +34082,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.93
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.25
    },
    "jeg_brimstone": {
     "where": [
@@ -31405,6 +34328,18 @@
      "1.20.1 fabric"
     ],
     "rate": 2.77
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.11
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.02
    },
    "peridot": {
     "where": [
@@ -31683,6 +34618,18 @@
     ],
     "rate": 143.7
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 57.3
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.57
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -31718,6 +34665,48 @@
      "1.20.1 fabric"
     ],
     "rate": 35.44
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.27
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.27
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.99
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.8
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.32
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 135.82
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.86
    },
    "theleadage_lead": {
     "where": [
@@ -31860,6 +34849,12 @@
     ],
     "rate": 16.66
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 189.22
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -31922,6 +34917,12 @@
      "1.20.1 fabric"
     ],
     "rate": 4.92
+   },
+   "benitoite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.97
    },
    "biggerreactors_uranium": {
     "where": [
@@ -31990,6 +34991,12 @@
      "1.20.1 forge"
     ],
     "rate": 51.43
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.04
    },
    "bort": {
     "where": [
@@ -32239,6 +35246,12 @@
     ],
     "rate": 6.21
    },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.96
+   },
    "divinerpg_realmite": {
     "where": [
      "1.20.1 forge"
@@ -32250,6 +35263,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.93
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.96
    },
    "dusk_stone": {
     "where": [
@@ -32417,6 +35436,36 @@
     ],
     "rate": 23.48
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.71
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.54
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.36
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.36
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.45
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -32487,6 +35536,12 @@
     ],
     "rate": 5.99
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.55
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -32510,6 +35565,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.29
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.17
    },
    "jeg_brimstone": {
     "where": [
@@ -32743,11 +35804,29 @@
     ],
     "rate": 11.26
    },
+   "nether_alexandrite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.1
+   },
    "nether_banglum": {
     "where": [
      "1.20.1 fabric"
     ],
     "rate": 40.94
+   },
+   "nether_black_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.6
+   },
+   "nether_carnelian": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.86
    },
    "nether_dimensional_shard": {
     "where": [
@@ -32760,6 +35839,24 @@
      "1.20.1 fabric"
     ],
     "rate": 67.18
+   },
+   "nether_iolite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.1
+   },
+   "nether_moldavite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.86
+   },
+   "nether_silents_citrine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.86
    },
    "nickel": {
     "where": [
@@ -32798,6 +35895,18 @@
      "1.20.1 fabric"
     ],
     "rate": 2.27
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.48
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 2.47
    },
    "palladium": {
     "where": [
@@ -33127,6 +36236,18 @@
     ],
     "rate": 133.9
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 53.39
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.32
+   },
    "tconstruct_cobalt": {
     "where": [
      "1.20.1 forge"
@@ -33180,6 +36301,48 @@
      "1.20.1 forge"
     ],
     "rate": 21.38
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.39
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.39
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.92
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 48.27
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 31.05
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 126.56
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.66
    },
    "theleadage_lead": {
     "where": [
@@ -33328,6 +36491,12 @@
     ],
     "rate": 15.53
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 176.32
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -33452,6 +36621,12 @@
      "1.20.1 forge"
     ],
     "rate": 6.3
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.36
    },
    "brilliant": {
     "where": [
@@ -33927,6 +37102,18 @@
     ],
     "rate": 47.37
    },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.21
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 1.21
+   },
    "peridot": {
     "where": [
      "1.20.1 fabric",
@@ -34185,6 +37372,18 @@
     ],
     "rate": 37.24
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.02
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.75
+   },
    "techreborn_lead": {
     "where": [
      "1.20.1 fabric"
@@ -34214,6 +37413,36 @@
      "1.20.1 fabric"
     ],
     "rate": 218.48
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.14
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.14
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.22
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.18
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 264.9
    },
    "theleadage_lead": {
     "where": [
@@ -34276,6 +37505,12 @@
     ],
     "rate": 52.66
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 97.08
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -34307,6 +37542,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.81
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.34
    },
    "bronze_tin": {
     "where": [
@@ -34636,6 +37877,12 @@
     ],
     "rate": 6.19
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.9
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -34653,6 +37900,24 @@
      "1.20.1 fabric"
     ],
     "rate": 11.6
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.98
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.98
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.78
    },
    "theleadage_lead": {
     "where": [
@@ -34720,6 +37985,12 @@
      "1.20.1 fabric"
     ],
     "rate": 5.78
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.1
    },
    "bronze_tin": {
     "where": [
@@ -35067,6 +38338,12 @@
     ],
     "rate": 24.74
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.78
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -35084,6 +38361,24 @@
      "1.20.1 fabric"
     ],
     "rate": 36.94
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.12
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.12
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 88.44
    },
    "theleadage_lead": {
     "where": [
@@ -35151,6 +38446,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.54
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.1
    },
    "bronze_tin": {
     "where": [
@@ -35461,6 +38762,12 @@
     ],
     "rate": 1.86
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.77
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -35478,6 +38785,24 @@
      "1.20.1 fabric"
     ],
     "rate": 3.48
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.33
    },
    "theleadage_lead": {
     "where": [
@@ -36761,6 +40086,12 @@
     ],
     "rate": 5.85
    },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 4.57
+   },
    "peridot": {
     "where": [
      "1.20.1 fabric"
@@ -37225,6 +40556,12 @@
     ],
     "rate": 5.85
    },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 4.57
+   },
    "peridot": {
     "where": [
      "1.20.1 fabric"
@@ -37442,6 +40779,12 @@
      "1.20.1 forge"
     ],
     "rate": 97.6
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 594.03
    },
    "bort": {
     "where": [
@@ -37743,6 +41086,12 @@
     ],
     "rate": 129.38
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.44
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -37934,6 +41283,12 @@
      "1.20.1 forge"
     ],
     "rate": 670.38
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.08
    },
    "peridot": {
     "where": [
@@ -38163,6 +41518,54 @@
     ],
     "rate": 520.34
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 286.32
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 294.04
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.82
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.82
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.61
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 160.63
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 83.45
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1112.9
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -38247,6 +41650,12 @@
     ],
     "rate": 177.67
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1283.15
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -38284,6 +41693,12 @@
      "1.20.1 forge"
     ],
     "rate": 284.66
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1732.6
    },
    "bort": {
     "where": [
@@ -38591,6 +42006,12 @@
     ],
     "rate": 377.36
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.54
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -38782,6 +42203,12 @@
      "1.20.1 forge"
     ],
     "rate": 1955.28
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 93.57
    },
    "peridot": {
     "where": [
@@ -39011,6 +42438,54 @@
     ],
     "rate": 1517.67
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 835.1
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 857.61
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 690.72
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 690.72
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 165.11
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 468.51
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 243.4
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3245.97
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -39095,6 +42570,12 @@
     ],
     "rate": 518.22
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3742.53
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -39132,6 +42613,12 @@
      "1.20.1 forge"
     ],
     "rate": 97.6
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 594.03
    },
    "bort": {
     "where": [
@@ -39433,6 +42920,12 @@
     ],
     "rate": 129.38
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.44
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -39624,6 +43117,12 @@
      "1.20.1 forge"
     ],
     "rate": 670.38
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.08
    },
    "peridot": {
     "where": [
@@ -39853,6 +43352,54 @@
     ],
     "rate": 520.34
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 286.32
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 294.04
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.82
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.82
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.61
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 160.63
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 83.45
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1112.9
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -39937,6 +43484,12 @@
     ],
     "rate": 177.67
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1283.15
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -39981,6 +43534,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.46
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.59
    },
    "bort": {
     "where": [
@@ -40342,6 +43901,18 @@
     ],
     "rate": 1.16
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.19
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.47
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -40559,6 +44130,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.14
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.15
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 0.13
    },
    "peridot": {
     "where": [
@@ -40813,6 +44396,18 @@
     ],
     "rate": 2.44
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.58
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.72
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -40848,6 +44443,42 @@
      "1.20.1 fabric"
     ],
     "rate": 0.44
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.55
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.55
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.83
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.84
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.56
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.64
    },
    "theleadage_lead": {
     "where": [
@@ -40933,6 +44564,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.14
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.43
    },
    "yellorite": {
     "where": [
@@ -41215,6 +44852,12 @@
     ],
     "rate": 2.31
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.06
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -41232,6 +44875,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.58
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.54
    },
    "thorium": {
     "where": [
@@ -41285,6 +44934,12 @@
      "1.20.1 fabric"
     ],
     "rate": 2.21
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.42
    },
    "bronze_tin": {
     "where": [
@@ -41607,6 +45262,12 @@
     ],
     "rate": 4.64
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.63
+   },
    "techreborn_ruby": {
     "where": [
      "1.20.1 fabric"
@@ -41624,6 +45285,24 @@
      "1.20.1 fabric"
     ],
     "rate": 14.14
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.2
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.2
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.62
    },
    "theleadage_lead": {
     "where": [
@@ -41710,6 +45389,12 @@
      "1.20.1 forge"
     ],
     "rate": 13.57
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 91.53
    },
    "bort": {
     "where": [
@@ -42047,6 +45732,12 @@
     ],
     "rate": 52.42
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.72
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -42305,6 +45996,18 @@
      "1.20.1 fabric"
     ],
     "rate": 7.71
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.16
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.92
    },
    "peridot": {
     "where": [
@@ -42577,6 +46280,18 @@
     ],
     "rate": 57.44
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.0
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.12
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -42612,6 +46327,42 @@
      "1.20.1 fabric"
     ],
     "rate": 125.62
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.09
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.09
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.11
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.01
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.93
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.56
    },
    "theleadage_lead": {
     "where": [
@@ -42711,6 +46462,12 @@
     ],
     "rate": 16.71
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 189.3
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -42760,6 +46517,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.72
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.91
    },
    "bort": {
     "where": [
@@ -43097,6 +46860,36 @@
     ],
     "rate": 17.88
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.19
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.94
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -43157,6 +46950,12 @@
     ],
     "rate": 8.03
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.73
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -43168,6 +46967,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.28
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.57
    },
    "jeg_brimstone": {
     "where": [
@@ -43324,6 +47129,12 @@
      "1.20.1 forge"
     ],
     "rate": 12.84
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.38
    },
    "peridot": {
     "where": [
@@ -43559,6 +47370,60 @@
     ],
     "rate": 179.63
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.62
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.46
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.83
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.83
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.23
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.75
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.65
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 169.77
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.57
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -43666,6 +47531,12 @@
      "1.20.1 forge"
     ],
     "rate": 20.83
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.52
    },
    "yellorite": {
     "where": [
@@ -43717,6 +47588,12 @@
     ],
     "rate": 0.72
    },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.91
+   },
    "bort": {
     "where": [
      "1.20.1 forge"
@@ -44053,6 +47930,36 @@
     ],
     "rate": 17.88
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.19
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.94
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -44113,6 +48020,12 @@
     ],
     "rate": 8.03
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.73
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -44124,6 +48037,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.28
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.57
    },
    "jeg_brimstone": {
     "where": [
@@ -44280,6 +48199,12 @@
      "1.20.1 forge"
     ],
     "rate": 12.84
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.38
    },
    "peridot": {
     "where": [
@@ -44515,6 +48440,60 @@
     ],
     "rate": 179.63
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.62
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.46
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.83
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.83
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.23
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.75
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.65
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 169.77
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.57
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -44622,6 +48601,12 @@
      "1.20.1 forge"
     ],
     "rate": 20.83
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.52
    },
    "yellorite": {
     "where": [
@@ -44673,6 +48658,12 @@
     ],
     "rate": 0.72
    },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.91
+   },
    "bort": {
     "where": [
      "1.20.1 forge"
@@ -45009,6 +49000,36 @@
     ],
     "rate": 17.88
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.19
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.94
+   },
    "gold": {
     "where": [
      "1.20.1 forge"
@@ -45069,6 +49090,12 @@
     ],
     "rate": 8.03
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.73
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -45080,6 +49107,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.28
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.57
    },
    "jeg_brimstone": {
     "where": [
@@ -45236,6 +49269,12 @@
      "1.20.1 forge"
     ],
     "rate": 12.84
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.38
    },
    "peridot": {
     "where": [
@@ -45471,6 +49510,60 @@
     ],
     "rate": 179.63
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 71.62
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.46
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.83
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.83
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.23
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.75
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.65
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 169.77
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.57
+   },
    "theleadage_lead": {
     "where": [
      "1.20.1 forge"
@@ -45579,6 +49672,12 @@
     ],
     "rate": 20.83
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 236.52
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -45587,6 +49686,12 @@
    }
   },
   "twigs:bloodstone": {
+   "benitoite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.56
+   },
    "blazing_quartz": {
     "where": [
      "1.20.1 fabric",
@@ -45685,6 +49790,18 @@
     ],
     "rate": 25.29
    },
+   "divinerpg_bloodgem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.94
+   },
+   "divinerpg_torridite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.94
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -45728,11 +49845,29 @@
     ],
     "rate": 8.92
    },
+   "nether_alexandrite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.61
+   },
    "nether_banglum": {
     "where": [
      "1.20.1 fabric"
     ],
     "rate": 11.09
+   },
+   "nether_black_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.45
+   },
+   "nether_carnelian": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.61
    },
    "nether_dimensional_shard": {
     "where": [
@@ -45745,6 +49880,24 @@
      "1.20.1 fabric"
     ],
     "rate": 17.49
+   },
+   "nether_iolite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.61
+   },
+   "nether_moldavite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.61
+   },
+   "nether_silents_citrine": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.61
    },
    "palladium": {
     "where": [
@@ -45890,6 +50043,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.35
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.68
    },
    "bort": {
     "where": [
@@ -46256,6 +50415,36 @@
     ],
     "rate": 88.23
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.53
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 72.86
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.75
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.75
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.24
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -46320,6 +50509,12 @@
     ],
     "rate": 40.08
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.53
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -46337,6 +50532,12 @@
      "1.20.1 fabric"
     ],
     "rate": 15.55
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.93
    },
    "jeg_brimstone": {
     "where": [
@@ -46565,6 +50766,18 @@
      "1.20.1 fabric"
     ],
     "rate": 6.56
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.37
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 13.77
    },
    "peridot": {
     "where": [
@@ -46837,6 +51050,18 @@
     ],
     "rate": 284.19
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 54.44
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.36
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -46854,6 +51079,54 @@
      "1.20.1 fabric"
     ],
     "rate": 60.8
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.22
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.24
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.24
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 92.69
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.08
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 57.04
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 157.02
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.49
    },
    "theleadage_lead": {
     "where": [
@@ -46989,6 +51262,12 @@
     ],
     "rate": 9.43
    },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 148.77
+   },
    "yellorite": {
     "where": [
      "1.20.1 forge"
@@ -47069,6 +51348,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.3
+   },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.87
    },
    "bort": {
     "where": [
@@ -47454,6 +51739,36 @@
     ],
     "rate": 11.62
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.04
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.64
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.79
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.79
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.47
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -47524,6 +51839,12 @@
     ],
     "rate": 3.68
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -47541,6 +51862,12 @@
      "1.20.1 fabric"
     ],
     "rate": 1.42
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.36
    },
    "jeg_brimstone": {
     "where": [
@@ -47781,6 +52108,18 @@
      "1.20.1 fabric"
     ],
     "rate": 0.95
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.69
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 1.45
    },
    "peridot": {
     "where": [
@@ -48059,6 +52398,18 @@
     ],
     "rate": 27.72
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.4
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.69
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -48094,6 +52445,54 @@
      "1.20.1 fabric"
     ],
     "rate": 10.71
+   },
+   "terramity_dimlite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.72
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.43
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.43
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.7
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.7
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.8
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.17
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.96
    },
    "theleadage_lead": {
     "where": [
@@ -48241,6 +52640,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.42
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.41
    },
    "yellorite": {
     "where": [
@@ -49257,6 +53662,12 @@
     ],
     "rate": 1.37
    },
+   "boh_spinel": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 95.84
+   },
    "bort": {
     "where": [
      "1.20.1 forge"
@@ -49641,6 +54052,36 @@
     ],
     "rate": 125.47
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.76
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.88
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.61
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.61
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.76
+   },
    "gleaming": {
     "where": [
      "1.20.1 fabric"
@@ -49711,6 +54152,12 @@
     ],
     "rate": 20.8
    },
+   "infected_diamond": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.58
+   },
    "inferium": {
     "where": [
      "1.20.1 forge"
@@ -49728,6 +54175,12 @@
      "1.20.1 fabric"
     ],
     "rate": 9.89
+   },
+   "iter_rpg_sanguarnet": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.84
    },
    "jeg_brimstone": {
     "where": [
@@ -49968,6 +54421,18 @@
      "1.20.1 fabric"
     ],
     "rate": 5.62
+   },
+   "overworld_netherite_ore_ancient_debris": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.9
+   },
+   "overworldnetheriteoremodfabric_netherite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 13.07
    },
    "peridot": {
     "where": [
@@ -50246,6 +54711,18 @@
     ],
     "rate": 236.29
    },
+   "tankdefenses_aluminum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.68
+   },
+   "tankdefenses_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 73.3
+   },
    "techreborn_bauxite": {
     "where": [
      "1.20.1 fabric"
@@ -50281,6 +54758,48 @@
      "1.20.1 fabric"
     ],
     "rate": 107.54
+   },
+   "terramity_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.21
+   },
+   "terramity_topaz": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 64.21
+   },
+   "the_deep_void_bismuth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 80.16
+   },
+   "the_deep_void_lavendite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.93
+   },
+   "the_deep_void_onyx": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.77
+   },
+   "the_deep_void_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 196.97
+   },
+   "the_deep_void_voidrium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.08
    },
    "theleadage_lead": {
     "where": [
@@ -50422,6 +54941,12 @@
      "1.20.1 forge"
     ],
     "rate": 21.42
+   },
+   "werewolves_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 274.46
    },
    "yellorite": {
     "where": [

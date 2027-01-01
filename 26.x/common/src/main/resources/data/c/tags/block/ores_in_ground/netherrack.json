@@ -205,6 +205,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_simpleores_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },
@@ -273,6 +277,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_simpleores_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },
@@ -338,6 +346,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_simpleores_onyx_ore",
       "required": false
     },
     {

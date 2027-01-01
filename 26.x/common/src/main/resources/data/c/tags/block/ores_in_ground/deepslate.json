@@ -397,6 +397,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_gemsandcrystals_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_stellaris_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_treasure2_onyx_ore",
       "required": false
     },
@@ -477,6 +509,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_viridite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
@@ -522,6 +558,26 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_oritech_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_stellaris_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
       "required": false
     },
     {
@@ -590,6 +646,26 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_stellaris_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_darkblades_dark_ore",
       "required": false
     },
     {

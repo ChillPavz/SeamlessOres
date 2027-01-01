@@ -374,10 +374,10 @@
    ],
    "deepslate_xp": null,
    "strength": [
-    4.0,
     5.0,
     6.0,
-    12.0
+    6.0,
+    7.0
    ],
    "deepslate_overlay": null
   },
@@ -415,9 +415,9 @@
    "deepslate_xp": null,
    "strength": [
     5.0,
-    5.5,
+    6.0,
     5.0,
-    5.5
+    6.0
    ],
    "deepslate_overlay": null
   },
@@ -512,17 +512,17 @@
    "nether": false,
    "xp": [
     1,
-    2
+    3
    ],
    "deepslate_xp": [
     1,
-    3
+    4
    ],
    "strength": [
     3.0,
     4.0,
-    3.0,
-    4.0
+    3.5,
+    4.5
    ],
    "deepslate_overlay": null
   },
@@ -583,8 +583,8 @@
    "strength": [
     5.5,
     6.5,
-    5.5,
-    6.5
+    6.0,
+    7.0
    ],
    "deepslate_overlay": null
   },
@@ -664,8 +664,8 @@
    "strength": [
     5.0,
     6.0,
-    6.0,
-    7.0
+    5.0,
+    6.5
    ],
    "deepslate_overlay": null
   },
@@ -682,10 +682,10 @@
    ],
    "deepslate_xp": null,
    "strength": [
-    3.5,
-    4.5,
-    3.5,
-    4.5
+    4.0,
+    5.0,
+    4.0,
+    5.0
    ],
    "deepslate_overlay": null
   },
@@ -738,8 +738,8 @@
    ],
    "nether": false,
    "xp": [
-    0,
-    0
+    3,
+    6
    ],
    "deepslate_xp": null,
    "strength": [
@@ -758,15 +758,15 @@
    ],
    "nether": true,
    "xp": [
-    2,
-    4
+    0,
+    0
    ],
    "deepslate_xp": null,
    "strength": [
-    5.0,
-    6.0,
-    5.0,
-    6.0
+    5.5,
+    6.5,
+    5.5,
+    6.5
    ],
    "deepslate_overlay": null
   },
@@ -2286,6 +2286,319 @@
     3.0
    ],
    "deepslate_overlay": "werewolves_silver_deepslate"
+  },
+  "butchery_sulfur": {
+   "mod": "butchery",
+   "seamless_ores_name": "butchery_sulfur",
+   "forms": [
+    "butchery:sulfur_ore",
+    "butchery:deepslate_sulfur_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    1.0,
+    3.0,
+    1.0,
+    4.5
+   ],
+   "deepslate_overlay": null
+  },
+  "darkblades_dark": {
+   "mod": "darkblades",
+   "seamless_ores_name": "darkblades_dark",
+   "forms": [
+    "darkblades:dark_ore",
+    "darkblades:dark_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    10.0,
+    50.0,
+    10.0,
+    50.0
+   ],
+   "deepslate_overlay": null
+  },
+  "gemsandcrystals_amethyst": {
+   "mod": "gemsandcrystals",
+   "seamless_ores_name": "gemsandcrystals_amethyst",
+   "forms": [
+    "gemsandcrystals:amethyst_ore",
+    "gemsandcrystals:deepslate_amethyst_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "gemsandcrystals_quartz": {
+   "mod": "gemsandcrystals",
+   "seamless_ores_name": "gemsandcrystals_quartz",
+   "forms": [
+    "gemsandcrystals:quartz_ore",
+    "gemsandcrystals:deepslate_quartz_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "gemsandcrystals_ruby": {
+   "mod": "gemsandcrystals",
+   "seamless_ores_name": "gemsandcrystals_ruby",
+   "forms": [
+    "gemsandcrystals:ruby_ore",
+    "gemsandcrystals:deepslate_ruby_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "gemsandcrystals_sapphire": {
+   "mod": "gemsandcrystals",
+   "seamless_ores_name": "gemsandcrystals_sapphire",
+   "forms": [
+    "gemsandcrystals:sapphire_ore",
+    "gemsandcrystals:deepslate_sapphire_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "gemsandcrystals_topaz": {
+   "mod": "gemsandcrystals",
+   "seamless_ores_name": "gemsandcrystals_topaz",
+   "forms": [
+    "gemsandcrystals:topaz_ore",
+    "gemsandcrystals:deepslate_topaz_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "end_starrite": {
+   "mod": "mythicmetals",
+   "seamless_ores_name": "end_starrite",
+   "forms": [
+    "mythicmetals:end_stone_starrite_ore"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    6
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    5.0,
+    6.0,
+    5.0,
+    6.0
+   ],
+   "deepslate_overlay": null
+  },
+  "simpleores_adamantium": {
+   "mod": "simpleores",
+   "seamless_ores_name": "simpleores_adamantium",
+   "forms": [
+    "simpleores:adamantium_ore",
+    "simpleores:deepslate_adamantium_ore"
+   ],
+   "nether": false,
+   "xp": [
+    2,
+    5
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    5.0,
+    3.0,
+    5.0,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "simpleores_mythril": {
+   "mod": "simpleores",
+   "seamless_ores_name": "simpleores_mythril",
+   "forms": [
+    "simpleores:mythril_ore",
+    "simpleores:deepslate_mythril_ore"
+   ],
+   "nether": false,
+   "xp": [
+    2,
+    5
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.0,
+    3.0,
+    4.0,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "simpleores_onyx": {
+   "mod": "simpleores",
+   "seamless_ores_name": "simpleores_onyx",
+   "forms": [
+    "simpleores:onyx_ore"
+   ],
+   "nether": true,
+   "xp": [
+    9,
+    14
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    7.0,
+    3.0,
+    7.0,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "simpleores_tin": {
+   "mod": "simpleores",
+   "seamless_ores_name": "simpleores_tin",
+   "forms": [
+    "simpleores:tin_ore",
+    "simpleores:deepslate_tin_ore"
+   ],
+   "nether": false,
+   "xp": [
+    2,
+    5
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "stellaris_titanium": {
+   "mod": "stellaris",
+   "seamless_ores_name": "stellaris_titanium",
+   "forms": [
+    "stellaris:titanium_ore",
+    "stellaris:deepslate_titanium_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": "stellaris_titanium_deepslate"
+  },
+  "theleadage_lead": {
+   "mod": "theleadage",
+   "seamless_ores_name": "theleadage_lead",
+   "forms": [
+    "theleadage:lead_ore",
+    "theleadage:deepslate_lead_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
+  },
+  "thesilverage_silver": {
+   "mod": "thesilverage",
+   "seamless_ores_name": "thesilverage_silver",
+   "forms": [
+    "thesilverage:silver_ore",
+    "thesilverage:deepslate_silver_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": "thesilverage_silver_deepslate"
   }
  },
  "hosts": {
@@ -2296,6 +2609,12 @@
      "26.3 fabric"
     ],
     "rate": 82.07
+   },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
    },
    "jade": {
     "where": [
@@ -2319,12 +2638,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2351,6 +2664,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2373,12 +2692,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2405,6 +2718,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2427,12 +2746,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2459,6 +2772,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2481,12 +2800,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2513,6 +2826,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2535,12 +2854,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2567,6 +2880,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2589,12 +2908,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2621,6 +2934,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2643,12 +2962,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2675,6 +2988,12 @@
     ],
     "rate": 82.07
    },
+   "end_starrite": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 21.64
+   },
    "jade": {
     "where": [
      "26.2 fabric",
@@ -2697,12 +3016,6 @@
      "26.3 fabric"
     ],
     "rate": 4.66
-   },
-   "starrite": {
-    "where": [
-     "26.1.x fabric"
-    ],
-    "rate": 21.64
    },
    "techreborn_peridot": {
     "where": [
@@ -2819,6 +3132,46 @@
     ],
     "rate": 111.69
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 3.49
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 7.82
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 45.07
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 32.37
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 2.0
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -2871,6 +3224,36 @@
     ],
     "rate": 15.82
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 65.08
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 81.26
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 152.11
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 73.28
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -2902,6 +3285,22 @@
      "26.3 fabric"
     ],
     "rate": 24.43
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 87.66
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 243.43
    },
    "topaz": {
     "where": [
@@ -3029,6 +3428,30 @@
     ],
     "rate": 114.48
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 34.52
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 1.66
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 81.97
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -3117,11 +3540,41 @@
     ],
     "rate": 68.88
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 9.31
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 31.46
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 240.49
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
     ],
     "rate": 0.23
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 38.0
    },
    "techreborn_bauxite": {
     "where": [
@@ -3178,6 +3631,22 @@
      "26.3 fabric"
     ],
     "rate": 12.67
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 150.32
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 156.62
    },
    "tin": {
     "where": [
@@ -3311,6 +3780,30 @@
     ],
     "rate": 114.48
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 31.73
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 1.66
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 80.71
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -3399,6 +3892,36 @@
     ],
     "rate": 68.88
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 9.31
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 31.46
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 232.03
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 38.0
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -3454,6 +3977,22 @@
      "26.3 fabric"
     ],
     "rate": 12.67
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 149.62
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 156.62
    },
    "tin": {
     "where": [
@@ -3573,6 +4112,38 @@
     ],
     "rate": 24.67
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 1.28
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 0.24
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 13.42
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 11.8
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -3625,6 +4196,36 @@
     ],
     "rate": 5.82
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 21.42
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 20.28
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 37.67
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 20.41
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -3656,6 +4257,22 @@
      "26.3 fabric"
     ],
     "rate": 6.8
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 18.31
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 65.14
    },
    "topaz": {
     "where": [
@@ -3784,6 +4401,41 @@
     ],
     "rate": 77.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 16.49
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.63
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 2.26
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 34.1
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -3869,6 +4521,33 @@
     ],
     "rate": 26.93
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 12.37
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 31.55
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 153.85
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 28.36
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -3917,6 +4596,20 @@
      "26.2 fabric"
     ],
     "rate": 9.45
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 82.82
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 109.95
    },
    "tin": {
     "where": [
@@ -4050,6 +4743,41 @@
     ],
     "rate": 77.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.39
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 16.49
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.63
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 2.26
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 34.1
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -4135,6 +4863,33 @@
     ],
     "rate": 26.93
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 12.37
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 31.55
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 153.85
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 28.36
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -4183,6 +4938,20 @@
      "26.2 fabric"
     ],
     "rate": 9.45
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 82.82
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 109.95
    },
    "tin": {
     "where": [
@@ -4316,6 +5085,41 @@
     ],
     "rate": 102.64
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.51
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 21.91
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 12.79
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 3.0
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 45.31
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -4401,6 +5205,33 @@
     ],
     "rate": 35.78
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 16.43
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 41.92
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 204.4
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 37.68
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -4449,6 +5280,20 @@
      "26.2 fabric"
     ],
     "rate": 12.56
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 110.03
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 146.08
    },
    "tin": {
     "where": [
@@ -4582,6 +5427,41 @@
     ],
     "rate": 66.95
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.33
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 14.29
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 8.34
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 1.96
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 29.56
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -4667,6 +5547,33 @@
     ],
     "rate": 23.34
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.72
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 27.35
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 133.34
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 24.58
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -4715,6 +5622,20 @@
      "26.2 fabric"
     ],
     "rate": 8.19
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 71.78
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 95.29
    },
    "tin": {
     "where": [
@@ -4835,6 +5756,13 @@
      "26.2 fabric"
     ],
     "rate": 13.07
+   },
+   "simpleores_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 15.44
    },
    "sphalerite": {
     "where": [
@@ -5019,6 +5947,41 @@
     ],
     "rate": 64.79
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.32
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 13.83
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 8.07
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 1.9
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 28.6
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -5148,12 +6111,46 @@
     ],
     "rate": 22.59
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.37
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 26.46
+   },
+   "simpleores_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 16.41
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 129.04
+   },
    "sphalerite": {
     "where": [
      "26.1.x fabric",
      "26.2 fabric"
     ],
     "rate": 37.14
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 23.79
    },
    "stormyx": {
     "where": [
@@ -5209,6 +6206,20 @@
      "26.2 fabric"
     ],
     "rate": 7.93
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 69.46
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 92.22
    },
    "tin": {
     "where": [
@@ -5342,6 +6353,41 @@
     ],
     "rate": 73.04
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.37
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 15.59
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.1
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 2.14
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 32.24
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -5427,6 +6473,33 @@
     ],
     "rate": 25.46
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 11.69
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 29.83
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 145.46
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 26.82
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -5476,6 +6549,20 @@
     ],
     "rate": 8.94
    },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 78.3
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 103.96
+   },
    "tin": {
     "where": [
      "26.1.x fabric"
@@ -5514,6 +6601,12 @@
     ],
     "rate": 151.7
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 343.68
+   },
    "chaos": {
     "where": [
      "26.1.x neoforge"
@@ -5525,6 +6618,12 @@
      "26.1.x neoforge"
     ],
     "rate": 597.07
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 392.78
    },
    "denseores_coal": {
     "where": [
@@ -5585,6 +6684,24 @@
      "26.1.x neoforge"
     ],
     "rate": 98.2
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 14.54
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 75.2
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 152.11
    },
    "heliodor": {
     "where": [
@@ -5676,6 +6793,30 @@
     ],
     "rate": 87.94
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 230.94
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 156.81
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 313.41
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 790.03
+   },
    "treasure2_ruby": {
     "where": [
      "26.1.x neoforge"
@@ -5754,6 +6895,12 @@
     ],
     "rate": 4.75
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 2.8
+   },
    "carmot": {
     "where": [
      "26.1.x fabric"
@@ -5782,6 +6929,13 @@
      "26.3 neoforge"
     ],
     "rate": 2.55
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 3.2
    },
    "denseores_coal": {
     "where": [
@@ -6009,6 +7163,50 @@
      "26.1.x neoforge"
     ],
     "rate": 0.8
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 0.74
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 0.73
    },
    "heliodor": {
     "where": [
@@ -6268,6 +7466,46 @@
     ],
     "rate": 0.7
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.7
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 2.53
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 5.08
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 2.55
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -6323,6 +7561,28 @@
      "26.3 fabric"
     ],
     "rate": 0.85
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 4.1
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 8.16
    },
    "topaz": {
     "where": [
@@ -6507,6 +7767,41 @@
     ],
     "rate": 45.25
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.23
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.66
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 5.64
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 1.32
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 19.97
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -6592,6 +7887,33 @@
     ],
     "rate": 15.77
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 7.24
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 18.48
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 90.11
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 16.61
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -6640,6 +7962,20 @@
      "26.2 fabric"
     ],
     "rate": 5.54
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 48.51
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 64.4
    },
    "tin": {
     "where": [
@@ -6773,6 +8109,41 @@
     ],
     "rate": 28.69
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.14
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 6.13
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 3.58
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.84
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 12.67
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -6858,6 +8229,33 @@
     ],
     "rate": 10.0
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 4.59
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 11.72
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 57.14
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 10.54
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -6906,6 +8304,20 @@
      "26.2 fabric"
     ],
     "rate": 3.51
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 30.76
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 40.84
    },
    "tin": {
     "where": [
@@ -7095,6 +8507,41 @@
     ],
     "rate": 23.48
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.12
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 5.01
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 2.93
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 0.69
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.36
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -7224,12 +8671,46 @@
     ],
     "rate": 8.18
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 3.76
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.59
+   },
+   "simpleores_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 5.69
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 46.75
+   },
    "sphalerite": {
     "where": [
      "26.1.x fabric",
      "26.2 fabric"
     ],
     "rate": 12.87
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 8.62
    },
    "stormyx": {
     "where": [
@@ -7285,6 +8766,20 @@
      "26.2 fabric"
     ],
     "rate": 2.87
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 25.17
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 33.41
    },
    "tin": {
     "where": [
@@ -7409,11 +8904,23 @@
     ],
     "rate": 68.9
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 37.05
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
     ],
     "rate": 26.27
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 42.34
    },
    "denseores_coal": {
     "where": [
@@ -7565,6 +9072,20 @@
      "26.1.x neoforge"
     ],
     "rate": 2.12
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 43.56
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 55.73
    },
    "iceandfire_sapphire": {
     "where": [
@@ -7728,11 +9249,32 @@
     ],
     "rate": 50.52
    },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 3.87
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 198.05
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
     ],
     "rate": 2.44
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 6.76
    },
    "techreborn_lead": {
     "where": [
@@ -7769,6 +9311,20 @@
      "26.1.x fabric"
     ],
     "rate": 2.25
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 61.6
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 48.83
    },
    "tin": {
     "where": [
@@ -7809,11 +9365,23 @@
     ],
     "rate": 2.72
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.31
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
     ],
     "rate": 0.41
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.35
    },
    "denseores_coal": {
     "where": [
@@ -7861,6 +9429,20 @@
      "26.1.x neoforge"
     ],
     "rate": 7.6
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 4.87
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.95
    },
    "iceandfire_sapphire": {
     "where": [
@@ -7916,6 +9498,13 @@
     ],
     "rate": 22.19
    },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 13.52
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
@@ -7939,6 +9528,13 @@
      "26.1.x fabric"
     ],
     "rate": 11.6
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.1
    },
    "tin": {
     "where": [
@@ -7973,11 +9569,23 @@
     ],
     "rate": 8.67
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.97
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
     ],
     "rate": 1.32
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 1.11
    },
    "denseores_coal": {
     "where": [
@@ -8025,6 +9633,20 @@
      "26.1.x neoforge"
     ],
     "rate": 24.21
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 19.48
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 6.2
    },
    "iceandfire_sapphire": {
     "where": [
@@ -8080,6 +9702,13 @@
     ],
     "rate": 79.87
    },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 43.03
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
@@ -8103,6 +9732,13 @@
      "26.1.x fabric"
     ],
     "rate": 36.94
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 3.5
    },
    "tin": {
     "where": [
@@ -8142,6 +9778,12 @@
      "26.1.x neoforge"
     ],
     "rate": 0.12
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.1
    },
    "denseores_coal": {
     "where": [
@@ -8189,6 +9831,20 @@
      "26.1.x neoforge"
     ],
     "rate": 2.28
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.46
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.58
    },
    "iceandfire_sapphire": {
     "where": [
@@ -8244,6 +9900,13 @@
     ],
     "rate": 6.66
    },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 4.05
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
@@ -8267,6 +9930,13 @@
      "26.1.x fabric"
     ],
     "rate": 3.48
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.33
    },
    "tin": {
     "where": [
@@ -8487,6 +10157,33 @@
     ],
     "rate": 91.49
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 25.8
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.28
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 61.92
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -8601,11 +10298,44 @@
     ],
     "rate": 55.05
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 7.44
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 25.1
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 162.61
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
     ],
     "rate": 0.17
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 30.37
    },
    "techreborn_bauxite": {
     "where": [
@@ -8662,6 +10392,24 @@
      "26.3 fabric"
     ],
     "rate": 10.12
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 117.1
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 125.12
    },
    "tin": {
     "where": [
@@ -8896,6 +10644,33 @@
     ],
     "rate": 91.49
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 26.85
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.28
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 62.39
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -9010,11 +10785,44 @@
     ],
     "rate": 55.05
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 7.44
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 25.1
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 165.78
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
     ],
     "rate": 0.26
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 30.37
    },
    "techreborn_bauxite": {
     "where": [
@@ -9072,6 +10880,24 @@
     ],
     "rate": 10.12
    },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 117.36
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 125.12
+   },
    "tin": {
     "where": [
      "26.1.x fabric"
@@ -9113,6 +10939,12 @@
     ],
     "rate": 1.13
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.6
+   },
    "chaos": {
     "where": [
      "26.1.x neoforge"
@@ -9124,6 +10956,12 @@
      "26.1.x neoforge"
     ],
     "rate": 0.45
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.68
    },
    "denseores_coal": {
     "where": [
@@ -9296,6 +11134,34 @@
     ],
     "rate": 0.16
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.14
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.22
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.13
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.24
+   },
    "iceandfire_silver": {
     "where": [
      "26.1.x neoforge"
@@ -9446,6 +11312,34 @@
     ],
     "rate": 0.32
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.33
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.54
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.25
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.5
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric"
@@ -9487,6 +11381,20 @@
      "26.1.x fabric"
     ],
     "rate": 0.17
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.03
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.76
    },
    "uraninite": {
     "where": [
@@ -9556,6 +11464,20 @@
     ],
     "rate": 0.66
    },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.33
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.25
+   },
    "iceandfire_sapphire": {
     "where": [
      "26.1.x neoforge"
@@ -9603,6 +11525,13 @@
      "26.1.x neoforge"
     ],
     "rate": 5.54
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.28
    },
    "starrite": {
     "where": [
@@ -9655,11 +11584,23 @@
     ],
     "rate": 3.32
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.37
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
     ],
     "rate": 0.5
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.43
    },
    "denseores_coal": {
     "where": [
@@ -9707,6 +11648,20 @@
      "26.1.x neoforge"
     ],
     "rate": 9.27
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 3.65
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 2.37
    },
    "iceandfire_sapphire": {
     "where": [
@@ -9762,6 +11717,13 @@
     ],
     "rate": 19.12
    },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 16.47
+   },
    "starrite": {
     "where": [
      "26.1.x fabric"
@@ -9785,6 +11747,13 @@
      "26.1.x fabric"
     ],
     "rate": 14.14
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.34
    },
    "tin": {
     "where": [
@@ -9836,6 +11805,12 @@
      "26.3 neoforge"
     ],
     "rate": 5.04
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 7.42
    },
    "denseores_coal": {
     "where": [
@@ -10040,6 +12015,56 @@
     ],
     "rate": 9.76
    },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 0.14
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.71
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.94
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.24
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 3.6
+   },
    "iridium": {
     "where": [
      "26.1.x fabric",
@@ -10149,6 +12174,42 @@
     ],
     "rate": 3.01
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 2.94
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 4.66
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 16.7
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric"
+    ],
+    "rate": 4.38
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric",
@@ -10205,6 +12266,26 @@
     ],
     "rate": 1.46
    },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 10.25
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 16.24
+   },
    "tin": {
     "where": [
      "26.1.x fabric"
@@ -10256,6 +12337,12 @@
     ],
     "rate": 135.48
    },
+   "butchery_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 71.63
+   },
    "carmot": {
     "where": [
      "26.1.x fabric"
@@ -10273,6 +12360,12 @@
      "26.1.x neoforge"
     ],
     "rate": 49.66
+   },
+   "darkblades_dark": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 81.86
    },
    "denseores_coal": {
     "where": [
@@ -10450,6 +12543,41 @@
      "26.1.x neoforge"
     ],
     "rate": 14.79
+   },
+   "gemsandcrystals_amethyst": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.06
+   },
+   "gemsandcrystals_quartz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 20.8
+   },
+   "gemsandcrystals_ruby": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 19.58
+   },
+   "gemsandcrystals_sapphire": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 7.14
+   },
+   "gemsandcrystals_topaz": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 43.9
    },
    "heliodor": {
     "where": [
@@ -10655,6 +12783,34 @@
     ],
     "rate": 38.69
    },
+   "simpleores_adamantium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 26.48
+   },
+   "simpleores_mythril": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 52.97
+   },
+   "simpleores_tin": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 193.42
+   },
+   "stellaris_titanium": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 47.21
+   },
    "techreborn_bauxite": {
     "where": [
      "26.1.x fabric"
@@ -10696,6 +12852,20 @@
      "26.1.x fabric"
     ],
     "rate": 15.74
+   },
+   "theleadage_lead": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 123.23
+   },
+   "thesilverage_silver": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 180.24
    },
    "treasure2_onyx": {
     "where": [

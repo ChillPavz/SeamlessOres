@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_red_rock_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_electrodynamics_salt_ore",
       "required": false
     },
@@ -45,11 +49,31 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_salt_ore",
       "required": false
     },
     {
       "id": "seamlessores:natures_spirit_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_electrodynamics_salt_ore",
       "required": false
     },
     {

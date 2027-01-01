@@ -350,6 +350,8 @@ Fossils and Archeology: Revival by DDinoDan and the Fossils team, Code MIT, asse
 Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_amethyst_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_quartz_overlay.png
+  assets/seamlessores/textures/block/gemsandcrystals_ruby_overlay.png
+  assets/seamlessores/textures/block/gemsandcrystals_sapphire_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_topaz_overlay.png
 
 Ice and Fire by Alexthe666, the Community Edition by IAFEnvoy, LGPL-3.0:
@@ -366,6 +368,7 @@ Immersive Engineering by BluSunrize, Damien A.W. Hazard, Blu's License of Common
 
 Iter RPG by BaronFonShish, RayRindou, GPL-3.0:
   assets/seamlessores/textures/block/iter_rpg_magmanum_overlay.png
+  assets/seamlessores/textures/block/iter_rpg_sanguarnet_overlay.png
 
 Just Enough Guns by MigaMi, GPL-3.0:
   assets/seamlessores/textures/block/jeg_brimstone_overlay.png
@@ -586,6 +589,7 @@ Terramity by Aurukel, All Rights Reserved, used with permission: https://modrint
   assets/seamlessores/textures/block/terramity_iridium_overlay.png
   assets/seamlessores/textures/block/terramity_onyx_overlay.png
   assets/seamlessores/textures/block/terramity_ruby_overlay.png
+  assets/seamlessores/textures/block/terramity_sapphire_overlay.png
   assets/seamlessores/textures/block/terramity_topaz_overlay.png
 
 The Box of Horrors by Kuro Modding, CC BY-NC 3.0, used with permission: https://modrinth.com/mod/the-box-of-horrors

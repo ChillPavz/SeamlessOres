@@ -365,6 +365,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_silentgems_alexandrite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_black_diamond_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_citrine_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_iolite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_moldavite_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_expores_nether_experience_ore",
       "required": false
     },
@@ -453,6 +477,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_terramity_nether_ruby_ore",
       "required": false
     },
@@ -490,6 +522,30 @@
     },
     {
       "id": "seamlessores:create_scoria_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_alexandrite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_black_diamond_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_citrine_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_iolite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_moldavite_nether_ore",
       "required": false
     },
     {
@@ -581,6 +637,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_terramity_nether_ruby_ore",
       "required": false
     },
@@ -614,6 +678,30 @@
     },
     {
       "id": "seamlessores:smooth_basalt_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_alexandrite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_black_diamond_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_citrine_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_iolite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_moldavite_nether_ore",
       "required": false
     },
     {
@@ -705,6 +793,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_terramity_nether_ruby_ore",
       "required": false
     },
@@ -738,6 +834,30 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_alexandrite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_black_diamond_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_carnelian_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_citrine_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_iolite_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_moldavite_nether_ore",
       "required": false
     },
     {
@@ -830,6 +950,14 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_divinerpg_bloodgem_ore",
       "required": false
     },
     {

@@ -409,6 +409,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_bno_nether_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -438,6 +442,10 @@
     },
     {
       "id": "seamlessores:create_scoria_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_bno_nether_lead_ore",
       "required": false
     },
     {
@@ -534,6 +542,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_bno_nether_lead_ore",
       "required": false
     },
     {
@@ -874,6 +886,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_electrodynamics_lead_ore",
       "required": false
     },
     {
@@ -1249,6 +1265,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_railcraft_lead_ore",
       "required": false
     },
@@ -1318,6 +1338,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_lead_ore",
       "required": false
     },
     {

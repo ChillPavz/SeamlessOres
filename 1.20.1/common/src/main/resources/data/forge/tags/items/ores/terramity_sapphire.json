@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:blackstone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_terramity_sapphire_ore",
+      "required": false
+    }
+  ]
+}

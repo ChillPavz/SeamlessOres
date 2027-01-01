@@ -3,6 +3,102 @@
     {
       "id": "seamlessores:tuff_the_deep_void_bismuth_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_the_deep_void_bismuth_ore",
+      "required": false
     }
   ]
 }

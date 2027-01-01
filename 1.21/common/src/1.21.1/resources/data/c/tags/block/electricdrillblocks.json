@@ -433,11 +433,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_electrodynamics_monazite_ore",
       "required": false
     },
     {
       "id": "seamlessores:embellishcraft_slate_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_electrodynamics_thorium_ore",
       "required": false
     },
     {
@@ -482,6 +494,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_electrodynamics_silver_ore",
       "required": false
     },
     {
@@ -581,11 +597,31 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_niter_ore",
       "required": false
     },
     {
       "id": "seamlessores:meadow_limestone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_electrodynamics_sylvite_ore",
       "required": false
     },
     {
@@ -601,7 +637,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_vanadium_ore",
       "required": false
     },
     {
@@ -685,6 +741,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_red_rock_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_electrodynamics_lithium_ore",
       "required": false
     },
@@ -750,6 +810,38 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_electrodynamics_tin_ore",
       "required": false
     },
     {
@@ -833,6 +925,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_electrodynamics_silver_ore",
       "required": false
     },
@@ -870,6 +966,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_travertine_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_electrodynamics_salt_ore",
       "required": false
     },
     {
