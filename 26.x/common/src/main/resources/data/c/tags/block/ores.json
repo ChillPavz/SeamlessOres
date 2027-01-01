@@ -39,6 +39,34 @@
       "required": false
     },
     "seamlessores:andesite_diamond_ore",
+    {
+      "id": "seamlessores:andesite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_uranium_ore",
+      "required": false
+    },
     "seamlessores:andesite_emerald_ore",
     {
       "id": "seamlessores:andesite_evilcraft_dark_ore",
@@ -58,7 +86,19 @@
       "required": false
     },
     "seamlessores:andesite_iron_ore",
+    {
+      "id": "seamlessores:andesite_jeg_brimstone_ore",
+      "required": false
+    },
     "seamlessores:andesite_lapis_ore",
+    {
+      "id": "seamlessores:andesite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mekanism_uranium_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:andesite_mythicmetals_aquarium_ore",
       "required": false
@@ -185,6 +225,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_betternether_cincinnasite_ore",
       "required": false
     },
@@ -230,6 +274,10 @@
     },
     "seamlessores:basalt_nether_gold_ore",
     "seamlessores:basalt_nether_quartz_ore",
+    {
+      "id": "seamlessores:basalt_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:basalt_silentgems_nether_carnelian_ore",
       "required": false
@@ -403,6 +451,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_evilcraft_dark_ore",
       "required": false
     },
@@ -416,6 +488,14 @@
     },
     {
       "id": "seamlessores:blackstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mekanism_lead_ore",
       "required": false
     },
     {
@@ -490,6 +570,10 @@
     },
     {
       "id": "seamlessores:blackstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },
     {
@@ -577,6 +661,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_bluestone_copper_ore",
       "required": false
     },
@@ -626,6 +714,10 @@
     },
     {
       "id": "seamlessores:blockus_bluestone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_rftoolsbase_dimensionalshard_overworld_ore",
       "required": false
     },
     {
@@ -810,6 +902,10 @@
     },
     {
       "id": "seamlessores:blockus_marble_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_rftoolsbase_dimensionalshard_overworld_ore",
       "required": false
     },
     {
@@ -1209,6 +1305,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_techreborn_cinnabar_ore",
       "required": false
     },
@@ -1345,6 +1445,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_techreborn_bauxite_ore",
       "required": false
     },
@@ -1431,6 +1535,30 @@
       "required": false
     },
     "seamlessores:diorite_diamond_ore",
+    {
+      "id": "seamlessores:diorite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_vanadium_ore",
+      "required": false
+    },
     "seamlessores:diorite_emerald_ore",
     {
       "id": "seamlessores:diorite_gemsandcrystals_quartz_ore",
@@ -1443,6 +1571,14 @@
     },
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_lapis_ore",
+    {
+      "id": "seamlessores:diorite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mekanism_uranium_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:diorite_mysticalagriculture_prosperity_ore",
       "required": false
@@ -1513,6 +1649,10 @@
     },
     "seamlessores:diorite_redstone_ore",
     {
+      "id": "seamlessores:diorite_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_silentgems_citrine_ore",
       "required": false
     },
@@ -1568,6 +1708,10 @@
       "id": "seamlessores:diorite_things_gleaming_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_werewolves_silver_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_copper_ore",
     {
@@ -1595,10 +1739,50 @@
       "required": false
     },
     "seamlessores:dripstone_diamond_ore",
+    {
+      "id": "seamlessores:dripstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_sylvite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_uranium_ore",
+      "required": false
+    },
     "seamlessores:dripstone_emerald_ore",
     "seamlessores:dripstone_gold_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_lapis_ore",
+    {
+      "id": "seamlessores:dripstone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_uranium_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:dripstone_mythicmetals_kyber_ore",
       "required": false
@@ -1658,6 +1842,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_electrodynamics_silver_ore",
       "required": false
     },
     {
@@ -1755,6 +1943,46 @@
       "required": false
     },
     "seamlessores:granite_diamond_ore",
+    {
+      "id": "seamlessores:granite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_monazite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_uranium_ore",
+      "required": false
+    },
     "seamlessores:granite_emerald_ore",
     {
       "id": "seamlessores:granite_energizedpower_tin_ore",
@@ -1779,6 +2007,22 @@
     },
     "seamlessores:granite_iron_ore",
     "seamlessores:granite_lapis_ore",
+    {
+      "id": "seamlessores:granite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_uranium_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:granite_mysticalagriculture_prosperity_ore",
       "required": false
@@ -1873,6 +2117,10 @@
     },
     "seamlessores:granite_redstone_ore",
     {
+      "id": "seamlessores:granite_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_silentgems_aquamarine_ore",
       "required": false
     },
@@ -1950,6 +2198,10 @@
     },
     {
       "id": "seamlessores:granite_treasure2_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_werewolves_silver_ore",
       "required": false
     },
     {
@@ -2065,6 +2317,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_chert_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_iceandfire_silver_ore",
       "required": false
     },
@@ -2113,6 +2377,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_chert_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_copper_ore",
       "required": false
     },
@@ -2126,6 +2394,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_electrodynamics_salt_ore",
       "required": false
     },
     {
@@ -2178,6 +2450,14 @@
     },
     {
       "id": "seamlessores:natures_spirit_travertine_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_electrodynamics_tin_ore",
       "required": false
     },
     {
@@ -2265,6 +2545,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_energizedpower_tin_ore",
       "required": false
     },
@@ -2337,6 +2625,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_evilcraft_dark_ore",
       "required": false
     },
@@ -2346,6 +2646,10 @@
     },
     {
       "id": "seamlessores:promenade_asphalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_jeg_scrap_ore",
       "required": false
     },
     {
@@ -2413,6 +2717,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_chromium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_evilcraft_dark_ore",
       "required": false
     },
@@ -2469,6 +2793,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_techreborn_bauxite_ore",
       "required": false
     },
@@ -2506,6 +2834,30 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_vanadium_ore",
       "required": false
     },
     {
@@ -2597,6 +2949,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_bronze_tin_block_ore",
       "required": false
     },
@@ -2622,6 +2978,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_chalk_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_electrodynamics_tin_ore",
       "required": false
     },
     {
@@ -2694,6 +3054,14 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_electrodynamics_tin_ore",
       "required": false
     },
     {
@@ -2913,6 +3281,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_techreborn_bauxite_ore",
       "required": false
     },
@@ -2999,6 +3371,34 @@
       "required": false
     },
     "seamlessores:tuff_diamond_ore",
+    {
+      "id": "seamlessores:tuff_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_uranium_ore",
+      "required": false
+    },
     "seamlessores:tuff_emerald_ore",
     {
       "id": "seamlessores:tuff_evilcraft_dark_ore",
@@ -3018,7 +3418,23 @@
       "required": false
     },
     "seamlessores:tuff_iron_ore",
+    {
+      "id": "seamlessores:tuff_jeg_scrap_ore",
+      "required": false
+    },
     "seamlessores:tuff_lapis_ore",
+    {
+      "id": "seamlessores:tuff_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mekanism_uranium_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:tuff_mysticalagriculture_inferium_ore",
       "required": false
@@ -3173,6 +3589,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_copper_ore",
       "required": false
     },
@@ -3186,6 +3606,30 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_chromium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_vanadium_ore",
       "required": false
     },
     {
@@ -3241,6 +3685,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:wilderwild_gabbro_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_techreborn_bauxite_ore",
       "required": false
     },
@@ -3266,6 +3714,42 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_sylvite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_vanadium_ore",
       "required": false
     },
     {
@@ -3334,6 +3818,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_techreborn_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_werewolves_silver_ore",
       "required": false
     }
   ]

@@ -347,6 +347,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean electrodynamics = true;
 
+    // --- Ores Above Diamonds -------------------------------------------------------------------------
+
+    @ConfigEntry.Category("ores_above_diamonds")
+    @ConfigEntry.Gui.Tooltip
+    public boolean oresAboveDiamonds = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -437,6 +443,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.gemsAndCrystals = gemsAndCrystals;
         values.simpleOres = simpleOres;
         values.electrodynamics = electrodynamics;
+        values.oresAboveDiamonds = oresAboveDiamonds;
 
         SeamlessOresConfig.apply(values);
     }

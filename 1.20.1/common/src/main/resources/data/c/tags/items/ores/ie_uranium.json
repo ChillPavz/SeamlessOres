@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_uranium_ore",
       "required": false
     },

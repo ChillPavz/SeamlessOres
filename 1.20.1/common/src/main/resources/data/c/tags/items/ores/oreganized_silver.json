@@ -93,6 +93,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_oreganized_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_silver_ore",
       "required": false
     },

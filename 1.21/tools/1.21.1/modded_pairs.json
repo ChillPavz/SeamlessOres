@@ -78,6 +78,96 @@
     "bigreactors:benitoite_ore"
    ]
   },
+  "beo_aluminum": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_aluminum_ore"
+   ]
+  },
+  "beo_coal": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_coal_ore"
+   ]
+  },
+  "beo_copper": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_copper_ore"
+   ]
+  },
+  "beo_diamond": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_diamond_ore"
+   ]
+  },
+  "beo_emerald": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_emerald_ore"
+   ]
+  },
+  "beo_iron": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_iron_ore"
+   ]
+  },
+  "beo_lapis": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_lapis_ore"
+   ]
+  },
+  "beo_lead": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_lead_ore"
+   ]
+  },
+  "beo_nickel": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_nickel_ore"
+   ]
+  },
+  "beo_osmium": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_osmium_ore"
+   ]
+  },
+  "beo_redstone": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_redstone_ore"
+   ]
+  },
+  "beo_silver": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_silver_ore"
+   ]
+  },
+  "beo_tin": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_tin_ore"
+   ]
+  },
+  "beo_uranium": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_uranium_ore"
+   ]
+  },
+  "beo_zinc": {
+   "mod": "beo",
+   "forms": [
+    "beo:end_zinc_ore"
+   ]
+  },
   "betternether_cincinnasite": {
    "mod": "betternether",
    "forms": [
@@ -906,6 +996,19 @@
     "mythicupgrades:jade_ore"
    ]
   },
+  "jeg_brimstone": {
+   "mod": "jeg",
+   "forms": [
+    "jeg:brimstone_ore"
+   ]
+  },
+  "jeg_scrap": {
+   "mod": "jeg",
+   "forms": [
+    "jeg:scrap_ore",
+    "jeg:deepslate_scrap_ore"
+   ]
+  },
   "kyber": {
    "mod": "mythicmetals",
    "forms": [
@@ -1701,6 +1804,34 @@
     "modern_industrialization:deepslate_uranium_ore"
    ]
   },
+  "valoria_amber": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:amber_ore",
+    "valoria:deepslate_amber_ore"
+   ]
+  },
+  "valoria_cobalt": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:cobalt_ore",
+    "valoria:deepslate_cobalt_ore"
+   ]
+  },
+  "valoria_ruby": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:ruby_ore",
+    "valoria:deepslate_ruby_ore"
+   ]
+  },
+  "valoria_sapphire": {
+   "mod": "valoria",
+   "forms": [
+    "valoria:sapphire_ore",
+    "valoria:deepslate_sapphire_ore"
+   ]
+  },
   "water_stone": {
    "mod": "cobblemon",
    "forms": [
@@ -1903,6 +2034,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 19.79
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.98
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.78
    },
    "lead": {
     "where": [
@@ -2206,6 +2349,18 @@
     ],
     "rate": 0.16
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -2448,6 +2603,18 @@
     ],
     "rate": 0.16
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -2689,6 +2856,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.16
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
    },
    "lead": {
     "where": [
@@ -2998,6 +3177,18 @@
     ],
     "rate": 6.6
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.99
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.26
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -3294,6 +3485,18 @@
     ],
     "rate": 0.16
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -3434,6 +3637,96 @@
     ],
     "rate": 82.07
    },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
+   },
    "end_starrite": {
     "where": [
      "1.21.1 fabric"
@@ -3489,6 +3782,96 @@
      "1.21.1 fabric"
     ],
     "rate": 82.07
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
    },
    "end_starrite": {
     "where": [
@@ -3546,6 +3929,96 @@
     ],
     "rate": 82.07
    },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
+   },
    "end_starrite": {
     "where": [
      "1.21.1 fabric"
@@ -3601,6 +4074,96 @@
      "1.21.1 fabric"
     ],
     "rate": 82.07
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
    },
    "end_starrite": {
     "where": [
@@ -3658,6 +4221,96 @@
     ],
     "rate": 82.07
    },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
+   },
    "end_starrite": {
     "where": [
      "1.21.1 fabric"
@@ -3713,6 +4366,96 @@
      "1.21.1 fabric"
     ],
     "rate": 82.07
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
    },
    "end_starrite": {
     "where": [
@@ -3770,6 +4513,96 @@
     ],
     "rate": 82.07
    },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
+   },
    "end_starrite": {
     "where": [
      "1.21.1 fabric"
@@ -3825,6 +4658,96 @@
      "1.21.1 fabric"
     ],
     "rate": 82.07
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 160.98
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 105.93
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 138.62
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.0
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.62
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 96.59
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.08
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 16.86
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 100.78
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 64.39
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 128.78
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 33.2
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 146.06
    },
    "end_starrite": {
     "where": [
@@ -4001,6 +4924,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.82
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.46
    },
    "lead": {
     "where": [
@@ -4317,6 +5246,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.16
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
    },
    "lead": {
     "where": [
@@ -4657,6 +5592,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.89
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.94
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.97
    },
    "lead": {
     "where": [
@@ -6344,6 +7291,18 @@
     ],
     "rate": 126.3
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 133.9
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.86
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -6745,6 +7704,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 91.29
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.84
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.16
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.69
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.69
    },
    "water_stone": {
     "where": [
@@ -7204,6 +8187,18 @@
     ],
     "rate": 0.22
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 119.85
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.63
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -7623,6 +8618,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 42.23
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.09
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.78
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.83
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.33
    },
    "water_stone": {
     "where": [
@@ -8082,6 +9101,18 @@
     ],
     "rate": 0.29
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 153.23
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.57
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -8501,6 +9532,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 54.0
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.07
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.95
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.46
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.1
    },
    "water_stone": {
     "where": [
@@ -8960,6 +10015,18 @@
     ],
     "rate": 0.3
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 159.22
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.25
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -9379,6 +10446,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 56.11
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.42
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.34
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.75
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.42
    },
    "water_stone": {
     "where": [
@@ -9838,6 +10929,18 @@
     ],
     "rate": 0.19
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 103.87
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.48
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -10257,6 +11360,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 36.6
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.15
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.74
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.06
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.49
    },
    "water_stone": {
     "where": [
@@ -10916,6 +12043,18 @@
     ],
     "rate": 0.26
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 137.61
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.58
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -11420,6 +12559,30 @@
     ],
     "rate": 48.49
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.14
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.93
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.7
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.27
+   },
    "water_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -11878,6 +13041,18 @@
     ],
     "rate": 0.21
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 113.31
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.71
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -12298,6 +13473,30 @@
     ],
     "rate": 39.93
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.7
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.36
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.51
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.99
+   },
    "water_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -12695,6 +13894,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.36
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.54
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
    },
    "lead": {
     "where": [
@@ -13103,6 +14314,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.15
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.02
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.11
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.36
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
    },
    "water_stone": {
     "where": [
@@ -13532,6 +14767,18 @@
     ],
     "rate": 22.26
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 704.03
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 293.73
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -13945,6 +15192,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 497.04
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.26
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 128.84
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 82.73
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.56
    },
    "water_stone": {
     "where": [
@@ -14362,6 +15633,18 @@
     ],
     "rate": 1.46
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.26
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -14775,6 +16058,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 32.59
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.08
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.45
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.42
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.89
    },
    "water_stone": {
     "where": [
@@ -15204,6 +16511,18 @@
     ],
     "rate": 2.37
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 92.57
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.62
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -15618,6 +16937,30 @@
     ],
     "rate": 65.35
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.19
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.79
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.69
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.8
+   },
    "water_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -15980,6 +17323,18 @@
     ],
     "rate": 73.15
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 77.55
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.1
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -16340,6 +17695,18 @@
     ],
     "rate": 1.91
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.43
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.29
+   },
    "water_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -16467,6 +17834,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.89
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.35
    },
    "lead": {
     "where": [
@@ -16781,6 +18154,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.72
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.49
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.28
    },
    "lead": {
     "where": [
@@ -17101,6 +18486,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 22.75
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.19
    },
    "lead": {
     "where": [
@@ -17463,6 +18854,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 17.9
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.97
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.27
    },
    "lead": {
     "where": [
@@ -18000,6 +19403,18 @@
     ],
     "rate": 58.94
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 886.05
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 369.67
+   },
    "leaf_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -18329,6 +19744,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 625.54
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.35
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.39
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.11
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.83
    },
    "water_stone": {
     "where": [
@@ -18843,6 +20282,18 @@
      "1.21.1 fabric"
     ],
     "rate": 3.07
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.26
    },
    "kyber": {
     "where": [
@@ -19397,6 +20848,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.06
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.22
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.12
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.16
    },
    "water_stone": {
     "where": [
@@ -19913,6 +21388,18 @@
     ],
     "rate": 3.07
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.26
+   },
    "kyber": {
     "where": [
      "1.21.1 fabric"
@@ -20466,6 +21953,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.06
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.22
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.12
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.16
    },
    "water_stone": {
     "where": [
@@ -20982,6 +22493,18 @@
     ],
     "rate": 3.07
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.17
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.26
+   },
    "kyber": {
     "where": [
      "1.21.1 fabric"
@@ -21536,6 +23059,30 @@
     ],
     "rate": 21.06
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.22
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.12
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.16
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -21574,6 +23121,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 137.57
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 271.6
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 346.3
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 271.6
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.32
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.32
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 162.96
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.53
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 217.28
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.32
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 217.28
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.64
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 122.22
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 217.28
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.48
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 325.93
    },
    "end_alexandrite": {
     "where": [
@@ -22022,6 +23659,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.0
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.12
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.77
    },
    "lead": {
     "where": [
@@ -22916,6 +24565,18 @@
     ],
     "rate": 0.64
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.21
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.01
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -23458,6 +25119,30 @@
     ],
     "rate": 4.25
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -23917,6 +25602,18 @@
     ],
     "rate": 0.13
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.2
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.41
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -24336,6 +26033,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 24.74
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.15
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.56
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.42
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.71
    },
    "water_stone": {
     "where": [
@@ -24795,6 +26516,18 @@
     ],
     "rate": 0.22
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 118.7
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.12
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -25214,6 +26947,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 41.83
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.02
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.71
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.78
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.27
    },
    "water_stone": {
     "where": [
@@ -25727,6 +27484,18 @@
     ],
     "rate": 0.21
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 110.61
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.5
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -26231,6 +28000,30 @@
     ],
     "rate": 38.98
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.18
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.85
+   },
    "water_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -26669,6 +28462,18 @@
     ],
     "rate": 90.1
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 95.52
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 103.61
+   },
    "kyber": {
     "where": [
      "1.21.1 fabric"
@@ -27089,6 +28894,12 @@
     ],
     "rate": 21.17
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.69
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -27265,6 +29076,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.74
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.79
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.87
    },
    "lead": {
     "where": [
@@ -27635,6 +29458,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.37
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.51
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.59
    },
    "lead": {
     "where": [
@@ -28017,6 +29852,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.22
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.26
    },
    "lead": {
     "where": [
@@ -28574,6 +30421,18 @@
     ],
     "rate": 2351.51
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2492.95
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2272.76
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -28945,6 +30804,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 195.56
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.81
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.33
    },
    "water_stone": {
     "where": [
@@ -29405,6 +31276,18 @@
      "1.21.1 fabric"
     ],
     "rate": 0.57
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 159.03
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.63
    },
    "kyber": {
     "where": [
@@ -29960,6 +31843,30 @@
     ],
     "rate": 31.22
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.59
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.75
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.68
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -30420,6 +32327,18 @@
      "1.21.1 fabric"
     ],
     "rate": 0.57
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 159.2
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.34
    },
    "kyber": {
     "where": [
@@ -30975,6 +32894,30 @@
     ],
     "rate": 31.22
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.59
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.75
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.68
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -31368,6 +33311,18 @@
     ],
     "rate": 652.41
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 691.66
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 435.29
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -31745,6 +33700,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 91.04
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.99
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.13
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.66
    },
    "water_stone": {
     "where": [
@@ -32144,6 +34123,18 @@
     ],
     "rate": 1902.87
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2017.33
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1269.6
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -32521,6 +34512,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 265.53
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.64
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.3
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.05
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.83
    },
    "water_stone": {
     "where": [
@@ -32920,6 +34935,18 @@
     ],
     "rate": 1087.36
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1152.76
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 725.49
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -33298,6 +35325,30 @@
     ],
     "rate": 151.73
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.65
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.89
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.76
+   },
    "water_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -33655,6 +35706,18 @@
      "1.21.1 fabric"
     ],
     "rate": 0.11
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.54
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
    },
    "lead": {
     "where": [
@@ -34102,6 +36165,30 @@
     ],
     "rate": 0.8
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -34242,6 +36329,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.12
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.17
    },
    "lead": {
     "where": [
@@ -34575,6 +36668,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.91
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.96
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.63
    },
    "lead": {
     "where": [
@@ -35144,6 +37249,18 @@
     ],
     "rate": 99.62
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.61
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.41
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -35509,6 +37626,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.74
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.01
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.46
    },
    "water_stone": {
     "where": [
@@ -35982,6 +38111,18 @@
      "1.21.1 fabric"
     ],
     "rate": 2.95
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.45
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.03
    },
    "lead": {
     "where": [
@@ -36489,6 +38630,30 @@
     ],
     "rate": 18.67
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.34
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.44
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.99
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.8
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -36945,6 +39110,18 @@
      "1.21.1 fabric"
     ],
     "rate": 1.55
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.8
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.14
    },
    "kyber": {
     "where": [
@@ -37482,6 +39659,30 @@
     ],
     "rate": 34.86
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.47
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.59
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.23
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -37863,6 +40064,18 @@
      "1.21.1 fabric"
     ],
     "rate": 38.18
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 289.29
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 120.69
    },
    "leaf_stone": {
     "where": [
@@ -38322,6 +40535,30 @@
     ],
     "rate": 204.23
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.58
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.37
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.99
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.64
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -38766,6 +41003,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.9
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.44
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.59
    },
    "kyber": {
     "where": [
@@ -39273,6 +41522,24 @@
     ],
     "rate": 2.03
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.45
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.21
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.3
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -39377,6 +41644,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.59
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
    },
    "leaf_stone": {
     "where": [
@@ -39910,6 +42183,18 @@
     ],
     "rate": 0.64
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.86
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.64
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -40416,6 +42701,30 @@
     ],
     "rate": 3.43
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.91
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -40875,6 +43184,18 @@
     ],
     "rate": 0.28
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.38
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.4
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -41294,6 +43615,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 52.29
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.78
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.63
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.84
    },
    "water_stone": {
     "where": [
@@ -41753,6 +44098,18 @@
     ],
     "rate": 0.28
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.38
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.4
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -42172,6 +44529,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 52.29
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.78
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.63
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.84
    },
    "water_stone": {
     "where": [
@@ -42631,6 +45012,18 @@
     ],
     "rate": 0.28
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.38
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.4
+   },
    "lead": {
     "where": [
      "1.21.1 neoforge"
@@ -43050,6 +45443,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 52.29
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.78
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.63
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.84
    },
    "water_stone": {
     "where": [
@@ -43834,6 +46251,18 @@
     ],
     "rate": 15.55
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 147.2
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.41
+   },
    "kyber": {
     "where": [
      "1.21.1 fabric"
@@ -44345,6 +46774,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 102.81
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.02
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.98
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.57
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.42
    },
    "water_stone": {
     "where": [
@@ -44860,6 +47313,18 @@
      "1.21.1 fabric"
     ],
     "rate": 1.42
+   },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.96
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.45
    },
    "kyber": {
     "where": [
@@ -45421,6 +47886,30 @@
     ],
     "rate": 9.52
    },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.43
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.93
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.42
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.43
+   },
    "water_stone": {
     "where": [
      "1.21.1 fabric",
@@ -45459,6 +47948,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 13.71
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.26
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.01
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.12
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.86
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.2
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.96
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.53
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.95
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.54
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.67
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.3
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.95
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.9
    },
    "end_alexandrite": {
     "where": [
@@ -45642,6 +48221,96 @@
     ],
     "rate": 13.71
    },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.26
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.01
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.12
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.86
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.2
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.96
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.53
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.95
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.54
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.67
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.3
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.07
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.95
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.9
+   },
    "end_alexandrite": {
     "where": [
      "1.21.1 neoforge"
@@ -45823,6 +48492,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.86
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.63
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.56
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.93
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.48
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.98
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.84
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.65
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.53
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.98
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.53
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.45
    },
    "end_alexandrite": {
     "where": [
@@ -46006,6 +48765,96 @@
     ],
     "rate": 6.86
    },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.63
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.56
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.93
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.48
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.98
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.84
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.65
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.53
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.98
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.53
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.45
+   },
    "end_alexandrite": {
     "where": [
      "1.21.1 neoforge"
@@ -46187,6 +49036,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.86
+   },
+   "beo_aluminum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.63
+   },
+   "beo_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "beo_copper": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.56
+   },
+   "beo_diamond": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.93
+   },
+   "beo_emerald": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "beo_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.48
+   },
+   "beo_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "beo_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.98
+   },
+   "beo_nickel": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "beo_osmium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.84
+   },
+   "beo_redstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.65
+   },
+   "beo_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.53
+   },
+   "beo_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.98
+   },
+   "beo_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.53
+   },
+   "beo_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.45
    },
    "end_alexandrite": {
     "where": [
@@ -47136,6 +50075,18 @@
     ],
     "rate": 9.89
    },
+   "jeg_brimstone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 184.66
+   },
+   "jeg_scrap": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 77.04
+   },
    "kyber": {
     "where": [
      "1.21.1 fabric"
@@ -47689,6 +50640,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 73.58
+   },
+   "valoria_amber": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.8
+   },
+   "valoria_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.07
+   },
+   "valoria_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.53
+   },
+   "valoria_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.04
    },
    "water_stone": {
     "where": [

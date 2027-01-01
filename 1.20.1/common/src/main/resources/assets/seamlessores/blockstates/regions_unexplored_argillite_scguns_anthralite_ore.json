@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_scguns_anthralite_ore"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_scguns_anthralite_ore_mirrored"
+      }
+    ]
+  }
+}

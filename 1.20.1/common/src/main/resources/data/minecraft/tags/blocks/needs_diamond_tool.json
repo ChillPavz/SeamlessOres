@@ -421,6 +421,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_oresabovediamonds_amethyst_ore",
       "required": false
     },

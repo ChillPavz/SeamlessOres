@@ -45,6 +45,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_fossil_amber_ore",
       "required": false
     },

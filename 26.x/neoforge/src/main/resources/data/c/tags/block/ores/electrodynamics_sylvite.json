@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:dripstone_electrodynamics_sylvite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_sylvite_ore",
+      "required": false
+    }
+  ]
+}

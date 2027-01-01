@@ -15,6 +15,13 @@
     "silentgems:deepslate_alexandrite_ore"
    ]
   },
+  "amethyst": {
+   "mod": "oresabovediamonds",
+   "forms": [
+    "oresabovediamonds:amethyst_ore",
+    "oresabovediamonds:deepslate_amethyst_ore"
+   ]
+  },
   "aquamarine": {
    "mod": "mythicupgrades",
    "forms": [
@@ -32,6 +39,13 @@
    "mod": "mythicmetals",
    "forms": [
     "mythicmetals:banglum_ore"
+   ]
+  },
+  "black_opal": {
+   "mod": "oresabovediamonds",
+   "forms": [
+    "oresabovediamonds:black_opal_ore",
+    "oresabovediamonds:deepslate_black_opal_ore"
    ]
   },
   "bort": {
@@ -2736,6 +2750,12 @@
     ],
     "rate": 0.16
    },
+   "amethyst": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.67
+   },
    "aquamarine": {
     "where": [
      "1.21.11 fabric",
@@ -2748,6 +2768,12 @@
      "1.21.11 fabric"
     ],
     "rate": 0.65
+   },
+   "black_opal": {
+    "where": [
+     "1.21.11 neoforge"
+    ],
+    "rate": 0.22
    },
    "bort": {
     "where": [

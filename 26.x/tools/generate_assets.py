@@ -144,6 +144,11 @@ PROFILES = {
             "butchery": pick("butchery", "26.1.2", "neoforge"),
             "darkblades": pick("darkblades", "26.1.2", "neoforge"),
             "treasure2": pick("treasure2", "26.1.2", "neoforge"),
+            "jeg": pick("just-enough-guns", "26.3", "neoforge"),   # no 26.1 build: stands in, inert
+            "electrodynamics": pick("electrodynamics", "26.1", "neoforge"),
+            "mekanism": pick("mekanism", "26.4.1", "neoforge"),   # no 26.1 build: stands in, inert
+            "rftoolsbase": pick("rftoolsbase", "26.1.2", "neoforge"),
+            "werewolves": pick("werewolves", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -178,6 +183,9 @@ PROFILES = {
             "butchery": ('neoforge',),
             "darkblades": ('neoforge',),
             "treasure2": ('neoforge',),
+            "electrodynamics": ('neoforge',),
+            "rftoolsbase": ('fabric', 'neoforge'),
+            "werewolves": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -215,6 +223,11 @@ PROFILES = {
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "darkblades": pick("darkblades", "26.2", "neoforge"),
             "treasure2": pick("treasure2", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "jeg": pick("just-enough-guns", "26.3", "neoforge"),   # no 26.2 build: stands in, inert
+            "electrodynamics": pick("electrodynamics", "26.2", "neoforge"),
+            "mekanism": pick("mekanism", "26.4.1", "neoforge"),   # no 26.2 build: stands in, inert
+            "rftoolsbase": pick("rftoolsbase", "26.2", "neoforge"),
+            "werewolves": pick("werewolves", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -234,6 +247,8 @@ PROFILES = {
             "gemsandcrystals": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
             "darkblades": ('neoforge',),
+            "electrodynamics": ('neoforge',),
+            "rftoolsbase": ('fabric', 'neoforge'),
         },
     },
     # 26.3 (data formats 121 and up): a new loot format, silk touch as a single "condition" (see
@@ -278,6 +293,11 @@ PROFILES = {
             "butchery": pick("butchery", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "darkblades": pick("darkblades", "26.3", "neoforge"),
             "treasure2": pick("treasure2", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "jeg": pick("just-enough-guns", "26.3", "neoforge"),
+            "electrodynamics": pick("electrodynamics", "26.3", "neoforge"),
+            "mekanism": pick("mekanism", "26.4.1", "neoforge"),   # no 26.3 build: stands in, inert
+            "rftoolsbase": pick("rftoolsbase", "26.3", "neoforge"),
+            "werewolves": pick("werewolves", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
         },
         "available": {
             "powah": ("neoforge",),
@@ -293,6 +313,9 @@ PROFILES = {
             "gemsandcrystals": ('fabric', 'neoforge'),
             "simpleores": ('fabric', 'neoforge'),
             "darkblades": ('neoforge',),
+            "jeg": ('neoforge',),
+            "electrodynamics": ('neoforge',),
+            "rftoolsbase": ('fabric', 'neoforge'),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -308,6 +331,7 @@ PROFILES = {
         "available": {
             "energizedpower": ("fabric", "neoforge"),
             "techreborn": ("fabric",),
+            "mekanism": ('neoforge',),
         },
     },
 }
@@ -317,6 +341,7 @@ PROFILES["26.4"]["jars"] = {
     **PROFILES["26.3"]["jars"],
     "energizedpower": pick("energizedpower", "26.4", "fabric"),
     "techreborn": pick("techreborn", "26.4", "fabric"),
+    "mekanism": pick("mekanism", "26.4.1", "neoforge"),
 }
 
 CLIENT_JAR = None
@@ -574,6 +599,21 @@ MODS = {
                        "link": "https://modrinth.com/mod/darkblades", "author": "GamerPotion"},
     "treasure2": {"display": "Treasure2", "category": "treasure2",
                        "licence": "OSL-3.0", "author": "gottsch"},
+    "jeg": {"display": "Just Enough Guns", "category": "justenoughguns",
+                       "licence": "GPL-3.0", "author": "MigaMi"},
+    "electrodynamics": {"display": "Electrodynamics", "category": "electrodynamics",
+                       "licence": "Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page",
+                       "author": "Sebastian Siljuholtet Johansen (aurilisdev), skip999",
+                       "link": "https://www.curseforge.com/minecraft/mc-mods/electrodynamics",
+                       "notice_links": ("https://www.curseforge.com/minecraft/mc-mods/electrodynamics",
+                                        "https://modrinth.com/mod/electrodynamics")},
+    "mekanism":       {"display": "Mekanism",         "category": "mekanism",
+                       "licence": "MIT",          "author": "Aidan C. Brady",
+                       "link": "https://modrinth.com/mod/mekanism"},
+    "rftoolsbase": {"display": "RFTools Base", "category": "rftools_base",
+                       "licence": "MIT", "author": "McJty"},
+    "werewolves": {"display": "Werewolves: Become a Beast", "category": "werewolves",
+                       "licence": "LGPL-3.0", "author": "Cheaterpaul, Maxanier, RebelT"},
 }
 
 ORE_DEFS = [
@@ -1112,6 +1152,100 @@ ORE_DEFS = [
     {"name": "treasure2_topaz", "overlay": "treasure2_topaz", "source": "topaz_ore", "base": "stone",
      "mod": "treasure2",
      "tiers": {"stone": "topaz_ore", "deepslate": "deepslate_topaz_ore"}},
+    # --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    {"name": "jeg_brimstone", "overlay": "jeg_brimstone", "skip_hosts": ["basalt", "blackstone"], "source": "brimstone_ore", "base": "stone",
+     "mod": "jeg",
+     "tiers": {"stone": "brimstone_ore"}},
+    {"name": "jeg_scrap", "overlay": "jeg_scrap", "deepslate_overlay": "jeg_scrap_deepslate", "source": "scrap_ore", "base": "stone",
+     "mod": "jeg",
+     "tiers": {"stone": "scrap_ore", "deepslate": "deepslate_scrap_ore"}},
+    # --- Electrodynamics (mod id electrodynamics; its art may be redistributed with credit to its author and a link to its page): 17 minerals, placed by its own rule test ---
+    {"name": "electrodynamics_aluminum", "overlay": "electrodynamics_aluminum", "source": "orealuminum", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orealuminum", "deepslate": "deepslateorealuminum"}},
+    {"name": "electrodynamics_chromium", "overlay": "electrodynamics_chromium", "source": "orechromium", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orechromium", "deepslate": "deepslateorechromium"}},
+    {"name": "electrodynamics_fluorite", "overlay": "electrodynamics_fluorite", "source": "orefluorite", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orefluorite", "deepslate": "deepslateorefluorite"}},
+    {"name": "electrodynamics_lead", "overlay": "electrodynamics_lead", "source": "orelead", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orelead", "deepslate": "deepslateorelead"}},
+    {"name": "electrodynamics_lithium", "overlay": "electrodynamics_lithium", "deepslate_overlay": "electrodynamics_lithium_deepslate", "source": "orelithium", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orelithium", "deepslate": "deepslateorelithium"}},
+    {"name": "electrodynamics_molybdenum", "overlay": "electrodynamics_molybdenum", "source": "oremolybdenum", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oremolybdenum", "deepslate": "deepslateoremolybdenum"}},
+    {"name": "electrodynamics_monazite", "overlay": "electrodynamics_monazite", "source": "oremonazite", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oremonazite", "deepslate": "deepslateoremonazite"}},
+    {"name": "electrodynamics_niter", "overlay": "electrodynamics_niter", "source": "oreniter", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oreniter", "deepslate": "deepslateoreniter"}},
+    {"name": "electrodynamics_salt", "overlay": "electrodynamics_salt", "source": "oresalt", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oresalt", "deepslate": "deepslateoresalt"}},
+    {"name": "electrodynamics_silver", "overlay": "electrodynamics_silver", "source": "oresilver", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oresilver", "deepslate": "deepslateoresilver"}},
+    {"name": "electrodynamics_sulfur", "overlay": "electrodynamics_sulfur", "source": "oresulfur", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oresulfur", "deepslate": "deepslateoresulfur"}},
+    {"name": "electrodynamics_sylvite", "overlay": "electrodynamics_sylvite", "source": "oresylvite", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oresylvite", "deepslate": "deepslateoresylvite"}},
+    {"name": "electrodynamics_thorium", "overlay": "electrodynamics_thorium", "source": "orethorium", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orethorium", "deepslate": "deepslateorethorium"}},
+    {"name": "electrodynamics_tin", "overlay": "electrodynamics_tin", "source": "oretin", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oretin", "deepslate": "deepslateoretin"}},
+    {"name": "electrodynamics_titanium", "overlay": "electrodynamics_titanium", "source": "oretitanium", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oretitanium", "deepslate": "deepslateoretitanium"}},
+    {"name": "electrodynamics_uranium", "overlay": "electrodynamics_uranium", "source": "oreuranium", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "oreuranium", "deepslate": "deepslateoreuranium"}},
+    {"name": "electrodynamics_vanadium", "overlay": "electrodynamics_vanadium", "source": "orevanadium", "base": "stone",
+     "mod": "electrodynamics",
+     "tiers": {"stone": "orevanadium", "deepslate": "deepslateorevanadium"}},
+    # Mekanism (NeoForge at 1.21.1, Forge and NeoForge at 1.20.1). Five ores, every one of them
+    # targeting stone_ore_replaceables AND deepslate_ore_replaceables, so all four overworld hosts
+    # are a pure restyle and no ore is invented. Prefixed mek_ for all five: osmium, tin, lead and
+    # uranium are names another supported mod already holds, and fluorite is prefixed too so the
+    # family reads as one set and matches the pack's own mek_<ore> keys, which is what lets one
+    # overlay file serve both the mod and the pack.
+    #
+    # NO raw_drop: the loot is transformed from Mekanism's own tables, because fluorite uses
+    # set_count (2 to 4) and a hand-built vanilla-shape table would quietly change its yield.
+    {"name": "mek_fluorite", "overlay": "mek_fluorite", "source": "fluorite_ore", "base": "stone",
+     "mod": "mekanism",
+     "tiers": {"stone": "fluorite_ore", "deepslate": "deepslate_fluorite_ore"}},
+    {"name": "mek_lead", "overlay": "mek_lead", "source": "lead_ore", "base": "stone",
+     "mod": "mekanism",
+     "tiers": {"stone": "lead_ore", "deepslate": "deepslate_lead_ore"}},
+    {"name": "mek_osmium", "overlay": "mek_osmium", "source": "osmium_ore", "base": "stone",
+     "mod": "mekanism",
+     "tiers": {"stone": "osmium_ore", "deepslate": "deepslate_osmium_ore"}},
+    {"name": "mek_tin", "overlay": "mek_tin", "source": "tin_ore", "base": "stone",
+     "mod": "mekanism",
+     "tiers": {"stone": "tin_ore", "deepslate": "deepslate_tin_ore"}},
+    {"name": "mek_uranium", "overlay": "mek_uranium", "source": "uranium_ore", "base": "stone",
+     "mod": "mekanism",
+     "tiers": {"stone": "uranium_ore", "deepslate": "deepslate_uranium_ore"}},
+    # --- RFTools Base (mod id rftoolsbase, MIT): dimensional shard, 3.0 hardness, 5.0 blast resistance, no XP ---
+    {"name": "dimensional_shard", "overlay": "dimensional_shard", "source": "dimensionalshard_overworld", "base": "stone",
+     "mod": "rftoolsbase",
+     "tiers": {"stone": "dimensionalshard_overworld"}},
+    {"name": "nether_dimensional_shard", "key": "nether_dimensional_shard", "overlay": "dimensional_shard", "source": "dimensionalshard_nether", "base": "netherrack",
+     "mod": "rftoolsbase",
+     "tiers": {"nether": "dimensionalshard_nether"}},
+    # --- Werewolves (mod id werewolves, LGPL-3.0): silver, strength 3.0/5.0, 4.5/3.0 in deepslate, no XP. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    {"name": "werewolves_silver", "overlay": "werewolves_silver", "deepslate_overlay": "werewolves_silver_deepslate", "source": "silver_ore", "base": "stone",
+     "mod": "werewolves",
+     "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1214,6 +1348,11 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "butchery": ('neoforge',),
     "darkblades": ('neoforge',),
     "treasure2": ('neoforge',),
+    "jeg": ('neoforge',),
+    "electrodynamics": ('neoforge',),
+    "mekanism": ('neoforge',),
+    "rftoolsbase": ('fabric', 'neoforge'),
+    "werewolves": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1376,6 +1515,11 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.werewolves": "Werewolves: Become a Beast",
+        f"text.autoconfig.{MOD_ID}.category.rftools_base": "RFTools Base",
+        f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
+        f"text.autoconfig.{MOD_ID}.category.electrodynamics": "Electrodynamics",
+        f"text.autoconfig.{MOD_ID}.category.justenoughguns": "Just Enough Guns",
         f"text.autoconfig.{MOD_ID}.category.treasure2": "Treasure2",
         f"text.autoconfig.{MOD_ID}.category.darkblades": "DarkBlades",
         f"text.autoconfig.{MOD_ID}.category.butchery": "Butchery",
@@ -1411,6 +1555,22 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
 
+        f"text.autoconfig.{MOD_ID}.option.werewolves": "Werewolves: Become a Beast: variants",
+        f"text.autoconfig.{MOD_ID}.option.werewolves.@Tooltip":
+            "Generate host-matched silver ore. Does nothing unless the mod is installed.",
+        f"text.autoconfig.{MOD_ID}.option.rftoolsBase": "RFTools Base: variants",
+        f"text.autoconfig.{MOD_ID}.option.rftoolsBase.@Tooltip":
+            "Generate host-matched dimensional shard ore. Does nothing unless the mod is installed.",
+        f"text.autoconfig.{MOD_ID}.option.mekanism": "Mekanism: variants",
+        f"text.autoconfig.{MOD_ID}.option.mekanism.@Tooltip":
+            "Generate host-matched Mekanism ore (osmium, tin, lead, uranium and fluorite). Does"
+            " nothing unless Mekanism is installed.",
+        f"text.autoconfig.{MOD_ID}.option.electrodynamics": "Electrodynamics: variants",
+        f"text.autoconfig.{MOD_ID}.option.electrodynamics.@Tooltip":
+            "Generate host-matched Electrodynamics ore. Does nothing unless the mod is installed.",
+        f"text.autoconfig.{MOD_ID}.option.justEnoughGuns": "Just Enough Guns: variants",
+        f"text.autoconfig.{MOD_ID}.option.justEnoughGuns.@Tooltip":
+            "Generate host-matched brimstone and scrap ore. Does nothing unless the mod is installed.",
         f"text.autoconfig.{MOD_ID}.option.treasure2": "Treasure2: variants",
         f"text.autoconfig.{MOD_ID}.option.treasure2.@Tooltip":
             "Generate host-matched onyx, ruby, sapphire and topaz ore. Does nothing unless the mod is installed.",
@@ -1875,6 +2035,10 @@ def generate_data():
                                                     "registry": "minecraft:block", "values": [our_id]}],
                         "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": m} for m in gate],
                     }
+                    if "jeg" in gate:
+                        # Two mods have this id and one of them has no ores (OreType.isLoaded): then our block is
+                        # not there, and a table naming it, or the ore's own, would keep the world from opening.
+                        conditions["neoforge:conditions"].append({"type": "neoforge:registered", "registry": "minecraft:block", "value": our_id})
                     for module in loot_modules(gate):
                         write_json(os.path.join(conditional_data_dir(module, MOD_ID),
                                                 "loot_table", "blocks", f"{name}.json"), {**conditions, **table})

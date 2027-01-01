@@ -214,6 +214,21 @@ public final class SeamlessOresConfig {
     /** Whether Treasure2 variants generate. Pure restyle. */
     public static boolean treasure2 = true;
 
+    /** Whether Just Enough Guns variants generate. Pure restyle. */
+    public static boolean justEnoughGuns = true;
+
+    /** Whether Electrodynamics variants generate. Pure restyle. */
+    public static boolean electrodynamics = true;
+
+    /** Whether Mekanism variants generate. Pure restyle. */
+    public static boolean mekanism = true;
+
+    /** Whether RFTools Base variants generate. Pure restyle. */
+    public static boolean rftoolsBase = true;
+
+    /** Whether Werewolves: Become a Beast variants generate. Pure restyle. */
+    public static boolean werewolves = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -262,6 +277,11 @@ public final class SeamlessOresConfig {
             case "butchery" -> butchery;
             case "darkblades" -> darkBlades;
             case "treasure2" -> treasure2;
+            case "jeg" -> justEnoughGuns;
+            case "electrodynamics" -> electrodynamics;
+            case "mekanism" -> mekanism;
+            case "rftoolsbase" -> rftoolsBase;
+            case "werewolves" -> werewolves;
             default -> true;
         };
     }
@@ -463,6 +483,11 @@ public final class SeamlessOresConfig {
         public boolean butchery = true;
         public boolean darkBlades = true;
         public boolean treasure2 = true;
+        public boolean justEnoughGuns = true;
+        public boolean electrodynamics = true;
+        public boolean mekanism = true;
+        public boolean rftoolsBase = true;
+        public boolean werewolves = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -532,6 +557,11 @@ public final class SeamlessOresConfig {
         butchery = values.butchery;
         darkBlades = values.darkBlades;
         treasure2 = values.treasure2;
+        justEnoughGuns = values.justEnoughGuns;
+        electrodynamics = values.electrodynamics;
+        mekanism = values.mekanism;
+        rftoolsBase = values.rftoolsBase;
+        werewolves = values.werewolves;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_uranium_ore",
+      "required": false
+    }
+  ]
+}

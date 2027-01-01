@@ -9,6 +9,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_things_gleaming_ore",
       "required": false
     },
@@ -33,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_silentgems_chaos_ore",
       "required": false
     },
@@ -42,6 +50,10 @@
     },
     {
       "id": "seamlessores:tuff_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_oresabovediamonds_amethyst_ore",
       "required": false
     },
     {
@@ -61,6 +73,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_oresabovediamonds_nether_amethyst_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_nether_carnelian_ore",
       "required": false
     },
@@ -77,11 +93,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_oresabovediamonds_nether_amethyst_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_chaos_ore",
       "required": false
     },
     {
       "id": "seamlessores:blackstone_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_oresabovediamonds_amethyst_ore",
       "required": false
     },
     {

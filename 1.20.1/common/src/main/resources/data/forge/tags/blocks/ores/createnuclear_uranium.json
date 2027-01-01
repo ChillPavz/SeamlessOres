@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_uranium_ore",
       "required": false
     },

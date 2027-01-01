@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_embers_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_embers_lead_ore",
       "required": false
     },

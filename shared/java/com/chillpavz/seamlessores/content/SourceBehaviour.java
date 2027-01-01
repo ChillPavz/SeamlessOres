@@ -40,6 +40,8 @@ public final class SourceBehaviour {
             Map.entry("end_starrite", EnumSet.of(Hook.ANIMATED)),
             // The Lead Age: toxic fumes when mined without Silk Touch, unless its config turns them off
             Map.entry("theleadage_lead", EnumSet.of(Hook.HARVESTED)),
+            // Sky's Overworld Netherite's older Fabric build: its debris and experience come from this call alone
+            Map.entry("overworldnetheriteoremodfabric_netherite", EnumSet.of(Hook.HARVESTED)),
             // RFTools Base: a burst of particles
             Map.entry("dimensional_shard", EnumSet.of(Hook.SHATTERED)),
             Map.entry("nether_dimensional_shard", EnumSet.of(Hook.SHATTERED)),

@@ -876,6 +876,24 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean armageddon = true;
 
+    // --- Just Enough Guns ----------------------------------------------------------------------------
+
+    @ConfigEntry.Category("justenoughguns")
+    @ConfigEntry.Gui.Tooltip
+    public boolean justEnoughGuns = true;
+
+    // --- Valoria -------------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("valoria")
+    @ConfigEntry.Gui.Tooltip
+    public boolean valoria = true;
+
+    // --- Basic End Ores ------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("basic_end_ores")
+    @ConfigEntry.Gui.Tooltip
+    public boolean basicEndOres = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1077,6 +1095,9 @@ public class SeamlessOresConfigData implements ConfigData {
         values.divineRpg = divineRpg;
         values.samuraiDynasty = samuraiDynasty;
         values.armageddon = armageddon;
+        values.justEnoughGuns = justEnoughGuns;
+        values.valoria = valoria;
+        values.basicEndOres = basicEndOres;
 
         SeamlessOresConfig.apply(values);
     }

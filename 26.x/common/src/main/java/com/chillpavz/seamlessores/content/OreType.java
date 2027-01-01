@@ -798,6 +798,137 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
 
+    // --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    public static final OreType JEG_BRIMSTONE = ore(
+            "jeg_brimstone", "jeg_brimstone", null, "jeg",
+            of("jeg", "brimstone_ore"), null, null,
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(1.5F, 1.5F);
+    public static final OreType JEG_SCRAP = ore(
+            "jeg_scrap", "jeg_scrap", "jeg_scrap_deepslate", "jeg",
+            of("jeg", "scrap_ore"), of("jeg", "deepslate_scrap_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
+    // --- Electrodynamics (mod id electrodynamics; its art may be redistributed with credit to its author and a link to its page): 17 minerals, placed by its own rule test ---
+    public static final OreType EDY_ALUMINUM = ore(
+            "electrodynamics_aluminum", "electrodynamics_aluminum", null, "electrodynamics",
+            of("electrodynamics", "orealuminum"), of("electrodynamics", "deepslateorealuminum"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.0F, 4.4F, 5.5F, 5.9F);
+    public static final OreType EDY_CHROMIUM = ore(
+            "electrodynamics_chromium", "electrodynamics_chromium", null, "electrodynamics",
+            of("electrodynamics", "orechromium"), of("electrodynamics", "deepslateorechromium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(10.0F, 6.5F, 11.5F, 8.0F);
+    public static final OreType EDY_FLUORITE = ore(
+            "electrodynamics_fluorite", "electrodynamics_fluorite", null, "electrodynamics",
+            of("electrodynamics", "orefluorite"), of("electrodynamics", "deepslateorefluorite"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.0F, 2.0F, 3.5F, 3.5F);
+    public static final OreType EDY_LEAD = ore(
+            "electrodynamics_lead", "electrodynamics_lead", null, "electrodynamics",
+            of("electrodynamics", "orelead"), of("electrodynamics", "deepslateorelead"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.0F, 8.0F, 5.5F, 9.5F);
+    public static final OreType EDY_LITHIUM = ore(
+            "electrodynamics_lithium", "electrodynamics_lithium", "electrodynamics_lithium_deepslate", "electrodynamics",
+            of("electrodynamics", "orelithium"), of("electrodynamics", "deepslateorelithium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.0F, 8.0F, 5.5F, 9.5F);
+    public static final OreType EDY_MOLYBDENUM = ore(
+            "electrodynamics_molybdenum", "electrodynamics_molybdenum", null, "electrodynamics",
+            of("electrodynamics", "oremolybdenum"), of("electrodynamics", "deepslateoremolybdenum"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 4.5F);
+    public static final OreType EDY_MONAZITE = ore(
+            "electrodynamics_monazite", "electrodynamics_monazite", null, "electrodynamics",
+            of("electrodynamics", "oremonazite"), of("electrodynamics", "deepslateoremonazite"), null,
+            NONE, null, false, Set.of())
+            .withStrength(6.0F, 4.5F, 7.5F, 6.0F);
+    public static final OreType EDY_NITER = ore(
+            "electrodynamics_niter", "electrodynamics_niter", null, "electrodynamics",
+            of("electrodynamics", "oreniter"), of("electrodynamics", "deepslateoreniter"), null,
+            UniformInt.of(1, 2), null, false, Set.of())
+            .withStrength(6.0F, 4.5F, 7.5F, 6.0F);
+    public static final OreType EDY_SALT = ore(
+            "electrodynamics_salt", "electrodynamics_salt", null, "electrodynamics",
+            of("electrodynamics", "oresalt"), of("electrodynamics", "deepslateoresalt"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 4.5F, 6.5F);
+    public static final OreType EDY_SILVER = ore(
+            "electrodynamics_silver", "electrodynamics_silver", null, "electrodynamics",
+            of("electrodynamics", "oresilver"), of("electrodynamics", "deepslateoresilver"), null,
+            NONE, null, false, Set.of())
+            .withStrength(4.0F, 5.5F, 5.5F, 7.0F);
+    public static final OreType EDY_SULFUR = ore(
+            "electrodynamics_sulfur", "electrodynamics_sulfur", null, "electrodynamics",
+            of("electrodynamics", "oresulfur"), of("electrodynamics", "deepslateoresulfur"), null,
+            UniformInt.of(1, 2), null, false, Set.of())
+            .withStrength(6.0F, 4.5F, 7.5F, 6.0F);
+    public static final OreType EDY_SYLVITE = ore(
+            "electrodynamics_sylvite", "electrodynamics_sylvite", null, "electrodynamics",
+            of("electrodynamics", "oresylvite"), of("electrodynamics", "deepslateoresylvite"), null,
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(2.0F, 2.0F, 3.5F, 3.5F);
+    public static final OreType EDY_THORIUM = ore(
+            "electrodynamics_thorium", "electrodynamics_thorium", null, "electrodynamics",
+            of("electrodynamics", "orethorium"), of("electrodynamics", "deepslateorethorium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(10.0F, 6.5F, 11.5F, 8.0F);
+    public static final OreType EDY_TIN = ore(
+            "electrodynamics_tin", "electrodynamics_tin", null, "electrodynamics",
+            of("electrodynamics", "oretin"), of("electrodynamics", "deepslateoretin"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 4.5F, 6.5F);
+    public static final OreType EDY_TITANIUM = ore(
+            "electrodynamics_titanium", "electrodynamics_titanium", null, "electrodynamics",
+            of("electrodynamics", "oretitanium"), of("electrodynamics", "deepslateoretitanium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(10.0F, 6.5F, 11.5F, 8.0F);
+    public static final OreType EDY_URANIUM = ore(
+            "electrodynamics_uranium", "electrodynamics_uranium", null, "electrodynamics",
+            of("electrodynamics", "oreuranium"), of("electrodynamics", "deepslateoreuranium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(10.0F, 6.5F, 11.5F, 8.0F);
+    public static final OreType EDY_VANADIUM = ore(
+            "electrodynamics_vanadium", "electrodynamics_vanadium", null, "electrodynamics",
+            of("electrodynamics", "orevanadium"), of("electrodynamics", "deepslateorevanadium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(6.0F, 4.5F, 7.5F, 6.0F);
+
+    private static OreType mekanism(String name, String ore, IntProvider xp) {
+        return ore(name, name, null, "mekanism",
+                of("mekanism", ore + "_ore"), of("mekanism", "deepslate_" + ore + "_ore"),
+                null, xp, null, false, Set.of());
+    }
+
+    public static final OreType MEK_FLUORITE = mekanism("mek_fluorite", "fluorite", UniformInt.of(1, 4));
+    public static final OreType MEK_LEAD = mekanism("mek_lead", "lead", NONE);
+    public static final OreType MEK_OSMIUM = mekanism("mek_osmium", "osmium", NONE);
+    public static final OreType MEK_TIN = mekanism("mek_tin", "tin", NONE);
+    public static final OreType MEK_URANIUM = mekanism("mek_uranium", "uranium", NONE);
+
+    // --- RFTools Base (mod id rftoolsbase, MIT): dimensional shard, 3.0 hardness, 5.0 blast resistance, no XP ---
+    public static final OreType RFT_SHARD = ore(
+            "dimensional_shard", "dimensional_shard", null, "rftoolsbase",
+            of("rftoolsbase", "dimensionalshard_overworld"), null, null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 5.0F);
+    public static final OreType RFT_NETHER_SHARD = ore(
+            "nether_dimensional_shard", "dimensional_shard", null, "rftoolsbase",
+            null, null, of("rftoolsbase", "dimensionalshard_nether"),
+            NONE, null, false, Set.of())
+            .withKey("nether_dimensional_shard")
+            .withStrength(3.0F, 5.0F);
+
+    // --- Werewolves (mod id werewolves, LGPL-3.0): silver, strength 3.0/5.0, 4.5/3.0 in deepslate, no XP. Forge at 1.20.1, NeoForge at 1.21.1 ---
+    public static final OreType WW_SILVER = ore(
+            "werewolves_silver", "werewolves_silver", "werewolves_silver_deepslate", "werewolves",
+            of("werewolves", "silver_ore"), of("werewolves", "deepslate_silver_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 4.5F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -836,7 +967,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
                     BTC_SULFUR,
                     DKB_DARK,
-                    T2_ONYX, T2_RUBY, T2_SAPPHIRE, T2_TOPAZ);
+                    T2_ONYX, T2_RUBY, T2_SAPPHIRE, T2_TOPAZ,
+                    JEG_BRIMSTONE, JEG_SCRAP,
+                    EDY_ALUMINUM, EDY_CHROMIUM, EDY_FLUORITE, EDY_LEAD, EDY_LITHIUM, EDY_MOLYBDENUM, EDY_MONAZITE, EDY_NITER, EDY_SALT, EDY_SILVER, EDY_SULFUR, EDY_SYLVITE, EDY_THORIUM, EDY_TIN, EDY_TITANIUM, EDY_URANIUM, EDY_VANADIUM,
+                    MEK_FLUORITE, MEK_LEAD, MEK_OSMIUM, MEK_TIN, MEK_URANIUM,
+                    RFT_SHARD, RFT_NETHER_SHARD,
+                    WW_SILVER);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
@@ -859,9 +995,15 @@ public record OreType(String name, String key, String overlay, String deepslateO
         return BY_KEY.get(key);
     }
 
+    /**
+     * Just Enough Guns and Just Enough Guns New share the id "jeg", and only the first has ores: this file is the first's.
+     */
+    private static final String JEG_ORE = "data/jeg/loot_table/blocks/brimstone_ore.json";
+
     /** Whether this ore exists in this game: always for vanilla's, only with its mod for a modded one. */
     public boolean isLoaded() {
-        return requiredModId == null || Services.PLATFORM.isModLoaded(requiredModId);
+        return requiredModId == null || Services.PLATFORM.isModLoaded(requiredModId)
+                && (!"jeg".equals(requiredModId) || Services.PLATFORM.modHasFile("jeg", JEG_ORE));
     }
 
     /** Every block that IS this ore before a stone swallows it: stone form, deepslate form, Nether form. */
@@ -912,7 +1054,11 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     /** Block light the counterpart ore gives in this host: 0 but for Mythic Metals' deepslate unobtainium. */
     public int lightFor(HostStone host) {
-        return "unobtainium".equals(key) && host.tier() == OreTier.DEEPSLATE ? 1 : 0;
+        return switch (key) {
+            case "unobtainium" -> host.tier() == OreTier.DEEPSLATE ? 1 : 0;
+            case "dimensional_shard", "nether_dimensional_shard" -> 7;     // RFTools Base's own ore blocks
+            default -> 0;
+        };
     }
 
     /** Experience for this host, honouring a per-tier override. */

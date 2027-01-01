@@ -88,6 +88,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("gemsandcrystals", "gemsandcrystals");
         MOD_CATEGORIES.put("simpleores", "simpleores");
         MOD_CATEGORIES.put("electrodynamics", "electrodynamics");
+        MOD_CATEGORIES.put("oresabovediamonds", "ores_above_diamonds");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

@@ -203,7 +203,7 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "rubinated_nether": jar("RubinatedNether-forge-1.3.0.E-1.20.1.jar"),
             "railcraft": jar("railcraft-reborn-1.20.1-1.1.11.jar"),
             "projectred_exploration": jar("ProjectRed-1.20.1-4.21.0-exploration.jar"),
-            "jeg": pick("jeg", "1.20.1", "forge"),
+            "jeg": pick("just-enough-guns", "1.20.1", "forge"),
             "cgs": jar("create-gunsmithing-1.20.1-1.4.4.jar"),
             "bronze": jar("bronze-1.0.13+1.20.1.jar"),
             "miningmaster": jar("miningmaster-1.20.1-4.1.3.jar"),
@@ -226,7 +226,9 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "survival_instinct": pick("survival_instinct", "1.20.1", "forge"),
             "terramity": pick("terramity", "1.20.1", "forge"),
             "boh": pick("boh", "1.20.1", "forge"),
-            "armageddon_mod": pick("armageddon_mod", "1.20.1", "forge")}
+            "armageddon_mod": pick("armageddon_mod", "1.20.1", "forge"),
+            "hazennstuff": pick("hazennstuff", "1.20.1", "forge"),
+            "overworldnetheriteoremodfabric": pick("overworldnetheriteoremodfabric", "1.20.1", "fabric")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -293,6 +295,9 @@ HOST_LOOK = {
     "natures_spirit:travertine": ("single", "natures_spirit:block/travertine"),
     "natures_spirit:white_chalk": ("single", "natures_spirit:block/white_chalk"),
     "natures_spirit:pink_sandstone": ("bottom_top", "natures_spirit:block/pink_sandstone", "natures_spirit:block/pink_sandstone_top", "natures_spirit:block/pink_sandstone_bottom"),
+    "regions_unexplored:mossy_stone": ("moss_single", "minecraft:block/stone", "seamlessores:block/regions_unexplored_mossy_stone_moss"),
+    "regions_unexplored:argillite": ("mirrored", "regions_unexplored:block/argillite"),
+    "regions_unexplored:chalk": ("mirrored_turned", "regions_unexplored:block/chalk"),
     "quark:limestone": ("single", "quark:block/limestone"),
     "quark:jasper": ("single", "quark:block/jasper"),
     "quark:shale": ("single", "quark:block/shale"),
@@ -346,6 +351,7 @@ STONE_MODS = {
     "yungscavebiomes": {"display": "YUNG's Cave Biomes", "bands": "Fabric and Forge"},
     "darkerdepths": {"display": "Darker Depths", "bands": "Forge"},
     "natures_spirit": {"display": "Nature's Spirit", "bands": "Fabric and Forge"},
+    "regions_unexplored": {"display": "Regions Unexplored", "bands": "Fabric and Forge"},
     "quark": {"display": "Quark", "bands": "Forge"},
     "forbidden_arcanus": {"display": "Forbidden and Arcanus", "bands": "Forge"},
     "meadow": {"display": "Let's Do Meadow", "bands": "Fabric and Forge"},
@@ -372,6 +378,7 @@ STONE_JARS = {"minecraft": CLIENT_JAR,
               "yungscavebiomes": jar("YungsCaveBiomes-1.20.1-Forge-2.0.5.jar"),
               "darkerdepths": jar("Darker Depths-1.20.1-2.1.5.jar"),
               "natures_spirit": jar("natures_spirit-2.2.5-1.20.1.jar"),
+              "regions_unexplored": pick("regions_unexplored", "1.20.1", "forge"),
               "quark": jar("Quark-4.0-462.jar"),
               "forbidden_arcanus": jar("forbidden_arcanus-1.20.1-2.2.6.jar"),
               "meadow": jar("letsdo-meadow-forge-1.3.25.jar"),
@@ -611,6 +618,11 @@ MODS = {
     "armageddon_mod": {"display": "Armageddon", "category": "armageddon",
                        "licence": "Academic Free License 3.0, used with permission",
                        "link": "https://modrinth.com/mod/armageddon", "author": "choup"},
+    "hazennstuff": {"display": "Hazen 'N Stuff", "category": "hazen_n_stuff",
+                       "licence": "PolyForm Shield 1.0.0. Required Notice: Copyright Hazen", "author": "Hazen"},
+    "overworldnetheriteoremodfabric": {"display": "Overworld Netherite Ore Fabric", "category": "overworldnetheritefabric",
+                       "licence": "CC BY-NC 3.0, used with permission",
+                       "link": "https://modrinth.com/mod/skys-overworld-netherite", "author": "SkyMods"},
 }
 
 ORE_DEFS = [
@@ -1549,7 +1561,7 @@ ORE_DEFS = [
     {"name": "projectred_exploration_tin", "overlay": "projectred_exploration_tin", "source": "tin_ore", "base": "stone",
      "mod": "projectred_exploration",
      "tiers": {"stone": "tin_ore", "deepslate": "deepslate_tin_ore"}},
-    # --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own; its later builds place no ore. Forge at 1.20.1 ---
+    # --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
     {"name": "jeg_brimstone", "overlay": "jeg_brimstone", "skip_hosts": ["basalt", "blackstone"], "source": "brimstone_ore", "base": "stone",
      "mod": "jeg",
      "tiers": {"stone": "brimstone_ore"}},
@@ -1786,6 +1798,13 @@ ORE_DEFS = [
     {"name": "armageddon_voiderite", "overlay": "armageddon_voiderite", "source": "voiderite_ore", "base": "end_stone",
      "mod": "armageddon_mod",
      "tiers": {"end": "voiderite_ore"}},
+    # --- Hazen 'N Stuff (mod id hazennstuff, PolyForm Shield 1.0.0): strength 3.0, 2 to 4 XP; zenalite generates in the End only; solar core is a Nether ore in netherrack and blackstone (the blackstone form is the mod's own, so no blackstone variant). NeoForge at 1.21.1 ---
+    {"name": "zenalite", "key": "zenalite", "overlay": "zenalite", "source": "end_stone_zenalite_ore", "base": "end_stone",
+     "mod": "hazennstuff", "tiers": {"end": "end_stone_zenalite_ore"}},
+    # --- Sky's Overworld Netherite, its older Fabric build for 1.20.1 (mod id overworldnetheriteoremodfabric): netherite ore in stone, granite, diorite, andesite and deepslate, strength 5 (8 in deepslate), 20. It pays its debris pieces and experience from code as it is harvested ---
+    {"name": "overworldnetheriteoremodfabric_netherite", "overlay": "overworldnetheriteoremodfabric_netherite", "own_loot": "none", "skip_hosts": ["tuff"], "source": "netherite_ore", "base": "stone",
+     "mod": "overworldnetheriteoremodfabric",
+     "tiers": {"stone": "netherite_ore", "deepslate": "deepslate_netherite_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1821,6 +1840,8 @@ for _ore in ORE_DEFS:
 # The hosts, with the stones other mods place and the ores the pair model measured in them
 # (references/tools/som-grid/older-bands, from the real jars, in modded_pairs.json), cut by the geology
 # rule. shared/tools/placed.py.
+# Regions Unexplored puts mossy stone in an ore replaceables tag from 1.21.1 on; here ore never forms in it.
+placed.ADDS_ORE_HOSTS.add("regions_unexplored_mossy_stone")
 HOSTS = placed.Hosts(HOST_TABLE, ORE_DEFS, os.path.join(os.path.dirname(os.path.abspath(__file__)), "modded_pairs.json"),
                      HOST_LOOK)
 
@@ -1980,6 +2001,8 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "terramity": ('forge',),
     "boh": ('forge',),
     "armageddon_mod": ('forge',),
+    "hazennstuff": ('forge',),
+    "overworldnetheriteoremodfabric": ('fabric',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2123,6 +2146,8 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.overworldnetheritefabric": "Overworld Netherite Ore Fabric",
+        f"text.autoconfig.{MOD_ID}.category.hazen_n_stuff": "Hazen 'N Stuff",
         f"text.autoconfig.{MOD_ID}.category.armageddon": "Armageddon",
         f"text.autoconfig.{MOD_ID}.category.boxofhorrors": "The Box of Horrors",
         f"text.autoconfig.{MOD_ID}.category.terramity": "Terramity",
@@ -2201,6 +2226,13 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
 
+        f"text.autoconfig.{MOD_ID}.option.overworldNetheriteFabric": "Overworld Netherite Ore Fabric: variants",
+        f"text.autoconfig.{MOD_ID}.option.overworldNetheriteFabric.@Tooltip":
+            "Generate host-matched netherite ore. Does nothing unless the mod is installed.",
+
+        f"text.autoconfig.{MOD_ID}.option.hazenNStuff": "Hazen 'N Stuff: variants",
+        f"text.autoconfig.{MOD_ID}.option.hazenNStuff.@Tooltip":
+            "Generate host-matched chlorophyte and dreadstone ore. Does nothing unless the mod is installed.",
         f"text.autoconfig.{MOD_ID}.option.armageddon": "Armageddon: variants",
         f"text.autoconfig.{MOD_ID}.option.armageddon.@Tooltip":
             "Generate host-matched voiderite ore. Does nothing unless the mod is installed.",
@@ -2834,6 +2866,10 @@ def generate_data():
                     table = defer_to_source(table, vanilla_id, our_id, "name")
                     # No random_sequence: 1.20.1's own tables do not have that field yet
                     # (checked against data/minecraft/loot_tables/blocks/iron_ore.json).
+                elif ore.get("own_loot") == "none":
+                    # The source ore has no table at all: its block pays everything from code as it is harvested, and
+                    # the variant hands it that call (SourceBehaviour, HARVESTED).
+                    table = {"type": "minecraft:block", "pools": []}
                 elif ore.get("own_loot"):
                     # The source ore's table drops nothing: its mod pays the drop from a break procedure in
                     # code (The Box of Horrors' spinel), which never runs for our block. So the variant gets an

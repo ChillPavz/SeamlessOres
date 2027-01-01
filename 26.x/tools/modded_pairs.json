@@ -1747,6 +1747,545 @@
    "deepslate_xp": null,
    "strength": null,
    "deepslate_overlay": null
+  },
+  "electrodynamics_aluminum": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_aluminum",
+   "forms": [
+    "electrodynamics:orealuminum",
+    "electrodynamics:deepslateorealuminum"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.0,
+    4.4,
+    5.5,
+    5.9
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_chromium": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_chromium",
+   "forms": [
+    "electrodynamics:orechromium",
+    "electrodynamics:deepslateorechromium"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    10.0,
+    6.5,
+    11.5,
+    8.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_fluorite": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_fluorite",
+   "forms": [
+    "electrodynamics:orefluorite",
+    "electrodynamics:deepslateorefluorite"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    3.5,
+    3.5
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_lead": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_lead",
+   "forms": [
+    "electrodynamics:orelead",
+    "electrodynamics:deepslateorelead"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.0,
+    8.0,
+    5.5,
+    9.5
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_lithium": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_lithium",
+   "forms": [
+    "electrodynamics:orelithium",
+    "electrodynamics:deepslateorelithium"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.0,
+    8.0,
+    5.5,
+    9.5
+   ],
+   "deepslate_overlay": "electrodynamics_lithium_deepslate"
+  },
+  "electrodynamics_molybdenum": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_molybdenum",
+   "forms": [
+    "electrodynamics:oremolybdenum",
+    "electrodynamics:deepslateoremolybdenum"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    4.5
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_monazite": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_monazite",
+   "forms": [
+    "electrodynamics:oremonazite",
+    "electrodynamics:deepslateoremonazite"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    6.0,
+    4.5,
+    7.5,
+    6.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_niter": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_niter",
+   "forms": [
+    "electrodynamics:oreniter",
+    "electrodynamics:deepslateoreniter"
+   ],
+   "nether": false,
+   "xp": [
+    1,
+    2
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    6.0,
+    4.5,
+    7.5,
+    6.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_salt": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_salt",
+   "forms": [
+    "electrodynamics:oresalt",
+    "electrodynamics:deepslateoresalt"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    2
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    4.5,
+    6.5
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_silver": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_silver",
+   "forms": [
+    "electrodynamics:oresilver",
+    "electrodynamics:deepslateoresilver"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.0,
+    5.5,
+    5.5,
+    7.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_sulfur": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_sulfur",
+   "forms": [
+    "electrodynamics:oresulfur",
+    "electrodynamics:deepslateoresulfur"
+   ],
+   "nether": false,
+   "xp": [
+    1,
+    2
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    6.0,
+    4.5,
+    7.5,
+    6.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_sylvite": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_sylvite",
+   "forms": [
+    "electrodynamics:oresylvite",
+    "electrodynamics:deepslateoresylvite"
+   ],
+   "nether": false,
+   "xp": [
+    3,
+    7
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    3.5,
+    3.5
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_thorium": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_thorium",
+   "forms": [
+    "electrodynamics:orethorium",
+    "electrodynamics:deepslateorethorium"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    10.0,
+    6.5,
+    11.5,
+    8.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_tin": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_tin",
+   "forms": [
+    "electrodynamics:oretin",
+    "electrodynamics:deepslateoretin"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    4.5,
+    6.5
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_titanium": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_titanium",
+   "forms": [
+    "electrodynamics:oretitanium",
+    "electrodynamics:deepslateoretitanium"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    10.0,
+    6.5,
+    11.5,
+    8.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_uranium": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_uranium",
+   "forms": [
+    "electrodynamics:oreuranium",
+    "electrodynamics:deepslateoreuranium"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    10.0,
+    6.5,
+    11.5,
+    8.0
+   ],
+   "deepslate_overlay": null
+  },
+  "electrodynamics_vanadium": {
+   "mod": "electrodynamics",
+   "seamless_ores_name": "electrodynamics_vanadium",
+   "forms": [
+    "electrodynamics:orevanadium",
+    "electrodynamics:deepslateorevanadium"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    6.0,
+    4.5,
+    7.5,
+    6.0
+   ],
+   "deepslate_overlay": null
+  },
+  "jeg_brimstone": {
+   "mod": "jeg",
+   "seamless_ores_name": "jeg_brimstone",
+   "forms": [
+    "jeg:brimstone_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    1.5,
+    1.5,
+    1.5,
+    1.5
+   ],
+   "deepslate_overlay": null
+  },
+  "jeg_scrap": {
+   "mod": "jeg",
+   "seamless_ores_name": "jeg_scrap",
+   "forms": [
+    "jeg:scrap_ore",
+    "jeg:deepslate_scrap_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": "jeg_scrap_deepslate"
+  },
+  "mek_fluorite": {
+   "mod": "mekanism",
+   "seamless_ores_name": "mek_fluorite",
+   "forms": [
+    "mekanism:fluorite_ore",
+    "mekanism:deepslate_fluorite_ore"
+   ],
+   "nether": false,
+   "xp": [
+    1,
+    4
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "mek_lead": {
+   "mod": "mekanism",
+   "seamless_ores_name": "mek_lead",
+   "forms": [
+    "mekanism:lead_ore",
+    "mekanism:deepslate_lead_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "mek_osmium": {
+   "mod": "mekanism",
+   "seamless_ores_name": "mek_osmium",
+   "forms": [
+    "mekanism:osmium_ore",
+    "mekanism:deepslate_osmium_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "mek_tin": {
+   "mod": "mekanism",
+   "seamless_ores_name": "mek_tin",
+   "forms": [
+    "mekanism:tin_ore",
+    "mekanism:deepslate_tin_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "mek_uranium": {
+   "mod": "mekanism",
+   "seamless_ores_name": "mek_uranium",
+   "forms": [
+    "mekanism:uranium_ore",
+    "mekanism:deepslate_uranium_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": null,
+   "deepslate_overlay": null
+  },
+  "nether_dimensional_shard": {
+   "mod": "rftoolsbase",
+   "seamless_ores_name": "nether_dimensional_shard",
+   "forms": [
+    "rftoolsbase:dimensionalshard_nether"
+   ],
+   "nether": true,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    3.0,
+    5.0
+   ],
+   "deepslate_overlay": null
+  },
+  "dimensional_shard": {
+   "mod": "rftoolsbase",
+   "seamless_ores_name": "dimensional_shard",
+   "forms": [
+    "rftoolsbase:dimensionalshard_overworld"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    3.0,
+    5.0
+   ],
+   "deepslate_overlay": null
+  },
+  "werewolves_silver": {
+   "mod": "werewolves",
+   "seamless_ores_name": "werewolves_silver",
+   "forms": [
+    "werewolves:silver_ore",
+    "werewolves:deepslate_silver_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": "werewolves_silver_deepslate"
   }
  },
  "hosts": {
@@ -2264,6 +2803,14 @@
     ],
     "rate": 46.71
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 26.59
+   },
    "galena": {
     "where": [
      "26.1.x fabric",
@@ -2457,6 +3004,14 @@
      "26.2 fabric"
     ],
     "rate": 0.6
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 68.15
    },
    "energized_tin": {
     "where": [
@@ -2732,6 +3287,14 @@
     ],
     "rate": 0.6
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 68.15
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -2994,6 +3557,14 @@
     ],
     "rate": 17.1
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 0.52
+   },
    "galena": {
     "where": [
      "26.1.x fabric",
@@ -3191,6 +3762,13 @@
      "26.2 fabric"
     ],
     "rate": 1.94
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 36.39
    },
    "energized_tin": {
     "where": [
@@ -3451,6 +4029,13 @@
     ],
     "rate": 1.94
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 36.39
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -3709,6 +4294,13 @@
      "26.2 fabric"
     ],
     "rate": 2.58
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 48.35
    },
    "energized_tin": {
     "where": [
@@ -3969,6 +4561,13 @@
     ],
     "rate": 1.68
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 31.54
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -4205,6 +4804,13 @@
     ],
     "rate": 111.15
    },
+   "nether_dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 32.92
+   },
    "palladium": {
     "where": [
      "26.1.x fabric"
@@ -4392,6 +4998,13 @@
     ],
     "rate": 1.63
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 30.52
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -4454,6 +5067,13 @@
      "26.1.x fabric"
     ],
     "rate": 118.09
+   },
+   "nether_dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 34.98
    },
    "orichalcum": {
     "where": [
@@ -4701,6 +5321,13 @@
     ],
     "rate": 1.84
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 34.41
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -4935,6 +5562,24 @@
     ],
     "rate": 569.37
    },
+   "electrodynamics_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 391.77
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 302.67
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 307.08
+   },
    "garnet": {
     "where": [
      "26.1.x neoforge"
@@ -5031,6 +5676,18 @@
     ],
     "rate": 87.94
    },
+   "treasure2_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.13
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.13
+   },
    "turquoise": {
     "where": [
      "26.1.x neoforge"
@@ -5054,18 +5711,6 @@
      "26.1.x neoforge"
     ],
     "rate": 196.39
-   },
-   "treasure2_ruby": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 0.13
-   },
-   "treasure2_sapphire": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 0.13
    }
   },
   "minecraft:blackstone": {
@@ -5201,6 +5846,145 @@
     ],
     "rate": 1.16
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 1.82
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 0.68
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 1.7
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 3.19
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 1.44
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.13
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 3.46
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.46
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 3.46
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 0.79
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 4.25
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.18
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.13
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 3.4
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -5264,11 +6048,53 @@
     ],
     "rate": 0.64
    },
+   "jeg_brimstone": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 7.21
+   },
+   "jeg_scrap": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 3.01
+   },
    "manganese": {
     "where": [
      "26.1.x fabric"
     ],
     "rate": 0.21
+   },
+   "mek_fluorite": {
+    "where": [
+     "26.4 neoforge"
+    ],
+    "rate": 2.78
+   },
+   "mek_lead": {
+    "where": [
+     "26.4 neoforge"
+    ],
+    "rate": 3.05
+   },
+   "mek_osmium": {
+    "where": [
+     "26.4 neoforge"
+    ],
+    "rate": 3.72
+   },
+   "mek_tin": {
+    "where": [
+     "26.4 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "mek_uranium": {
+    "where": [
+     "26.4 neoforge"
+    ],
+    "rate": 2.98
    },
    "morkite": {
     "where": [
@@ -5507,6 +6333,30 @@
     ],
     "rate": 3.72
    },
+   "treasure2_onyx": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
+   "treasure2_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
+   "treasure2_topaz": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.16
+   },
    "turquoise": {
     "where": [
      "26.1.x neoforge"
@@ -5537,29 +6387,11 @@
     ],
     "rate": 1.6
    },
-   "treasure2_onyx": {
+   "werewolves_silver": {
     "where": [
      "26.1.x neoforge"
     ],
-    "rate": 0.16
-   },
-   "treasure2_ruby": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 0.16
-   },
-   "treasure2_sapphire": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 0.16
-   },
-   "treasure2_topaz": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 0.16
+    "rate": 9.69
    }
   },
   "minecraft:calcite": {
@@ -5653,6 +6485,13 @@
      "26.2 fabric"
     ],
     "rate": 1.14
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 21.32
    },
    "energized_tin": {
     "where": [
@@ -5912,6 +6751,13 @@
      "26.2 fabric"
     ],
     "rate": 0.72
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 13.52
    },
    "energized_tin": {
     "where": [
@@ -6228,6 +7074,13 @@
     ],
     "rate": 0.59
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 11.06
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -6290,6 +7143,13 @@
      "26.1.x fabric"
     ],
     "rate": 40.94
+   },
+   "nether_dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 12.12
    },
    "orichalcum": {
     "where": [
@@ -6590,6 +7450,103 @@
     ],
     "rate": 2.8
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 19.51
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 31.03
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 10.16
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 4.0
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 8.45
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 5.67
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 61.45
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 16.55
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 15.3
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 122.9
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 19.58
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 7.79
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 12.5
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 16.81
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 125.75
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 13.45
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -6824,6 +7781,12 @@
      "26.1.x neoforge"
     ],
     "rate": 21.17
+   },
+   "werewolves_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 97.08
    }
   },
   "natures_spirit:pink_sandstone": {
@@ -6879,6 +7842,18 @@
      "26.1.x neoforge"
     ],
     "rate": 3.19
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 1.23
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 11.81
    },
    "energized_tin": {
     "where": [
@@ -7032,6 +8007,18 @@
     ],
     "rate": 17.83
    },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.92
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 37.59
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -7183,6 +8170,18 @@
      "26.1.x neoforge"
     ],
     "rate": 0.96
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.37
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.54
    },
    "energized_tin": {
     "where": [
@@ -7372,6 +8371,105 @@
     ],
     "rate": 0.48
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 54.46
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 46.49
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 45.67
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 22.5
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 37.96
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 25.49
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 60.24
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 71.88
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 116.24
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 118.19
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 43.54
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 61.5
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 26.72
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 75.53
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 100.94
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 60.42
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -7396,6 +8494,18 @@
      "26.3 fabric"
     ],
     "rate": 0.57
+   },
+   "jeg_brimstone": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 159.03
+   },
+   "jeg_scrap": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 71.63
    },
    "kyber": {
     "where": [
@@ -7670,6 +8780,105 @@
     ],
     "rate": 0.48
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 54.46
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 46.49
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 45.67
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 22.5
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 37.96
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 25.49
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 60.26
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 71.88
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 116.24
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 118.46
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 43.54
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 61.5
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 26.72
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 75.53
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 103.92
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 60.42
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -7694,6 +8903,18 @@
      "26.3 fabric"
     ],
     "rate": 0.57
+   },
+   "jeg_brimstone": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 159.2
+   },
+   "jeg_scrap": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 74.34
    },
    "kyber": {
     "where": [
@@ -7953,6 +9174,109 @@
     ],
     "rate": 0.11
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.48
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.23
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.39
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.19
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.62
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.33
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.48
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.79
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.24
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.53
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.79
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.21
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.97
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.58
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.48
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.11
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.77
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -8175,6 +9499,12 @@
      "26.1.x neoforge"
     ],
     "rate": 0.34
+   },
+   "werewolves_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 2.43
    }
   },
   "regions_unexplored:chalk": {
@@ -8212,6 +9542,12 @@
      "26.1.x neoforge"
     ],
     "rate": 2.78
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 2.27
    },
    "energized_tin": {
     "where": [
@@ -8352,6 +9688,18 @@
      "26.1.x neoforge"
     ],
     "rate": 1.02
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 1.5
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 13.81
    },
    "energized_tin": {
     "where": [
@@ -8545,6 +9893,135 @@
     ],
     "rate": 1.24
    },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 4.07
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.54
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 3.25
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 1.63
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 5.47
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.75
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 3.63
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 4.07
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 6.61
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 7.02
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 5.0
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 6.61
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 2.03
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 8.13
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 6.9
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 4.07
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 1.13
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.2 neoforge",
+     "26.3 neoforge"
+    ],
+    "rate": 6.51
+   },
    "energized_tin": {
     "where": [
      "26.1.x fabric",
@@ -8570,6 +10047,18 @@
      "26.3 fabric"
     ],
     "rate": 1.03
+   },
+   "jeg_brimstone": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 16.73
+   },
+   "jeg_scrap": {
+    "where": [
+     "26.3 neoforge"
+    ],
+    "rate": 7.06
    },
    "kyber": {
     "where": [
@@ -8833,6 +10322,115 @@
      "26.1.x neoforge"
     ],
     "rate": 4.96
+   },
+   "dimensional_shard": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 52.28
+   },
+   "electrodynamics_aluminum": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 32.67
+   },
+   "electrodynamics_chromium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 41.82
+   },
+   "electrodynamics_fluorite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 20.91
+   },
+   "electrodynamics_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 59.01
+   },
+   "electrodynamics_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 35.29
+   },
+   "electrodynamics_molybdenum": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 47.05
+   },
+   "electrodynamics_monazite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 52.28
+   },
+   "electrodynamics_niter": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 84.95
+   },
+   "electrodynamics_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 82.69
+   },
+   "electrodynamics_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 55.59
+   },
+   "electrodynamics_sulfur": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 84.95
+   },
+   "electrodynamics_sylvite": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 26.14
+   },
+   "electrodynamics_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 104.55
+   },
+   "electrodynamics_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 84.25
+   },
+   "electrodynamics_titanium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 42.08
+   },
+   "electrodynamics_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 5.7
+   },
+   "electrodynamics_vanadium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 83.64
    },
    "energized_tin": {
     "where": [
@@ -9099,6 +10697,30 @@
     ],
     "rate": 15.74
    },
+   "treasure2_onyx": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.92
+   },
+   "treasure2_ruby": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.66
+   },
+   "treasure2_sapphire": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.66
+   },
+   "treasure2_topaz": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 3.92
+   },
    "turquoise": {
     "where": [
      "26.1.x neoforge"
@@ -9129,29 +10751,11 @@
     ],
     "rate": 40.93
    },
-   "treasure2_onyx": {
+   "werewolves_silver": {
     "where": [
      "26.1.x neoforge"
     ],
-    "rate": 3.92
-   },
-   "treasure2_ruby": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 3.66
-   },
-   "treasure2_sapphire": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 3.66
-   },
-   "treasure2_topaz": {
-    "where": [
-     "26.1.x neoforge"
-    ],
-    "rate": 3.92
+    "rate": 274.46
    }
   }
  }

@@ -217,7 +217,7 @@ MOD_PREFIXES = ("end_", "beo_", "bno_", "silents_", "techreborn_", "energized_",
                 "gemsandcrystals_", "stellaris_", "clutter_", "simpleores_", "the_deep_void_",
                 "buddycards_", "butchery_", "createloveandwar_", "createnuclear_", "darkblades_", "divinerpg_",
                 "enlightend_", "fossil_", "samurai_dynasty_", "survival_instinct_", "terramity_", "boh_", "valoria_",
-                "armageddon_", "overworld_netherite_ore_")
+                "armageddon_", "overworld_netherite_ore_", "overworldnetheriteoremodfabric_")
 # A prefix that becomes words of the name instead of vanishing, first match only: Dense Ores names its ores
 # "Dense Copper Ore", but its netherite one "Ancient Nether Ore" (its own lang file).
 MOD_RENAMES = (("denseores_ancient_", "ancient_"), ("denseores_", "dense_"))
@@ -345,7 +345,7 @@ def block_model(side, end, overlay, overlay_end, mirrored=False, render_type=Non
 
 
 LOOKS = ("single", "column", "bottom_top", "turned", "turned4", "weighted", "mirrored", "mirrored_turned", "textures4", "moss_mirrored",
-         "moss_mirrored_turned")
+         "moss_mirrored_turned", "moss_single")
 
 
 def look_models(name, look, side, end, overlay, overlay_end, render_type=None, overlays=None, moss=None, bottom=None,
@@ -387,6 +387,7 @@ def look_models_one(name, look, side, end, overlay, overlay_end, render_type=Non
     does the same, or a vein shows as the one tile that never turns.
     mirrored: itself or mirrored, never turned (Regions Unexplored's argillite and mossy stone at 1.21.1).
     moss_mirrored / moss_mirrored_turned: the same, with the moss cube on top (moss, see block_model).
+    moss_single: one model with the moss cube on top (Regions Unexplored's mossy stone at 1.20.1).
     textures4: the host picks one of four natural textures per block (Create's strata); ours picks the
     same way. The item points at the plain model, which is the first texture.
     overlays: {model suffix: (overlay, overlay_end)} where each model needs its own (a translucent ore,
@@ -400,7 +401,7 @@ def look_models_one(name, look, side, end, overlay, overlay_end, render_type=Non
         o, oe = overlays[suffix] if overlays else (overlay, overlay_end)
         return block_model(s, e, o, oe, mirrored=mirrored, render_type=render_type, moss=moss, bottom=bottom)
 
-    if look in ("single", "column", "bottom_top"):
+    if look in ("single", "column", "bottom_top", "moss_single"):
         return {"variants": {"": {"model": base}}}, {name: model(side, end)}
     if look == "turned":
         return {"variants": {"": [{"model": base}, {"model": base, "y": 180}]}}, {name: model(side, end)}

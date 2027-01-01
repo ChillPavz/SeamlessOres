@@ -1333,7 +1333,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
 
-    // --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own; its later builds place no ore. Forge at 1.20.1 ---
+    // --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
     public static final OreType JEG_BRIMSTONE = ore(
             "jeg_brimstone", "jeg_brimstone", null, "jeg",
             of("jeg", "brimstone_ore"), null, null,
@@ -1736,6 +1736,17 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("armageddon_mod", "voiderite_ore"))
             .withStrength(5.0F, 125.0F);
 
+    // --- Hazen 'N Stuff (mod id hazennstuff, PolyForm Shield 1.0.0): strength 3.0, 2 to 4 XP; zenalite generates in the End only; solar core is a Nether ore in netherrack and blackstone (the blackstone form is the mod's own, so no blackstone variant). NeoForge at 1.21.1 ---
+    public static final OreType HNS_ZENALITE = endForm("zenalite", "zenalite", "hazennstuff", "end_stone_zenalite_ore", UniformInt.of(2, 4))
+            .withStrength(3.0F, 3.0F);
+
+    // --- Sky's Overworld Netherite, its older Fabric build for 1.20.1 (mod id overworldnetheriteoremodfabric): netherite ore in stone, granite, diorite, andesite and deepslate, strength 5 (8 in deepslate), 20. It pays its debris pieces and experience from code as it is harvested ---
+    public static final OreType ONF_NETHERITE = ore(
+            "overworldnetheriteoremodfabric_netherite", "overworldnetheriteoremodfabric_netherite", null, "overworldnetheriteoremodfabric",
+            of("overworldnetheriteoremodfabric", "netherite_ore"), of("overworldnetheriteoremodfabric", "deepslate_netherite_ore"), null,
+            NONE, null, false, Set.of("tuff"))
+            .withStrength(5.0F, 20.0F, 8.0F, 20.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1819,7 +1830,9 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SVI_SULFUR, SVI_STEELLIUM,
                     TRM_SAPPHIRE, TRM_TOPAZ, TRM_DIMLITE, TRM_IRIDIUM, TRM_RUBY, TRM_DAEMONIUM, TRM_ONYX,
                     BOH_SPINEL,
-                    ARM_VOIDERITE);
+                    ARM_VOIDERITE,
+                    HNS_ZENALITE,
+                    ONF_NETHERITE);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
@@ -1853,9 +1866,15 @@ public record OreType(String name, String key, String overlay, String deepslateO
         return ADDS_ORE.contains(key);
     }
 
+    /**
+     * Just Enough Guns and Just Enough Guns New share the id "jeg", and only the first has ores: this file is the first's.
+     */
+    private static final String JEG_ORE = "data/jeg/loot_tables/blocks/brimstone_ore.json";
+
     /** Whether this ore exists in this game: always for vanilla's, only with its mod for a modded one. */
     public boolean isLoaded() {
-        return requiredModId == null || Services.PLATFORM.isModLoaded(requiredModId);
+        return requiredModId == null || Services.PLATFORM.isModLoaded(requiredModId)
+                && (!"jeg".equals(requiredModId) || Services.PLATFORM.modHasFile("jeg", JEG_ORE));
     }
 
     /** Every block that IS this ore before a stone swallows it: stone form, deepslate form, Nether form. */

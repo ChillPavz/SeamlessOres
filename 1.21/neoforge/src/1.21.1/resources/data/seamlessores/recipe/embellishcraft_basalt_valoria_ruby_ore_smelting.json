@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "seamlessores:embellishcraft_basalt_valoria_ruby_ore"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "embellishcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "valoria"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 120,
+  "experience": 0.3,
+  "ingredient": {
+    "item": "seamlessores:embellishcraft_basalt_valoria_ruby_ore"
+  },
+  "result": {
+    "count": 1,
+    "id": "valoria:ruby_gem"
+  }
+}

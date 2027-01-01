@@ -17,6 +17,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_tin_ore",
       "required": false
     },

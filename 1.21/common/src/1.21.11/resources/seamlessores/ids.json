@@ -476,6 +476,26 @@
     "electrodynamics_vanadium": [
       "electrodynamics:orevanadium",
       "electrodynamics:deepslateorevanadium"
+    ],
+    "amethyst": [
+      "oresabovediamonds:amethyst_ore",
+      "oresabovediamonds:deepslate_amethyst_ore"
+    ],
+    "nether_amethyst": [
+      "oresabovediamonds:nether_amethyst_ore"
+    ],
+    "black_opal": [
+      "oresabovediamonds:black_opal_ore",
+      "oresabovediamonds:deepslate_black_opal_ore"
+    ],
+    "nether_black_opal": [
+      "oresabovediamonds:nether_black_opal_ore"
+    ],
+    "end_amethyst": [
+      "oresabovediamonds:end_amethyst_ore"
+    ],
+    "end_black_opal": [
+      "oresabovediamonds:end_black_opal_ore"
     ]
   },
   "ids": {
@@ -544,6 +564,7 @@
     "granite|electrodynamics_thorium": "granite_electrodynamics_thorium_ore",
     "granite|electrodynamics_tin": "granite_electrodynamics_tin_ore",
     "granite|electrodynamics_uranium": "granite_electrodynamics_uranium_ore",
+    "granite|amethyst": "granite_oresabovediamonds_amethyst_ore",
     "diorite|coal": "diorite_coal_ore",
     "diorite|iron": "diorite_iron_ore",
     "diorite|copper": "diorite_copper_ore",
@@ -631,6 +652,7 @@
     "andesite|electrodynamics_sulfur": "andesite_electrodynamics_sulfur_ore",
     "andesite|electrodynamics_titanium": "andesite_electrodynamics_titanium_ore",
     "andesite|electrodynamics_uranium": "andesite_electrodynamics_uranium_ore",
+    "andesite|amethyst": "andesite_oresabovediamonds_amethyst_ore",
     "tuff|coal": "tuff_coal_ore",
     "tuff|iron": "tuff_iron_ore",
     "tuff|copper": "tuff_copper_ore",
@@ -685,6 +707,8 @@
     "tuff|electrodynamics_silver": "tuff_electrodynamics_silver_ore",
     "tuff|electrodynamics_sulfur": "tuff_electrodynamics_sulfur_ore",
     "tuff|electrodynamics_uranium": "tuff_electrodynamics_uranium_ore",
+    "tuff|amethyst": "tuff_oresabovediamonds_amethyst_ore",
+    "tuff|black_opal": "tuff_oresabovediamonds_black_opal_ore",
     "dripstone|coal": "dripstone_coal_ore",
     "dripstone|iron": "dripstone_iron_ore",
     "dripstone|copper": "dripstone_copper_ore",
@@ -725,6 +749,7 @@
     "basalt|denseores_nether_gold": "basalt_denseores_dense_nether_gold_ore",
     "basalt|denseores_nether_quartz": "basalt_denseores_dense_nether_quartz_ore",
     "basalt|denseores_ancient_nether": "basalt_denseores_ancient_nether_ore",
+    "basalt|nether_amethyst": "basalt_oresabovediamonds_nether_amethyst_ore",
     "blackstone|nether_gold": "blackstone_nether_gold_ore",
     "blackstone|quartz": "blackstone_nether_quartz_ore",
     "blackstone|ruby": "blackstone_mythicupgrades_ruby_ore",
@@ -738,6 +763,7 @@
     "blackstone|denseores_nether_quartz": "blackstone_denseores_dense_nether_quartz_ore",
     "blackstone|denseores_ancient_nether": "blackstone_denseores_ancient_nether_ore",
     "blackstone|simpleores_onyx": "blackstone_simpleores_onyx_ore",
+    "blackstone|nether_amethyst": "blackstone_oresabovediamonds_nether_amethyst_ore",
     "minecraft_blackstone|iron": "blackstone_iron_ore",
     "minecraft_blackstone|copper": "blackstone_copper_ore",
     "minecraft_blackstone|gold": "minecraft_blackstone_gold_ore",
@@ -769,6 +795,7 @@
     "minecraft_blackstone|electrodynamics_sulfur": "blackstone_electrodynamics_sulfur_ore",
     "minecraft_blackstone|electrodynamics_titanium": "blackstone_electrodynamics_titanium_ore",
     "minecraft_blackstone|electrodynamics_vanadium": "blackstone_electrodynamics_vanadium_ore",
+    "minecraft_blackstone|amethyst": "blackstone_oresabovediamonds_amethyst_ore",
     "blockus_limestone|coal": "blockus_limestone_coal_ore",
     "blockus_limestone|iron": "blockus_limestone_iron_ore",
     "blockus_limestone|copper": "blockus_limestone_copper_ore",

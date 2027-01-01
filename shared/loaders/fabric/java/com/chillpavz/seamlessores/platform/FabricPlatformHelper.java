@@ -17,6 +17,12 @@ public class FabricPlatformHelper implements IPlatformHelper {
     }
 
     @Override
+    public boolean modHasFile(String modId, String path) {
+
+        return FabricLoader.getInstance().getModContainer(modId).flatMap(mod -> mod.findPath(path)).isPresent();
+    }
+
+    @Override
     public boolean isDevelopmentEnvironment() {
 
         return FabricLoader.getInstance().isDevelopmentEnvironment();

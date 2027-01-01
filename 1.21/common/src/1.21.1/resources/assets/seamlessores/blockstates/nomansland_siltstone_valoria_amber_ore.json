@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore_mirrored"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore_mirrored",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore_alt1"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore_mirrored_alt1"
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore_alt1",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/nomansland_siltstone_valoria_amber_ore_mirrored_alt1",
+        "y": 180
+      }
+    ]
+  }
+}

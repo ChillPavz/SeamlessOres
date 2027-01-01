@@ -49,6 +49,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_clutter_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_clutter_silver_ore",
       "required": false
     },

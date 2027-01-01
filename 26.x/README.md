@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**867 blocks** in the `seamlessores` namespace.
+**989 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -338,20 +338,75 @@ touching ore of the same type across different host stones.
 | Topaz | `granite_treasure2_topaz_ore` |   |
 | Onyx |   | `andesite_treasure2_onyx_ore` |
 
+**Just Enough Guns, Overworld, requires `jeg`**
+
+| | andesite | tuff |
+|---|---|---|
+| Brimstone | `andesite_jeg_brimstone_ore` |   |
+| Scrap |   | `tuff_jeg_scrap_ore` |
+
+**Electrodynamics, Overworld, requires `electrodynamics`**
+
+| | granite | diorite | andesite | tuff | dripstone |
+|---|---|---|---|---|---|
+| Aluminum | `granite_electrodynamics_aluminum_ore` | `diorite_electrodynamics_aluminum_ore` | `andesite_electrodynamics_aluminum_ore` | `tuff_electrodynamics_aluminum_ore` | `dripstone_electrodynamics_aluminum_ore` |
+| Fluorite | `granite_electrodynamics_fluorite_ore` |   |   | `tuff_electrodynamics_fluorite_ore` | `dripstone_electrodynamics_fluorite_ore` |
+| Lead | `granite_electrodynamics_lead_ore` | `diorite_electrodynamics_lead_ore` | `andesite_electrodynamics_lead_ore` | `tuff_electrodynamics_lead_ore` | `dripstone_electrodynamics_lead_ore` |
+| Lithium | `granite_electrodynamics_lithium_ore` |   |   | `tuff_electrodynamics_lithium_ore` |   |
+| Molybdenum | `granite_electrodynamics_molybdenum_ore` |   | `andesite_electrodynamics_molybdenum_ore` |   |   |
+| Monazite | `granite_electrodynamics_monazite_ore` |   |   |   |   |
+| Silver | `granite_electrodynamics_silver_ore` | `diorite_electrodynamics_silver_ore` | `andesite_electrodynamics_silver_ore` | `tuff_electrodynamics_silver_ore` |   |
+| Thorium | `granite_electrodynamics_thorium_ore` |   |   |   |   |
+| Tin | `granite_electrodynamics_tin_ore` |   |   |   |   |
+| Uranium | `granite_electrodynamics_uranium_ore` | `diorite_electrodynamics_uranium_ore` | `andesite_electrodynamics_uranium_ore` | `tuff_electrodynamics_uranium_ore` | `dripstone_electrodynamics_uranium_ore` |
+| Titanium |   | `diorite_electrodynamics_titanium_ore` | `andesite_electrodynamics_titanium_ore` |   |   |
+| Vanadium |   | `diorite_electrodynamics_vanadium_ore` |   |   |   |
+| Sulfur |   |   | `andesite_electrodynamics_sulfur_ore` | `tuff_electrodynamics_sulfur_ore` |   |
+| Niter |   |   |   |   | `dripstone_electrodynamics_niter_ore` |
+| Salt |   |   |   |   | `dripstone_electrodynamics_salt_ore` |
+| Sylvite |   |   |   |   | `dripstone_electrodynamics_sylvite_ore` |
+
+**Mekanism, Overworld, requires `mekanism`**
+
+| | granite | diorite | andesite | tuff | dripstone |
+|---|---|---|---|---|---|
+| Fluorite | `granite_mekanism_fluorite_ore` |   |   | `tuff_mekanism_fluorite_ore` | `dripstone_mekanism_fluorite_ore` |
+| Lead | `granite_mekanism_lead_ore` | `diorite_mekanism_lead_ore` | `andesite_mekanism_lead_ore` | `tuff_mekanism_lead_ore` | `dripstone_mekanism_lead_ore` |
+| Tin | `granite_mekanism_tin_ore` |   |   |   |   |
+| Uranium | `granite_mekanism_uranium_ore` | `diorite_mekanism_uranium_ore` | `andesite_mekanism_uranium_ore` | `tuff_mekanism_uranium_ore` | `dripstone_mekanism_uranium_ore` |
+
+**RFTools Base, Overworld, requires `rftoolsbase`**
+
+| | granite | diorite |
+|---|---|---|
+| Dimensional Shard | `granite_rftoolsbase_dimensionalshard_overworld_ore` | `diorite_rftoolsbase_dimensionalshard_overworld_ore` |
+
+**RFTools Base, Nether, requires `rftoolsbase`**
+
+| | basalt | blackstone |
+|---|---|---|
+| Nether Dimensional Shard | `basalt_rftoolsbase_dimensionalshard_nether_ore` | `blackstone_rftoolsbase_dimensionalshard_nether_ore` |
+
+**Werewolves: Become a Beast, Overworld, requires `werewolves`**
+
+| | granite | diorite | andesite | tuff |
+|---|---|---|---|---|
+| Silver | `granite_werewolves_silver_ore` | `diorite_werewolves_silver_ore` | `andesite_werewolves_silver_ore` | `tuff_werewolves_silver_ore` |
+
 A variant is registered only when the mod that owns its ore is installed, so how many of
 these (in the game's own rock) you can actually see depends on which mods have a build for
 your loader at your Minecraft version:
 
 | Minecraft | Loader | Blocks | Supported mods available here |
 |---|---|---|---|
-| 26.1 to 26.1.2 | Fabric | 181 | BetterNether, Bronze, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Metals, SimpleOres, Stellaris, Tech Reborn, The Lead Age, The Silver Age |
-| 26.1 to 26.1.2 | NeoForge | 182 | Bronze, Butchery, DarkBlades, Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Ice and Fire, Mystical Agriculture, Occultism, Powah, Railcraft Reborn, Silent Gear, Silent's Gems, SimpleOres, Stellaris, The Lead Age, The Silver Age, Theurgy, Treasure2 |
-| 26.2 | Fabric | 161 | BetterNether, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
-| 26.2 | NeoForge | 168 | DarkBlades, Dense Ores, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
-| 26.3 | Fabric | 125 | BetterNether, Energized Power, Gems and Crystals, Mythic Upgrades, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
-| 26.3 | NeoForge | 115 | BetterNether, DarkBlades, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, SimpleOres, The Lead Age, The Silver Age, Theurgy |
+| 26.1 to 26.1.2 | Fabric | 185 | BetterNether, Bronze, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Metals, RFTools Base, SimpleOres, Stellaris, Tech Reborn, The Lead Age, The Silver Age |
+| 26.1 to 26.1.2 | NeoForge | 227 | Bronze, Butchery, DarkBlades, Dense Ores, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Ice and Fire, Mystical Agriculture, Occultism, Powah, RFTools Base, Railcraft Reborn, Silent Gear, Silent's Gems, SimpleOres, Stellaris, The Lead Age, The Silver Age, Theurgy, Treasure2, Werewolves: Become a Beast |
+| 26.2 | Fabric | 165 | BetterNether, Create, Dense Ores, Energized Power, Gems and Crystals, Mythic Upgrades, RFTools Base, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
+| 26.2 | NeoForge | 209 | DarkBlades, Dense Ores, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Mythic Upgrades, Occultism, Powah, RFTools Base, Silent Gear, Silent's Gems, SimpleOres, The Lead Age, The Silver Age, Theurgy |
+| 26.3 | Fabric | 129 | BetterNether, Energized Power, Gems and Crystals, Mythic Upgrades, RFTools Base, SimpleOres, Tech Reborn, The Lead Age, The Silver Age |
+| 26.3 | NeoForge | 158 | BetterNether, DarkBlades, Electrodynamics, Energized Power, EvilCraft, Gems and Crystals, Just Enough Guns, Mythic Upgrades, Occultism, Powah, RFTools Base, SimpleOres, The Lead Age, The Silver Age, Theurgy |
 | 26.4 | Fabric | 84 | Energized Power, Tech Reborn |
-| 26.4 | NeoForge | 48 | Energized Power |
+| 26.4 | NeoForge | 62 | Energized Power, Mekanism |
 
 The registered block set is derived from which mods are loaded rather than from config, so
 a client and a server running the same mods always agree and nobody is kicked on join.
@@ -385,7 +440,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**560 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**621 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, every 26.x version, both loaders)
 
@@ -431,6 +486,15 @@ Stones: Deep Blackstone `minecraft_blackstone`
 | Onyx | `treasure2_onyx` | Treasure2 `treasure2` | Deep Blackstone |
 | Ruby | `treasure2_ruby` | Treasure2 `treasure2` | Deep Blackstone |
 | Sapphire | `treasure2_sapphire` | Treasure2 `treasure2` | Deep Blackstone |
+| Brimstone | `jeg_brimstone` | Just Enough Guns `jeg` | Deep Blackstone |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Sulfur | `electrodynamics_sulfur` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Titanium | `electrodynamics_titanium` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Vanadium | `electrodynamics_vanadium` | Electrodynamics `electrodynamics` | Deep Blackstone |
+| Lead | `mek_lead` | Mekanism `mekanism` | Deep Blackstone |
+| Silver | `werewolves_silver` | Werewolves: Become a Beast `werewolves` | Deep Blackstone |
 
 **Blockus, requires `blockus`** (Fabric, 26.1.x to 26.4)
 
@@ -475,6 +539,7 @@ Stones: Limestone `blockus_limestone`, Marble `blockus_marble`, Bluestone `block
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Bluestone |
 | Dense Emerald | `denseores_emerald` | Dense Ores `denseores` | Limestone, Marble |
 | Tin | `bronze_tin` | Bronze `bronze` | Limestone, Marble |
+| Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Marble, Bluestone |
 
 **Create, requires `create`** (Create Fly, Fabric, 26.1.2 and 26.2)
 
@@ -539,6 +604,7 @@ Stones: Asurine `create_asurine`, Crimsite `create_crimsite`, Limestone `create_
 | Dense Nether Quartz | `denseores_nether_quartz` | Dense Ores `denseores` | Scorchia, Scoria, Smooth Basalt |
 | Ancient Nether | `denseores_ancient_nether` | Dense Ores `denseores` | Scorchia, Scoria, Smooth Basalt |
 | Tin | `bronze_tin` | Bronze `bronze` | Limestone |
+| Nether Dimensional Shard | `nether_dimensional_shard` | RFTools Base `rftoolsbase` | Scorchia, Scoria, Smooth Basalt |
 
 **Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge, 26.1.2 to 26.3)
 
@@ -558,6 +624,7 @@ Stones: Darkstone `forbidden_arcanus_darkstone`
 | Nickel | `railcraft_nickel` | Railcraft Reborn `railcraft` | Darkstone |
 | Silver | `railcraft_silver` | Railcraft Reborn `railcraft` | Darkstone |
 | Nickel | `oritech_nickel` | Oritech `oritech` | Darkstone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Darkstone |
 
 **Mythic Upgrades, requires `mythicupgrades`** (Fabric and NeoForge, 26.2 and 26.3)
 
@@ -625,6 +692,15 @@ Stones: Mossy Stone `regions_unexplored_mossy_stone`, Argillite `regions_unexplo
 | Tin | `railcraft_tin` | Railcraft Reborn `railcraft` | Mossy Stone, Chalk |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Argillite |
 | Tin | `bronze_tin` | Bronze `bronze` | Mossy Stone, Chalk |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Argillite |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Argillite |
+| Niter | `electrodynamics_niter` | Electrodynamics `electrodynamics` | Argillite |
+| Salt | `electrodynamics_salt` | Electrodynamics `electrodynamics` | Mossy Stone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Argillite |
+| Tin | `electrodynamics_tin` | Electrodynamics `electrodynamics` | Mossy Stone, Chalk |
+| Uranium | `electrodynamics_uranium` | Electrodynamics `electrodynamics` | Argillite |
+| Vanadium | `electrodynamics_vanadium` | Electrodynamics `electrodynamics` | Argillite |
+| Silver | `werewolves_silver` | Werewolves: Become a Beast `werewolves` | Argillite |
 
 **Promenade, requires `promenade`** (Fabric on every 26.x version, NeoForge on 26.3)
 
@@ -663,6 +739,14 @@ Stones: Asphalt `promenade_asphalt`, Blunite `promenade_blunite`
 | Dense Copper | `denseores_copper` | Dense Ores `denseores` | every stone |
 | Dense Iron | `denseores_iron` | Dense Ores `denseores` | every stone |
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Blunite |
+| Scrap | `jeg_scrap` | Just Enough Guns `jeg` | Asphalt |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | every stone |
+| Chromium | `electrodynamics_chromium` | Electrodynamics `electrodynamics` | Blunite |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Asphalt |
+| Molybdenum | `electrodynamics_molybdenum` | Electrodynamics `electrodynamics` | Blunite |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | every stone |
+| Vanadium | `electrodynamics_vanadium` | Electrodynamics `electrodynamics` | Blunite |
+| Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Blunite |
 
 **Wilder Wild, requires `wilderwild`** (Fabric 26.1.x to 26.3, NeoForge 26.2 and 26.3)
 
@@ -690,6 +774,13 @@ Stones: Gabbro `wilderwild_gabbro`
 | Dense Copper | `denseores_copper` | Dense Ores `denseores` | Gabbro |
 | Dense Iron | `denseores_iron` | Dense Ores `denseores` | Gabbro |
 | Dense Redstone | `denseores_redstone` | Dense Ores `denseores` | Gabbro |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Gabbro |
+| Chromium | `electrodynamics_chromium` | Electrodynamics `electrodynamics` | Gabbro |
+| Molybdenum | `electrodynamics_molybdenum` | Electrodynamics `electrodynamics` | Gabbro |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Gabbro |
+| Titanium | `electrodynamics_titanium` | Electrodynamics `electrodynamics` | Gabbro |
+| Vanadium | `electrodynamics_vanadium` | Electrodynamics `electrodynamics` | Gabbro |
+| Dimensional Shard | `dimensional_shard` | RFTools Base `rftoolsbase` | Gabbro |
 
 **YUNG's Cave Biomes, requires `yungscavebiomes`** (Fabric and NeoForge, 26.1.x)
 
@@ -718,6 +809,16 @@ Stones: Ancient Sandstone `yungscavebiomes_ancient_sandstone`
 | Lead | `railcraft_lead` | Railcraft Reborn `railcraft` | Ancient Sandstone |
 | Silver | `railcraft_silver` | Railcraft Reborn `railcraft` | Ancient Sandstone |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Ancient Sandstone |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Niter | `electrodynamics_niter` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Salt | `electrodynamics_salt` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Sylvite | `electrodynamics_sylvite` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Titanium | `electrodynamics_titanium` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Uranium | `electrodynamics_uranium` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Vanadium | `electrodynamics_vanadium` | Electrodynamics `electrodynamics` | Ancient Sandstone |
+| Silver | `werewolves_silver` | Werewolves: Become a Beast `werewolves` | Ancient Sandstone |
 
 **Nature's Spirit, requires `natures_spirit`** (Fabric and NeoForge, 26.1.x)
 
@@ -755,6 +856,12 @@ Stones: Chert `natures_spirit_chert`, Travertine `natures_spirit_travertine`, Wh
 | Tin | `railcraft_tin` | Railcraft Reborn `railcraft` | Travertine, White Chalk |
 | Zinc | `railcraft_zinc` | Railcraft Reborn `railcraft` | Chert |
 | Tin | `bronze_tin` | Bronze `bronze` | Travertine, White Chalk |
+| Aluminum | `electrodynamics_aluminum` | Electrodynamics `electrodynamics` | Chert |
+| Lead | `electrodynamics_lead` | Electrodynamics `electrodynamics` | Chert |
+| Salt | `electrodynamics_salt` | Electrodynamics `electrodynamics` | Travertine, White Chalk, Pink Sandstone |
+| Silver | `electrodynamics_silver` | Electrodynamics `electrodynamics` | Chert |
+| Tin | `electrodynamics_tin` | Electrodynamics `electrodynamics` | Travertine, White Chalk |
+| Silver | `werewolves_silver` | Werewolves: Become a Beast `werewolves` | Chert |
 
 **BetterEnd, requires `betterend`** (Fabric 26.1.x to 26.4.1, NeoForge 26.3)
 
@@ -788,7 +895,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 867 blocks takes **133 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 989 blocks takes **161 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png
@@ -796,7 +903,7 @@ assets/seamlessores/textures/block/<ore>_overlay.png
 
 where `<ore>` is one of:
 
-`adamantite` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `darkblades_dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `kyber` `lapis` `lead` `lithium` `manganese` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `white_diamond` `zinc`
+`adamantite` `ametrine` `aquamarine` `aquarium` `banglum` `betternether_cincinnasite` `betternether_nether_ruby` `black_diamond` `bort` `bronze_tin` `butchery_sulfur` `carmot` `carnelian` `chaos` `cinnabar` `citrine` `coal` `copper` `dark` `darkblades_dark` `dense_fluorite` `dense_lead` `dense_tin` `dense_uranium` `denseores_ancient_nether` `denseores_coal` `denseores_coal_deepslate` `denseores_copper` `denseores_diamond` `denseores_emerald` `denseores_gold` `denseores_iron` `denseores_lapis` `denseores_nether_gold` `denseores_nether_quartz` `denseores_redstone` `diamond` `dimensional_shard` `electrodynamics_aluminum` `electrodynamics_chromium` `electrodynamics_fluorite` `electrodynamics_lead` `electrodynamics_lithium` `electrodynamics_lithium_deepslate` `electrodynamics_molybdenum` `electrodynamics_monazite` `electrodynamics_niter` `electrodynamics_salt` `electrodynamics_silver` `electrodynamics_sulfur` `electrodynamics_sylvite` `electrodynamics_thorium` `electrodynamics_tin` `electrodynamics_titanium` `electrodynamics_uranium` `electrodynamics_vanadium` `emerald` `energized_tin` `galena` `garnet` `gemsandcrystals_amethyst` `gemsandcrystals_quartz` `gemsandcrystals_topaz` `gleaming` `gold` `heliodor` `iceandfire_deepslate_silver` `iceandfire_sapphire` `iceandfire_silver` `inferium` `iridium` `iron` `jade` `jeg_brimstone` `jeg_scrap` `jeg_scrap_deepslate` `kyber` `lapis` `lead` `lithium` `manganese` `mek_fluorite` `mek_lead` `mek_tin` `mek_uranium` `midas_gold` `morkite` `mythril` `necoium` `nether_banglum` `nether_gold` `occultism_silver` `opal_tuff` `orichalcum` `oritech_nickel` `osmium` `palladium` `peridot` `platinum` `prometheum` `prosperity` `pyrite` `quadrillum` `quartz` `railcraft_lead` `railcraft_nickel` `railcraft_silver` `railcraft_sulfur` `railcraft_tin` `railcraft_zinc` `redstone` `ruby` `runite` `sal_ammoniac` `sapphire` `sheldonite` `silents_aquamarine` `silents_citrine` `silents_peridot` `silents_ruby` `silents_sapphire` `silents_silver` `silents_topaz` `silver` `simpleores_adamantium` `simpleores_mythril` `simpleores_onyx` `simpleores_tin` `sodalite` `sphalerite` `starrite` `stellaris_titanium` `stormyx` `techreborn_bauxite` `techreborn_lead` `techreborn_peridot` `techreborn_ruby` `techreborn_sapphire` `techreborn_silver` `techreborn_tin` `techreborn_tungsten` `techreborn_uranium` `theleadage_lead` `thesilverage_silver` `thesilverage_silver_deepslate` `thorium` `tin` `topaz` `treasure2_onyx` `treasure2_ruby` `treasure2_sapphire` `treasure2_topaz` `turquoise` `unobtainium_deepslate` `uraninite` `uraninite_dense` `uraninite_poor` `werewolves_silver` `werewolves_silver_deepslate` `white_diamond` `zinc`
 <!-- END GENERATED overlay-list -->
 
 Each file is the ore layer only, blobs on transparency. The host stone is the vanilla texture at its
@@ -911,6 +1018,11 @@ is theirs and is used under the licence shown:
 | [Butchery](https://modrinth.com/mod/butchery) | Jmods | All Rights Reserved, used with permission |
 | [DarkBlades](https://modrinth.com/mod/darkblades) | GamerPotion | All Rights Reserved, used with permission |
 | Treasure2 | gottsch | OSL-3.0 |
+| Just Enough Guns | MigaMi | GPL-3.0 |
+| [Electrodynamics](https://www.curseforge.com/minecraft/mc-mods/electrodynamics) | Sebastian Siljuholtet Johansen (aurilisdev), skip999 | Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page |
+| [Mekanism](https://modrinth.com/mod/mekanism) | Aidan C. Brady | MIT |
+| RFTools Base | McJty | MIT |
+| Werewolves: Become a Beast | Cheaterpaul, Maxanier, RebelT | LGPL-3.0 |
 <!-- END GENERATED credits -->
 
 Built on [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by jaredlll08.

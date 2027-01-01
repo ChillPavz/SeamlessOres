@@ -24,6 +24,10 @@
     {
       "id": "seamlessores:embellishcraft_larvikite_lapis_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_lapis_ore",
+      "required": false
     }
   ]
 }

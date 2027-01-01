@@ -97,6 +97,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },

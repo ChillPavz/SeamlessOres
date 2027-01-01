@@ -53,6 +53,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_emerald_ore",
       "required": false
     },
@@ -102,6 +110,18 @@
     },
     {
       "id": "seamlessores:quark_shale_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_denseores_dense_emerald_ore",
       "required": false
     },
     {

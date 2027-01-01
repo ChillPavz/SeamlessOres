@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_valoria_amber_ore_mirrored"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_valoria_amber_ore_alt1"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_valoria_amber_ore_mirrored_alt1"
+      }
+    ]
+  }
+}

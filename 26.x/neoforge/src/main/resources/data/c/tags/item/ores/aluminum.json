@@ -1,0 +1,52 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_electrodynamics_aluminum_ore",
+      "required": false
+    }
+  ]
+}

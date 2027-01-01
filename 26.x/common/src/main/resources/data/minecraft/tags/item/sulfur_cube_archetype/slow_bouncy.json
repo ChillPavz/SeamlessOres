@@ -5,6 +5,10 @@
     "seamlessores:granite_diamond_ore",
     "seamlessores:granite_emerald_ore",
     "seamlessores:granite_redstone_ore",
+    {
+      "id": "seamlessores:granite_mekanism_fluorite_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_lapis_ore",
     "seamlessores:diorite_diamond_ore",
@@ -20,11 +24,19 @@
     "seamlessores:tuff_diamond_ore",
     "seamlessores:tuff_emerald_ore",
     "seamlessores:tuff_redstone_ore",
+    {
+      "id": "seamlessores:tuff_mekanism_fluorite_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_lapis_ore",
     "seamlessores:dripstone_diamond_ore",
     "seamlessores:dripstone_emerald_ore",
     "seamlessores:dripstone_redstone_ore",
+    {
+      "id": "seamlessores:dripstone_mekanism_fluorite_ore",
+      "required": false
+    },
     {
       "id": "seamlessores:cinnabar_redstone_ore",
       "required": false

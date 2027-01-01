@@ -93,6 +93,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sullysmod_jade_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:outer_end_violite_epicpaladins_jade_ore",
       "required": false
     },

@@ -11,6 +11,16 @@ Actually Additions by Ellpeck, MIT:
 Armageddon by choup, Academic Free License 3.0, used with permission: https://modrinth.com/mod/armageddon
   assets/seamlessores/textures/block/armageddon_voiderite_overlay.png
 
+Basic End Ores by cScotPlay, MIT:
+  assets/seamlessores/textures/block/beo_aluminum_overlay.png
+  assets/seamlessores/textures/block/beo_lead_overlay.png
+  assets/seamlessores/textures/block/beo_nickel_overlay.png
+  assets/seamlessores/textures/block/beo_osmium_overlay.png
+  assets/seamlessores/textures/block/beo_silver_overlay.png
+  assets/seamlessores/textures/block/beo_tin_overlay.png
+  assets/seamlessores/textures/block/beo_uranium_overlay.png
+  assets/seamlessores/textures/block/beo_zinc_overlay.png
+
 Basic Nether Ores by cScotPlay, MIT:
   assets/seamlessores/textures/block/bno_aluminum_overlay.png
   assets/seamlessores/textures/block/bno_lead_overlay.png
@@ -373,6 +383,11 @@ Immersive Engineering by BluSunrize, Damien A.W. Hazard, Blu's License of Common
   assets/seamlessores/textures/block/ie_silver_overlay.png
   assets/seamlessores/textures/block/ie_uranium_overlay.png
 
+Just Enough Guns by MigaMi, GPL-3.0:
+  assets/seamlessores/textures/block/jeg_brimstone_overlay.png
+  assets/seamlessores/textures/block/jeg_scrap_deepslate_overlay.png
+  assets/seamlessores/textures/block/jeg_scrap_overlay.png
+
 Malum by Sammy Semicolon, All Rights Reserved, used with permission: https://modrinth.com/mod/malum
   assets/seamlessores/textures/block/blazing_quartz_overlay.png
   assets/seamlessores/textures/block/brilliant_overlay.png
@@ -572,6 +587,13 @@ Treasure2 by gottsch, OSL-3.0:
   assets/seamlessores/textures/block/treasure2_ruby_overlay.png
   assets/seamlessores/textures/block/treasure2_sapphire_overlay.png
   assets/seamlessores/textures/block/treasure2_topaz_overlay.png
+
+Valoria by IriDark, Code GPL-3.0, assets CC BY-NC 4.0, used with permission: https://modrinth.com/mod/valoria
+  assets/seamlessores/textures/block/valoria_amber_alt1_overlay.png
+  assets/seamlessores/textures/block/valoria_amber_overlay.png
+  assets/seamlessores/textures/block/valoria_cobalt_overlay.png
+  assets/seamlessores/textures/block/valoria_ruby_overlay.png
+  assets/seamlessores/textures/block/valoria_sapphire_overlay.png
 
 Werewolves: Become a Beast by Cheaterpaul, Maxanier, RebelT, LGPL-3.0:
   assets/seamlessores/textures/block/werewolves_silver_deepslate_overlay.png

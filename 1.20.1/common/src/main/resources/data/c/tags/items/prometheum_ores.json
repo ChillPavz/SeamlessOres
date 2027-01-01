@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_mythicmetals_prometheum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_prometheum_ore",
       "required": false
     },

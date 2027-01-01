@@ -41,6 +41,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_cobblemon_leaf_stone_ore",
       "required": false
     },

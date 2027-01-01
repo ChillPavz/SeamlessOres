@@ -177,7 +177,10 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "darkblades": pick("darkblades", "1.21.1", "neoforge"),
             "divinerpg": pick("divinerpg", "1.21.1", "neoforge"),
             "samurai_dynasty": pick("samurai_dynasty", "1.21.1", "neoforge"),
-            "armageddon_mod": pick("armageddon_mod", "1.21.1", "neoforge")}
+            "armageddon_mod": pick("armageddon_mod", "1.21.1", "neoforge"),
+            "jeg": pick("just-enough-guns", "1.21.1", "neoforge"),
+            "valoria": pick("valoria", "1.21.1", "neoforge"),
+            "beo": pick("beo", "1.21", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -528,6 +531,13 @@ MODS = {
     "armageddon_mod": {"display": "Armageddon", "category": "armageddon",
                        "licence": "Academic Free License 3.0, used with permission",
                        "link": "https://modrinth.com/mod/armageddon", "author": "choup"},
+    "jeg": {"display": "Just Enough Guns", "category": "justenoughguns",
+                       "licence": "GPL-3.0", "author": "MigaMi"},
+    "valoria": {"display": "Valoria", "category": "valoria",
+                       "licence": "Code GPL-3.0, assets CC BY-NC 4.0, used with permission",
+                       "link": "https://modrinth.com/mod/valoria", "author": "IriDark"},
+    "beo": {"display": "Basic End Ores", "category": "basic_end_ores",
+                       "licence": "MIT", "author": "cScotPlay"},
 }
 
 ORE_DEFS = [
@@ -1511,6 +1521,72 @@ ORE_DEFS = [
     {"name": "armageddon_voiderite", "overlay": "armageddon_voiderite", "source": "voiderite_ore", "base": "end_stone",
      "mod": "armageddon_mod",
      "tiers": {"end": "voiderite_ore"}},
+    # --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    {"name": "jeg_brimstone", "overlay": "jeg_brimstone", "skip_hosts": ["basalt", "blackstone"], "source": "brimstone_ore", "base": "stone",
+     "mod": "jeg",
+     "tiers": {"stone": "brimstone_ore"}},
+    {"name": "jeg_scrap", "overlay": "jeg_scrap", "deepslate_overlay": "jeg_scrap_deepslate", "source": "scrap_ore", "base": "stone",
+     "mod": "jeg",
+     "tiers": {"stone": "scrap_ore", "deepslate": "deepslate_scrap_ore"}},
+    # --- Valoria (mod id valoria, assets CC BY-NC 4.0, its author's yes, 18 Nov 2026): amber, cobalt, ruby and sapphire in stone and deepslate, 0 to 2 XP. Its realm's ores lie in its own stone: no variants. Forge at 1.20.1 ---
+    {"name": "valoria_amber", "overlay": "valoria_amber", "alt_overlays": ["valoria_amber_alt1"], "source": "amber_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "amber_ore", "deepslate": "deepslate_amber_ore"}},
+    {"name": "valoria_cobalt", "overlay": "valoria_cobalt", "source": "cobalt_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "cobalt_ore", "deepslate": "deepslate_cobalt_ore"}},
+    {"name": "valoria_ruby", "overlay": "valoria_ruby", "source": "ruby_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "ruby_ore", "deepslate": "deepslate_ruby_ore"}},
+    {"name": "valoria_sapphire", "overlay": "valoria_sapphire", "source": "sapphire_ore", "base": "stone",
+     "mod": "valoria",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "deepslate_sapphire_ore"}},
+    # --- Basic End Ores (mod id beo, MIT, cScotPlay): End ores only, all 3.0 hardness and 9.0 resistance (BEOBlocks); emerald and diamond 3 to 7 experience, lapis 2 to 5, coal 0 to 2, the rest none; its End gold has no loot table at 1.20.1, so no variant. Its 1.21 build asks for 1.21 exactly, so not on the 1.21.1 band. The game's ores take our own overlays (owner) ---
+    {"name": "beo_coal", "key": "beo_coal", "overlay": "coal", "source": "end_coal_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_coal_ore"}},
+    {"name": "beo_copper", "key": "beo_copper", "overlay": "copper", "source": "end_copper_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_copper_ore"}},
+    {"name": "beo_diamond", "key": "beo_diamond", "overlay": "diamond", "source": "end_diamond_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_diamond_ore"}},
+    {"name": "beo_emerald", "key": "beo_emerald", "overlay": "emerald", "source": "end_emerald_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_emerald_ore"}},
+    {"name": "beo_iron", "key": "beo_iron", "overlay": "iron", "source": "end_iron_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_iron_ore"}},
+    {"name": "beo_lapis", "key": "beo_lapis", "overlay": "lapis", "source": "end_lapis_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_lapis_ore"}},
+    {"name": "beo_redstone", "key": "beo_redstone", "overlay": "redstone", "source": "end_redstone_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_redstone_ore"}},
+    {"name": "beo_aluminum", "overlay": "beo_aluminum", "source": "end_aluminum_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_aluminum_ore"}},
+    {"name": "beo_lead", "overlay": "beo_lead", "source": "end_lead_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_lead_ore"}},
+    {"name": "beo_nickel", "overlay": "beo_nickel", "source": "end_nickel_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_nickel_ore"}},
+    {"name": "beo_osmium", "overlay": "beo_osmium", "source": "end_osmium_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_osmium_ore"}},
+    {"name": "beo_silver", "overlay": "beo_silver", "source": "end_silver_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_silver_ore"}},
+    {"name": "beo_tin", "overlay": "beo_tin", "source": "end_tin_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_tin_ore"}},
+    {"name": "beo_uranium", "overlay": "beo_uranium", "source": "end_uranium_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_uranium_ore"}},
+    {"name": "beo_zinc", "overlay": "beo_zinc", "source": "end_zinc_ore", "base": "end_stone",
+     "mod": "beo",
+     "tiers": {"end": "end_zinc_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1676,6 +1752,9 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "divinerpg": ('neoforge',),
     "samurai_dynasty": ('neoforge',),
     "armageddon_mod": ('neoforge',),
+    "jeg": ('neoforge',),
+    "valoria": ('neoforge',),
+    "beo": ('fabric', 'neoforge'),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1784,6 +1863,9 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.basic_end_ores": "Basic End Ores",
+        f"text.autoconfig.{MOD_ID}.category.valoria": "Valoria",
+        f"text.autoconfig.{MOD_ID}.category.justenoughguns": "Just Enough Guns",
         f"text.autoconfig.{MOD_ID}.category.armageddon": "Armageddon",
         f"text.autoconfig.{MOD_ID}.category.samuraidynasty": "Samurai Dynasty",
         f"text.autoconfig.{MOD_ID}.category.divinerpg": "DivineRPG",
@@ -1846,6 +1928,15 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
 
+        f"text.autoconfig.{MOD_ID}.option.basicEndOres": "Basic End Ores: variants",
+        f"text.autoconfig.{MOD_ID}.option.basicEndOres.@Tooltip":
+            "Generate host-matched End ore. Does nothing unless the mod is installed.",
+        f"text.autoconfig.{MOD_ID}.option.valoria": "Valoria: variants",
+        f"text.autoconfig.{MOD_ID}.option.valoria.@Tooltip":
+            "Generate host-matched amber, cobalt, ruby and sapphire ore. Does nothing unless the mod is installed.",
+        f"text.autoconfig.{MOD_ID}.option.justEnoughGuns": "Just Enough Guns: variants",
+        f"text.autoconfig.{MOD_ID}.option.justEnoughGuns.@Tooltip":
+            "Generate host-matched brimstone and scrap ore. Does nothing unless the mod is installed.",
         f"text.autoconfig.{MOD_ID}.option.armageddon": "Armageddon: variants",
         f"text.autoconfig.{MOD_ID}.option.armageddon.@Tooltip":
             "Generate host-matched voiderite ore. Does nothing unless the mod is installed.",
@@ -2383,6 +2474,8 @@ def generate_data():
                         ],
                         "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": m} for m in gate],
                     }
+                    if "jeg" in gate:       # two mods have this id, one without ores (OreType.isLoaded)
+                        conditions["neoforge:conditions"].append({"type": "neoforge:item_exists", "item": our_id})
                     table = {**conditions, **table}
                     modules = loot_modules(gate)
                     # Conditional table: goes to the loaders that can host every mod of its gate.

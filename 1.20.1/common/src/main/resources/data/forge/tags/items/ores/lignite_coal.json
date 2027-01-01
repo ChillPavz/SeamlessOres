@@ -13,6 +13,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_modern_industrialization_lignite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_modern_industrialization_lignite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_modern_industrialization_lignite_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_modern_industrialization_lignite_coal_ore",
       "required": false
     },

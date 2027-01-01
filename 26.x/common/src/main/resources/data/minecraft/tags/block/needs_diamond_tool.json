@@ -13,6 +13,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_mythicmetals_adamantite_ore",
       "required": false
     },
@@ -29,11 +37,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_mythicmetals_orichalcum_ore",
       "required": false
     },
     {
       "id": "seamlessores:andesite_silentgems_chaos_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_uranium_ore",
       "required": false
     },
     {
@@ -50,6 +74,14 @@
     },
     {
       "id": "seamlessores:tuff_things_gleaming_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_uranium_ore",
       "required": false
     },
     {
@@ -102,6 +134,10 @@
     },
     {
       "id": "seamlessores:blackstone_silentgems_chaos_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_titanium_ore",
       "required": false
     },
     {
@@ -185,11 +221,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_mythicmetals_mythril_ore",
       "required": false
     },
     {
       "id": "seamlessores:promenade_blunite_techreborn_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_chromium_ore",
       "required": false
     },
     {
@@ -202,6 +246,22 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_techreborn_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_chromium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
       "required": false
     },
     {

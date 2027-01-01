@@ -102,6 +102,10 @@ Mythic Upgrades by TriQue, MIT:
   assets/seamlessores/textures/block/sapphire_overlay.png
   assets/seamlessores/textures/block/topaz_overlay.png
 
+Ores Above Diamonds by Squidsword, MIT:
+  assets/seamlessores/textures/block/amethyst_overlay.png
+  assets/seamlessores/textures/block/black_opal_overlay.png
+
 Powah by owmii, Technici4n, shartte, LGPL-3.0:
   assets/seamlessores/textures/block/uraninite_dense_overlay.png
   assets/seamlessores/textures/block/uraninite_overlay.png

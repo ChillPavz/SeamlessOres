@@ -236,6 +236,10 @@
       "id": "seamlessores:granite_electrodynamics_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -536,6 +540,10 @@
       "id": "seamlessores:andesite_electrodynamics_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
     "seamlessores:tuff_coal_ore",
     "seamlessores:tuff_iron_ore",
     "seamlessores:tuff_copper_ore",
@@ -728,6 +736,14 @@
       "id": "seamlessores:tuff_electrodynamics_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_oresabovediamonds_black_opal_ore",
+      "required": false
+    },
     "seamlessores:dripstone_coal_ore",
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
@@ -861,6 +877,10 @@
       "id": "seamlessores:basalt_denseores_ancient_nether_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_oresabovediamonds_nether_amethyst_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -905,6 +925,10 @@
     },
     {
       "id": "seamlessores:blackstone_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_oresabovediamonds_nether_amethyst_ore",
       "required": false
     },
     {
@@ -1029,6 +1053,10 @@
     },
     {
       "id": "seamlessores:blackstone_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_oresabovediamonds_amethyst_ore",
       "required": false
     },
     {

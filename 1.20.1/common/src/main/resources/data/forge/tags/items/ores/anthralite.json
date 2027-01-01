@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_scguns_anthralite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_scguns_anthralite_ore",
       "required": false
     },

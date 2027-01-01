@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:diorite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_vanadium_ore",
+      "required": false
+    }
+  ]
+}

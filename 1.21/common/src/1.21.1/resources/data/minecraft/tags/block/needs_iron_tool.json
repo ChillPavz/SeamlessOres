@@ -248,6 +248,10 @@
       "id": "seamlessores:granite_divinerpg_rupee_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_valoria_amber_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     "seamlessores:diorite_diamond_ore",
     "seamlessores:diorite_emerald_ore",
@@ -448,6 +452,10 @@
       "id": "seamlessores:diorite_divinerpg_rupee_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_valoria_amber_ore",
+      "required": false
+    },
     "seamlessores:andesite_gold_ore",
     "seamlessores:andesite_diamond_ore",
     "seamlessores:andesite_emerald_ore",
@@ -614,6 +622,14 @@
     },
     {
       "id": "seamlessores:andesite_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_valoria_amber_ore",
       "required": false
     },
     "seamlessores:tuff_gold_ore",
@@ -830,6 +846,10 @@
     },
     {
       "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_valoria_amber_ore",
       "required": false
     },
     "seamlessores:dripstone_gold_ore",
@@ -1252,6 +1272,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_gold_ore",
       "required": false
     },
@@ -1620,6 +1652,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -1837,6 +1877,18 @@
     },
     {
       "id": "seamlessores:create_scoria_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_valoria_sapphire_ore",
       "required": false
     },
     {
@@ -2140,6 +2192,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_gold_ore",
       "required": false
     },
@@ -2300,6 +2364,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_gold_ore",
       "required": false
     },
@@ -2401,6 +2469,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_valoria_amber_ore",
       "required": false
     },
     {
@@ -2597,6 +2669,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_jeg_brimstone_ore",
       "required": false
     },
     {
@@ -2868,6 +2944,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -3060,6 +3144,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_gold_ore",
       "required": false
     },
@@ -3193,6 +3281,18 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_valoria_sapphire_ore",
       "required": false
     },
     {
@@ -3556,6 +3656,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_gold_ore",
       "required": false
     },
@@ -3748,6 +3852,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_gold_ore",
       "required": false
     },
@@ -3924,6 +4036,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:nomansland_siltstone_gold_ore",
       "required": false
     },
@@ -4033,6 +4149,10 @@
     },
     {
       "id": "seamlessores:nomansland_siltstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_valoria_amber_ore",
       "required": false
     },
     {
@@ -4360,6 +4480,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_gold_ore",
       "required": false
     },
@@ -4524,6 +4648,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_gold_ore",
       "required": false
     },
@@ -4641,6 +4769,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_valoria_amber_ore",
       "required": false
     },
     {
@@ -4809,6 +4941,10 @@
     },
     {
       "id": "seamlessores:promenade_asphalt_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_valoria_amber_ore",
       "required": false
     },
     {
@@ -5052,6 +5188,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_gold_ore",
       "required": false
     },
@@ -5196,6 +5340,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_white_dacite_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_red_rock_gold_ore",
       "required": false
     },
@@ -5248,6 +5396,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_electrodynamics_lithium_ore",
       "required": false
     },
@@ -5264,6 +5416,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_electrodynamics_lithium_ore",
       "required": false
     },
@@ -5277,6 +5433,10 @@
     },
     {
       "id": "seamlessores:galosphere_pastel_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_jeg_brimstone_ore",
       "required": false
     },
     {
@@ -5388,6 +5548,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_peach_travertine_gold_ore",
       "required": false
     },
@@ -5421,6 +5585,10 @@
     },
     {
       "id": "seamlessores:atmospheric_peach_travertine_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_jeg_brimstone_ore",
       "required": false
     },
     {
@@ -5460,6 +5628,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_saffron_travertine_gold_ore",
       "required": false
     },
@@ -5493,6 +5665,10 @@
     },
     {
       "id": "seamlessores:atmospheric_saffron_travertine_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_jeg_brimstone_ore",
       "required": false
     },
     {
@@ -5621,6 +5797,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_valoria_amber_ore",
       "required": false
     },
     {
@@ -5760,6 +5940,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_gold_ore",
       "required": false
     },
@@ -5876,6 +6068,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_valoria_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_gold_ore",
       "required": false
     },
@@ -5973,6 +6169,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_valoria_amber_ore",
       "required": false
     },
     {
@@ -6112,6 +6312,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_jeg_brimstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_gold_ore",
       "required": false
     },
@@ -6153,6 +6357,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_jeg_brimstone_ore",
       "required": false
     },
     {
@@ -6212,6 +6420,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:betterend_flavolite_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_violecite_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -6224,7 +6464,39 @@
       "required": false
     },
     {
+      "id": "seamlessores:betterend_violecite_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_violecite_beo_end_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_sulphuric_rock_oritech_endstone_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_zinc_ore",
       "required": false
     },
     {
@@ -6232,7 +6504,55 @@
       "required": false
     },
     {
+      "id": "seamlessores:betterend_brimstone_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_brimstone_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_brimstone_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_brimstone_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_brimstone_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_brimstone_beo_end_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_umbralith_oritech_endstone_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_zinc_ore",
       "required": false
     },
     {
@@ -6248,6 +6568,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:betterend_azure_jadestone_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_azure_jadestone_beo_end_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_sandy_jadestone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -6260,6 +6588,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:betterend_sandy_jadestone_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sandy_jadestone_beo_end_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_virid_jadestone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -6269,6 +6605,14 @@
     },
     {
       "id": "seamlessores:betterend_virid_jadestone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_virid_jadestone_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_virid_jadestone_beo_end_emerald_ore",
       "required": false
     },
     {
@@ -6292,6 +6636,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopstone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -6309,6 +6685,38 @@
     },
     {
       "id": "seamlessores:unusualend_gloopstone_oritech_endstone_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_zinc_ore",
       "required": false
     },
     {
@@ -6332,6 +6740,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_warped_stone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -6341,6 +6781,14 @@
     },
     {
       "id": "seamlessores:unusualend_warped_stone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_beo_end_emerald_ore",
       "required": false
     },
     {
@@ -6364,6 +6812,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gneiss_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_raw_purpur_block_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -6373,6 +6853,14 @@
     },
     {
       "id": "seamlessores:unusualend_raw_purpur_block_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_beo_end_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_beo_end_emerald_ore",
       "required": false
     }
   ]

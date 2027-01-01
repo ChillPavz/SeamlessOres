@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_expores_experience_ore"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_expores_experience_ore_mirrored"
+      }
+    ]
+  }
+}

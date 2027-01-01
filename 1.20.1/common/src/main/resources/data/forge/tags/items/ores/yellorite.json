@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

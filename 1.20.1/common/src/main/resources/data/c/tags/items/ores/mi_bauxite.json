@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_modern_industrialization_bauxite_ore",
       "required": false
     },

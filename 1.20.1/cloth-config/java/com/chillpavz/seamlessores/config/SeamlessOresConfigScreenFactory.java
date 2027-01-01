@@ -142,6 +142,8 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("terramity", "terramity");
         MOD_CATEGORIES.put("boh", "boxofhorrors");
         MOD_CATEGORIES.put("armageddon_mod", "armageddon");
+        MOD_CATEGORIES.put("hazennstuff", "hazen_n_stuff");
+        MOD_CATEGORIES.put("overworldnetheriteoremodfabric", "overworldnetheritefabric");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

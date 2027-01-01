@@ -181,6 +181,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_aluminum_ore",
       "required": false
     },

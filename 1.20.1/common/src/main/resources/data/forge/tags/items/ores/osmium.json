@@ -1,11 +1,19 @@
 {
   "values": [
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_osmium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_mythicmetals_osmium_ore",
       "required": false
     },
     {
       "id": "seamlessores:embellishcraft_jade_mekanism_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mekanism_osmium_ore",
       "required": false
     },
     {

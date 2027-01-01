@@ -261,6 +261,18 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean regionsUnexploredMossyStone = false;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean regionsUnexploredArgillite = false;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean regionsUnexploredChalk = false;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean forbiddenArcanusDarkstone = true;
 
     @ConfigEntry.Category("modded_stones")
@@ -963,6 +975,18 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean armageddon = true;
 
+    // --- Hazen 'N Stuff ------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("hazen_n_stuff")
+    @ConfigEntry.Gui.Tooltip
+    public boolean hazenNStuff = true;
+
+    // --- Overworld Netherite Ore Fabric --------------------------------------------------------------
+
+    @ConfigEntry.Category("overworldnetheritefabric")
+    @ConfigEntry.Gui.Tooltip
+    public boolean overworldNetheriteFabric = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1025,6 +1049,9 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("quark_limestone", quarkLimestone);
         values.hosts.put("quark_jasper", quarkJasper);
         values.hosts.put("quark_shale", quarkShale);
+        values.hosts.put("regions_unexplored_mossy_stone", regionsUnexploredMossyStone);
+        values.hosts.put("regions_unexplored_argillite", regionsUnexploredArgillite);
+        values.hosts.put("regions_unexplored_chalk", regionsUnexploredChalk);
         values.hosts.put("forbidden_arcanus_darkstone", forbiddenArcanusDarkstone);
         values.hosts.put("meadow_limestone", meadowLimestone);
         values.hosts.put("mythicupgrades_aquamarine_schist", mythicupgradesAquamarineSchist);
@@ -1177,6 +1204,8 @@ public class SeamlessOresConfigData implements ConfigData {
         values.terramity = terramity;
         values.boxOfHorrors = boxOfHorrors;
         values.armageddon = armageddon;
+        values.hazenNStuff = hazenNStuff;
+        values.overworldNetheriteFabric = overworldNetheriteFabric;
 
         SeamlessOresConfig.apply(values);
     }

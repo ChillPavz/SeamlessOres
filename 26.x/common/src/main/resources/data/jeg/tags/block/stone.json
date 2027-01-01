@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:andesite_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_jeg_scrap_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_jeg_scrap_ore",
+      "required": false
+    }
+  ]
+}

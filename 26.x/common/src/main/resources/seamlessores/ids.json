@@ -571,6 +571,111 @@
     "treasure2_topaz": [
       "treasure2:topaz_ore",
       "treasure2:deepslate_topaz_ore"
+    ],
+    "jeg_brimstone": [
+      "jeg:brimstone_ore"
+    ],
+    "jeg_scrap": [
+      "jeg:scrap_ore",
+      "jeg:deepslate_scrap_ore"
+    ],
+    "electrodynamics_aluminum": [
+      "electrodynamics:orealuminum",
+      "electrodynamics:deepslateorealuminum"
+    ],
+    "electrodynamics_chromium": [
+      "electrodynamics:orechromium",
+      "electrodynamics:deepslateorechromium"
+    ],
+    "electrodynamics_fluorite": [
+      "electrodynamics:orefluorite",
+      "electrodynamics:deepslateorefluorite"
+    ],
+    "electrodynamics_lead": [
+      "electrodynamics:orelead",
+      "electrodynamics:deepslateorelead"
+    ],
+    "electrodynamics_lithium": [
+      "electrodynamics:orelithium",
+      "electrodynamics:deepslateorelithium"
+    ],
+    "electrodynamics_molybdenum": [
+      "electrodynamics:oremolybdenum",
+      "electrodynamics:deepslateoremolybdenum"
+    ],
+    "electrodynamics_monazite": [
+      "electrodynamics:oremonazite",
+      "electrodynamics:deepslateoremonazite"
+    ],
+    "electrodynamics_niter": [
+      "electrodynamics:oreniter",
+      "electrodynamics:deepslateoreniter"
+    ],
+    "electrodynamics_salt": [
+      "electrodynamics:oresalt",
+      "electrodynamics:deepslateoresalt"
+    ],
+    "electrodynamics_silver": [
+      "electrodynamics:oresilver",
+      "electrodynamics:deepslateoresilver"
+    ],
+    "electrodynamics_sulfur": [
+      "electrodynamics:oresulfur",
+      "electrodynamics:deepslateoresulfur"
+    ],
+    "electrodynamics_sylvite": [
+      "electrodynamics:oresylvite",
+      "electrodynamics:deepslateoresylvite"
+    ],
+    "electrodynamics_thorium": [
+      "electrodynamics:orethorium",
+      "electrodynamics:deepslateorethorium"
+    ],
+    "electrodynamics_tin": [
+      "electrodynamics:oretin",
+      "electrodynamics:deepslateoretin"
+    ],
+    "electrodynamics_titanium": [
+      "electrodynamics:oretitanium",
+      "electrodynamics:deepslateoretitanium"
+    ],
+    "electrodynamics_uranium": [
+      "electrodynamics:oreuranium",
+      "electrodynamics:deepslateoreuranium"
+    ],
+    "electrodynamics_vanadium": [
+      "electrodynamics:orevanadium",
+      "electrodynamics:deepslateorevanadium"
+    ],
+    "mek_fluorite": [
+      "mekanism:fluorite_ore",
+      "mekanism:deepslate_fluorite_ore"
+    ],
+    "mek_lead": [
+      "mekanism:lead_ore",
+      "mekanism:deepslate_lead_ore"
+    ],
+    "mek_osmium": [
+      "mekanism:osmium_ore",
+      "mekanism:deepslate_osmium_ore"
+    ],
+    "mek_tin": [
+      "mekanism:tin_ore",
+      "mekanism:deepslate_tin_ore"
+    ],
+    "mek_uranium": [
+      "mekanism:uranium_ore",
+      "mekanism:deepslate_uranium_ore"
+    ],
+    "dimensional_shard": [
+      "rftoolsbase:dimensionalshard_overworld"
+    ],
+    "nether_dimensional_shard": [
+      "rftoolsbase:dimensionalshard_nether"
+    ],
+    "werewolves_silver": [
+      "werewolves:silver_ore",
+      "werewolves:deepslate_silver_ore"
     ]
   },
   "ids": {
@@ -643,6 +748,22 @@
     "granite|simpleores_mythril": "granite_simpleores_mythril_ore",
     "granite|simpleores_adamantium": "granite_simpleores_adamantium_ore",
     "granite|treasure2_topaz": "granite_treasure2_topaz_ore",
+    "granite|electrodynamics_aluminum": "granite_electrodynamics_aluminum_ore",
+    "granite|electrodynamics_fluorite": "granite_electrodynamics_fluorite_ore",
+    "granite|electrodynamics_lead": "granite_electrodynamics_lead_ore",
+    "granite|electrodynamics_lithium": "granite_electrodynamics_lithium_ore",
+    "granite|electrodynamics_molybdenum": "granite_electrodynamics_molybdenum_ore",
+    "granite|electrodynamics_monazite": "granite_electrodynamics_monazite_ore",
+    "granite|electrodynamics_silver": "granite_electrodynamics_silver_ore",
+    "granite|electrodynamics_thorium": "granite_electrodynamics_thorium_ore",
+    "granite|electrodynamics_tin": "granite_electrodynamics_tin_ore",
+    "granite|electrodynamics_uranium": "granite_electrodynamics_uranium_ore",
+    "granite|mek_fluorite": "granite_mekanism_fluorite_ore",
+    "granite|mek_lead": "granite_mekanism_lead_ore",
+    "granite|mek_tin": "granite_mekanism_tin_ore",
+    "granite|mek_uranium": "granite_mekanism_uranium_ore",
+    "granite|dimensional_shard": "granite_rftoolsbase_dimensionalshard_overworld_ore",
+    "granite|werewolves_silver": "granite_werewolves_silver_ore",
     "diorite|coal": "diorite_coal_ore",
     "diorite|iron": "diorite_iron_ore",
     "diorite|copper": "diorite_copper_ore",
@@ -693,6 +814,16 @@
     "diorite|stellaris_titanium": "diorite_stellaris_titanium_ore",
     "diorite|simpleores_mythril": "diorite_simpleores_mythril_ore",
     "diorite|simpleores_adamantium": "diorite_simpleores_adamantium_ore",
+    "diorite|electrodynamics_aluminum": "diorite_electrodynamics_aluminum_ore",
+    "diorite|electrodynamics_lead": "diorite_electrodynamics_lead_ore",
+    "diorite|electrodynamics_silver": "diorite_electrodynamics_silver_ore",
+    "diorite|electrodynamics_titanium": "diorite_electrodynamics_titanium_ore",
+    "diorite|electrodynamics_uranium": "diorite_electrodynamics_uranium_ore",
+    "diorite|electrodynamics_vanadium": "diorite_electrodynamics_vanadium_ore",
+    "diorite|mek_lead": "diorite_mekanism_lead_ore",
+    "diorite|mek_uranium": "diorite_mekanism_uranium_ore",
+    "diorite|dimensional_shard": "diorite_rftoolsbase_dimensionalshard_overworld_ore",
+    "diorite|werewolves_silver": "diorite_werewolves_silver_ore",
     "andesite|coal": "andesite_coal_ore",
     "andesite|iron": "andesite_iron_ore",
     "andesite|copper": "andesite_copper_ore",
@@ -745,6 +876,17 @@
     "andesite|butchery_sulfur": "andesite_butchery_sulfur_ore",
     "andesite|darkblades_dark": "andesite_darkblades_dark_ore",
     "andesite|treasure2_onyx": "andesite_treasure2_onyx_ore",
+    "andesite|jeg_brimstone": "andesite_jeg_brimstone_ore",
+    "andesite|electrodynamics_aluminum": "andesite_electrodynamics_aluminum_ore",
+    "andesite|electrodynamics_lead": "andesite_electrodynamics_lead_ore",
+    "andesite|electrodynamics_molybdenum": "andesite_electrodynamics_molybdenum_ore",
+    "andesite|electrodynamics_silver": "andesite_electrodynamics_silver_ore",
+    "andesite|electrodynamics_sulfur": "andesite_electrodynamics_sulfur_ore",
+    "andesite|electrodynamics_titanium": "andesite_electrodynamics_titanium_ore",
+    "andesite|electrodynamics_uranium": "andesite_electrodynamics_uranium_ore",
+    "andesite|mek_lead": "andesite_mekanism_lead_ore",
+    "andesite|mek_uranium": "andesite_mekanism_uranium_ore",
+    "andesite|werewolves_silver": "andesite_werewolves_silver_ore",
     "tuff|coal": "tuff_coal_ore",
     "tuff|iron": "tuff_iron_ore",
     "tuff|copper": "tuff_copper_ore",
@@ -807,6 +949,18 @@
     "tuff|simpleores_adamantium": "tuff_simpleores_adamantium_ore",
     "tuff|butchery_sulfur": "tuff_butchery_sulfur_ore",
     "tuff|darkblades_dark": "tuff_darkblades_dark_ore",
+    "tuff|jeg_scrap": "tuff_jeg_scrap_ore",
+    "tuff|electrodynamics_aluminum": "tuff_electrodynamics_aluminum_ore",
+    "tuff|electrodynamics_fluorite": "tuff_electrodynamics_fluorite_ore",
+    "tuff|electrodynamics_lead": "tuff_electrodynamics_lead_ore",
+    "tuff|electrodynamics_lithium": "tuff_electrodynamics_lithium_ore",
+    "tuff|electrodynamics_silver": "tuff_electrodynamics_silver_ore",
+    "tuff|electrodynamics_sulfur": "tuff_electrodynamics_sulfur_ore",
+    "tuff|electrodynamics_uranium": "tuff_electrodynamics_uranium_ore",
+    "tuff|mek_fluorite": "tuff_mekanism_fluorite_ore",
+    "tuff|mek_lead": "tuff_mekanism_lead_ore",
+    "tuff|mek_uranium": "tuff_mekanism_uranium_ore",
+    "tuff|werewolves_silver": "tuff_werewolves_silver_ore",
     "dripstone|coal": "dripstone_coal_ore",
     "dripstone|iron": "dripstone_iron_ore",
     "dripstone|copper": "dripstone_copper_ore",
@@ -834,6 +988,16 @@
     "dripstone|railcraft_lead": "dripstone_railcraft_lead_ore",
     "dripstone|railcraft_zinc": "dripstone_railcraft_zinc_ore",
     "dripstone|theleadage_lead": "dripstone_theleadage_lead_ore",
+    "dripstone|electrodynamics_aluminum": "dripstone_electrodynamics_aluminum_ore",
+    "dripstone|electrodynamics_fluorite": "dripstone_electrodynamics_fluorite_ore",
+    "dripstone|electrodynamics_lead": "dripstone_electrodynamics_lead_ore",
+    "dripstone|electrodynamics_niter": "dripstone_electrodynamics_niter_ore",
+    "dripstone|electrodynamics_salt": "dripstone_electrodynamics_salt_ore",
+    "dripstone|electrodynamics_sylvite": "dripstone_electrodynamics_sylvite_ore",
+    "dripstone|electrodynamics_uranium": "dripstone_electrodynamics_uranium_ore",
+    "dripstone|mek_fluorite": "dripstone_mekanism_fluorite_ore",
+    "dripstone|mek_lead": "dripstone_mekanism_lead_ore",
+    "dripstone|mek_uranium": "dripstone_mekanism_uranium_ore",
     "cinnabar|iron": "cinnabar_iron_ore",
     "cinnabar|gold": "cinnabar_gold_ore",
     "cinnabar|redstone": "cinnabar_redstone_ore",
@@ -863,6 +1027,7 @@
     "basalt|denseores_nether_gold": "basalt_denseores_dense_nether_gold_ore",
     "basalt|denseores_nether_quartz": "basalt_denseores_dense_nether_quartz_ore",
     "basalt|denseores_ancient_nether": "basalt_denseores_ancient_nether_ore",
+    "basalt|nether_dimensional_shard": "basalt_rftoolsbase_dimensionalshard_nether_ore",
     "blackstone|nether_gold": "blackstone_nether_gold_ore",
     "blackstone|quartz": "blackstone_nether_quartz_ore",
     "blackstone|ruby": "blackstone_mythicupgrades_ruby_ore",
@@ -881,6 +1046,7 @@
     "blackstone|denseores_nether_quartz": "blackstone_denseores_dense_nether_quartz_ore",
     "blackstone|denseores_ancient_nether": "blackstone_denseores_ancient_nether_ore",
     "blackstone|simpleores_onyx": "blackstone_simpleores_onyx_ore",
+    "blackstone|nether_dimensional_shard": "blackstone_rftoolsbase_dimensionalshard_nether_ore",
     "minecraft_blackstone|iron": "blackstone_iron_ore",
     "minecraft_blackstone|copper": "blackstone_copper_ore",
     "minecraft_blackstone|gold": "minecraft_blackstone_gold_ore",
@@ -919,6 +1085,15 @@
     "minecraft_blackstone|treasure2_onyx": "blackstone_treasure2_onyx_ore",
     "minecraft_blackstone|treasure2_ruby": "blackstone_treasure2_ruby_ore",
     "minecraft_blackstone|treasure2_sapphire": "blackstone_treasure2_sapphire_ore",
+    "minecraft_blackstone|jeg_brimstone": "blackstone_jeg_brimstone_ore",
+    "minecraft_blackstone|electrodynamics_aluminum": "blackstone_electrodynamics_aluminum_ore",
+    "minecraft_blackstone|electrodynamics_lead": "blackstone_electrodynamics_lead_ore",
+    "minecraft_blackstone|electrodynamics_silver": "blackstone_electrodynamics_silver_ore",
+    "minecraft_blackstone|electrodynamics_sulfur": "blackstone_electrodynamics_sulfur_ore",
+    "minecraft_blackstone|electrodynamics_titanium": "blackstone_electrodynamics_titanium_ore",
+    "minecraft_blackstone|electrodynamics_vanadium": "blackstone_electrodynamics_vanadium_ore",
+    "minecraft_blackstone|mek_lead": "blackstone_mekanism_lead_ore",
+    "minecraft_blackstone|werewolves_silver": "blackstone_werewolves_silver_ore",
     "blockus_limestone|coal": "blockus_limestone_coal_ore",
     "blockus_limestone|iron": "blockus_limestone_iron_ore",
     "blockus_limestone|copper": "blockus_limestone_copper_ore",
@@ -970,6 +1145,7 @@
     "blockus_marble|denseores_lapis": "blockus_marble_denseores_dense_lapis_ore",
     "blockus_marble|denseores_emerald": "blockus_marble_denseores_dense_emerald_ore",
     "blockus_marble|bronze_tin": "blockus_marble_bronze_tin_block_ore",
+    "blockus_marble|dimensional_shard": "blockus_marble_rftoolsbase_dimensionalshard_overworld_ore",
     "blockus_bluestone|iron": "blockus_bluestone_iron_ore",
     "blockus_bluestone|copper": "blockus_bluestone_copper_ore",
     "blockus_bluestone|gold": "blockus_bluestone_gold_ore",
@@ -986,6 +1162,7 @@
     "blockus_bluestone|denseores_copper": "blockus_bluestone_denseores_dense_copper_ore",
     "blockus_bluestone|denseores_iron": "blockus_bluestone_denseores_dense_iron_ore",
     "blockus_bluestone|denseores_redstone": "blockus_bluestone_denseores_dense_redstone_ore",
+    "blockus_bluestone|dimensional_shard": "blockus_bluestone_rftoolsbase_dimensionalshard_overworld_ore",
     "blockus_viridite|iron": "blockus_viridite_iron_ore",
     "blockus_viridite|gold": "blockus_viridite_gold_ore",
     "blockus_viridite|citrine": "blockus_viridite_mythicupgrades_citrine_ore",
@@ -1050,6 +1227,7 @@
     "create_scorchia|denseores_nether_gold": "create_scorchia_denseores_dense_nether_gold_ore",
     "create_scorchia|denseores_nether_quartz": "create_scorchia_denseores_dense_nether_quartz_ore",
     "create_scorchia|denseores_ancient_nether": "create_scorchia_denseores_ancient_nether_ore",
+    "create_scorchia|nether_dimensional_shard": "create_scorchia_rftoolsbase_dimensionalshard_nether_ore",
     "create_scoria|iron": "create_scoria_iron_ore",
     "create_scoria|copper": "create_scoria_copper_ore",
     "create_scoria|gold": "create_scoria_gold_ore",
@@ -1090,6 +1268,7 @@
     "create_scoria|denseores_nether_gold": "create_scoria_denseores_dense_nether_gold_ore",
     "create_scoria|denseores_nether_quartz": "create_scoria_denseores_dense_nether_quartz_ore",
     "create_scoria|denseores_ancient_nether": "create_scoria_denseores_ancient_nether_ore",
+    "create_scoria|nether_dimensional_shard": "create_scoria_rftoolsbase_dimensionalshard_nether_ore",
     "create_veridium|copper": "create_veridium_copper_ore",
     "create_veridium|prometheum": "create_veridium_mythicmetals_prometheum_ore",
     "create_veridium|orichalcum": "create_veridium_mythicmetals_orichalcum_ore",
@@ -1152,6 +1331,7 @@
     "minecraft_smooth_basalt|denseores_nether_gold": "smooth_basalt_denseores_dense_nether_gold_ore",
     "minecraft_smooth_basalt|denseores_nether_quartz": "smooth_basalt_denseores_dense_nether_quartz_ore",
     "minecraft_smooth_basalt|denseores_ancient_nether": "smooth_basalt_denseores_ancient_nether_ore",
+    "minecraft_smooth_basalt|nether_dimensional_shard": "smooth_basalt_rftoolsbase_dimensionalshard_nether_ore",
     "forbidden_arcanus_darkstone|iron": "forbidden_arcanus_darkstone_iron_ore",
     "forbidden_arcanus_darkstone|gold": "forbidden_arcanus_darkstone_gold_ore",
     "forbidden_arcanus_darkstone|redstone": "forbidden_arcanus_darkstone_redstone_ore",
@@ -1164,6 +1344,7 @@
     "forbidden_arcanus_darkstone|railcraft_nickel": "forbidden_arcanus_darkstone_railcraft_nickel_ore",
     "forbidden_arcanus_darkstone|railcraft_silver": "forbidden_arcanus_darkstone_railcraft_silver_ore",
     "forbidden_arcanus_darkstone|oritech_nickel": "forbidden_arcanus_darkstone_oritech_nickel_ore",
+    "forbidden_arcanus_darkstone|electrodynamics_silver": "forbidden_arcanus_darkstone_electrodynamics_silver_ore",
     "mythicupgrades_aquamarine_schist|iron": "mythicupgrades_aquamarine_schist_iron_ore",
     "mythicupgrades_aquamarine_schist|copper": "mythicupgrades_aquamarine_schist_copper_ore",
     "mythicupgrades_aquamarine_schist|gold": "mythicupgrades_aquamarine_schist_gold_ore",
@@ -1219,6 +1400,8 @@
     "regions_unexplored_mossy_stone|railcraft_sulfur": "regions_unexplored_mossy_stone_railcraft_sulfur_ore",
     "regions_unexplored_mossy_stone|railcraft_tin": "regions_unexplored_mossy_stone_railcraft_tin_ore",
     "regions_unexplored_mossy_stone|bronze_tin": "regions_unexplored_mossy_stone_bronze_tin_block_ore",
+    "regions_unexplored_mossy_stone|electrodynamics_salt": "regions_unexplored_mossy_stone_electrodynamics_salt_ore",
+    "regions_unexplored_mossy_stone|electrodynamics_tin": "regions_unexplored_mossy_stone_electrodynamics_tin_ore",
     "regions_unexplored_argillite|coal": "regions_unexplored_argillite_coal_ore",
     "regions_unexplored_argillite|iron": "regions_unexplored_argillite_iron_ore",
     "regions_unexplored_argillite|copper": "regions_unexplored_argillite_copper_ore",
@@ -1248,6 +1431,13 @@
     "regions_unexplored_argillite|railcraft_lead": "regions_unexplored_argillite_railcraft_lead_ore",
     "regions_unexplored_argillite|railcraft_silver": "regions_unexplored_argillite_railcraft_silver_ore",
     "regions_unexplored_argillite|railcraft_zinc": "regions_unexplored_argillite_railcraft_zinc_ore",
+    "regions_unexplored_argillite|electrodynamics_aluminum": "regions_unexplored_argillite_electrodynamics_aluminum_ore",
+    "regions_unexplored_argillite|electrodynamics_lead": "regions_unexplored_argillite_electrodynamics_lead_ore",
+    "regions_unexplored_argillite|electrodynamics_niter": "regions_unexplored_argillite_electrodynamics_niter_ore",
+    "regions_unexplored_argillite|electrodynamics_silver": "regions_unexplored_argillite_electrodynamics_silver_ore",
+    "regions_unexplored_argillite|electrodynamics_uranium": "regions_unexplored_argillite_electrodynamics_uranium_ore",
+    "regions_unexplored_argillite|electrodynamics_vanadium": "regions_unexplored_argillite_electrodynamics_vanadium_ore",
+    "regions_unexplored_argillite|werewolves_silver": "regions_unexplored_argillite_werewolves_silver_ore",
     "regions_unexplored_chalk|coal": "regions_unexplored_chalk_coal_ore",
     "regions_unexplored_chalk|iron": "regions_unexplored_chalk_iron_ore",
     "regions_unexplored_chalk|copper": "regions_unexplored_chalk_copper_ore",
@@ -1265,6 +1455,7 @@
     "regions_unexplored_chalk|railcraft_sulfur": "regions_unexplored_chalk_railcraft_sulfur_ore",
     "regions_unexplored_chalk|railcraft_tin": "regions_unexplored_chalk_railcraft_tin_ore",
     "regions_unexplored_chalk|bronze_tin": "regions_unexplored_chalk_bronze_tin_block_ore",
+    "regions_unexplored_chalk|electrodynamics_tin": "regions_unexplored_chalk_electrodynamics_tin_ore",
     "promenade_asphalt|coal": "promenade_asphalt_coal_ore",
     "promenade_asphalt|iron": "promenade_asphalt_iron_ore",
     "promenade_asphalt|copper": "promenade_asphalt_copper_ore",
@@ -1286,6 +1477,10 @@
     "promenade_asphalt|denseores_coal": "promenade_asphalt_denseores_dense_coal_ore",
     "promenade_asphalt|denseores_copper": "promenade_asphalt_denseores_dense_copper_ore",
     "promenade_asphalt|denseores_iron": "promenade_asphalt_denseores_dense_iron_ore",
+    "promenade_asphalt|jeg_scrap": "promenade_asphalt_jeg_scrap_ore",
+    "promenade_asphalt|electrodynamics_aluminum": "promenade_asphalt_electrodynamics_aluminum_ore",
+    "promenade_asphalt|electrodynamics_lead": "promenade_asphalt_electrodynamics_lead_ore",
+    "promenade_asphalt|electrodynamics_silver": "promenade_asphalt_electrodynamics_silver_ore",
     "promenade_blunite|iron": "promenade_blunite_iron_ore",
     "promenade_blunite|copper": "promenade_blunite_copper_ore",
     "promenade_blunite|gold": "promenade_blunite_gold_ore",
@@ -1307,6 +1502,12 @@
     "promenade_blunite|denseores_copper": "promenade_blunite_denseores_dense_copper_ore",
     "promenade_blunite|denseores_iron": "promenade_blunite_denseores_dense_iron_ore",
     "promenade_blunite|denseores_redstone": "promenade_blunite_denseores_dense_redstone_ore",
+    "promenade_blunite|electrodynamics_aluminum": "promenade_blunite_electrodynamics_aluminum_ore",
+    "promenade_blunite|electrodynamics_chromium": "promenade_blunite_electrodynamics_chromium_ore",
+    "promenade_blunite|electrodynamics_molybdenum": "promenade_blunite_electrodynamics_molybdenum_ore",
+    "promenade_blunite|electrodynamics_silver": "promenade_blunite_electrodynamics_silver_ore",
+    "promenade_blunite|electrodynamics_vanadium": "promenade_blunite_electrodynamics_vanadium_ore",
+    "promenade_blunite|dimensional_shard": "promenade_blunite_rftoolsbase_dimensionalshard_overworld_ore",
     "wilderwild_gabbro|iron": "wilderwild_gabbro_iron_ore",
     "wilderwild_gabbro|copper": "wilderwild_gabbro_copper_ore",
     "wilderwild_gabbro|gold": "wilderwild_gabbro_gold_ore",
@@ -1327,6 +1528,13 @@
     "wilderwild_gabbro|denseores_copper": "wilderwild_gabbro_denseores_dense_copper_ore",
     "wilderwild_gabbro|denseores_iron": "wilderwild_gabbro_denseores_dense_iron_ore",
     "wilderwild_gabbro|denseores_redstone": "wilderwild_gabbro_denseores_dense_redstone_ore",
+    "wilderwild_gabbro|electrodynamics_aluminum": "wilderwild_gabbro_electrodynamics_aluminum_ore",
+    "wilderwild_gabbro|electrodynamics_chromium": "wilderwild_gabbro_electrodynamics_chromium_ore",
+    "wilderwild_gabbro|electrodynamics_molybdenum": "wilderwild_gabbro_electrodynamics_molybdenum_ore",
+    "wilderwild_gabbro|electrodynamics_silver": "wilderwild_gabbro_electrodynamics_silver_ore",
+    "wilderwild_gabbro|electrodynamics_titanium": "wilderwild_gabbro_electrodynamics_titanium_ore",
+    "wilderwild_gabbro|electrodynamics_vanadium": "wilderwild_gabbro_electrodynamics_vanadium_ore",
+    "wilderwild_gabbro|dimensional_shard": "wilderwild_gabbro_rftoolsbase_dimensionalshard_overworld_ore",
     "yungscavebiomes_ancient_sandstone|iron": "yungscavebiomes_ancient_sandstone_iron_ore",
     "yungscavebiomes_ancient_sandstone|copper": "yungscavebiomes_ancient_sandstone_copper_ore",
     "yungscavebiomes_ancient_sandstone|gold": "yungscavebiomes_ancient_sandstone_gold_ore",
@@ -1348,6 +1556,16 @@
     "yungscavebiomes_ancient_sandstone|railcraft_lead": "yungscavebiomes_ancient_sandstone_railcraft_lead_ore",
     "yungscavebiomes_ancient_sandstone|railcraft_silver": "yungscavebiomes_ancient_sandstone_railcraft_silver_ore",
     "yungscavebiomes_ancient_sandstone|railcraft_zinc": "yungscavebiomes_ancient_sandstone_railcraft_zinc_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_aluminum": "yungscavebiomes_ancient_sandstone_electrodynamics_aluminum_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_lead": "yungscavebiomes_ancient_sandstone_electrodynamics_lead_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_niter": "yungscavebiomes_ancient_sandstone_electrodynamics_niter_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_salt": "yungscavebiomes_ancient_sandstone_electrodynamics_salt_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_silver": "yungscavebiomes_ancient_sandstone_electrodynamics_silver_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_sylvite": "yungscavebiomes_ancient_sandstone_electrodynamics_sylvite_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_titanium": "yungscavebiomes_ancient_sandstone_electrodynamics_titanium_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_uranium": "yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
+    "yungscavebiomes_ancient_sandstone|electrodynamics_vanadium": "yungscavebiomes_ancient_sandstone_electrodynamics_vanadium_ore",
+    "yungscavebiomes_ancient_sandstone|werewolves_silver": "yungscavebiomes_ancient_sandstone_werewolves_silver_ore",
     "natures_spirit_chert|zinc": "natures_spirit_chert_create_zinc_ore",
     "natures_spirit_chert|aquarium": "natures_spirit_chert_mythicmetals_aquarium_ore",
     "natures_spirit_chert|manganese": "natures_spirit_chert_mythicmetals_manganese_ore",
@@ -1363,6 +1581,10 @@
     "natures_spirit_chert|railcraft_lead": "natures_spirit_chert_railcraft_lead_ore",
     "natures_spirit_chert|railcraft_silver": "natures_spirit_chert_railcraft_silver_ore",
     "natures_spirit_chert|railcraft_zinc": "natures_spirit_chert_railcraft_zinc_ore",
+    "natures_spirit_chert|electrodynamics_aluminum": "natures_spirit_chert_electrodynamics_aluminum_ore",
+    "natures_spirit_chert|electrodynamics_lead": "natures_spirit_chert_electrodynamics_lead_ore",
+    "natures_spirit_chert|electrodynamics_silver": "natures_spirit_chert_electrodynamics_silver_ore",
+    "natures_spirit_chert|werewolves_silver": "natures_spirit_chert_werewolves_silver_ore",
     "natures_spirit_travertine|coal": "natures_spirit_travertine_coal_ore",
     "natures_spirit_travertine|iron": "natures_spirit_travertine_iron_ore",
     "natures_spirit_travertine|copper": "natures_spirit_travertine_copper_ore",
@@ -1384,6 +1606,8 @@
     "natures_spirit_travertine|railcraft_sulfur": "natures_spirit_travertine_railcraft_sulfur_ore",
     "natures_spirit_travertine|railcraft_tin": "natures_spirit_travertine_railcraft_tin_ore",
     "natures_spirit_travertine|bronze_tin": "natures_spirit_travertine_bronze_tin_block_ore",
+    "natures_spirit_travertine|electrodynamics_salt": "natures_spirit_travertine_electrodynamics_salt_ore",
+    "natures_spirit_travertine|electrodynamics_tin": "natures_spirit_travertine_electrodynamics_tin_ore",
     "natures_spirit_white_chalk|coal": "natures_spirit_white_chalk_coal_ore",
     "natures_spirit_white_chalk|iron": "natures_spirit_white_chalk_iron_ore",
     "natures_spirit_white_chalk|copper": "natures_spirit_white_chalk_copper_ore",
@@ -1404,6 +1628,8 @@
     "natures_spirit_white_chalk|railcraft_sulfur": "natures_spirit_white_chalk_railcraft_sulfur_ore",
     "natures_spirit_white_chalk|railcraft_tin": "natures_spirit_white_chalk_railcraft_tin_ore",
     "natures_spirit_white_chalk|bronze_tin": "natures_spirit_white_chalk_bronze_tin_block_ore",
+    "natures_spirit_white_chalk|electrodynamics_salt": "natures_spirit_white_chalk_electrodynamics_salt_ore",
+    "natures_spirit_white_chalk|electrodynamics_tin": "natures_spirit_white_chalk_electrodynamics_tin_ore",
     "natures_spirit_pink_sandstone|iron": "natures_spirit_pink_sandstone_iron_ore",
     "natures_spirit_pink_sandstone|copper": "natures_spirit_pink_sandstone_copper_ore",
     "natures_spirit_pink_sandstone|gold": "natures_spirit_pink_sandstone_gold_ore",
@@ -1413,6 +1639,7 @@
     "natures_spirit_pink_sandstone|iceandfire_silver": "natures_spirit_pink_sandstone_iceandfire_silver_ore",
     "natures_spirit_pink_sandstone|denseores_copper": "natures_spirit_pink_sandstone_denseores_dense_copper_ore",
     "natures_spirit_pink_sandstone|denseores_iron": "natures_spirit_pink_sandstone_denseores_dense_iron_ore",
+    "natures_spirit_pink_sandstone|electrodynamics_salt": "natures_spirit_pink_sandstone_electrodynamics_salt_ore",
     "betterend_flavolite|ametrine": "betterend_flavolite_mythicupgrades_ametrine_ore",
     "betterend_flavolite|techreborn_peridot": "betterend_flavolite_techreborn_peridot_ore",
     "betterend_flavolite|sheldonite": "betterend_flavolite_techreborn_sheldonite_ore",

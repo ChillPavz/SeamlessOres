@@ -19,6 +19,13 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
     }
 
     @Override
+    public boolean modHasFile(String modId, String path) {
+
+        final var file = ModList.get().getModFileById(modId);
+        return file != null && file.getFile().getContents().containsFile(path);
+    }
+
+    @Override
     public boolean isDevelopmentEnvironment() {
 
         return !FMLLoader.getCurrent().isProduction();

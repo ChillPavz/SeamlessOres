@@ -111,6 +111,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_malum_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_malum_quartz_ore",
       "required": false
     },

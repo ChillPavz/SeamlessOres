@@ -236,6 +236,10 @@
       "id": "seamlessores:granite_electrodynamics_uranium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
     "seamlessores:diorite_coal_ore",
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
@@ -534,6 +538,10 @@
     },
     {
       "id": "seamlessores:andesite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_oresabovediamonds_amethyst_ore",
       "required": false
     },
     "seamlessores:dripstone_coal_ore",

@@ -318,6 +318,15 @@ public final class SeamlessOresConfig {
     /** Whether Armageddon variants generate. Pure restyle. */
     public static boolean armageddon = true;
 
+    /** Whether Just Enough Guns variants generate. Pure restyle. */
+    public static boolean justEnoughGuns = true;
+
+    /** Whether Valoria variants generate. Pure restyle. */
+    public static boolean valoria = true;
+
+    /** Whether Basic End Ores variants generate. Pure restyle. */
+    public static boolean basicEndOres = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -395,6 +404,9 @@ public final class SeamlessOresConfig {
             case "divinerpg" -> divineRpg;
             case "samurai_dynasty" -> samuraiDynasty;
             case "armageddon_mod" -> armageddon;
+            case "jeg" -> justEnoughGuns;
+            case "valoria" -> valoria;
+            case "beo" -> basicEndOres;
             default -> true;
         };
     }
@@ -626,6 +638,9 @@ public final class SeamlessOresConfig {
         public boolean divineRpg = true;
         public boolean samuraiDynasty = true;
         public boolean armageddon = true;
+        public boolean justEnoughGuns = true;
+        public boolean valoria = true;
+        public boolean basicEndOres = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -725,6 +740,9 @@ public final class SeamlessOresConfig {
         divineRpg = values.divineRpg;
         samuraiDynasty = values.samuraiDynasty;
         armageddon = values.armageddon;
+        justEnoughGuns = values.justEnoughGuns;
+        valoria = values.valoria;
+        basicEndOres = values.basicEndOres;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

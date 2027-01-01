@@ -11,6 +11,18 @@
       "id": "seamlessores:granite_theleadage_lead_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_uranium_ore",
+      "required": false
+    },
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
     "seamlessores:diorite_gold_ore",
@@ -20,6 +32,14 @@
     },
     {
       "id": "seamlessores:diorite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mekanism_uranium_ore",
       "required": false
     },
     "seamlessores:andesite_iron_ore",
@@ -33,6 +53,14 @@
       "id": "seamlessores:andesite_theleadage_lead_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mekanism_uranium_ore",
+      "required": false
+    },
     "seamlessores:tuff_iron_ore",
     "seamlessores:tuff_copper_ore",
     "seamlessores:tuff_gold_ore",
@@ -44,11 +72,27 @@
       "id": "seamlessores:tuff_theleadage_lead_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mekanism_uranium_ore",
+      "required": false
+    },
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
     "seamlessores:dripstone_gold_ore",
     {
       "id": "seamlessores:dripstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -71,6 +115,10 @@
     },
     {
       "id": "seamlessores:minecraft_blackstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mekanism_lead_ore",
       "required": false
     },
     {

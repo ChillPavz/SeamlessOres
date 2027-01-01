@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:outer_end_violite_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_rose_tangled_violite_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_mint_tangled_violite_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_cobalt_tangled_violite_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_slipstone_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_arkan_hazennstuff_end_stone_zenalite_ore",
+      "required": false
+    }
+  ]
+}

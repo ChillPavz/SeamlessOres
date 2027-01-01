@@ -38,6 +38,8 @@
     "*:mineable/*": "any mod's own tools mine it at full speed, as they mine the ore",
     "*:*_ores": "a mod's own grouping of its ores (the skip list, checked first, keeps out placement lists)",
     "forge:*_ore": "a mod's own grouping of its ore items (Ores Above Diamonds' recipes read it)",
+    "c:amethyst_ore": "Ores Above Diamonds on 1.21.11: its recipes read these item tags",
+    "c:black_opal_ore": "as c:amethyst_ore",
     "oresabovediamonds:*_ore": "",
     "scguns:*_ore": "",
     "theurgy:divination_rod_*": "Theurgy's divination rod finds it, as it finds the ore",
@@ -82,6 +84,7 @@
     "the_deep_void:ores": "The Deep Void: its own list of its ores"
   },
   "skip": {
+    "valoria:incorrect_for_*_tool": "names only the tier tags (needs_iron_tool and the like), which the variant joins by itself",
     "fossil:filter_*": "Fossils and Archeology's creative tab filters, listing its own items: not an ore property",
     "cobblemon:habitat_mimics": "the blocks a disguising Pokemon can imitate (building blocks of every kind): not an ore property",
     "iceandfire:*dragon_cave*": "Ice and Fire PLACES blocks from these lists in dragon caves: our variants would appear there",

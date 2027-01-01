@@ -1663,6 +1663,38 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_oreganized_silver_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sulphuric_rock_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_brimstone_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_umbralith_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_beo_end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_beo_end_silver_ore",
+      "required": false
     }
   ]
 }

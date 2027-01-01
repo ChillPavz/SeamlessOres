@@ -155,6 +155,9 @@ public final class SeamlessOresConfig {
     /** Whether Electrodynamics variants generate. Pure restyle. */
     public static boolean electrodynamics = true;
 
+    /** Whether Ores Above Diamonds variants generate. Pure restyle. */
+    public static boolean oresAboveDiamonds = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -192,6 +195,7 @@ public final class SeamlessOresConfig {
             case "gemsandcrystals" -> gemsAndCrystals;
             case "simpleores" -> simpleOres;
             case "electrodynamics" -> electrodynamics;
+            case "oresabovediamonds" -> oresAboveDiamonds;
             default -> true;
         };
     }
@@ -375,6 +379,7 @@ public final class SeamlessOresConfig {
         public boolean gemsAndCrystals = true;
         public boolean simpleOres = true;
         public boolean electrodynamics = true;
+        public boolean oresAboveDiamonds = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -430,6 +435,7 @@ public final class SeamlessOresConfig {
         gemsAndCrystals = values.gemsAndCrystals;
         simpleOres = values.simpleOres;
         electrodynamics = values.electrodynamics;
+        oresAboveDiamonds = values.oresAboveDiamonds;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

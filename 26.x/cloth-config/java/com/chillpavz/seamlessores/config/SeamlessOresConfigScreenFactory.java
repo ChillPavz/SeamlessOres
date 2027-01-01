@@ -100,6 +100,11 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("butchery", "butchery");
         MOD_CATEGORIES.put("darkblades", "darkblades");
         MOD_CATEGORIES.put("treasure2", "treasure2");
+        MOD_CATEGORIES.put("jeg", "justenoughguns");
+        MOD_CATEGORIES.put("electrodynamics", "electrodynamics");
+        MOD_CATEGORIES.put("mekanism", "mekanism");
+        MOD_CATEGORIES.put("rftoolsbase", "rftools_base");
+        MOD_CATEGORIES.put("werewolves", "werewolves");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

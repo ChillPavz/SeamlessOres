@@ -1420,6 +1420,102 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("armageddon_mod", "voiderite_ore"))
             .withStrength(5.0F, 125.0F);
 
+    // --- Just Enough Guns (mod id jeg, GPL-3.0): brimstone in stone and deepslate alike, its basalt and blackstone forms are its own. Forge at 1.20.1, NeoForge at 1.21.1 and 26.3 ---
+    public static final OreType JEG_BRIMSTONE = ore(
+            "jeg_brimstone", "jeg_brimstone", null, "jeg",
+            of("jeg", "brimstone_ore"), null, null,
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(1.5F, 1.5F);
+    public static final OreType JEG_SCRAP = ore(
+            "jeg_scrap", "jeg_scrap", "jeg_scrap_deepslate", "jeg",
+            of("jeg", "scrap_ore"), of("jeg", "deepslate_scrap_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
+    // --- Valoria (mod id valoria, assets CC BY-NC 4.0, its author's yes, 18 Nov 2026): amber, cobalt, ruby and sapphire in stone and deepslate, 0 to 2 XP. Its realm's ores lie in its own stone: no variants. Forge at 1.20.1 ---
+    public static final OreType VAL_AMBER = ore(
+            "valoria_amber", "valoria_amber", null, "valoria",
+            of("valoria", "amber_ore"), of("valoria", "deepslate_amber_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType VAL_COBALT = ore(
+            "valoria_cobalt", "valoria_cobalt", null, "valoria",
+            of("valoria", "cobalt_ore"), of("valoria", "deepslate_cobalt_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType VAL_RUBY = ore(
+            "valoria_ruby", "valoria_ruby", null, "valoria",
+            of("valoria", "ruby_ore"), of("valoria", "deepslate_ruby_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType VAL_SAPPHIRE = ore(
+            "valoria_sapphire", "valoria_sapphire", null, "valoria",
+            of("valoria", "sapphire_ore"), of("valoria", "deepslate_sapphire_ore"), null,
+            UniformInt.of(0, 2), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+
+    // --- Basic End Ores (mod id beo, MIT, cScotPlay): End ores only, all 3.0 hardness and 9.0 resistance (BEOBlocks); emerald and diamond 3 to 7 experience, lapis 2 to 5, coal 0 to 2, the rest none; its End gold has no loot table at 1.20.1, so no variant. Its 1.21 build asks for 1.21 exactly, so not on the 1.21.1 band. The game's ores take our own overlays (owner) ---
+    public static final OreType BEO_COAL = new OreType(
+            "beo_coal", "beo_coal", "coal", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_coal_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_COPPER = new OreType(
+            "beo_copper", "beo_copper", "copper", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_copper_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_DIAMOND = new OreType(
+            "beo_diamond", "beo_diamond", "diamond", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_diamond_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_EMERALD = new OreType(
+            "beo_emerald", "beo_emerald", "emerald", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_emerald_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_IRON = new OreType(
+            "beo_iron", "beo_iron", "iron", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_iron_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_LAPIS = new OreType(
+            "beo_lapis", "beo_lapis", "lapis", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_lapis_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_REDSTONE = new OreType(
+            "beo_redstone", "beo_redstone", "redstone", null, "beo", null, null, null,
+            NONE, null, true, Set.of(), null, of("beo", "end_redstone_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_ALUMINUM = new OreType(
+            "beo_aluminum", "beo_aluminum", "beo_aluminum", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_aluminum_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_LEAD = new OreType(
+            "beo_lead", "beo_lead", "beo_lead", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_lead_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_NICKEL = new OreType(
+            "beo_nickel", "beo_nickel", "beo_nickel", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_nickel_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_OSMIUM = new OreType(
+            "beo_osmium", "beo_osmium", "beo_osmium", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_osmium_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_SILVER = new OreType(
+            "beo_silver", "beo_silver", "beo_silver", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_silver_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_TIN = new OreType(
+            "beo_tin", "beo_tin", "beo_tin", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_tin_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_URANIUM = new OreType(
+            "beo_uranium", "beo_uranium", "beo_uranium", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_uranium_ore"))
+            .withStrength(3.0F, 9.0F);
+    public static final OreType BEO_ZINC = new OreType(
+            "beo_zinc", "beo_zinc", "beo_zinc", null, "beo", null, null, null,
+            NONE, null, false, Set.of(), null, of("beo", "end_zinc_ore"))
+            .withStrength(3.0F, 9.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1490,7 +1586,10 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     DKB_DARK,
                     DRP_ARLEMITE, DRP_REALMITE, DRP_RUPEE, DRP_TORRIDITE, DRP_BLOODGEM,
                     SMD_JADE,
-                    ARM_VOIDERITE);
+                    ARM_VOIDERITE,
+                    JEG_BRIMSTONE, JEG_SCRAP,
+                    VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
+                    BEO_COAL, BEO_COPPER, BEO_DIAMOND, BEO_EMERALD, BEO_IRON, BEO_LAPIS, BEO_REDSTONE, BEO_ALUMINUM, BEO_LEAD, BEO_NICKEL, BEO_OSMIUM, BEO_SILVER, BEO_TIN, BEO_URANIUM, BEO_ZINC);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
@@ -1524,9 +1623,15 @@ public record OreType(String name, String key, String overlay, String deepslateO
         return ADDS_ORE.contains(key);
     }
 
+    /**
+     * Just Enough Guns and Just Enough Guns New share the id "jeg", and only the first has ores: this file is the first's.
+     */
+    private static final String JEG_ORE = "data/jeg/loot_table/blocks/brimstone_ore.json";
+
     /** Whether this ore exists in this game: always for vanilla's, only with its mod for a modded one. */
     public boolean isLoaded() {
-        return requiredModId == null || Services.PLATFORM.isModLoaded(requiredModId);
+        return requiredModId == null || Services.PLATFORM.isModLoaded(requiredModId)
+                && (!"jeg".equals(requiredModId) || Services.PLATFORM.modHasFile("jeg", JEG_ORE));
     }
 
     /** Every block that IS this ore before a stone swallows it: stone form, deepslate form, Nether form. */

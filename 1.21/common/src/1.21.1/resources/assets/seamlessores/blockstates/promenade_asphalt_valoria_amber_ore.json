@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/promenade_asphalt_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/promenade_asphalt_valoria_amber_ore_alt1"
+      }
+    ]
+  }
+}

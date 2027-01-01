@@ -48,6 +48,28 @@ Dense Ores by NewJumperr, AGPL-3.0 (art, as its Modrinth page):
   assets/seamlessores/textures/block/denseores_nether_quartz_overlay.png
   assets/seamlessores/textures/block/denseores_redstone_overlay.png
 
+Electrodynamics by Sebastian Siljuholtet Johansen (aurilisdev), skip999, Aurilisdev licence, used with credit to Sebastian Siljuholtet Johansen and a link to its official download page: https://www.curseforge.com/minecraft/mc-mods/electrodynamics
+  https://www.curseforge.com/minecraft/mc-mods/electrodynamics
+  https://modrinth.com/mod/electrodynamics
+  assets/seamlessores/textures/block/electrodynamics_aluminum_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_chromium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_fluorite_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_lead_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_lithium_deepslate_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_lithium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_molybdenum_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_monazite_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_niter_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_salt_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_silver_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_sulfur_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_sylvite_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_thorium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_tin_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_titanium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_uranium_overlay.png
+  assets/seamlessores/textures/block/electrodynamics_vanadium_overlay.png
+
 Energized Power by JDDev0, MIT:
   assets/seamlessores/textures/block/energized_tin_overlay.png
 
@@ -63,6 +85,17 @@ Ice and Fire by Alexthe666, the Community Edition by IAFEnvoy, LGPL-3.0:
   assets/seamlessores/textures/block/iceandfire_deepslate_silver_overlay.png
   assets/seamlessores/textures/block/iceandfire_sapphire_overlay.png
   assets/seamlessores/textures/block/iceandfire_silver_overlay.png
+
+Just Enough Guns by MigaMi, GPL-3.0:
+  assets/seamlessores/textures/block/jeg_brimstone_overlay.png
+  assets/seamlessores/textures/block/jeg_scrap_deepslate_overlay.png
+  assets/seamlessores/textures/block/jeg_scrap_overlay.png
+
+Mekanism by Aidan C. Brady, MIT: https://modrinth.com/mod/mekanism
+  assets/seamlessores/textures/block/mek_fluorite_overlay.png
+  assets/seamlessores/textures/block/mek_lead_overlay.png
+  assets/seamlessores/textures/block/mek_tin_overlay.png
+  assets/seamlessores/textures/block/mek_uranium_overlay.png
 
 Mystical Agriculture by BlakeBr0, MIT:
   assets/seamlessores/textures/block/inferium_overlay.png
@@ -122,6 +155,9 @@ Railcraft Reborn by Sm0keySa1m0n, Edivad99, Railcraft Reborn License:
   assets/seamlessores/textures/block/railcraft_sulfur_overlay.png
   assets/seamlessores/textures/block/railcraft_tin_overlay.png
   assets/seamlessores/textures/block/railcraft_zinc_overlay.png
+
+RFTools Base by McJty, MIT:
+  assets/seamlessores/textures/block/dimensional_shard_overlay.png
 
 Silent Gear by SilentChaos512, MIT:
   assets/seamlessores/textures/block/bort_overlay.png
@@ -188,3 +224,7 @@ Treasure2 by gottsch, OSL-3.0:
   assets/seamlessores/textures/block/treasure2_ruby_overlay.png
   assets/seamlessores/textures/block/treasure2_sapphire_overlay.png
   assets/seamlessores/textures/block/treasure2_topaz_overlay.png
+
+Werewolves: Become a Beast by Cheaterpaul, Maxanier, RebelT, LGPL-3.0:
+  assets/seamlessores/textures/block/werewolves_silver_deepslate_overlay.png
+  assets/seamlessores/textures/block/werewolves_silver_overlay.png

@@ -519,6 +519,36 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean treasure2 = true;
 
+    // --- Just Enough Guns ----------------------------------------------------------------------------
+
+    @ConfigEntry.Category("justenoughguns")
+    @ConfigEntry.Gui.Tooltip
+    public boolean justEnoughGuns = true;
+
+    // --- Electrodynamics -----------------------------------------------------------------------------
+
+    @ConfigEntry.Category("electrodynamics")
+    @ConfigEntry.Gui.Tooltip
+    public boolean electrodynamics = true;
+
+    // --- Mekanism ------------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("mekanism")
+    @ConfigEntry.Gui.Tooltip
+    public boolean mekanism = true;
+
+    // --- RFTools Base --------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("rftools_base")
+    @ConfigEntry.Gui.Tooltip
+    public boolean rftoolsBase = true;
+
+    // --- Werewolves: Become a Beast ------------------------------------------------------------------
+
+    @ConfigEntry.Category("werewolves")
+    @ConfigEntry.Gui.Tooltip
+    public boolean werewolves = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -644,6 +674,11 @@ public class SeamlessOresConfigData implements ConfigData {
         values.butchery = butchery;
         values.darkBlades = darkBlades;
         values.treasure2 = treasure2;
+        values.justEnoughGuns = justEnoughGuns;
+        values.electrodynamics = electrodynamics;
+        values.mekanism = mekanism;
+        values.rftoolsBase = rftoolsBase;
+        values.werewolves = werewolves;
 
         SeamlessOresConfig.apply(values);
     }

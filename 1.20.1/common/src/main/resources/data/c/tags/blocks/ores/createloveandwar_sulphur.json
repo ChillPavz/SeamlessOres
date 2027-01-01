@@ -41,6 +41,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createloveandwar_sulphur_ore",
       "required": false
     },

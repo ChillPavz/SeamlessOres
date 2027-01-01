@@ -9,11 +9,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_densemekanism_dense_uranium_ore",
       "required": false
     },
     {
       "id": "seamlessores:diorite_techreborn_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -25,6 +41,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_densemekanism_dense_uranium_ore",
       "required": false
     },
@@ -33,11 +57,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_densemekanism_dense_uranium_ore",
       "required": false
     },
     {
       "id": "seamlessores:dripstone_techreborn_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_uranium_ore",
       "required": false
     },
     {
@@ -61,11 +101,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_techreborn_uranium_ore",
       "required": false
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_techreborn_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
       "required": false
     }
   ]

@@ -108,7 +108,8 @@ MOD_JARS = {"create_new_age": CREATE_NEW_AGE_JAR,
             "theleadage": pick("theleadage", "1.21.11", "neoforge"),
             "gemsandcrystals": jar("gemsandcrystals-1.6.0-neoforge+1.21.11-hotfix.1.jar"),
             "simpleores": pick("simpleores", "1.21.11", "neoforge"),
-            "electrodynamics": pick("electrodynamics", "1.21.11", "neoforge")}
+            "electrodynamics": pick("electrodynamics", "1.21.11", "neoforge"),
+            "oresabovediamonds": pick("oresabovediamonds", "1.21.11", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -245,6 +246,8 @@ MODS = {
                        "link": "https://www.curseforge.com/minecraft/mc-mods/electrodynamics",
                        "notice_links": ("https://www.curseforge.com/minecraft/mc-mods/electrodynamics",
                                         "https://modrinth.com/mod/electrodynamics")},
+    "oresabovediamonds": {"display": "Ores Above Diamonds", "category": "ores_above_diamonds",
+                       "licence": "MIT", "author": "Squidsword"},
 }
 
 ORE_DEFS = [
@@ -679,6 +682,23 @@ ORE_DEFS = [
     {"name": "electrodynamics_vanadium", "overlay": "electrodynamics_vanadium", "source": "orevanadium", "base": "stone",
      "mod": "electrodynamics",
      "tiers": {"stone": "orevanadium", "deepslate": "deepslateorevanadium"}},
+    # --- Ores Above Diamonds (mod id oresabovediamonds, MIT). Forge at 1.20.1: 3.0 (4.5 deep), 3.0; amethyst 10 to 30 XP, black opal 25 to 75 ---
+    {"name": "amethyst", "overlay": "amethyst", "source": "amethyst_ore", "base": "stone",
+     "mod": "oresabovediamonds",
+     "tiers": {"stone": "amethyst_ore", "deepslate": "deepslate_amethyst_ore"}},
+    {"name": "nether_amethyst", "key": "nether_amethyst", "overlay": "amethyst", "source": "nether_amethyst_ore", "base": "netherrack",
+     "mod": "oresabovediamonds",
+     "tiers": {"nether": "nether_amethyst_ore"}},
+    {"name": "black_opal", "overlay": "black_opal", "source": "black_opal_ore", "base": "stone",
+     "mod": "oresabovediamonds",
+     "tiers": {"stone": "black_opal_ore", "deepslate": "deepslate_black_opal_ore"}},
+    {"name": "nether_black_opal", "overlay": "nether_black_opal", "source": "nether_black_opal_ore", "base": "netherrack",
+     "mod": "oresabovediamonds",
+     "tiers": {"nether": "nether_black_opal_ore"}},
+    {"name": "end_amethyst", "key": "end_amethyst", "overlay": "amethyst", "source": "end_amethyst_ore", "base": "end_stone",
+     "mod": "oresabovediamonds", "tiers": {"end": "end_amethyst_ore"}},
+    {"name": "end_black_opal", "key": "end_black_opal", "overlay": "black_opal", "source": "end_black_opal_ore", "base": "end_stone",
+     "mod": "oresabovediamonds", "tiers": {"end": "end_black_opal_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -766,6 +786,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "gemsandcrystals": ('fabric', 'neoforge'),
     "simpleores": ('fabric', 'neoforge'),
     "electrodynamics": ('neoforge',),
+    "oresabovediamonds": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -944,6 +965,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.ores_above_diamonds": "Ores Above Diamonds",
         f"text.autoconfig.{MOD_ID}.category.electrodynamics": "Electrodynamics",
         f"text.autoconfig.{MOD_ID}.category.simpleores": "SimpleOres",
         f"text.autoconfig.{MOD_ID}.category.gemsandcrystals": "Gems and Crystals",
@@ -968,6 +990,9 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.silent_gear": "Silent Gear",
         f"text.autoconfig.{MOD_ID}.category.create_new_age": "Create: New Age",
 
+        f"text.autoconfig.{MOD_ID}.option.oresAboveDiamonds": "Ores Above Diamonds: variants",
+        f"text.autoconfig.{MOD_ID}.option.oresAboveDiamonds.@Tooltip":
+            "Generate host-matched amethyst and black opal ore. Does nothing unless the mod is installed.",
         f"text.autoconfig.{MOD_ID}.option.electrodynamics": "Electrodynamics: variants",
         f"text.autoconfig.{MOD_ID}.option.electrodynamics.@Tooltip":
             "Generate host-matched Electrodynamics ore. Does nothing unless the mod is installed.",

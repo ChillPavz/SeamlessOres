@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_overworldnetheriteoremodfabric_netherite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_overworldnetheriteoremodfabric_netherite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_overworldnetheriteoremodfabric_netherite_ore",
+      "required": false
+    }
+  ]
+}

@@ -145,6 +145,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_embers_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_embers_silver_ore",
       "required": false
     },

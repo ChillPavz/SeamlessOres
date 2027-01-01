@@ -177,6 +177,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_malum_brilliant_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_malum_soulstone_ore",
       "required": false
     },

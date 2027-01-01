@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -157,6 +161,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_densemekanism_dense_fluorite_ore",
       "required": false
     },
@@ -174,6 +182,10 @@
     },
     {
       "id": "seamlessores:dripstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_fluorite_ore",
       "required": false
     },
     {

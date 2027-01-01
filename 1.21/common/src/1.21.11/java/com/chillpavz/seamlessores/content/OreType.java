@@ -672,6 +672,32 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(6.0F, 4.5F, 7.5F, 6.0F);
 
+    // --- Ores Above Diamonds (mod id oresabovediamonds, MIT). Forge at 1.20.1: 3.0 (4.5 deep), 3.0; amethyst 10 to 30 XP, black opal 25 to 75 ---
+    private static OreType endForm(String key, String overlay, String modId, String oreId, IntProvider xp) {
+        return new OreType(key, key, overlay, null, modId, null, null, null, xp, null, false, Set.of(), null,
+                of(modId, oreId));
+    }
+
+    public static final OreType OAD_AMETHYST = ore(
+            "amethyst", "amethyst", null, "oresabovediamonds",
+            of("oresabovediamonds", "amethyst_ore"), of("oresabovediamonds", "deepslate_amethyst_ore"), null,
+            UniformInt.of(10, 30), null, false, Set.of());
+    public static final OreType OAD_NETHER_AMETHYST = ore(
+            "nether_amethyst", "amethyst", null, "oresabovediamonds",
+            null, null, of("oresabovediamonds", "nether_amethyst_ore"),
+            UniformInt.of(10, 30), null, false, Set.of())
+            .withKey("nether_amethyst");
+    public static final OreType OAD_BLACK_OPAL = ore(
+            "black_opal", "black_opal", null, "oresabovediamonds",
+            of("oresabovediamonds", "black_opal_ore"), of("oresabovediamonds", "deepslate_black_opal_ore"), null,
+            UniformInt.of(25, 75), null, false, Set.of());
+    public static final OreType OAD_NETHER_BLACK_OPAL = ore(
+            "nether_black_opal", "nether_black_opal", null, "oresabovediamonds",
+            null, null, of("oresabovediamonds", "nether_black_opal_ore"),
+            UniformInt.of(25, 75), null, false, Set.of());
+    public static final OreType OAD_END_AMETHYST = endForm("end_amethyst", "amethyst", "oresabovediamonds", "end_amethyst_ore", UniformInt.of(10, 30));
+    public static final OreType OAD_END_BLACK_OPAL = endForm("end_black_opal", "black_opal", "oresabovediamonds", "end_black_opal_ore", UniformInt.of(25, 75));
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -699,7 +725,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     TLA_LEAD,
                     GAC_AMETHYST, GAC_QUARTZ, GAC_RUBY, GAC_SAPPHIRE, GAC_TOPAZ,
                     SMO_TIN, SMO_MYTHRIL, SMO_ADAMANTIUM, SMO_ONYX,
-                    EDY_ALUMINUM, EDY_CHROMIUM, EDY_FLUORITE, EDY_LEAD, EDY_LITHIUM, EDY_MOLYBDENUM, EDY_MONAZITE, EDY_NITER, EDY_SALT, EDY_SILVER, EDY_SULFUR, EDY_SYLVITE, EDY_THORIUM, EDY_TIN, EDY_TITANIUM, EDY_URANIUM, EDY_VANADIUM);
+                    EDY_ALUMINUM, EDY_CHROMIUM, EDY_FLUORITE, EDY_LEAD, EDY_LITHIUM, EDY_MOLYBDENUM, EDY_MONAZITE, EDY_NITER, EDY_SALT, EDY_SILVER, EDY_SULFUR, EDY_SYLVITE, EDY_THORIUM, EDY_TIN, EDY_TITANIUM, EDY_URANIUM, EDY_VANADIUM,
+                    OAD_AMETHYST, OAD_NETHER_AMETHYST, OAD_BLACK_OPAL, OAD_NETHER_BLACK_OPAL, OAD_END_AMETHYST, OAD_END_BLACK_OPAL);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

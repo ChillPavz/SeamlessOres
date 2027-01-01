@@ -263,7 +263,7 @@ class Hosts(dict):
 # The models a look writes, by suffix: what look_models names them.
 MODEL_SUFFIXES = {"single": ("",), "column": ("",), "bottom_top": ("",), "turned": ("",), "mirrored": ("", "_mirrored"),
                   "mirrored_turned": ("", "_mirrored"), "textures4": ("", "_0", "_1", "_2", "_3"),
-                  "moss_mirrored": ("", "_mirrored"), "moss_mirrored_turned": ("", "_mirrored"), "turned4": ("",)}
+                  "moss_mirrored": ("", "_mirrored"), "moss_mirrored_turned": ("", "_mirrored"), "moss_single": ("",), "turned4": ("",)}
 
 
 def suffixes_of(cfg):

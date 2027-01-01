@@ -18,6 +18,15 @@ public interface IPlatformHelper {
     boolean isModLoaded(String modId);
 
     /**
+     * Whether the loaded mod with this id ships this file: what tells two mods of one id apart.
+     *
+     * @param modId A mod that is loaded.
+     * @param path The file inside its jar, with forward slashes.
+     * @return True if the file is there, false if it is not or the mod is not loaded.
+     */
+    boolean modHasFile(String modId, String path);
+
+    /**
      * Check if the game is currently in a development environment.
      *
      * @return True if in a development environment, false otherwise.

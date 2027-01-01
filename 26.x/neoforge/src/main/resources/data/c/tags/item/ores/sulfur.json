@@ -5,11 +5,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_railcraft_sulfur_ore",
       "required": false
     },
     {
+      "id": "seamlessores:tuff_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_electrodynamics_sulfur_ore",
       "required": false
     },
     {
