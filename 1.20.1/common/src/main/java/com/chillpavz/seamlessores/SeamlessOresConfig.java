@@ -412,6 +412,9 @@ public final class SeamlessOresConfig {
     /** Whether Deep Resonance variants generate. Pure restyle. */
     public static boolean deepresonance = true;
 
+    /** Whether Feywild variants generate. Pure restyle. */
+    public static boolean feywild = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -520,6 +523,7 @@ public final class SeamlessOresConfig {
             case "witcher_rpg" -> witcherRpg;
             case "mna" -> mna;
             case "deepresonance" -> deepresonance;
+            case "feywild" -> feywild;
             default -> true;
         };
     }
@@ -782,6 +786,7 @@ public final class SeamlessOresConfig {
         public boolean witcherRpg = true;
         public boolean mna = true;
         public boolean deepresonance = true;
+        public boolean feywild = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -912,6 +917,7 @@ public final class SeamlessOresConfig {
         witcherRpg = values.witcherRpg;
         mna = values.mna;
         deepresonance = values.deepresonance;
+        feywild = values.feywild;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

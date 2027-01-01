@@ -241,7 +241,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "soulsweapons": pick("soulsweapons", "1.20.1", "forge"),
             "witcher_rpg": pick("witcher_rpg", "1.20.1", "forge"),
             "mna": pick("mna", "1.20.1", "forge"),
-            "deepresonance": pick("deepresonance", "1.20.1", "forge")}
+            "deepresonance": pick("deepresonance", "1.20.1", "forge"),
+            "feywild": pick("feywild", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -676,6 +677,9 @@ MODS = {
     "deepresonance": {"display": "Deep Resonance", "category": "deepresonance",
                        "licence": "MIT", "author": "McJty",
                        "link": "https://modrinth.com/mod/deep-resonance"},
+    "feywild": {"display": "Feywild", "category": "feywild",
+                       "licence": "MIT", "author": "saphienyako, noeppi_noeppi, MelanX",
+                       "link": "https://modrinth.com/mod/feywild"},
 }
 
 ORE_DEFS = [
@@ -2051,6 +2055,10 @@ ORE_DEFS = [
     {"name": "deepresonance_nether_resonating", "overlay": "deepresonance_nether_resonating", "source": "resonating_ore_nether", "base": "netherrack",
      "mod": "deepresonance",
      "tiers": {"nether": "resonating_ore_nether"}},
+    # --- Feywild (mod id feywild, MIT): fey gem, strength 4, 10 in both ---
+    {"name": "feywild_fey_gem", "overlay": "feywild_fey_gem", "source": "fey_gem_ore", "base": "stone",
+     "mod": "feywild",
+     "tiers": {"stone": "fey_gem_ore", "deepslate": "fey_gem_ore_deep_slate"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2262,6 +2270,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "witcher_rpg": ('fabric', 'forge'),
     "mna": ('forge',),
     "deepresonance": ('forge',),
+    "feywild": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2405,6 +2414,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.feywild": "Feywild",
         f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
         f"text.autoconfig.{MOD_ID}.category.mna": "Mana and Artifice",
         f"text.autoconfig.{MOD_ID}.category.witcher_rpg": "Witcher (RPG Series Plus)",
@@ -2497,6 +2507,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.feywild": "Feywild: variants",
+        f"text.autoconfig.{MOD_ID}.option.feywild.@Tooltip":
+            "Generate host-matched fey gem ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.deepresonance": "Deep Resonance: variants",
         f"text.autoconfig.{MOD_ID}.option.deepresonance.@Tooltip":

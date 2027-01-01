@@ -906,6 +906,13 @@
     "expores:deepslate_experience_ore"
    ]
   },
+  "feywild_fey_gem": {
+   "mod": "feywild",
+   "forms": [
+    "feywild:fey_gem_ore",
+    "feywild:fey_gem_ore_deep_slate"
+   ]
+  },
   "fire_stone": {
    "mod": "cobblemon",
    "forms": [
@@ -10834,6 +10841,12 @@
     ],
     "rate": 30.47
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.11
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -12506,6 +12519,12 @@
      "1.20.1 fabric"
     ],
     "rate": 30.47
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.42
    },
    "fire_stone": {
     "where": [
@@ -14180,6 +14199,12 @@
     ],
     "rate": 40.48
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.48
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -15852,6 +15877,12 @@
      "1.20.1 fabric"
     ],
     "rate": 26.41
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.97
    },
    "fire_stone": {
     "where": [
@@ -18072,6 +18103,12 @@
     ],
     "rate": 25.56
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.28
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -19978,6 +20015,12 @@
     ],
     "rate": 28.81
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.05
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -21532,6 +21575,12 @@
     ],
     "rate": 1.87
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.82
+   },
    "fire_stone": {
     "where": [
      "1.20.1 forge"
@@ -22787,6 +22836,12 @@
      "1.20.1 forge"
     ],
     "rate": 113.94
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 110.99
    },
    "fire_stone": {
     "where": [
@@ -24067,6 +24122,12 @@
      "1.20.1 forge"
     ],
     "rate": 7.47
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.28
    },
    "fire_stone": {
     "where": [
@@ -25353,6 +25414,12 @@
      "1.20.1 forge"
     ],
     "rate": 74.91
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.04
    },
    "fire_stone": {
     "where": [
@@ -30280,6 +30347,12 @@
     ],
     "rate": 143.4
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 293.83
+   },
    "fire_stone": {
     "where": [
      "1.20.1 forge"
@@ -31408,6 +31481,12 @@
      "1.20.1 fabric"
     ],
     "rate": 10.94
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.39
    },
    "fire_stone": {
     "where": [
@@ -33088,6 +33167,12 @@
     ],
     "rate": 10.94
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.39
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -34766,6 +34851,12 @@
      "1.20.1 fabric"
     ],
     "rate": 10.94
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.39
    },
    "fire_stone": {
     "where": [
@@ -38149,6 +38240,12 @@
     ],
     "rate": 1.71
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.81
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -39809,6 +39906,12 @@
      "1.20.1 fabric"
     ],
     "rate": 17.85
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.65
    },
    "fire_stone": {
     "where": [
@@ -41482,6 +41585,12 @@
      "1.20.1 fabric"
     ],
     "rate": 11.32
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.1
    },
    "fire_stone": {
     "where": [
@@ -43277,6 +43386,12 @@
      "1.20.1 fabric"
     ],
     "rate": 9.26
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.03
    },
    "fire_stone": {
     "where": [
@@ -53646,6 +53761,12 @@
     ],
     "rate": 0.36
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.11
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -57309,6 +57430,12 @@
     ],
     "rate": 15.56
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.38
+   },
    "fire_stone": {
     "where": [
      "1.20.1 forge"
@@ -58667,6 +58794,12 @@
     ],
     "rate": 15.56
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.38
+   },
    "fire_stone": {
     "where": [
      "1.20.1 forge"
@@ -60024,6 +60157,12 @@
      "1.20.1 forge"
     ],
     "rate": 15.56
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.38
    },
    "fire_stone": {
     "where": [
@@ -61776,6 +61915,12 @@
     ],
     "rate": 34.89
    },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.58
+   },
    "fire_stone": {
     "where": [
      "1.20.1 fabric",
@@ -63411,6 +63556,12 @@
      "1.20.1 fabric"
     ],
     "rate": 5.37
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.78
    },
    "fire_stone": {
     "where": [
@@ -66066,6 +66217,12 @@
      "1.20.1 fabric"
     ],
     "rate": 43.77
+   },
+   "feywild_fey_gem": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.46
    },
    "fire_stone": {
     "where": [

@@ -1788,6 +1788,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 5.0F);
 
+    // --- Feywild (mod id feywild, MIT): fey gem, strength 4, 10 in both ---
+    public static final OreType FEY_GEM = ore(
+            "feywild_fey_gem", "feywild_fey_gem", null, "feywild",
+            of("feywild", "fey_gem_ore"), of("feywild", "fey_gem_ore_deep_slate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 10.0F, 3.0F, 10.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1872,7 +1879,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     LMO_ENDERITIUM,
                     WIT_DARK_IRON, WIT_N_DARK_IRON, WIT_SILVER,
                     MNA_VINTEUM,
-                    DRS_RESONATING, DRS_N_RESONATING);
+                    DRS_RESONATING, DRS_N_RESONATING,
+                    FEY_GEM);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
