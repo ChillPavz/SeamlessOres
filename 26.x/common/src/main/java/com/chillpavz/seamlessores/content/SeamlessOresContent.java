@@ -261,6 +261,11 @@ public final class SeamlessOresContent {
             properties.lightLevel(state -> light);
         }
 
+        // Some ores act on random ticks (SourceBehaviour), which a block has to ask for.
+        if (SourceBehaviour.has(variant.ore(), SourceBehaviour.Hook.RANDOM_TICKS)) {
+            properties.randomTicks();
+        }
+
         // A modded redstone-like ore copies the iron ore's properties, which know no light: give it redstone ore's 9 while
         // lit, as its own mod does. EvilCraft's dark ore only sparkles.
         if (variant.ore().redstoneLike() && variant.ore().requiredModId() != null && !"evilcraft".equals(variant.ore().requiredModId())) {
@@ -272,6 +277,7 @@ public final class SeamlessOresContent {
         }
         final IntProvider xp = variant.ore().xpFor(variant.host());
         return SourceBehaviour.has(variant.ore(), SourceBehaviour.Hook.HARVESTED)
+                || SourceBehaviour.has(variant.ore(), SourceBehaviour.Hook.AFTER_BREAK)
                 ? Worldgen.era().harvestedOre(variant, xp, properties)
                 : new HostedOreBlock(variant, xp, properties);
     }

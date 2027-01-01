@@ -38,4 +38,18 @@ public class HarvestedOreBlock extends HostedOreBlock {
             behaviour.failed(e);
         }
     }
+
+    /** This block's own experience first, then what the source lets out, without paying experience twice. */
+    @Override
+    protected void spawnAfterBreak(BlockState state, ServerLevel level, BlockPos pos, ItemStack tool, boolean dropExperience) {
+        super.spawnAfterBreak(state, level, pos, tool, dropExperience);
+        final Block source = behaviour.source(Hook.AFTER_BREAK);
+        if (source != null) {
+            try {
+                source.defaultBlockState().spawnAfterBreak(level, pos, tool, false);
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+    }
 }

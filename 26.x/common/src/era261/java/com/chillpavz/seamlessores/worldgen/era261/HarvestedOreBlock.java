@@ -4,6 +4,7 @@ import com.chillpavz.seamlessores.content.HostedOreBlock;
 import com.chillpavz.seamlessores.content.OreVariant;
 import com.chillpavz.seamlessores.content.SourceBehaviour.Hook;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -36,6 +37,20 @@ public class HarvestedOreBlock extends HostedOreBlock {
         } catch (RuntimeException | LinkageError e) {
             // The drops may be out already, so they are not dropped again here.
             behaviour.failed(e);
+        }
+    }
+
+    /** This block's own experience first, then what the source lets out, without paying experience twice. */
+    @Override
+    protected void spawnAfterBreak(BlockState state, ServerLevel level, BlockPos pos, ItemStack tool, boolean dropExperience) {
+        super.spawnAfterBreak(state, level, pos, tool, dropExperience);
+        final Block source = behaviour.source(Hook.AFTER_BREAK);
+        if (source != null) {
+            try {
+                source.defaultBlockState().spawnAfterBreak(level, pos, tool, false);
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
         }
     }
 }

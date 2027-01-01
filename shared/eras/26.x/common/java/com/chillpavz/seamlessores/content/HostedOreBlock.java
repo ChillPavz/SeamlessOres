@@ -2,14 +2,21 @@ package com.chillpavz.seamlessores.content;
 
 import com.chillpavz.seamlessores.content.SourceBehaviour.Hook;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.valueproviders.IntProvider;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.storage.loot.LootParams;
+
+import java.util.List;
 
 /**
  * An ore in a host stone. Sounds like the stone rather than like the ore it stands in for, as vanilla's
@@ -69,5 +76,64 @@ public class HostedOreBlock extends DropExperienceBlock {
             }
         }
         super.animateTick(state, level, pos, random);
+    }
+
+    @Override
+    public void destroy(LevelAccessor level, BlockPos pos, BlockState state) {
+        final Block source = behaviour.source(Hook.SHATTERED);
+        if (source != null) {
+            try {
+                source.destroy(level, pos, state);
+                return;
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+        super.destroy(level, pos, state);
+    }
+
+    /** With the source's own state: what it does may depend on which block it is asked about. */
+    @Override
+    protected void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+        final Block source = behaviour.source(Hook.RANDOM_TICKS);
+        if (source != null) {
+            try {
+                source.defaultBlockState().randomTick(level, pos, random);
+                return;
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+        super.randomTick(state, level, pos, random);
+    }
+
+    /** What the source does underfoot, on top of what any block does. */
+    @Override
+    public void stepOn(Level level, BlockPos pos, BlockState state, Entity entity) {
+        final Block source = behaviour.source(Hook.STEPPED);
+        if (source != null) {
+            try {
+                source.stepOn(level, pos, state, entity);
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+        super.stepOn(level, pos, state, entity);
+    }
+
+    /** The source's own drops, where they come from its code. */
+    @Override
+    protected List<ItemStack> getDrops(BlockState state, LootParams.Builder params) {
+        final Block source = behaviour.source(Hook.DROPS);
+        if (source != null) {
+            try {
+                // With Silk Touch the source hands out itself: here that is this block.
+                return source.defaultBlockState().getDrops(params).stream()
+                        .map(stack -> stack.is(source.asItem()) ? new ItemStack(this, stack.getCount()) : stack).toList();
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
+        }
+        return super.getDrops(state, params);
     }
 }

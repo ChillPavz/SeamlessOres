@@ -2012,13 +2012,18 @@ def generate_data():
                         with source_jar.open(loot_path) as handle:
                             table = json.load(handle)
                     except KeyError:
-                        raise SystemExit(f"  !! {os.path.basename(jar_path)} has no {loot_path} (needed by {name})")
+                        if ore.get("own_loot") != "none":
+                            raise SystemExit(f"  !! {os.path.basename(jar_path)} has no {loot_path} (needed by {name})")
+                        # Its block pays everything from code, and the variant hands it that call
+                        # (SourceBehaviour: DROPS or HARVESTED).
+                        table = {"type": "minecraft:block", "pools": []}
                 # The source ore's own smelting and blasting recipes, taking the variant: written beside
                 # its loot table, under the same conditions, so it exists exactly where the variant does.
                 recipes = parity.cooking_copies(jar_path, source_id, our_id, name, item_strings=True)
-                silk_touch_to(table, source_id, our_id, name, CURRENT_PROFILE)
-                # Non-Silk-Touch drops run the source ore's own table, so pack edits to it carry over.
-                table = defer_to_source(table, source_id, our_id, "value")
+                if table["pools"]:
+                    silk_touch_to(table, source_id, our_id, name, CURRENT_PROFILE)
+                    # Non-Silk-Touch drops run the source ore's own table, so pack edits to it carry over.
+                    table = defer_to_source(table, source_id, our_id, "value")
                 table["random_sequence"] = f"{MOD_ID}:blocks/{name}"
                 in_profile_format(table, recipes, name, jar_path)
 

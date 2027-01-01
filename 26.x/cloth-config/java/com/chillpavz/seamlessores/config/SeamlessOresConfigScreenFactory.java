@@ -4,7 +4,6 @@ import com.chillpavz.seamlessores.Constants;
 import com.chillpavz.seamlessores.content.HostStone;
 import com.chillpavz.seamlessores.content.OreType;
 import com.chillpavz.seamlessores.content.SeamlessOresContent;
-import com.chillpavz.seamlessores.platform.Services;
 import me.shedaniel.autoconfig.AutoConfigClient;
 import me.shedaniel.autoconfig.gui.ConfigScreenProvider;
 import me.shedaniel.clothconfig2.api.ConfigBuilder;
@@ -154,19 +153,16 @@ public final class SeamlessOresConfigScreenFactory {
      */
     private static void hideCategoriesOfAbsentMods(ConfigBuilder builder) {
         for (OreType ore : OreType.ALL) {
-            final String modId = ore.requiredModId();
-            if (modId == null) {
-                continue;                       // vanilla ore, no category of its own
-            }
-            final String category = MOD_CATEGORIES.get(modId);
-            if (category == null) {
+            if (ore.requiredModId() != null && !MOD_CATEGORIES.containsKey(ore.requiredModId())) {
                 Constants.LOG.warn("No config category mapped for mod '{}' - its options will always"
-                        + " be shown. Add it to SeamlessOresConfigScreenFactory.MOD_CATEGORIES.", modId);
-                continue;
-            }
-            if (!Services.PLATFORM.isModLoaded(modId)) {
-                builder.removeCategoryIfExists(Component.translatable(CATEGORY_PREFIX + category));
+                        + " be shown. Add it to SeamlessOresConfigScreenFactory.MOD_CATEGORIES.", ore.requiredModId());
             }
         }
+        // Shown only with an ore that exists in this game: its mod installed, and the ore shipped in this build.
+        MOD_CATEGORIES.forEach((modId, category) -> {
+            if (OreType.ALL.stream().noneMatch(ore -> modId.equals(ore.requiredModId()) && ore.isLoaded())) {
+                builder.removeCategoryIfExists(Component.translatable(CATEGORY_PREFIX + category));
+            }
+        });
     }
 }

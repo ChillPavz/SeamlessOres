@@ -11,6 +11,7 @@ Nothing here may name a band, a Minecraft version or a jar. What changes between
 parameter (the model's render_type, which the game derives itself from 26.1 on).
 """
 
+import concurrent.futures
 import functools
 import json
 import os
@@ -124,6 +125,17 @@ def write_json(path, data):
 # before writing and drop_old() after: what was not written again is gone, and what was is never deleted and made
 # anew. Deleting first took most of a run, and now and then failed on a file Windows still held.
 _OLD = {}
+# What those files held when clear() saw them. Opening them one after another, to see which ones change, took minutes on
+# a cold disk; read side by side it takes seconds.
+_HELD = {}
+
+
+def _read(path):
+    try:
+        with open(path, "rb") as handle:
+            return handle.read()
+    except OSError:
+        return None     # write_text looks for itself
 
 
 def _name(path):
@@ -132,10 +144,15 @@ def _name(path):
 
 def clear(tree):
     """Every file under `tree` goes at drop_old(), unless this run writes it."""
+    found = {}
     for folder, _dirs, files in os.walk(tree):
         for name in files:
             path = os.path.join(folder, name)
-            _OLD[_name(path)] = path
+            found[_name(path)] = path
+    _OLD.update(found)
+    texts = [name for name in found if name.endswith((".json", ".mcmeta"))]
+    with concurrent.futures.ThreadPoolExecutor(16) as pool:
+        _HELD.update(zip(texts, pool.map(_read, (found[name] for name in texts))))
 
 
 def drop_old(under=None):
@@ -165,13 +182,12 @@ def write_text(path, text):
     holds them is left alone, so generators of several bands may run side by side: what they share
     (OreGeology.java) is only ever read."""
     data = text.encode("utf-8")
-    _OLD.pop(_name(path), None)
-    try:
-        with open(path, "rb") as handle:
-            if handle.read() == data:
-                return
-    except FileNotFoundError:
-        pass
+    name = _name(path)
+    _OLD.pop(name, None)
+    # Taken out, so a second write of the same file reads the disk again.
+    held = _HELD.pop(name, None)
+    if (_read(path) if held is None else held) == data:
+        return
     with open(path, "wb") as handle:
         handle.write(data)
 
@@ -217,7 +233,12 @@ MOD_PREFIXES = ("end_", "beo_", "bno_", "silents_", "techreborn_", "energized_",
                 "gemsandcrystals_", "stellaris_", "clutter_", "simpleores_", "the_deep_void_",
                 "buddycards_", "butchery_", "createloveandwar_", "createnuclear_", "darkblades_", "divinerpg_",
                 "enlightend_", "fossil_", "samurai_dynasty_", "survival_instinct_", "terramity_", "boh_", "valoria_",
-                "armageddon_", "overworld_netherite_ore_", "overworldnetheriteoremodfabric_")
+                "armageddon_", "overworld_netherite_ore_", "overworldnetheriteoremodfabric_",
+                # the January 2027 batch
+                "hbm_", "irons_spellbooks_", "deepresonance_", "soulsweapons_", "feywild_", "allomancy_", "forestry_",
+                "evolvedmekanism_", "pixelmon_", "mna_", "sgjourney_", "dungeons_and_combat_", "witcher_rpg_", "psg_",
+                "crystals_overhauled_", "aoa3_", "nuclearcraft_", "bluepower_", "spectrum_", "salt_", "growthcraft_",
+                "roundabout_", "primalmagick_", "legendary_monsters_")
 # A prefix that becomes words of the name instead of vanishing, first match only: Dense Ores names its ores
 # "Dense Copper Ore", but its netherite one "Ancient Nether Ore" (its own lang file).
 MOD_RENAMES = (("denseores_ancient_", "ancient_"), ("denseores_", "dense_"))

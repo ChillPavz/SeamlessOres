@@ -29,7 +29,13 @@ public final class SourceBehaviour {
         /** {@code animateTick}: client particles while it sits in the world. */
         ANIMATED,
         /** {@code randomTick}, through the source's own block state. */
-        RANDOM_TICKS
+        RANDOM_TICKS,
+        /** {@code stepOn}: something walks over it. */
+        STEPPED,
+        /** {@code spawnAfterBreak}: it was broken and its drops are out. */
+        AFTER_BREAK,
+        /** {@code getDrops}: the source's drops come from its code, not from a loot table. */
+        DROPS
     }
 
     private static final Map<String, Set<Hook>> HOOKS = Map.ofEntries(
@@ -42,6 +48,17 @@ public final class SourceBehaviour {
             Map.entry("theleadage_lead", EnumSet.of(Hook.HARVESTED)),
             // Sky's Overworld Netherite's older Fabric build: its debris and experience come from this call alone
             Map.entry("overworldnetheriteoremodfabric_netherite", EnumSet.of(Hook.HARVESTED)),
+            // HBM's Nuclear Tech: uranium leaks radon and asbestos its dust as they sit there and as they are broken,
+            // asbestos under foot too; Nether coal gives off carbon monoxide and flames. Clusters and two Nether ores drop from code.
+            Map.entry("hbm_uranium", EnumSet.of(Hook.RANDOM_TICKS, Hook.AFTER_BREAK)),
+            Map.entry("hbm_nether_uranium", EnumSet.of(Hook.RANDOM_TICKS, Hook.AFTER_BREAK)),
+            Map.entry("hbm_asbestos", EnumSet.of(Hook.RANDOM_TICKS, Hook.STEPPED, Hook.AFTER_BREAK)),
+            Map.entry("hbm_nether_coal", EnumSet.of(Hook.ANIMATED, Hook.RANDOM_TICKS, Hook.AFTER_BREAK, Hook.DROPS)),
+            Map.entry("hbm_nether_phosphorus", EnumSet.of(Hook.DROPS)),
+            Map.entry("hbm_iron_cluster", EnumSet.of(Hook.DROPS)),
+            Map.entry("hbm_titanium_cluster", EnumSet.of(Hook.DROPS)),
+            Map.entry("hbm_aluminium_cluster", EnumSet.of(Hook.DROPS)),
+            Map.entry("hbm_copper_cluster", EnumSet.of(Hook.DROPS)),
             // RFTools Base: a burst of particles
             Map.entry("dimensional_shard", EnumSet.of(Hook.SHATTERED)),
             Map.entry("nether_dimensional_shard", EnumSet.of(Hook.SHATTERED)),

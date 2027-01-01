@@ -7,6 +7,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.valueproviders.IntProvider;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -36,6 +37,20 @@ public class HarvestedOreBlock extends HostedOreBlock {
         } catch (RuntimeException | LinkageError e) {
             // The drops may be out already, so they are not dropped again here.
             behaviour.failed(e);
+        }
+    }
+
+    /** This block's own experience first, then what the source lets out, without paying experience twice (the breaker is passed from 26.4). */
+    @Override
+    protected void spawnAfterBreak(BlockState state, ServerLevel level, BlockPos pos, ItemStack tool, boolean dropExperience, Entity breaker) {
+        super.spawnAfterBreak(state, level, pos, tool, dropExperience, breaker);
+        final Block source = behaviour.source(Hook.AFTER_BREAK);
+        if (source != null) {
+            try {
+                source.defaultBlockState().spawnAfterBreak(level, pos, tool, false, breaker);
+            } catch (RuntimeException | LinkageError e) {
+                behaviour.failed(e);
+            }
         }
     }
 }

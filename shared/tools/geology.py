@@ -70,6 +70,56 @@ ALIASES.update({
     "terramity_sapphire": "silents_sapphire", "terramity_topaz": "silents_topaz", "terramity_ruby": "silents_ruby",
     "terramity_iridium": "iridium", "valoria_ruby": "silents_ruby", "valoria_sapphire": "silents_sapphire",
     "valoria_cobalt": "nickel", "valoria_amber": "fossil_amber"})
+# The January 2027 batch (1 Jan 2027, decided by me after reading each mod's own text; the owner reviews the table before
+# any of it ships). Real minerals join their families. HBM's readings: beryllium is beryl, rare earth monazite, cinnabar
+# rides with stibnite, cobalt with nickel, phosphorus and sulfur are fumarole minerals, clusters are rich bodies of their
+# metal. Boron (borax brines, pegmatite tourmaline) forms where lithium does; cadmium is a trace of zinc ore; azurite and
+# malachite are weathered copper; noctis rozuli is lapis by name and use; limonite is iron ore; bone fragments are
+# remains in sediment, as experience; potassium is sylvite; plain vein quartz reads as smoky quartz.
+ALIASES.update({
+    "hbm_uranium": "uranium", "hbm_thorium": "thorium", "hbm_titanium": "electrodynamics_titanium",
+    "hbm_sulfur": "electrodynamics_sulfur", "hbm_aluminium": "electrodynamics_aluminum",
+    "hbm_fluorite": "electrodynamics_fluorite", "hbm_niter": "electrodynamics_niter", "hbm_tungsten": "tungsten",
+    "hbm_lead": "electrodynamics_lead", "hbm_beryllium": "silents_aquamarine", "hbm_rare_earth": "electrodynamics_monazite",
+    "hbm_lignite": "lignite_coal", "hbm_cinnabar": "antimony", "hbm_cobalt": "nickel", "hbm_iron_cluster": "iron",
+    "hbm_titanium_cluster": "electrodynamics_titanium", "hbm_aluminium_cluster": "electrodynamics_aluminum",
+    "hbm_copper_cluster": "copper", "hbm_nether_uranium": "uranium", "hbm_nether_tungsten": "tungsten",
+    "hbm_nether_sulfur": "electrodynamics_sulfur", "hbm_nether_phosphorus": "electrodynamics_sulfur",
+    "hbm_nether_coal": "coal", "hbm_nether_cobalt": "palladium", "hbm_nether_plutonium": "uranium",
+    "allomancy_aluminum": "electrodynamics_aluminum", "allomancy_cadmium": "zinc", "allomancy_chromium": "electrodynamics_chromium",
+    "allomancy_lead": "electrodynamics_lead", "allomancy_silver": "electrodynamics_silver", "allomancy_tin": "electrodynamics_tin",
+    "allomancy_zinc": "zinc", "forestry_tin": "electrodynamics_tin",
+    "bluepower_teslatite": "redstone", "bluepower_ruby": "silents_ruby", "bluepower_sapphire": "silents_sapphire",
+    "bluepower_green_sapphire": "silents_sapphire", "bluepower_amethyst": "amethyst", "bluepower_silver": "electrodynamics_silver",
+    "bluepower_tungsten": "tungsten", "bluepower_zinc": "zinc",
+    "spectrum_azurite": "copper", "spectrum_malachite": "copper",
+    "salt_rock_salt": "salt", "growthcraft_salt": "salt", "growthcraft_nether_salt": "salt", "growthcraft_end_salt": "salt",
+    "primalmagick_rock_salt": "salt", "primalmagick_quartz": "black_quartz",
+    "nuclearcraft_uranium": "uranium", "nuclearcraft_thorium": "thorium", "nuclearcraft_boron": "lithium",
+    "nuclearcraft_lithium": "lithium", "nuclearcraft_silver": "electrodynamics_silver", "nuclearcraft_cobalt": "nickel",
+    "nuclearcraft_lead": "electrodynamics_lead", "nuclearcraft_tin": "electrodynamics_tin", "nuclearcraft_zinc": "zinc",
+    "nuclearcraft_platinum": "createpropulsion_platinum",
+    "pixelmon_bauxite": "mi_bauxite", "pixelmon_platinum": "createpropulsion_platinum", "pixelmon_ruby": "silents_ruby",
+    "pixelmon_sapphire": "silents_sapphire", "pixelmon_silver": "electrodynamics_silver",
+    "dungeons_and_combat_silver": "electrodynamics_silver", "dungeons_and_combat_titanium": "electrodynamics_titanium",
+    "witcher_rpg_silver": "electrodynamics_silver", "psg_potassium": "electrodynamics_sylvite",
+    "psg_sulphur": "electrodynamics_sulfur", "psg_nether_sulphur": "electrodynamics_sulfur",
+    "crystals_overhauled_azurite": "copper", "crystals_overhauled_malachite": "copper", "crystals_overhauled_citrine": "citrine",
+    "crystals_overhauled_heliodor": "heliodor", "crystals_overhauled_peridotite": "silents_peridot",
+    "crystals_overhauled_rhodochrosite": "manganese", "crystals_overhauled_sapphire": "silents_sapphire",
+    "aoa3_limonite": "iron", "aoa3_jade": "sullysmod_jade",
+    "evolvedmekanism_noctis_rozuli": "lapis", "evolvedmekanism_nether_fluorite": "mek_fluorite",
+    "evolvedmekanism_nether_lead": "mek_lead", "evolvedmekanism_nether_osmium": "mek_osmium",
+    "evolvedmekanism_nether_tin": "mek_tin", "evolvedmekanism_nether_uranium": "mek_uranium",
+    # Invented ones whose lore another invented ore already has: mithril is mythril (Iron's Spells' lies below y -38,
+    # Stargate Journey's trinium is its light strong metal), vinteum the magical dust of power crystals, verglas "cold,
+    # smooth" as cryorium, naquadah the heavy mineral of deep mines as morkite, runium the rune ore as runite, aja the red
+    # stone of life and sun as heart crystal, dark iron as dark ore; the Nether's own are lava ores as palladium.
+    "irons_spellbooks_mithril": "mythril", "sgjourney_trinium": "mythril", "mna_vinteum": "power_crystal",
+    "soulsweapons_verglas": "cryorium", "sgjourney_naquadah": "morkite", "sgjourney_nether_naquadah": "palladium",
+    "aoa3_runium": "runite", "aoa3_nether_runium": "palladium", "aoa3_emberstone": "palladium", "aoa3_bone_fragments": "experience",
+    "roundabout_aja": "heart_crystal", "witcher_rpg_dark_iron": "dark", "witcher_rpg_nether_dark_iron": "palladium",
+    "dungeons_and_combat_ebony": "palladium", "dungeons_and_combat_igneous": "palladium"})
 
 
 def _with_aliases(keys):
@@ -236,6 +286,16 @@ FAMILIES = [
     (["moldavite"], _all_but("LIME", "CALC", "ASPH", "LATE")),
     # Benitoite: only in hydrothermally altered serpentinite (San Benito County).
     (["benitoite"], _all_but("SERP")),
+    # Chrysotile asbestos is a serpentinite mineral (owner, 1 Jan 2027: of the game's rocks diorite and andesite keep it).
+    (["hbm_asbestos"], _all_but("SERP")),
+    # Apatite: alkaline intrusions, phosphorite in limestone and shale, marble and chert beside them.
+    (["forestry_apatite"], _all_but("PLUT", "LIME", "SHAL", "MARB", "CHRT")),
+    # Celestite: beds and cavities in limestone, salt and shale.
+    (["crystals_overhauled_celestite"], _all_but("LIME", "SHAL", "EVAP")),
+    # Magnesite: altered serpentinite, and bedded with limestone, marble and salt.
+    (["nuclearcraft_magnesium"], _all_but("LIME", "MARB", "SERP", "EVAP")),
+    # Real moonstone is a feldspar of pegmatite, rhyolite and schist.
+    (["soulsweapons_moonstone"], _all_but("PLUT", "FELS", "SCH")),
     # Electrodynamics' minerals (approved 22 Oct 2026). Chromite: ophiolite serpentinite and layered mafic
     # intrusions. Molybdenite: porphyry and skarn. Niter: saltpetre crusts in caves and dry basins.
     # Vanadium: titanomagnetite in gabbro, red-bed and shale roll fronts, and lava.
@@ -286,6 +346,11 @@ COBBLEMON_LORE = {
     "mythicupgrades_sapphire_schist": ["water_stone", "ice_stone"],   # sapphire blue
     "mythicupgrades_ruby_schist": ["fire_stone"],            # ruby red
 }
+# Pixelmon's evolution stones are the same stones under another mod's id: the same rule, ore by ore.
+_PIXELMON = {f"pixelmon_{s}": s for s in ("dawn_stone", "dusk_stone", "fire_stone", "leaf_stone", "moon_stone", "shiny_stone",
+                                          "thunder_stone", "water_stone")}
+COBBLEMON_KEEPS.update({p: COBBLEMON_KEEPS[s] for p, s in _PIXELMON.items()})
+COBBLEMON_LORE = {h: kept + [p for p, s in _PIXELMON.items() if s in kept] for h, kept in COBBLEMON_LORE.items()}
 _CLASSED = [h for hosts in CLASSES.values() for h in hosts]
 for _stone, _kept in COBBLEMON_KEEPS.items():
     if _stone in STRICT:
@@ -307,6 +372,7 @@ FICTION = set("redstone adamantite aquarium banglum carmot kyber midas_gold mork
               # the ore mods of 22 Oct 2026, second batch; the game's redstone in their forms
               "iter_rpg_magmanum betternether_cincinnasite denseores_ancient_nether "
               "denseores_redstone betternether_nether_redstone".split())
+FICTION |= set(_PIXELMON)
 FICTION |= {a for a, base in ALIASES.items() if base in FICTION}
 FICTION |= {"tconstruct_cobalt", "treasure2_onyx", "jeg_scrap", "elementalcraft_inert_crystal",
             "simpleores_onyx", "the_deep_void_onyx", "the_deep_void_lavendite", "the_deep_void_voidrium",
@@ -314,7 +380,11 @@ FICTION |= {"tconstruct_cobalt", "treasure2_onyx", "jeg_scrap", "elementalcraft_
             "buddycards_luminis", "darkblades_dark", "divinerpg_arlemite", "divinerpg_realmite", "divinerpg_rupee",
             "divinerpg_torridite", "divinerpg_bloodgem", "survival_instinct_steellium", "terramity_dimlite",
             "terramity_daemonium", "terramity_onyx", "samurai_dynasty_onyx", "armageddon_voiderite",
-            "enlightend_irradium"}
+            "enlightend_irradium",
+            # the January 2027 batch
+            "deepresonance_resonating", "deepresonance_nether_resonating", "deepresonance_end_resonating", "feywild_fey_gem",
+            "spectrum_shimmerstone", "spectrum_paltaeria", "witcher_rpg_meteorite", "legendary_monsters_enderitium",
+            "crystals_overhauled_onyx"}
 
 # Create's four invented stones each keep only the ore Create ties them to (owner), plus the invented ores
 # whose lore matches (FICTION_LORE).
@@ -455,6 +525,20 @@ FICTION_LORE.update({
     # End-only ores: no Overworld rock (as enderite); the End's stones judge them below
     "armageddon_voiderite": ("", "", ""),
     "enlightend_irradium": ("", "", ""),
+    # The January 2027 batch (1 Jan 2027, decided by me; the owner reviews it before it ships).
+    # Deep Resonance's crystals grow: coarse crystalline rock, as inert crystal; lava rock in the Nether
+    "deepresonance_resonating": ("PLUT FELS SCH MARB CALC", "G D", ""),
+    "deepresonance_nether_resonating": _NETHER_FIRE,
+    "deepresonance_end_resonating": ("", "", ""),
+    # Feywild's gem belongs to meadows, flowers and honey: pale rock laid down by life and water
+    "feywild_fey_gem": ("LIME MARB CALC", "D T", "create_veridium"),
+    # Spectrum: shimmerstone is a mineral that gives light (as luminis); paltaeria lifts things, in the End only
+    "spectrum_shimmerstone": ("PLUT FELS SCH MARB CALC", "G D", ""),
+    "spectrum_paltaeria": ("", "", ""),
+    # Witcher: metal fallen from the sky, buried near the surface in ordinary crust
+    "witcher_rpg_meteorite": ("PLUT VOLC", "D A", ""),
+    "legendary_monsters_enderitium": ("", "", ""),
+    "crystals_overhauled_onyx": ("VOLC FELS LIME", "A", ""),     # chalcedony, as Terramity's, in the End
 })
 if set(FICTION) - set(FICTION_LORE) - set(COBBLEMON_KEEPS):
     raise SystemExit(f"geology.py: invented ores with no lore: {sorted(set(FICTION) - set(FICTION_LORE) - set(COBBLEMON_KEEPS))}")
@@ -476,7 +560,7 @@ for _ore, (_classes, _rocks, _stones) in FICTION_LORE.items():
 # family filters (iron, copper, gold, silver, bauxite, citrine).
 _EVAP_KEEPS = set(_with_aliases("salt expandeddelight_salt electrodynamics_salt electrodynamics_sylvite scguns_sulfur "
                   "scguns_nether_sulfur electrodynamics_sulfur electrodynamics_niter lithium electrodynamics_lithium "
-                  "banglum aquarium".split()))
+                  "banglum aquarium crystals_overhauled_celestite nuclearcraft_magnesium".split()))
 HOST_KEEPS = {host: _EVAP_KEEPS for host in CLASSES["EVAP"]}
 for _host, _keeps in list(HOST_KEEPS.items()):
     _drift = sorted(o for o, refused in STRICT.items() if (o in _keeps) == (_host in refused))
@@ -492,11 +576,14 @@ _END_SG = ("alexandrite ammolite black_diamond carnelian silents_citrine heliodo
            "silents_aquamarine garnet opal pearl tanzanite").split()
 END_GEM_ORES = set(["end_" + g for g in _END_SG] + "techreborn_peridot sodalite epicpaladins_jade jade ametrine "
                    "end_amethyst end_black_opal beo_diamond beo_emerald beo_lapis end_starrite zenalite "
-                   "azure_silver terramity_onyx".split())
+                   "azure_silver terramity_onyx "
+                   # January 2027: grown crystal, a lifting gem, chalcedony
+                   "deepresonance_end_resonating spectrum_paltaeria crystals_overhauled_onyx".split())
 END_METAL_ORES = set(["beo_" + m for m in "coal iron copper gold redstone lead nickel osmium tin uranium zinc "
                       "aluminum silver".split()] + "techreborn_tungsten sheldonite anglesite oritech_end_platinum".split()
                      # the December 2026 batch: void metal, irradiated uranium, malachite (copper), iridium
-                     + "armageddon_voiderite enlightend_irradium enlightend_malachite terramity_iridium".split())
+                     + "armageddon_voiderite enlightend_irradium enlightend_malachite terramity_iridium "
+                     "legendary_monsters_enderitium".split())
 END_ORES = END_GEM_ORES | END_METAL_ORES | {"end_experience"}
 END_CRYSTAL = ["betterend_azure_jadestone", "betterend_sandy_jadestone", "betterend_virid_jadestone",
                "betterend_violecite", "outer_end_violite", "outer_end_rose_tangled_violite",
@@ -580,6 +667,9 @@ _FOUR_ROCK = [
       "tanzanite", "ammolite", "pearl", "moldavite"], FOUR),
     # Turquoise is supergene, over altered volcanics: lava and ash keep it.
     (["turquoise"], [_G, _D]),
+    (["hbm_asbestos"], [_G, _T]),                 # diorite and andesite, the darker rocks (owner, 1 Jan 2027)
+    (["forestry_apatite", "soulsweapons_moonstone"], [_A, _T]),     # plutonic rock
+    (["crystals_overhauled_celestite", "nuclearcraft_magnesium"], FOUR),     # sedimentary
     # Opal: in rhyolitic tuff (Ethiopia).
     (["opal", "black_opal"], [_G, _D, _A]),
     # Carnelian fills vesicles in lava and ash.
@@ -617,6 +707,8 @@ _COBBLEMON_ROCK_KEEPS = {
     "basalt": [s for s, k in COBBLEMON_KEEPS.items() if "VOLC" in k],
     "blackstone": [s for s, k in COBBLEMON_KEEPS.items() if "VOLC" in k],
 }
+
+_COBBLEMON_ROCK_KEEPS = {r: kept + [p for p, s in _PIXELMON.items() if s in kept and p not in kept] for r, kept in _COBBLEMON_ROCK_KEEPS.items()}
 
 # ore -> the game's own rocks other than dripstone it never forms in (dripstone: DRIPSTONE_KEEPS)
 ROCK = {}

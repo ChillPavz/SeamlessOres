@@ -2427,6 +2427,10 @@ def generate_data():
                     # Non-Silk-Touch drops run the source ore's own table, so pack edits to it carry over.
                     table = defer_to_source(table, vanilla_id, our_id, "value")
                     table["random_sequence"] = f"{MOD_ID}:blocks/{name}"
+                elif ore.get("own_loot") == "none":
+                    # The source ore has no table: its block pays everything from code, and the variant hands it
+                    # that call (SourceBehaviour: DROPS or HARVESTED).
+                    table = {"type": "minecraft:block", "pools": [], "random_sequence": f"{MOD_ID}:blocks/{name}"}
                 else:
                     # Third-party ore: TRANSFORM THAT MOD'S OWN TABLE, exactly as we do for vanilla.
                     #

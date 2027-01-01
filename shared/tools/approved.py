@@ -43,7 +43,8 @@ SMALL = {"hbm", "subterrous"}
 # Over a hundred million, 1 Jan 2027. Ice and Fire is not here: only its 1.20.1 build has the downloads, and no
 # small mod meets it there.
 LARGE = {"quark", "create", "immersiveengineering", "tconstruct", "mekanism", "mysticalagriculture", "deeperdarker",
-         "terralith", "bigreactors", "actuallyadditions"}
+         "terralith", "bigreactors", "actuallyadditions",
+         "minecraft"}      # the deep blackstone host: Terralith lays it
 
 
 def in_scope(stone_mod, ore_mod):
