@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_asurine_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_trinium_ore",
+      "required": false
+    }
+  ]
+}

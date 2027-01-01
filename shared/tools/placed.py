@@ -506,7 +506,9 @@ def write_java(hosts, content_dir, config_java, stone_loaders):
     cases = []
     for host, pairs in hosts.pairs["hosts"].items():
         listed = [o["key"] for o in hosts.ore_defs if o["key"] in pairs]
-        cases.append(f'            case "{host}" -> keys({", ".join(chr(34) + k + chr(34) for k in listed)});')
+        # One string, not an argument each: a list of arguments costs seven bytes of code apiece, and 1.20.1 went past the 64 KB
+        # a Java method may have (1 Jan 2027).
+        cases.append(f'            case "{host}" -> keys("{" ".join(listed)}");')
     path = os.path.join(content_dir, "ModdedPairs.java")
     text = open(path, encoding="utf-8").read()
     text = replace_block(text, "        return switch (host) {\n", "            default -> List.of();",

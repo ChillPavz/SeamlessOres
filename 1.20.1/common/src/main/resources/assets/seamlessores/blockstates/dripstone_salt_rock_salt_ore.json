@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/dripstone_salt_rock_salt_ore"
+      },
+      {
+        "model": "seamlessores:block/dripstone_salt_rock_salt_ore_alt1"
+      }
+    ]
+  }
+}

@@ -253,6 +253,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_soulsweapons_moonstone_ore",
       "required": false
     },
@@ -462,6 +470,10 @@
     },
     {
       "id": "seamlessores:diorite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -877,6 +889,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_witcher_rpg_silver_ore",
       "required": false
     },
@@ -1072,6 +1092,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -1125,6 +1149,10 @@
     },
     {
       "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -1325,6 +1353,10 @@
     },
     {
       "id": "seamlessores:blackstone_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_naquadah_ore",
       "required": false
     },
     {
@@ -1584,6 +1616,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_asurine_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_asurine_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_crimsite_redstone_ore",
       "required": false
     },
@@ -1820,6 +1860,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_gold_ore",
       "required": false
     },
@@ -2029,6 +2073,14 @@
     },
     {
       "id": "seamlessores:create_scoria_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -2385,6 +2437,14 @@
     },
     {
       "id": "seamlessores:smooth_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -3160,6 +3220,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_soulsweapons_moonstone_ore",
       "required": false
     },
@@ -3237,6 +3305,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -3516,6 +3588,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_witcher_rpg_silver_ore",
       "required": false
     },
@@ -3668,6 +3744,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_gold_ore",
       "required": false
     },
@@ -3713,6 +3797,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_marble_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -3892,6 +3980,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_gold_ore",
       "required": false
     },
@@ -3977,6 +4073,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -4912,6 +5012,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_soulsweapons_verglas_ore",
       "required": false
     },
@@ -5361,6 +5469,14 @@
     },
     {
       "id": "seamlessores:promenade_blunite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -6253,6 +6369,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_sgjourney_naquadah_ore",
       "required": false
     },
     {

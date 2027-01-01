@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/meadow_limestone_salt_rock_salt_ore"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_salt_rock_salt_ore",
+        "y": 180
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_salt_rock_salt_ore_alt1"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_salt_rock_salt_ore_alt1",
+        "y": 180
+      }
+    ]
+  }
+}

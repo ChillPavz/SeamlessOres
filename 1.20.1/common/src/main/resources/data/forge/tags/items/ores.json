@@ -533,6 +533,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_arid_sandstone_tfmg_lead_ore",
       "required": false
     },
@@ -1077,6 +1081,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_tfmg_lead_ore",
       "required": false
     },
@@ -1360,6 +1368,10 @@
     },
     {
       "id": "seamlessores:basalt_scguns_vehement_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -2558,6 +2570,14 @@
     },
     {
       "id": "seamlessores:blackstone_scguns_vehement_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -4069,6 +4089,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_asurine_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_asurine_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_asurine_simpleores_mythril_ore",
       "required": false
     },
@@ -4533,6 +4561,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_samurai_dynasty_onyx_ore",
       "required": false
     },
@@ -4782,6 +4814,10 @@
     },
     {
       "id": "seamlessores:create_scorchia_scguns_vehement_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -5313,6 +5349,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_silentgems_alexandrite_nether_ore",
       "required": false
     },
@@ -5721,6 +5765,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_samurai_dynasty_silver_ore",
       "required": false
     },
@@ -6046,6 +6094,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_sgjourney_naquadah_ore",
       "required": false
     },
     {
@@ -6797,6 +6849,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:diorite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_silentcompat_arcmetal_ore",
       "required": false
     },
@@ -7116,6 +7172,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_scalinghealth_heart_crystal_ore",
       "required": false
     },
@@ -7425,6 +7485,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_sgjourney_naquadah_ore",
       "required": false
     },
     {
@@ -7848,6 +7912,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_silentgems_silver_ore",
       "required": false
     },
@@ -8104,6 +8176,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_larvikite_soulsweapons_verglas_ore",
       "required": false
     },
@@ -8265,6 +8341,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_marble_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -8533,6 +8613,14 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -9148,6 +9236,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pastel_pink_salt_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_scguns_sulfur_ore",
       "required": false
     },
@@ -9232,6 +9324,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_scguns_sulfur_ore",
       "required": false
     },
@@ -9313,6 +9409,10 @@
     },
     {
       "id": "seamlessores:galosphere_rose_pink_salt_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_salt_rock_salt_ore",
       "required": false
     },
     {
@@ -9821,6 +9921,14 @@
     },
     {
       "id": "seamlessores:granite_scalinghealth_power_crystal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -10433,6 +10541,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_salt_rock_salt_ore",
       "required": false
     },
     {
@@ -12628,6 +12740,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_samurai_dynasty_onyx_ore",
       "required": false
     },
@@ -13776,6 +13892,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_silentcompat_arcmetal_ore",
       "required": false
     },
@@ -14297,6 +14421,14 @@
     },
     {
       "id": "seamlessores:smooth_basalt_scguns_vehement_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -14833,6 +14965,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_salt_rock_salt_ore",
       "required": false
     },
     {
@@ -16028,6 +16164,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_silentcompat_plasteel_ore",
       "required": false
     },
@@ -16281,6 +16425,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_scguns_vehement_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -17268,6 +17416,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_silentcompat_arcmetal_ore",
       "required": false
     },
@@ -18241,6 +18397,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_salt_rock_salt_ore",
       "required": false
     },
     {

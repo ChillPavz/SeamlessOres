@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_asurine_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_sgjourney_naquadah_ore",
+      "required": false
+    }
+  ]
+}

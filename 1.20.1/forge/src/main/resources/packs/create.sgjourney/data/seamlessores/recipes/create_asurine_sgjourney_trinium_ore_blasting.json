@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "seamlessores:create_asurine_sgjourney_trinium_ore"
+  },
+  "result": {
+    "item": "sgjourney:trinium_ingot"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}

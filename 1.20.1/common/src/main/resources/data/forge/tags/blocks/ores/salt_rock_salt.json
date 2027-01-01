@@ -1,0 +1,52 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:dripstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_salt_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_salt_rock_salt_ore",
+      "required": false
+    }
+  ]
+}

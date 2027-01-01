@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/spawn_reefstone_salt_rock_salt_ore"
+      },
+      {
+        "model": "seamlessores:block/spawn_reefstone_salt_rock_salt_ore_alt1"
+      }
+    ]
+  }
+}

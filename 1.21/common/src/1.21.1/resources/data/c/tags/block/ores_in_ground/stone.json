@@ -477,6 +477,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_allomancy_aluminum_ore",
       "required": false
     },
@@ -858,6 +866,10 @@
     },
     {
       "id": "seamlessores:diorite_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -1864,6 +1876,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_asurine_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_asurine_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_crimsite_iron_ore",
       "required": false
     },
@@ -2592,6 +2612,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_allomancy_aluminum_ore",
       "required": false
     },
@@ -3197,6 +3221,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_naquadah_ore",
       "required": false
     },
     {
@@ -4688,6 +4716,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_allomancy_aluminum_ore",
       "required": false
     },
@@ -5000,6 +5036,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_allomancy_cadmium_ore",
       "required": false
     },
@@ -5244,6 +5284,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_allomancy_aluminum_ore",
       "required": false
     },
@@ -5357,6 +5405,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_marble_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -5712,6 +5764,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_allomancy_aluminum_ore",
       "required": false
     },
@@ -5921,6 +5981,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_sgjourney_trinium_ore",
       "required": false
     },
     {
@@ -7936,6 +8000,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_aluminum_ore",
       "required": false
     },
@@ -8957,6 +9029,14 @@
     },
     {
       "id": "seamlessores:promenade_blunite_valoria_cobalt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_sgjourney_trinium_ore",
       "required": false
     },
     {

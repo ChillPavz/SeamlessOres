@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_sgjourney_nether_naquadah_ore",
+      "required": false
+    }
+  ]
+}

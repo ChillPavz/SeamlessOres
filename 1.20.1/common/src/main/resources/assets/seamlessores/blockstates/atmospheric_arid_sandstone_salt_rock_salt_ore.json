@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/atmospheric_arid_sandstone_salt_rock_salt_ore"
+      },
+      {
+        "model": "seamlessores:block/atmospheric_arid_sandstone_salt_rock_salt_ore_alt1"
+      }
+    ]
+  }
+}

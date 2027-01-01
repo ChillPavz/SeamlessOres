@@ -167,6 +167,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_growthcraft_salt_nether_ore",
       "required": false
     },
@@ -341,6 +345,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_growthcraft_salt_nether_ore",
       "required": false
     },
@@ -509,6 +517,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_witcher_rpg_nether_dark_iron_ore",
       "required": false
     },
@@ -669,6 +681,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_sgjourney_nether_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_witcher_rpg_nether_dark_iron_ore",
       "required": false
     },
@@ -826,6 +842,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {
@@ -994,6 +1014,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_sgjourney_nether_naquadah_ore",
       "required": false
     },
     {

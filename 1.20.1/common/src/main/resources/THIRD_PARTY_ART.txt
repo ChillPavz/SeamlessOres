@@ -535,6 +535,10 @@ Roundabout: The JoJo Mod by hydraheads42, its own licence: free to use, credited
 Rubinated Nether by Artienia, Juniper, Darksonic300, Serine, CC-BY-SA-4.0:
   assets/seamlessores/textures/block/rubinated_nether_nether_ruby_overlay.png
 
+Salt by mortuusars, MIT: https://modrinth.com/mod/salt
+  assets/seamlessores/textures/block/salt_rock_salt_alt1_overlay.png
+  assets/seamlessores/textures/block/salt_rock_salt_overlay.png
+
 Samurai Dynasty by VeroxUniverse, LGPL-3.0, used with permission: https://modrinth.com/mod/epic-samurais
   assets/seamlessores/textures/block/samurai_dynasty_aquamarine_overlay.png
   assets/seamlessores/textures/block/samurai_dynasty_jade_overlay.png
@@ -591,6 +595,10 @@ SimpleOres by AleXndrTheGr8st, Sinhika, Paint_Ninja, Paulem, LGPL-3.0:
 Sky's Overworld Netherite by SkyMods, CC BY-NC 3.0, used with permission: https://modrinth.com/mod/skys-overworld-netherite
   assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_overlay.png
   assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_top_overlay.png
+
+Stargate Journey by Povstalec, CC BY-NC-SA 4.0, used with permission: https://modrinth.com/mod/sgjourney
+  assets/seamlessores/textures/block/sgjourney_naquadah_overlay.png
+  assets/seamlessores/textures/block/sgjourney_trinium_overlay.png
 
 Sully's Mod by Uraneptus, MiteBeMana, KekeCreations, LGPL-3.0:
   assets/seamlessores/textures/block/sullysmod_jade_overlay.png

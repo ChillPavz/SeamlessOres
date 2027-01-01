@@ -477,6 +477,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_allomancy_aluminum_ore",
       "required": false
     },
@@ -910,6 +918,10 @@
     },
     {
       "id": "seamlessores:blackstone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sgjourney_naquadah_ore",
       "required": false
     },
     {
@@ -2097,6 +2109,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_allomancy_cadmium_ore",
       "required": false
     },
@@ -2674,6 +2690,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_salt_rock_salt_ore",
       "required": false
     },
     {

@@ -571,6 +571,10 @@ Sky's Overworld Netherite by SkyMods, CC BY-NC 3.0, used with permission: https:
   assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_overlay.png
   assets/seamlessores/textures/block/overworld_netherite_ore_ancient_debris_top_overlay.png
 
+Stargate Journey by Povstalec, CC BY-NC-SA 4.0, used with permission: https://modrinth.com/mod/sgjourney
+  assets/seamlessores/textures/block/sgjourney_naquadah_overlay.png
+  assets/seamlessores/textures/block/sgjourney_trinium_overlay.png
+
 Sulfur and Potassium by Branders, CC0-1.0:
   assets/seamlessores/textures/block/sulfurpotassiummod_potassium_overlay.png
   assets/seamlessores/textures/block/sulfurpotassiummod_sulfur_overlay.png
