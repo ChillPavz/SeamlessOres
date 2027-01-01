@@ -196,6 +196,42 @@
       "id": "seamlessores:andesite_gemsandcrystals_quartz_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_sphalerite_ore",
+      "required": false
+    },
     "seamlessores:andesite_gold_ore",
     {
       "id": "seamlessores:andesite_iceandfire_silver_ore",
@@ -3633,6 +3669,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_gold_ore",
       "required": false
     },
@@ -4549,6 +4613,54 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_gold_ore",
       "required": false
     },
@@ -5330,6 +5442,38 @@
     },
     {
       "id": "seamlessores:create_scoria_gemsandcrystals_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -6960,6 +7104,46 @@
       "id": "seamlessores:diorite_gemsandcrystals_quartz_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_sphalerite_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     {
       "id": "seamlessores:diorite_iceandfire_silver_ore",
@@ -7351,6 +7535,38 @@
       "id": "seamlessores:dripstone_expores_experience_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:dripstone_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_sphalerite_ore",
+      "required": false
+    },
     "seamlessores:dripstone_gold_ore",
     {
       "id": "seamlessores:dripstone_growthcraft_salt_ore",
@@ -7633,6 +7849,26 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -8088,6 +8324,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_gold_ore",
       "required": false
     },
@@ -8320,6 +8584,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_jade_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_gold_ore",
       "required": false
     },
@@ -8433,6 +8701,18 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -8597,6 +8877,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_marble_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -8837,6 +9121,22 @@
     },
     {
       "id": "seamlessores:embellishcraft_slate_epicpaladins_cryorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -10051,6 +10351,62 @@
       "id": "seamlessores:granite_gemsandcrystals_topaz_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_beryl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_teallite_ore",
+      "required": false
+    },
     "seamlessores:granite_gold_ore",
     {
       "id": "seamlessores:granite_iceandfire_silver_ore",
@@ -10745,6 +11101,50 @@
     },
     {
       "id": "seamlessores:meadow_limestone_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -12764,6 +13164,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_gold_ore",
       "required": false
     },
@@ -13061,6 +13493,54 @@
     },
     {
       "id": "seamlessores:quark_limestone_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -13425,6 +13905,50 @@
     },
     {
       "id": "seamlessores:quark_shale_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -15328,6 +15852,50 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_gold_ore",
       "required": false
     },
@@ -15660,6 +16228,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_gold_ore",
       "required": false
     },
@@ -15877,6 +16465,38 @@
     },
     {
       "id": "seamlessores:tfmg_galena_embers_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -16173,6 +16793,50 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -16533,6 +17197,62 @@
     },
     {
       "id": "seamlessores:tuff_gemsandcrystals_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_anthracite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_kimberlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_sphalerite_ore",
       "required": false
     },
     "seamlessores:tuff_gold_ore",
@@ -17260,6 +17980,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_teallite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_gold_ore",
       "required": false
     },
@@ -17789,6 +18537,30 @@
     },
     {
       "id": "seamlessores:twigs_schist_epicpaladins_cryorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_quartz_ore",
       "required": false
     },
     {

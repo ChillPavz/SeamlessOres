@@ -4,6 +4,10 @@
       "id": "seamlessores:granite_primalmagick_quartz_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_geolosys_quartz_ore",
+      "required": false
+    },
     "seamlessores:basalt_nether_quartz_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -23,7 +27,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_geolosys_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_quartz_ore",
       "required": false
     },
     {

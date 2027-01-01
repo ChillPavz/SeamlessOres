@@ -78,7 +78,35 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_anthracite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_lignite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_lignite_ore",
       "required": false
     },
     {
@@ -86,7 +114,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_lignite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_lignite_ore",
       "required": false
     },
     {
@@ -94,7 +142,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_lignite_ore",
       "required": false
     },
     {
@@ -114,7 +178,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_lignite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_lignite_ore",
       "required": false
     },
     {

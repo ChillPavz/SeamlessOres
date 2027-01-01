@@ -537,6 +537,62 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_anthracite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_kimberlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -1462,6 +1518,34 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_bituminous_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_gold_ore",
       "required": false
     },
     {

@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_jade_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_malachite_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_sphalerite_ore",
+      "required": false
+    }
+  ]
+}

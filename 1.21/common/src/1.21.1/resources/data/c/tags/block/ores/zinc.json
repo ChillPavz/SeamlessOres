@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_create_zinc_ore",
       "required": false
     },
@@ -22,6 +26,10 @@
     },
     {
       "id": "seamlessores:diorite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -37,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_create_zinc_ore",
       "required": false
     },
@@ -49,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_create_zinc_ore",
       "required": false
     },
@@ -58,6 +74,10 @@
     },
     {
       "id": "seamlessores:dripstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -93,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_bno_nether_zinc_ore",
       "required": false
     },
@@ -110,6 +134,10 @@
     },
     {
       "id": "seamlessores:create_scoria_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -153,6 +181,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_create_zinc_ore",
       "required": false
     },
@@ -162,6 +194,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -217,6 +253,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_allomancy_zinc_ore",
       "required": false
     },
@@ -230,6 +270,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -257,6 +301,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_create_zinc_ore",
       "required": false
     },
@@ -269,6 +317,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_create_zinc_ore",
       "required": false
     },
@@ -278,6 +330,10 @@
     },
     {
       "id": "seamlessores:quark_shale_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_sphalerite_ore",
       "required": false
     },
     {
@@ -362,6 +418,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_sphalerite_ore",
       "required": false
     },
     {

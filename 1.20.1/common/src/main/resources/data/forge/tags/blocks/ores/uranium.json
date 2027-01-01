@@ -89,6 +89,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_bigreactors_yellorite_ore",
       "required": false
     },
@@ -110,6 +114,10 @@
     },
     {
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_autunite_ore",
       "required": false
     },
     {
@@ -137,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_immersiveengineering_uranium_ore",
       "required": false
     },
@@ -154,6 +166,10 @@
     },
     {
       "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_autunite_ore",
       "required": false
     },
     {
@@ -178,6 +194,10 @@
     },
     {
       "id": "seamlessores:dripstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_autunite_ore",
       "required": false
     },
     {
@@ -365,6 +385,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_geolosys_autunite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_bigreactors_yellorite_ore",
       "required": false
     },
@@ -378,6 +402,10 @@
     },
     {
       "id": "seamlessores:quark_shale_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_autunite_ore",
       "required": false
     },
     {

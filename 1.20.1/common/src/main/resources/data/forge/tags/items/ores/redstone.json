@@ -82,7 +82,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_cinnabar_ore",
       "required": false
     },
     {
@@ -90,7 +98,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_cinnabar_ore",
       "required": false
     },
     {
@@ -99,6 +119,10 @@
     },
     {
       "id": "seamlessores:create_crimsite_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_cinnabar_ore",
       "required": false
     },
     {
@@ -114,6 +138,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_denseores_dense_redstone_ore",
       "required": false
     },
@@ -126,7 +154,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_cinnabar_ore",
       "required": false
     },
     {
@@ -134,7 +174,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_bno_nether_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_cinnabar_ore",
       "required": false
     },
     {
@@ -142,7 +190,31 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_cinnabar_ore",
       "required": false
     },
     {

@@ -2298,7 +2298,7 @@ ORE_DEFS = [
     {"name": "geolosys_teallite", "overlay": "geolosys_teallite", "source": "teallite_ore", "base": "stone",
      "mod": "geolosys",
      "tiers": {"stone": "teallite_ore", "deepslate": "deepslate_teallite_ore"}},
-    {"name": "geolosys_beryl", "overlay": "geolosys_beryl", "deepslate_overlay": "geolosys_beryl_deepslate", "source": "beryl_ore", "base": "stone",
+    {"name": "geolosys_beryl", "overlay": "geolosys_beryl", "source": "beryl_ore", "base": "stone",
      "mod": "geolosys",
      "tiers": {"stone": "beryl_ore", "deepslate": "deepslate_beryl_ore"}},
     {"name": "geolosys_gold", "overlay": "geolosys_gold", "deepslate_overlay": "geolosys_gold_deepslate", "source": "gold_ore", "base": "stone",

@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_cassiterite_ore",
+      "required": false
+    }
+  ]
+}

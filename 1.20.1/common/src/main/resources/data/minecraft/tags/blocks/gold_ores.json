@@ -5,14 +5,26 @@
       "id": "seamlessores:granite_denseores_dense_gold_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_geolosys_gold_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     {
       "id": "seamlessores:diorite_denseores_dense_gold_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_geolosys_gold_ore",
+      "required": false
+    },
     "seamlessores:andesite_gold_ore",
     {
       "id": "seamlessores:andesite_denseores_dense_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_gold_ore",
       "required": false
     },
     "seamlessores:tuff_gold_ore",
@@ -60,6 +72,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_gold_ore",
       "required": false
     },
@@ -92,6 +108,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_gold_ore",
       "required": false
     },
@@ -116,7 +136,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_gold_ore",
       "required": false
     },
     {
@@ -124,11 +152,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_gold_ore",
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_gold_ore",
       "required": false
     },
     {
@@ -152,6 +192,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_gold_ore",
       "required": false
     },
@@ -161,6 +205,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_gold_ore",
       "required": false
     },
     {
@@ -176,11 +224,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_gold_ore",
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_gold_ore",
       "required": false
     },
     {
@@ -197,6 +257,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_gold_ore",
       "required": false
     },
     {
@@ -225,6 +289,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_gold_ore",
       "required": false
     },
     {

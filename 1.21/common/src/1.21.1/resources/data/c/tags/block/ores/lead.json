@@ -57,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -110,6 +114,10 @@
     },
     {
       "id": "seamlessores:diorite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_galena_ore",
       "required": false
     },
     {
@@ -169,6 +177,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -225,6 +237,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -278,6 +294,10 @@
     },
     {
       "id": "seamlessores:dripstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_galena_ore",
       "required": false
     },
     {
@@ -445,6 +465,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_bno_nether_lead_ore",
       "required": false
     },
@@ -510,6 +534,10 @@
     },
     {
       "id": "seamlessores:create_scoria_evolvedmekanism_netherrack_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_galena_ore",
       "required": false
     },
     {
@@ -677,6 +705,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -726,6 +758,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_galena_ore",
       "required": false
     },
     {
@@ -782,6 +818,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_galena_ore",
       "required": false
     },
     {
@@ -897,6 +937,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -946,6 +990,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_galena_ore",
       "required": false
     },
     {
@@ -1153,6 +1201,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1205,6 +1257,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1254,6 +1310,10 @@
     },
     {
       "id": "seamlessores:quark_shale_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_galena_ore",
       "required": false
     },
     {
@@ -1598,6 +1658,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_galena_ore",
       "required": false
     },
     {

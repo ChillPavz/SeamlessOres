@@ -69,6 +69,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_teallite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_beryl_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_denseores_dense_emerald_ore",
       "required": false
     },
@@ -78,6 +86,10 @@
     },
     {
       "id": "seamlessores:calcite_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_teallite_ore",
       "required": false
     },
     {

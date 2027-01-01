@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_autunite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_autunite_ore",
+      "required": false
+    }
+  ]
+}

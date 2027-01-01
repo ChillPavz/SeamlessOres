@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_silentgems_silver_ore",
       "required": false
     },
@@ -186,6 +190,10 @@
     },
     {
       "id": "seamlessores:diorite_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_galena_ore",
       "required": false
     },
     {
@@ -245,6 +253,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_silentgems_silver_ore",
       "required": false
     },
@@ -298,6 +310,14 @@
     },
     {
       "id": "seamlessores:tuff_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_galena_ore",
       "required": false
     },
     {
@@ -469,6 +489,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_silentgems_silver_ore",
       "required": false
     },
@@ -522,6 +546,10 @@
     },
     {
       "id": "seamlessores:create_scoria_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_galena_ore",
       "required": false
     },
     {
@@ -749,6 +777,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_silentgems_silver_ore",
       "required": false
     },
@@ -805,6 +837,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_silentgems_silver_ore",
       "required": false
     },
@@ -858,6 +894,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_galena_ore",
       "required": false
     },
     {
@@ -973,6 +1013,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_silentgems_silver_ore",
       "required": false
     },
@@ -1026,6 +1070,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_galena_ore",
       "required": false
     },
     {
@@ -1125,6 +1173,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_occultism_silver_ore",
       "required": false
     },
@@ -1205,6 +1257,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_silentgems_silver_ore",
       "required": false
     },
@@ -1253,6 +1309,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_silentgems_silver_ore",
       "required": false
     },
@@ -1298,6 +1358,10 @@
     },
     {
       "id": "seamlessores:quark_shale_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_galena_ore",
       "required": false
     },
     {
@@ -1457,6 +1521,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_oreganized_silver_ore",
       "required": false
     },
@@ -1518,6 +1586,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_galena_ore",
       "required": false
     },
     {

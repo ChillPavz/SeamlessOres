@@ -77,6 +77,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_teallite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_evolvedmekanism_netherrack_tin_ore",
       "required": false
     },
@@ -121,6 +129,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_mekanism_tin_ore",
       "required": false
     },
@@ -138,6 +150,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_teallite_ore",
       "required": false
     },
     {
@@ -189,6 +205,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_energizedpower_tin_ore",
       "required": false
     },
@@ -214,6 +234,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_cassiterite_ore",
       "required": false
     },
     {
@@ -285,6 +309,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_energizedpower_tin_ore",
       "required": false
     },
@@ -310,6 +338,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_cassiterite_ore",
       "required": false
     },
     {

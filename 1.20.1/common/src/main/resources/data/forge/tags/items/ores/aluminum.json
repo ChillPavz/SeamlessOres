@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -22,6 +26,10 @@
     },
     {
       "id": "seamlessores:diorite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -37,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -49,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -58,6 +74,10 @@
     },
     {
       "id": "seamlessores:dripstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -85,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -94,6 +118,10 @@
     },
     {
       "id": "seamlessores:create_scoria_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -133,6 +161,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -145,6 +177,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -154,6 +190,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -189,6 +229,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -206,6 +250,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -229,6 +277,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -238,6 +290,10 @@
     },
     {
       "id": "seamlessores:quark_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -253,6 +309,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -262,6 +322,10 @@
     },
     {
       "id": "seamlessores:quark_shale_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_bauxite_ore",
       "required": false
     },
     {
@@ -297,6 +361,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -306,6 +374,10 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_bauxite_ore",
       "required": false
     },
     {

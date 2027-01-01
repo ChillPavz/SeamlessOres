@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/meadow_limestone_geolosys_sphalerite_ore"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_geolosys_sphalerite_ore",
+        "y": 180
+      }
+    ]
+  }
+}

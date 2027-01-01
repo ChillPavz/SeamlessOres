@@ -1,0 +1,72 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_bauxite_ore",
+      "required": false
+    }
+  ]
+}

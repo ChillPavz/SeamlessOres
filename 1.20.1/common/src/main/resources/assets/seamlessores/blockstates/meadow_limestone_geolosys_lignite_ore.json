@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/meadow_limestone_geolosys_lignite_ore"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_geolosys_lignite_ore",
+        "y": 180
+      }
+    ]
+  }
+}

@@ -2136,7 +2136,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
     public static final OreType GEO_BERYL = ore(
-            "geolosys_beryl", "geolosys_beryl", "geolosys_beryl_deepslate", "geolosys",
+            "geolosys_beryl", "geolosys_beryl", null, "geolosys",
             of("geolosys", "beryl_ore"), of("geolosys", "deepslate_beryl_ore"), null,
             ConstantInt.of(7), null, false, Set.of())
             .withStrength(5.0F, 10.0F, 7.5F, 10.0F);

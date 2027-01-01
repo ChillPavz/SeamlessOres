@@ -5,9 +5,25 @@
       "id": "seamlessores:granite_denseores_dense_copper_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_geolosys_malachite_ore",
+      "required": false
+    },
     "seamlessores:diorite_copper_ore",
     {
       "id": "seamlessores:diorite_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_geolosys_malachite_ore",
       "required": false
     },
     "seamlessores:andesite_copper_ore",
@@ -15,14 +31,38 @@
       "id": "seamlessores:andesite_denseores_dense_copper_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:andesite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_geolosys_malachite_ore",
+      "required": false
+    },
     "seamlessores:tuff_copper_ore",
     {
       "id": "seamlessores:tuff_denseores_dense_copper_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_geolosys_malachite_ore",
+      "required": false
+    },
     "seamlessores:dripstone_copper_ore",
     {
       "id": "seamlessores:dripstone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -62,6 +102,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_bno_nether_copper_ore",
       "required": false
     },
@@ -75,6 +123,14 @@
     },
     {
       "id": "seamlessores:create_scoria_bno_nether_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -110,11 +166,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_galena_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:tfmg_galena_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -126,6 +198,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_lignite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_rhyolite_copper_ore",
       "required": false
     },
@@ -134,11 +214,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:twigs_schist_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -154,11 +250,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:embellishcraft_basalt_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -170,11 +282,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:embellishcraft_marble_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -186,11 +306,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:embellishcraft_jade_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_jade_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -202,11 +330,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:quark_limestone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -218,11 +358,27 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:quark_shale_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -259,6 +415,10 @@
     },
     {
       "id": "seamlessores:meadow_limestone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_geolosys_malachite_ore",
       "required": false
     },
     {
@@ -323,6 +483,14 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_geolosys_malachite_ore",
       "required": false
     },
     {
