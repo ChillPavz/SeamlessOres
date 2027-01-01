@@ -2199,6 +2199,26 @@
     "werewolves:deepslate_silver_ore"
    ]
   },
+  "witcher_rpg_dark_iron": {
+   "mod": "witcher_rpg",
+   "forms": [
+    "witcher_rpg:dark_iron_ore",
+    "witcher_rpg:deepslate_dark_iron_ore"
+   ]
+  },
+  "witcher_rpg_nether_dark_iron": {
+   "mod": "witcher_rpg",
+   "forms": [
+    "witcher_rpg:nether_dark_iron_ore"
+   ]
+  },
+  "witcher_rpg_silver": {
+   "mod": "witcher_rpg",
+   "forms": [
+    "witcher_rpg:silver_ore",
+    "witcher_rpg:deepslate_silver_ore"
+   ]
+  },
   "yellorite": {
    "mod": "bigreactors",
    "forms": [
@@ -7037,6 +7057,18 @@
      "1.21.1 fabric"
     ],
     "rate": 10.81
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 62.03
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 68.61
    }
   },
   "blockus:limestone": {
@@ -7501,6 +7533,12 @@
      "1.21.1 fabric"
     ],
     "rate": 35.28
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.25
    }
   },
   "blockus:marble": {
@@ -7959,6 +7997,12 @@
      "1.21.1 fabric"
     ],
     "rate": 31.73
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.25
    }
   },
   "blockus:viridite": {
@@ -8327,6 +8371,18 @@
      "1.21.1 fabric"
     ],
     "rate": 2.27
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 20.15
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 25.75
    }
   },
   "born_in_chaos_v1:black_argillite": {
@@ -9379,6 +9435,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 322.14
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.39
    },
    "yellorite": {
     "where": [
@@ -10540,6 +10602,18 @@
     ],
     "rate": 191.04
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.28
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.21
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -11699,6 +11773,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 244.25
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.86
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.83
    },
    "yellorite": {
     "where": [
@@ -12860,6 +12946,18 @@
     ],
     "rate": 253.81
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.32
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.94
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -14020,6 +14118,18 @@
     ],
     "rate": 165.57
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.04
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.92
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -14315,6 +14425,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 120.59
+   },
+   "witcher_rpg_nether_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.89
    }
   },
   "create:scoria": {
@@ -15752,6 +15868,24 @@
     ],
     "rate": 219.35
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.65
+   },
+   "witcher_rpg_nether_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.79
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.54
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -16912,6 +17046,18 @@
     ],
     "rate": 180.62
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.77
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.09
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -17957,6 +18103,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.06
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.4
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.59
    },
    "yellorite": {
     "where": [
@@ -19040,6 +19198,18 @@
     ],
     "rate": 308.8
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 207.5
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 218.94
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -20103,6 +20273,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.25
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.61
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.36
    },
    "yellorite": {
     "where": [
@@ -21185,6 +21367,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 72.31
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.93
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.08
    },
    "yellorite": {
     "where": [
@@ -24690,6 +24884,18 @@
     ],
     "rate": 10.76
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 388.66
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 727.99
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -26079,6 +26285,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 61.33
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.97
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.31
    },
    "yellorite": {
     "where": [
@@ -27470,6 +27690,20 @@
     ],
     "rate": 61.33
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.97
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.31
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -28859,6 +29093,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 61.33
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.97
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.31
    },
    "yellorite": {
     "where": [
@@ -31459,6 +31707,20 @@
     ],
     "rate": 9.69
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.53
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.65
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -32619,6 +32881,18 @@
     ],
     "rate": 111.89
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.43
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.29
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -33778,6 +34052,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 189.22
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.19
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.19
    },
    "yellorite": {
     "where": [
@@ -35220,6 +35506,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 176.32
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.56
+   },
+   "witcher_rpg_nether_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.04
    },
    "yellorite": {
     "where": [
@@ -38605,6 +38909,12 @@
     ],
     "rate": 4277.78
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.12
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -39900,6 +40210,13 @@
      "1.21.1 neoforge"
     ],
     "rate": 326.24
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.57
    },
    "yellorite": {
     "where": [
@@ -41197,6 +41514,13 @@
     ],
     "rate": 326.24
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.57
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -42206,6 +42530,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1283.15
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.89
    },
    "yellorite": {
     "where": [
@@ -43223,6 +43553,12 @@
     ],
     "rate": 3742.53
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.25
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -44238,6 +44574,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 2138.59
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.14
    },
    "yellorite": {
     "where": [
@@ -45376,6 +45718,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.43
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
    },
    "yellorite": {
     "where": [
@@ -47137,6 +47493,12 @@
     ],
     "rate": 189.3
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -48389,6 +48751,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 23.61
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.51
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.64
    },
    "yellorite": {
     "where": [
@@ -49675,6 +50051,13 @@
     ],
     "rate": 298.18
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -50763,6 +51146,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.29
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 106.6
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 146.98
    },
    "yellorite": {
     "where": [
@@ -51981,6 +52378,13 @@
      "1.21.1 neoforge"
     ],
     "rate": 18.35
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.2
    },
    "yellorite": {
     "where": [
@@ -53470,6 +53874,20 @@
     ],
     "rate": 0.97
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.58
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -54629,6 +55047,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 236.52
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.48
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
    },
    "yellorite": {
     "where": [
@@ -55790,6 +56220,18 @@
     ],
     "rate": 236.52
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.48
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -56950,6 +57392,18 @@
     ],
     "rate": 236.52
    },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.48
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
    "yellorite": {
     "where": [
      "1.21.1 neoforge"
@@ -57337,6 +57791,13 @@
      "1.21.1 fabric"
     ],
     "rate": 84.74
+   },
+   "witcher_rpg_nether_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.64
    }
   },
   "twigs:rhyolite": {
@@ -58624,6 +59085,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 148.77
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.02
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.47
    },
    "yellorite": {
     "where": [
@@ -60020,6 +60495,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 25.41
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.57
    },
    "yellorite": {
     "where": [
@@ -61880,6 +62369,18 @@
      "1.21.1 fabric"
     ],
     "rate": 1.83
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.3
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.97
    }
   },
   "yungscavebiomes:ancient_sandstone": {
@@ -63264,6 +63765,20 @@
      "1.21.1 neoforge"
     ],
     "rate": 274.46
+   },
+   "witcher_rpg_dark_iron": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.09
+   },
+   "witcher_rpg_silver": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.51
    },
    "yellorite": {
     "where": [

@@ -351,6 +351,9 @@ public final class SeamlessOresConfig {
     /** Whether Legendary Monsters variants generate. Pure restyle. */
     public static boolean legendaryMonsters = true;
 
+    /** Whether Witcher (RPG Series Plus) variants generate. Pure restyle. */
+    public static boolean witcherRpg = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -439,6 +442,7 @@ public final class SeamlessOresConfig {
             case "primalmagick" -> primalmagick;
             case "soulsweapons" -> soulsweapons;
             case "legendary_monsters" -> legendaryMonsters;
+            case "witcher_rpg" -> witcherRpg;
             default -> true;
         };
     }
@@ -681,6 +685,7 @@ public final class SeamlessOresConfig {
         public boolean primalmagick = true;
         public boolean soulsweapons = true;
         public boolean legendaryMonsters = true;
+        public boolean witcherRpg = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -791,6 +796,7 @@ public final class SeamlessOresConfig {
         primalmagick = values.primalmagick;
         soulsweapons = values.soulsweapons;
         legendaryMonsters = values.legendaryMonsters;
+        witcherRpg = values.witcherRpg;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

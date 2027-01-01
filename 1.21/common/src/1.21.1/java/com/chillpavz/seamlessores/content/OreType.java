@@ -1752,6 +1752,23 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("legendary_monsters", "enderitium_ore"))
             .withStrength(2.5F, 2.5F);
 
+    // --- Witcher (RPG Series Plus) (mod id witcher_rpg, All Rights Reserved, used with permission): dark iron, in the Nether too, silver and meteorite ---
+    public static final OreType WIT_DARK_IRON = ore(
+            "witcher_rpg_dark_iron", "witcher_rpg_dark_iron", null, "witcher_rpg",
+            of("witcher_rpg", "dark_iron_ore"), of("witcher_rpg", "deepslate_dark_iron_ore"), null,
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.0F, 3.0F);
+    public static final OreType WIT_N_DARK_IRON = ore(
+            "witcher_rpg_nether_dark_iron", "witcher_rpg_nether_dark_iron", null, "witcher_rpg",
+            null, null, of("witcher_rpg", "nether_dark_iron_ore"),
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(3.0F, 3.0F);
+    public static final OreType WIT_SILVER = ore(
+            "witcher_rpg_silver", "witcher_rpg_silver", "witcher_rpg_silver_deepslate", "witcher_rpg",
+            of("witcher_rpg", "silver_ore"), of("witcher_rpg", "deepslate_silver_ore"), null,
+            UniformInt.of(3, 7), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.0F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1833,7 +1850,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     GRC_SALT, GRC_N_SALT, GRC_E_SALT,
                     PMG_ROCK_SALT, PMG_QUARTZ,
                     SSW_MOONSTONE, SSW_VERGLAS,
-                    LMO_ENDERITIUM);
+                    LMO_ENDERITIUM,
+                    WIT_DARK_IRON, WIT_N_DARK_IRON, WIT_SILVER);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

@@ -238,7 +238,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "salt": jar("salt-1.20.1-1.2.6.jar"),
             "roundabout": pick("roundabout", "1.20.1", "forge"),
             "primalmagick": pick("primalmagick", "1.20.1", "forge"),
-            "soulsweapons": pick("soulsweapons", "1.20.1", "forge")}
+            "soulsweapons": pick("soulsweapons", "1.20.1", "forge"),
+            "witcher_rpg": pick("witcher_rpg", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -664,6 +665,9 @@ MODS = {
     "soulsweapons": {"display": "Marium's Soulslike Weaponry", "category": "soulsweapons",
                        "licence": "CC0-1.0", "author": "mariumbacchus",
                        "link": "https://modrinth.com/mod/mariums-soulslike-weaponry"},
+    "witcher_rpg": {"display": "Witcher (RPG Series Plus)", "category": "witcher_rpg",
+                       "licence": "All Rights Reserved, used with permission", "author": "Fichte",
+                       "link": "https://modrinth.com/mod/witcher-rpg-class"},
 }
 
 ORE_DEFS = [
@@ -2018,6 +2022,16 @@ ORE_DEFS = [
     {"name": "soulsweapons_verglas", "overlay": "soulsweapons_verglas", "source": "verglas_ore", "base": "stone",
      "mod": "soulsweapons",
      "tiers": {"stone": "verglas_ore", "deepslate": "verglas_ore_deepslate"}},
+    # --- Witcher (RPG Series Plus) (mod id witcher_rpg, All Rights Reserved, used with permission): dark iron, in the Nether too, silver and meteorite ---
+    {"name": "witcher_rpg_dark_iron", "overlay": "witcher_rpg_dark_iron", "source": "dark_iron_ore", "base": "stone",
+     "mod": "witcher_rpg",
+     "tiers": {"stone": "dark_iron_ore", "deepslate": "deepslate_dark_iron_ore"}},
+    {"name": "witcher_rpg_nether_dark_iron", "overlay": "witcher_rpg_nether_dark_iron", "source": "nether_dark_iron_ore", "base": "netherrack",
+     "mod": "witcher_rpg",
+     "tiers": {"nether": "nether_dark_iron_ore"}},
+    {"name": "witcher_rpg_silver", "overlay": "witcher_rpg_silver", "deepslate_overlay": "witcher_rpg_silver_deepslate", "source": "silver_ore", "base": "stone",
+     "mod": "witcher_rpg",
+     "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2226,6 +2240,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "roundabout": ('fabric', 'forge'),
     "primalmagick": ('forge',),
     "soulsweapons": ('fabric', 'forge'),
+    "witcher_rpg": ('fabric', 'forge'),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2369,6 +2384,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.witcher_rpg": "Witcher (RPG Series Plus)",
         f"text.autoconfig.{MOD_ID}.category.soulsweapons": "Marium's Soulslike Weaponry",
         f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.roundabout": "Roundabout: The JoJo Mod",
@@ -2458,6 +2474,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.witcherRpg": "Witcher (RPG Series Plus): variants",
+        f"text.autoconfig.{MOD_ID}.option.witcherRpg.@Tooltip":
+            "Generate host-matched dark iron, silver and meteorite ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.soulsweapons": "Marium's Soulslike Weaponry: variants",
         f"text.autoconfig.{MOD_ID}.option.soulsweapons.@Tooltip":

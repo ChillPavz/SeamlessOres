@@ -136,6 +136,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("primalmagick", "primalmagick");
         MOD_CATEGORIES.put("soulsweapons", "soulsweapons");
         MOD_CATEGORIES.put("legendary_monsters", "legendary_monsters");
+        MOD_CATEGORIES.put("witcher_rpg", "witcher_rpg");
     }
 
     /** The config screen to open, given whatever screen the player came from. */
