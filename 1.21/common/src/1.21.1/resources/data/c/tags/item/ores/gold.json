@@ -188,6 +188,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
       "required": false
     },

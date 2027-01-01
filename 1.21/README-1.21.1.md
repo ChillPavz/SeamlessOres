@@ -623,7 +623,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**2822 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**2887 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, Fabric and NeoForge)
 
@@ -1502,6 +1502,34 @@ Stones: Siltstone `nomansland_siltstone`
 | Lead | `createnuclear_lead` | Create Nuclear `createnuclear` | Siltstone |
 | Nitrate | `createnuclear_nitrate` | Create Nuclear `createnuclear` | Siltstone |
 | Uranium | `createnuclear_uranium` | Create Nuclear `createnuclear` | Siltstone |
+
+**Subterrous, requires `subterrous`** (Fabric and NeoForge)
+
+Stones: Dacite `subterrous_dacite`, Gabbro `subterrous_gabbro`, Shale `subterrous_shale`, Arkose `subterrous_arkose`, Green Marlstone `subterrous_green_marlstone`, Marlstone `subterrous_marlstone`
+
+| Ore | `<ore>` | Also requires | In |
+|---|---|---|---|
+| Coal | `coal` |  | Shale, Green Marlstone, Marlstone |
+| Iron | `iron` |  | every stone |
+| Copper | `copper` |  | Dacite, Shale, Arkose, Green Marlstone, Marlstone |
+| Gold | `gold` |  | every stone |
+| Emerald | `emerald` |  | Marlstone |
+| Redstone | `redstone` |  | Dacite, Gabbro |
+| Zinc | `zinc` | Create `create` | Dacite, Shale, Arkose, Green Marlstone |
+| Yellorite | `yellorite` | Extreme Reactors `bigreactors` | Dacite, Shale, Arkose, Green Marlstone |
+| Inferium | `inferium` | Mystical Agriculture `mysticalagriculture` | Shale, Green Marlstone |
+| Prosperity | `prosperity` | Mystical Agriculture `mysticalagriculture` | Dacite |
+| Aluminum | `ie_aluminum` | Immersive Engineering `immersiveengineering` | Dacite, Shale, Green Marlstone, Marlstone |
+| Lead | `ie_lead` | Immersive Engineering `immersiveengineering` | Dacite, Shale, Arkose, Green Marlstone |
+| Nickel | `ie_nickel` | Immersive Engineering `immersiveengineering` | Gabbro |
+| Silver | `ie_silver` | Immersive Engineering `immersiveengineering` | Dacite, Gabbro, Shale, Arkose, Green Marlstone |
+| Uranium | `ie_uranium` | Immersive Engineering `immersiveengineering` | Shale, Arkose |
+| Fluorite | `mek_fluorite` | Mekanism `mekanism` | Dacite, Green Marlstone |
+| Lead | `mek_lead` | Mekanism `mekanism` | Dacite, Shale, Arkose, Green Marlstone |
+| Osmium | `mek_osmium` | Mekanism `mekanism` | Gabbro |
+| Tin | `mek_tin` | Mekanism `mekanism` | Dacite, Green Marlstone |
+| Uranium | `mek_uranium` | Mekanism `mekanism` | Dacite, Shale, Arkose, Green Marlstone |
+| Black Quartz | `black_quartz` | Actually Additions `actuallyadditions` | Dacite, Gabbro |
 
 **Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge)
 
@@ -2405,7 +2433,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 3365 blocks takes **465 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 3430 blocks takes **465 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png

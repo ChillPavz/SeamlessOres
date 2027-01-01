@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_silver_ore",
       "required": false
     },

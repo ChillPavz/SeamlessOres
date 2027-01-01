@@ -109,6 +109,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_densemekanism_dense_fluorite_ore",
       "required": false
     },

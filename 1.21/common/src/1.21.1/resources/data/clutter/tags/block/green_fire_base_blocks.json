@@ -110,6 +110,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

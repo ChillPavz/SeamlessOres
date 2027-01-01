@@ -369,6 +369,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

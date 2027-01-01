@@ -122,6 +122,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

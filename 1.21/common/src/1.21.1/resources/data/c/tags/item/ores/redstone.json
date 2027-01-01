@@ -102,6 +102,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_redstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_redstone_ore",
       "required": false
     },

@@ -205,6 +205,30 @@ public final class HostStone {
             OreTier.STONE, MapColor.STONE,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Subterrous (Fabric and NeoForge, 1.0.2): blobs over stone and deepslate at underground_ores, AFTER the game's
+    // ores, so ore stays inside. Dacite and gabbro everywhere, shale and arkose in dripstone caves (shale on stony
+    // shores too), green marlstone in lush caves. Plain marlstone is laid on stony peaks before the ores, in no ore
+    // tag, so its variants ADD ore (off by default). All as soft as stone; map colours read from its STBlocks. Its
+    // pairs are the game's ores, zinc and the largest mods' ores only (shared/tools/approved.py, SMALL).
+    public static final HostStone SUBTERROUS_DACITE = placed("subterrous", "dacite",
+            OreTier.STONE, MapColor.TERRACOTTA_LIGHT_GRAY,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+    public static final HostStone SUBTERROUS_GABBRO = placed("subterrous", "gabbro",
+            OreTier.STONE, MapColor.TERRACOTTA_GRAY,
+            IRON, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
+    public static final HostStone SUBTERROUS_SHALE = placed("subterrous", "shale",
+            OreTier.STONE, MapColor.TERRACOTTA_GRAY,
+            COAL, IRON, COPPER, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
+    public static final HostStone SUBTERROUS_ARKOSE = placed("subterrous", "arkose",
+            OreTier.STONE, MapColor.TERRACOTTA_GRAY,
+            COAL, IRON, COPPER, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
+    public static final HostStone SUBTERROUS_GREEN_MARLSTONE = placed("subterrous", "green_marlstone",
+            OreTier.STONE, MapColor.COLOR_GREEN,
+            COAL, IRON, COPPER, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
+    public static final HostStone SUBTERROUS_MARLSTONE = placed("subterrous", "marlstone",
+            OreTier.STONE, MapColor.COLOR_LIGHT_GRAY,
+            COAL, IRON, COPPER, GOLD, EMERALD);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -402,6 +426,8 @@ public final class HostStone {
             MINECRAFT_SMOOTH_BASALT, TFMG_BAUXITE, TFMG_GALENA, TFMG_LIGNITE, TWIGS_RHYOLITE, TWIGS_SCHIST,
             TWIGS_BLOODSTONE, BORN_IN_CHAOS_V1_BLACK_ARGILLITE, EMBELLISHCRAFT_BASALT, EMBELLISHCRAFT_SLATE, EMBELLISHCRAFT_MARBLE, EMBELLISHCRAFT_GNEISS, EMBELLISHCRAFT_JADE, EMBELLISHCRAFT_LARVIKITE,
             QUARK_LIMESTONE, QUARK_JASPER, QUARK_SHALE, NOMANSLAND_SILTSTONE,
+            SUBTERROUS_DACITE, SUBTERROUS_GABBRO, SUBTERROUS_SHALE, SUBTERROUS_ARKOSE, SUBTERROUS_GREEN_MARLSTONE,
+            SUBTERROUS_MARLSTONE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,

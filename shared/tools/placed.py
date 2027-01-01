@@ -281,6 +281,8 @@ ADDS_ORE_HOSTS = {"regions_unexplored_argillite", "regions_unexplored_chalk", "b
                   "atmospheric_arid_sandstone", "atmospheric_red_arid_sandstone", "atmospheric_ivory_travertine",
                   "atmospheric_peach_travertine", "atmospheric_persimmon_travertine", "atmospheric_saffron_travertine",
                   "natures_spirit_chert", "natures_spirit_white_chalk", "natures_spirit_pink_sandstone",
+                  # Subterrous' plain marlstone: laid on stony peaks before the ores, in no ore tag (1 Jan 2027).
+                  "subterrous_marlstone",
                   # BetterEnd (25 Oct 2026): laid before the End's ores, in no ore tag.
                   "betterend_flavolite",
                   "betterend_violecite",

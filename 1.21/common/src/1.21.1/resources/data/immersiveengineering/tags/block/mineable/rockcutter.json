@@ -317,6 +317,70 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_immersiveengineering_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

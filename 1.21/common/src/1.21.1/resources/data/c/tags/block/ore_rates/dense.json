@@ -857,6 +857,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_densemekanism_dense_osmium_ore",
       "required": false
     },

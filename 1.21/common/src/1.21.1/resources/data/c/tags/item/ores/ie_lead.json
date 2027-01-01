@@ -97,6 +97,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_lead_ore",
       "required": false
     },

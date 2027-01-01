@@ -85,7 +85,9 @@ CLASSES = {
              "regions_unexplored_chalk", "quark_limestone",
              # hot-spring travertine (Atmospheric's four and Nature's Spirit's) and Nature's Spirit's white chalk
              "atmospheric_ivory_travertine", "atmospheric_peach_travertine", "atmospheric_persimmon_travertine",
-             "atmospheric_saffron_travertine", "natures_spirit_travertine", "natures_spirit_white_chalk"],
+             "atmospheric_saffron_travertine", "natures_spirit_travertine", "natures_spirit_white_chalk",
+             # Subterrous' marlstones (owner, 1 Jan 2027): marl is lime mud, hardened
+             "subterrous_marlstone", "subterrous_green_marlstone"],
     "CALC": ["minecraft_calcite"],
     # sedimentary hydrocarbon: asphalt, and TFMG's lignite (brown coal)
     "ASPH": ["promenade_asphalt", "tfmg_lignite"],
@@ -95,12 +97,12 @@ CLASSES = {
     "SCH": ["mythicupgrades_%s_schist" % g for g in ("aquamarine", "citrine", "peridot", "topaz")] + ["twigs_schist",
                                                                                                     "embellishcraft_slate"],
     # mafic intrusive; bluestone read as dolerite
-    "PLUT": ["wilderwild_gabbro", "blockus_bluestone"],
+    "PLUT": ["wilderwild_gabbro", "blockus_bluestone", "subterrous_gabbro"],
     # mafic volcanic
     # mafic volcanic; deep blackstone is the blackstone Terralith lays in its caves
     "VOLC": ["minecraft_smooth_basalt", "create_scoria", "minecraft_blackstone", "embellishcraft_basalt"],
     # felsic volcanic: Twigs' rhyolite
-    "FELS": ["twigs_rhyolite", "biomeswevegone_dacite", "biomeswevegone_white_dacite"],
+    "FELS": ["twigs_rhyolite", "biomeswevegone_dacite", "biomeswevegone_white_dacite", "subterrous_dacite"],
     # residual laterite: TFMG's bauxite, the weathering crust aluminium is mined from
     "LATE": ["tfmg_bauxite"],
     # massive sulphide: TFMG's galena, a lead-zinc ore body as rock
@@ -108,7 +110,7 @@ CLASSES = {
     # black shale and argillite (organic-rich sedimentary pelite): Born in Chaos' black argillite
     "SHAL": ["born_in_chaos_v1_black_argillite", "regions_unexplored_argillite", "quark_shale",
              # No Man's Land's siltstone (owner, 23 Dec 2026): its own coal vein uses it as the rock around the coal
-             "nomansland_siltstone"],
+             "nomansland_siltstone", "subterrous_shale"],
     # serpentinite and the jadeitite / nephrite that forms from it (owner, 21 Oct 2026): EmbellishCraft's jade
     "SERP": ["embellishcraft_jade"],
     # chert and jasper, silica sedimentary (owner, 22 Oct 2026): Quark's jasper. Banded iron formation
@@ -119,7 +121,9 @@ CLASSES = {
     # Desert sandstone joins it (owner, 24 Oct 2026): Atmospheric's arid and red arid sandstone, YUNG's Cave
     # Biomes' ancient sandstone, Nature's Spirit's pink sandstone.
     "RBED": ["biomeswevegone_red_rock", "atmospheric_arid_sandstone", "atmospheric_red_arid_sandstone",
-             "yungscavebiomes_ancient_sandstone", "natures_spirit_pink_sandstone"],
+             "yungscavebiomes_ancient_sandstone", "natures_spirit_pink_sandstone",
+             # Subterrous' arkose (owner, 1 Jan 2027): feldspar-rich sandstone, the rock of many red beds
+             "subterrous_arkose"],
     # rock salt, an evaporite (owner, 23 Oct 2026): Galosphere's pink, rose and pastel pink salt. STRICT: it keeps
     # only what a salt bed holds (HOST_KEEPS below), even the ores no other class filters: iron, copper, gold.
     # The Outer End's halite is rock salt too (owner, 25 Oct 2026): no End ore is a salt, so it keeps none.

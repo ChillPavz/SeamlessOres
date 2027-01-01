@@ -263,6 +263,30 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean subterrousDacite = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean subterrousGabbro = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean subterrousShale = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean subterrousArkose = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean subterrousGreenMarlstone = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
+    public boolean subterrousMarlstone = false;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean forbiddenArcanusDarkstone = true;
 
     @ConfigEntry.Category("modded_stones")
@@ -915,6 +939,12 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("quark_jasper", quarkJasper);
         values.hosts.put("quark_shale", quarkShale);
         values.hosts.put("nomansland_siltstone", nomanslandSiltstone);
+        values.hosts.put("subterrous_dacite", subterrousDacite);
+        values.hosts.put("subterrous_gabbro", subterrousGabbro);
+        values.hosts.put("subterrous_shale", subterrousShale);
+        values.hosts.put("subterrous_arkose", subterrousArkose);
+        values.hosts.put("subterrous_green_marlstone", subterrousGreenMarlstone);
+        values.hosts.put("subterrous_marlstone", subterrousMarlstone);
         values.hosts.put("forbidden_arcanus_darkstone", forbiddenArcanusDarkstone);
         values.hosts.put("meadow_limestone", meadowLimestone);
         values.hosts.put("mythicupgrades_aquamarine_schist", mythicupgradesAquamarineSchist);

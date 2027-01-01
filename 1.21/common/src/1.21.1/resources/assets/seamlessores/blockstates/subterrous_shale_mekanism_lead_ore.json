@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/subterrous_shale_mekanism_lead_ore_0",
+        "weight": 1
+      },
+      {
+        "model": "seamlessores:block/subterrous_shale_mekanism_lead_ore_1",
+        "weight": 1
+      },
+      {
+        "model": "seamlessores:block/subterrous_shale_mekanism_lead_ore_2",
+        "weight": 1
+      }
+    ]
+  }
+}

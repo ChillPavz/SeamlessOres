@@ -53,6 +53,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_mekanism_uranium_ore",
       "required": false
     },

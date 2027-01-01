@@ -62,6 +62,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_shale_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_coal_ore",
       "required": false
     },

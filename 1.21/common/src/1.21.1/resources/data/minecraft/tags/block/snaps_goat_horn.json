@@ -668,6 +668,118 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_mekanism_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mekanism_osmium_ore",
       "required": false
     },

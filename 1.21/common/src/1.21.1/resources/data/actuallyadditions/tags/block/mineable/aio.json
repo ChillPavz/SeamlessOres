@@ -21,6 +21,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_actuallyadditions_black_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_actuallyadditions_black_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_actuallyadditions_black_quartz_ore",
       "required": false
     }

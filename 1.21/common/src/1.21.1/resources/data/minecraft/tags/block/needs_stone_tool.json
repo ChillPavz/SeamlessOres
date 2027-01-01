@@ -2680,6 +2680,134 @@
       "required": false
     },
     {
+      "id": "seamlessores:subterrous_dacite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_dacite_actuallyadditions_black_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_mekanism_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_gabbro_actuallyadditions_black_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_shale_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_arkose_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_green_marlstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:subterrous_marlstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
