@@ -2011,6 +2011,16 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(2, 5), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
+    // --- Marium's Soulslike Weaponry (mod id soulsweapons, CC0-1.0): moonstone and verglas ---
+    public static final OreType SSW_MOONSTONE = ore(
+            "soulsweapons_moonstone", "soulsweapons_moonstone", null, "soulsweapons",
+            of("soulsweapons", "moonstone_ore"), of("soulsweapons", "moonstone_ore_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of());
+    public static final OreType SSW_VERGLAS = ore(
+            "soulsweapons_verglas", "soulsweapons_verglas", null, "soulsweapons",
+            of("soulsweapons", "verglas_ore"), of("soulsweapons", "verglas_ore_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of());
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2104,7 +2114,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     BLP_TESLATITE, BLP_RUBY, BLP_SAPPHIRE, BLP_GREEN_SAPPHIRE, BLP_AMETHYST, BLP_SILVER, BLP_TUNGSTEN, BLP_ZINC,
                     GRC_SALT, GRC_N_SALT, GRC_E_SALT,
                     RND_AJA,
-                    PMG_ROCK_SALT, PMG_QUARTZ);
+                    PMG_ROCK_SALT, PMG_QUARTZ,
+                    SSW_MOONSTONE, SSW_VERGLAS);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
@@ -2202,6 +2213,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // Armageddon's voiderite (5). Cobblemon 1.5.2's ores
     // emit none at this version (its evolutionStoneOre helper takes no light level here).
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("soulsweapons_moonstone", 9),
             Map.entry("irons_spellbooks_mithril", 9),
             Map.entry("hbm_nether_coal", 10),
             Map.entry("blazing_quartz", 6), Map.entry("dimensional_shard", 7), Map.entry("nether_dimensional_shard", 7),

@@ -2002,6 +2002,20 @@
     "malum:deepslate_soulstone_ore"
    ]
   },
+  "soulsweapons_moonstone": {
+   "mod": "soulsweapons",
+   "forms": [
+    "soulsweapons:moonstone_ore",
+    "soulsweapons:moonstone_ore_deepslate"
+   ]
+  },
+  "soulsweapons_verglas": {
+   "mod": "soulsweapons",
+   "forms": [
+    "soulsweapons:verglas_ore",
+    "soulsweapons:verglas_ore_deepslate"
+   ]
+  },
   "sphalerite": {
    "mod": "techreborn",
    "forms": [
@@ -2801,6 +2815,12 @@
     ],
     "rate": 5.65
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.63
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -3121,6 +3141,12 @@
     ],
     "rate": 1.45
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -3435,6 +3461,12 @@
     ],
     "rate": 1.45
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -3748,6 +3780,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.45
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
    },
    "sullysmod_jade": {
     "where": [
@@ -4195,6 +4233,12 @@
     ],
     "rate": 1.88
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.54
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -4514,6 +4558,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.45
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
    },
    "sullysmod_jade": {
     "where": [
@@ -5616,6 +5666,13 @@
     ],
     "rate": 0.73
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.9
+   },
    "starrite": {
     "where": [
      "1.20.1 fabric"
@@ -6032,6 +6089,13 @@
      "1.20.1 forge"
     ],
     "rate": 1.53
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.15
    },
    "sullysmod_jade": {
     "where": [
@@ -6517,6 +6581,13 @@
      "1.20.1 forge"
     ],
     "rate": 0.87
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.51
    },
    "starrite": {
     "where": [
@@ -7029,6 +7100,18 @@
      "1.20.1 fabric"
     ],
     "rate": 17.4
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 31.53
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.47
    },
    "sun_stone": {
     "where": [
@@ -7595,6 +7678,18 @@
      "1.20.1 fabric"
     ],
     "rate": 33.98
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 2.37
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 61.35
    },
    "starrite": {
     "where": [
@@ -8198,6 +8293,18 @@
     ],
     "rate": 33.5
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 2.37
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 54.46
+   },
    "sun_stone": {
     "where": [
      "1.20.1 fabric"
@@ -8709,6 +8816,18 @@
      "1.20.1 fabric"
     ],
     "rate": 3.66
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 9.51
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 5.45
    },
    "sun_stone": {
     "where": [
@@ -9815,6 +9934,18 @@
      "1.20.1 forge"
     ],
     "rate": 21.67
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.52
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.7
    },
    "sullysmod_jade": {
     "where": [
@@ -11366,6 +11497,20 @@
      "1.20.1 forge"
     ],
     "rate": 18.31
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.67
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.57
    },
    "sullysmod_jade": {
     "where": [
@@ -13000,6 +13145,20 @@
     ],
     "rate": 23.41
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.53
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 37.81
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -14633,6 +14792,20 @@
     ],
     "rate": 24.33
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.87
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 39.29
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -16265,6 +16438,20 @@
      "1.20.1 forge"
     ],
     "rate": 15.87
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.78
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 25.63
    },
    "sullysmod_jade": {
     "where": [
@@ -18616,6 +18803,20 @@
     ],
     "rate": 21.03
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.66
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.96
+   },
    "sphalerite": {
     "where": [
      "1.20.1 fabric"
@@ -20285,6 +20486,20 @@
     ],
     "rate": 17.31
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.31
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.96
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -21563,6 +21778,18 @@
     ],
     "rate": 1.01
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.79
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.34
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -22813,6 +23040,18 @@
     ],
     "rate": 61.36
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 109.45
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.79
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -24050,6 +24289,18 @@
      "1.20.1 forge"
     ],
     "rate": 4.02
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.18
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.36
    },
    "sullysmod_jade": {
     "where": [
@@ -25307,6 +25558,18 @@
     ],
     "rate": 47.26
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 67.64
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.1
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -26377,6 +26640,12 @@
     ],
     "rate": 16.02
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.16
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -26810,6 +27079,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.71
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.33
    },
    "sullysmod_jade": {
     "where": [
@@ -27293,6 +27568,12 @@
     ],
     "rate": 2.03
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.37
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -27708,6 +27989,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.09
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 55.93
    },
    "sullysmod_jade": {
     "where": [
@@ -28520,6 +28807,12 @@
      "1.20.1 forge"
     ],
     "rate": 14.78
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.35
    },
    "sullysmod_jade": {
     "where": [
@@ -29902,6 +30195,18 @@
      "1.20.1 forge"
     ],
     "rate": 17.32
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 97.52
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 48.14
    },
    "sun_stone": {
     "where": [
@@ -31429,6 +31734,20 @@
      "1.20.1 forge"
     ],
     "rate": 5.96
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.52
    },
    "sullysmod_jade": {
     "where": [
@@ -33069,6 +33388,20 @@
     ],
     "rate": 5.96
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.52
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -34707,6 +35040,20 @@
      "1.20.1 forge"
     ],
     "rate": 5.96
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.52
    },
    "sullysmod_jade": {
     "where": [
@@ -36438,6 +36785,20 @@
     ],
     "rate": 14.09
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.81
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 204.49
+   },
    "starrite": {
     "where": [
      "1.20.1 fabric"
@@ -37998,6 +38359,20 @@
      "1.20.1 forge"
     ],
     "rate": 0.84
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.78
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.07
    },
    "sullysmod_jade": {
     "where": [
@@ -39638,6 +40013,20 @@
     ],
     "rate": 10.72
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.91
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.32
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -41270,6 +41659,20 @@
      "1.20.1 forge"
     ],
     "rate": 18.14
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.61
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.29
    },
    "sullysmod_jade": {
     "where": [
@@ -43210,6 +43613,20 @@
     ],
     "rate": 16.9
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.16
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.3
+   },
    "sphalerite": {
     "where": [
      "1.20.1 fabric"
@@ -44572,6 +44989,13 @@
     ],
     "rate": 17.4
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 98.1
+   },
    "starrite": {
     "where": [
      "1.20.1 fabric"
@@ -45156,6 +45580,13 @@
     ],
     "rate": 0.73
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.96
+   },
    "starrite": {
     "where": [
      "1.20.1 fabric"
@@ -45672,6 +46103,13 @@
     ],
     "rate": 2.32
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 46.68
+   },
    "starrite": {
     "where": [
      "1.20.1 fabric"
@@ -46150,6 +46588,13 @@
      "1.20.1 forge"
     ],
     "rate": 0.22
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.59
    },
    "starrite": {
     "where": [
@@ -47722,6 +48167,18 @@
     ],
     "rate": 13.64
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 0.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.59
+   },
    "sun_stone": {
     "where": [
      "1.20.1 fabric"
@@ -48311,6 +48768,18 @@
      "1.20.1 fabric"
     ],
     "rate": 13.64
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 0.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.59
    },
    "sun_stone": {
     "where": [
@@ -49393,6 +49862,18 @@
      "1.20.1 forge"
     ],
     "rate": 127.96
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.57
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 311.33
    },
    "sullysmod_jade": {
     "where": [
@@ -50554,6 +51035,18 @@
     ],
     "rate": 373.2
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.41
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 908.04
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -51707,6 +52200,18 @@
      "1.20.1 forge"
     ],
     "rate": 127.96
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.57
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 311.33
    },
    "sullysmod_jade": {
     "where": [
@@ -52973,6 +53478,20 @@
     ],
     "rate": 0.21
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.15
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.27
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -53489,6 +54008,13 @@
     ],
     "rate": 0.11
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.03
+   },
    "starrite": {
     "where": [
      "1.20.1 fabric"
@@ -53953,6 +54479,13 @@
      "1.20.1 forge"
     ],
     "rate": 0.89
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.81
    },
    "starrite": {
     "where": [
@@ -55201,6 +55734,20 @@
      "1.20.1 forge"
     ],
     "rate": 16.73
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.27
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.49
    },
    "sullysmod_jade": {
     "where": [
@@ -56545,6 +57092,18 @@
     ],
     "rate": 22.67
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.26
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.62
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -57867,6 +58426,18 @@
     ],
     "rate": 22.67
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.26
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.62
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -59188,6 +59759,18 @@
      "1.20.1 forge"
     ],
     "rate": 22.67
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.26
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.62
    },
    "sullysmod_jade": {
     "where": [
@@ -61043,6 +61626,20 @@
     ],
     "rate": 15.19
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.06
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.26
+   },
    "sullysmod_jade": {
     "where": [
      "1.20.1 forge"
@@ -62662,6 +63259,20 @@
      "1.20.1 forge"
     ],
     "rate": 2.6
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.75
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.49
    },
    "sullysmod_jade": {
     "where": [
@@ -65277,6 +65888,20 @@
      "1.20.1 forge"
     ],
     "rate": 26.27
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.34
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 38.28
    },
    "sullysmod_jade": {
     "where": [

@@ -670,6 +670,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // stone and deepslate, and the nether fire stone sets 10 directly. A variant that did not match
     // would go dark the moment it replaced Cobblemon's ore.
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("soulsweapons_moonstone", 9),
             Map.entry("irons_spellbooks_mithril", 9),
             Map.entry("hbm_nether_coal", 10),
             Map.entry("dawn_stone", 7), Map.entry("fire_stone", 10), Map.entry("shiny_stone", 12),
@@ -1735,6 +1736,16 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(2, 5), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
+    // --- Marium's Soulslike Weaponry (mod id soulsweapons, CC0-1.0): moonstone and verglas ---
+    public static final OreType SSW_MOONSTONE = ore(
+            "soulsweapons_moonstone", "soulsweapons_moonstone", null, "soulsweapons",
+            of("soulsweapons", "moonstone_ore"), of("soulsweapons", "moonstone_ore_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of());
+    public static final OreType SSW_VERGLAS = ore(
+            "soulsweapons_verglas", "soulsweapons_verglas", null, "soulsweapons",
+            of("soulsweapons", "verglas_ore"), of("soulsweapons", "verglas_ore_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of());
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1814,7 +1825,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     SGJ_NAQUADAH, SGJ_N_NAQUADAH, SGJ_TRINIUM,
                     ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC,
                     GRC_SALT, GRC_N_SALT, GRC_E_SALT,
-                    PMG_ROCK_SALT, PMG_QUARTZ);
+                    PMG_ROCK_SALT, PMG_QUARTZ,
+                    SSW_MOONSTONE, SSW_VERGLAS);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

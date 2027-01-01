@@ -397,6 +397,9 @@ public final class SeamlessOresConfig {
     /** Whether Primal Magick variants generate. Pure restyle. */
     public static boolean primalmagick = true;
 
+    /** Whether Marium's Soulslike Weaponry variants generate. Pure restyle. */
+    public static boolean soulsweapons = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -500,6 +503,7 @@ public final class SeamlessOresConfig {
             case "growthcraft" -> growthcraft;
             case "roundabout" -> roundabout;
             case "primalmagick" -> primalmagick;
+            case "soulsweapons" -> soulsweapons;
             default -> true;
         };
     }
@@ -757,6 +761,7 @@ public final class SeamlessOresConfig {
         public boolean growthcraft = true;
         public boolean roundabout = true;
         public boolean primalmagick = true;
+        public boolean soulsweapons = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -882,6 +887,7 @@ public final class SeamlessOresConfig {
         growthcraft = values.growthcraft;
         roundabout = values.roundabout;
         primalmagick = values.primalmagick;
+        soulsweapons = values.soulsweapons;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

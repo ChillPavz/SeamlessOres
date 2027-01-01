@@ -237,7 +237,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "growthcraft": pick("growthcraft", "1.20.1", "forge"),
             "salt": jar("salt-1.20.1-1.2.6.jar"),
             "roundabout": pick("roundabout", "1.20.1", "forge"),
-            "primalmagick": pick("primalmagick", "1.20.1", "forge")}
+            "primalmagick": pick("primalmagick", "1.20.1", "forge"),
+            "soulsweapons": pick("soulsweapons", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -435,6 +436,7 @@ ANIMATED_OVERLAYS = {
                                              0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
     "vehement_coal": {"frametime": 8, "interpolate": True, "frames": [0, 1, 2, 1]},  # Scorched Guns, from its own mcmeta
     "anglesite": {"frametime": 2, "frames": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},  # from its own mcmeta
+    "soulsweapons_moonstone": {"frametime": 2},  # Marium's Soulslike Weaponry, from its own mcmeta
 }
 
 # Third-party mods whose ores get variants.
@@ -659,6 +661,9 @@ MODS = {
     "primalmagick": {"display": "Primal Magick", "category": "primalmagick",
                        "licence": "MIT", "author": "daedalus4096",
                        "link": "https://modrinth.com/mod/primal-magick"},
+    "soulsweapons": {"display": "Marium's Soulslike Weaponry", "category": "soulsweapons",
+                       "licence": "CC0-1.0", "author": "mariumbacchus",
+                       "link": "https://modrinth.com/mod/mariums-soulslike-weaponry"},
 }
 
 ORE_DEFS = [
@@ -2006,6 +2011,13 @@ ORE_DEFS = [
     {"name": "primalmagick_quartz", "overlay": "primalmagick_quartz", "source": "quartz_ore", "base": "stone",
      "mod": "primalmagick",
      "tiers": {"stone": "quartz_ore", "deepslate": "quartz_ore"}},
+    # --- Marium's Soulslike Weaponry (mod id soulsweapons, CC0-1.0): moonstone and verglas ---
+    {"name": "soulsweapons_moonstone", "overlay": "soulsweapons_moonstone", "source": "moonstone_ore", "base": "stone",
+     "mod": "soulsweapons",
+     "tiers": {"stone": "moonstone_ore", "deepslate": "moonstone_ore_deepslate"}},
+    {"name": "soulsweapons_verglas", "overlay": "soulsweapons_verglas", "source": "verglas_ore", "base": "stone",
+     "mod": "soulsweapons",
+     "tiers": {"stone": "verglas_ore", "deepslate": "verglas_ore_deepslate"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2213,6 +2225,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "salt": ('forge',),
     "roundabout": ('fabric', 'forge'),
     "primalmagick": ('forge',),
+    "soulsweapons": ('fabric', 'forge'),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2356,6 +2369,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.soulsweapons": "Marium's Soulslike Weaponry",
         f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.roundabout": "Roundabout: The JoJo Mod",
         f"text.autoconfig.{MOD_ID}.category.salt": "Salt",
@@ -2444,6 +2458,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.soulsweapons": "Marium's Soulslike Weaponry: variants",
+        f"text.autoconfig.{MOD_ID}.option.soulsweapons.@Tooltip":
+            "Generate host-matched moonstone and verglas ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.primalmagick": "Primal Magick: variants",
         f"text.autoconfig.{MOD_ID}.option.primalmagick.@Tooltip":

@@ -930,6 +930,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean primalmagick = true;
 
+    // --- Marium's Soulslike Weaponry -----------------------------------------------------------------
+
+    @ConfigEntry.Category("soulsweapons")
+    @ConfigEntry.Gui.Tooltip
+    public boolean soulsweapons = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1140,6 +1146,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.allomancy = allomancy;
         values.growthcraft = growthcraft;
         values.primalmagick = primalmagick;
+        values.soulsweapons = soulsweapons;
 
         SeamlessOresConfig.apply(values);
     }

@@ -1908,6 +1908,20 @@
     "malum:deepslate_soulstone_ore"
    ]
   },
+  "soulsweapons_moonstone": {
+   "mod": "soulsweapons",
+   "forms": [
+    "soulsweapons:moonstone_ore",
+    "soulsweapons:moonstone_ore_deepslate"
+   ]
+  },
+  "soulsweapons_verglas": {
+   "mod": "soulsweapons",
+   "forms": [
+    "soulsweapons:verglas_ore",
+    "soulsweapons:verglas_ore_deepslate"
+   ]
+  },
   "sphalerite": {
    "mod": "techreborn",
    "forms": [
@@ -5751,6 +5765,12 @@
     ],
     "rate": 0.73
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 26.9
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -6122,6 +6142,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.53
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.15
    },
    "sulfurpotassiummod_potassium": {
     "where": [
@@ -6550,6 +6576,12 @@
     ],
     "rate": 0.87
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 17.51
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -6927,6 +6959,18 @@
      "1.21.1 fabric"
     ],
     "rate": 152.11
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 31.53
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 23.47
    },
    "sulfurpotassiummod_sulfur": {
     "where": [
@@ -7343,6 +7387,18 @@
      "1.21.1 fabric"
     ],
     "rate": 240.49
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.37
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 61.35
    },
    "starrite": {
     "where": [
@@ -7796,6 +7852,18 @@
     ],
     "rate": 232.03
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.37
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 54.46
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -8181,6 +8249,18 @@
      "1.21.1 fabric"
     ],
     "rate": 37.67
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 9.51
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 5.45
    },
    "sulfurpotassiummod_sulfur": {
     "where": [
@@ -25778,6 +25858,18 @@
     ],
     "rate": 5.96
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 8.52
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -27155,6 +27247,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.96
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 8.52
    },
    "sulfurpotassiummod_potassium": {
     "where": [
@@ -28534,6 +28638,18 @@
     ],
     "rate": 5.96
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.96
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 8.52
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -29863,6 +29979,12 @@
     ],
     "rate": 1.18
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 125.9
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -31114,6 +31236,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.84
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.78
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.07
    },
    "sulfurpotassiummod_potassium": {
     "where": [
@@ -36024,6 +36158,12 @@
     ],
     "rate": 17.4
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 98.1
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -36525,6 +36665,12 @@
     ],
     "rate": 0.73
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 11.96
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -36982,6 +37128,12 @@
     ],
     "rate": 2.32
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 46.68
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -37402,6 +37554,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.22
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.59
    },
    "starrite": {
     "where": [
@@ -39515,6 +39673,18 @@
     ],
     "rate": 26.16
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.88
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 45.29
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -40798,6 +40968,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 26.34
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.88
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 47.88
    },
    "starrite": {
     "where": [
@@ -45021,6 +45203,18 @@
     ],
     "rate": 0.21
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.15
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.27
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -45467,6 +45661,12 @@
     ],
     "rate": 0.11
    },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 4.03
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -45886,6 +46086,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.89
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 8.81
    },
    "starrite": {
     "where": [
@@ -47986,6 +48192,18 @@
     ],
     "rate": 2.83
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.79
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.55
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -49241,6 +49459,18 @@
     ],
     "rate": 18.85
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.56
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 23.86
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -50359,6 +50589,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.57
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 49.32
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 25.7
    },
    "sulfurpotassiummod_sulfur": {
     "where": [
@@ -51542,6 +51784,18 @@
     ],
     "rate": 1.72
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.15
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 10.15
+   },
    "starrite": {
     "where": [
      "1.21.1 fabric"
@@ -51936,6 +52190,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.75
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.44
    },
    "sulfurpotassiummod_potassium": {
     "where": [
@@ -53005,6 +53265,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.37
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.78
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.53
    },
    "sulfurpotassiummod_potassium": {
     "where": [
@@ -58155,6 +58427,18 @@
     ],
     "rate": 15.19
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.06
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.26
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -59508,6 +59792,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.6
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.75
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 4.49
    },
    "sulfurpotassiummod_potassium": {
     "where": [
@@ -61483,6 +61779,18 @@
     ],
     "rate": 16.7
    },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.34
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.32
+   },
    "sulfurpotassiummod_potassium": {
     "where": [
      "1.21.1 fabric"
@@ -62734,6 +63042,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 26.27
+   },
+   "soulsweapons_moonstone": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 13.34
+   },
+   "soulsweapons_verglas": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 38.28
    },
    "sulfurpotassiummod_potassium": {
     "where": [
