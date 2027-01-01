@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_crystals_overhauled_celestite_ore",
+      "required": false
+    }
+  ]
+}

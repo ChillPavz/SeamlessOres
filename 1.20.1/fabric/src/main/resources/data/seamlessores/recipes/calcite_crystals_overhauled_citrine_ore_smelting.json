@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "seamlessores:calcite_crystals_overhauled_citrine_ore"
+      ]
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.77,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:calcite_crystals_overhauled_citrine_ore"
+  },
+  "result": "crystals_overhauled:citrine"
+}

@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "seamlessores:regions_unexplored_argillite_crystals_overhauled_celestite_ore"
+      ]
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.98,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:regions_unexplored_argillite_crystals_overhauled_celestite_ore"
+  },
+  "result": "crystals_overhauled:celestite"
+}

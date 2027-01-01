@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_crystals_overhauled_onyx_ore",
+      "required": false
+    }
+  ]
+}

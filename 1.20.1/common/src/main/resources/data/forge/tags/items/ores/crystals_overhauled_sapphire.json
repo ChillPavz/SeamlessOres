@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_saphire_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:blockus_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_celestite_ore",
+      "required": false
+    }
+  ]
+}

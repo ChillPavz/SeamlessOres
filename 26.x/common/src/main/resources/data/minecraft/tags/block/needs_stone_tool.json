@@ -516,6 +516,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -748,6 +756,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_iron_ore",
       "required": false
     },
@@ -765,6 +777,10 @@
     },
     {
       "id": "seamlessores:create_scoria_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_azurite_ore",
       "required": false
     },
     {
@@ -817,6 +833,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_azurite_ore",
       "required": false
     },
     {

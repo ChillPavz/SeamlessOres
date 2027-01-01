@@ -537,6 +537,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_geolosys_anthracite_coal_ore",
       "required": false
     },
@@ -1057,6 +1061,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_iron_ore",
       "required": false
     },
@@ -1129,6 +1161,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_viridite_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_the_deep_void_bismuth_ore",
       "required": false
     },
@@ -1142,6 +1178,10 @@
     },
     {
       "id": "seamlessores:create_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -1161,7 +1201,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -1181,7 +1237,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -1197,7 +1269,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -1221,6 +1301,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_iter_rpg_sanguarnet_ore",
       "required": false
     },
@@ -1234,6 +1318,14 @@
     },
     {
       "id": "seamlessores:twigs_schist_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_saphire_ore",
       "required": false
     },
     {
@@ -1525,6 +1617,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_azurite_ore",
       "required": false
     },
@@ -1573,6 +1669,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_the_deep_void_lavendite_ore",
       "required": false
     },
@@ -1605,11 +1713,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_the_deep_void_bismuth_ore",
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -1618,6 +1738,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -1837,6 +1961,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_the_deep_void_bismuth_ore",
       "required": false
     },
@@ -1850,6 +1978,14 @@
     },
     {
       "id": "seamlessores:meadow_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -2301,6 +2437,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_iron_ore",
       "required": false
     },
@@ -2586,6 +2734,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_grimestone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/meadow_limestone_crystals_overhauled_celestite_ore"
+      },
+      {
+        "model": "seamlessores:block/meadow_limestone_crystals_overhauled_celestite_ore",
+        "y": 180
+      }
+    ]
+  }
+}

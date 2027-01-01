@@ -143,6 +143,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_geolosys_nether_gold_ore",
       "required": false
     },
@@ -313,6 +317,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_geolosys_nether_gold_ore",
       "required": false
     },
@@ -461,6 +469,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_geolosys_nether_gold_ore",
       "required": false
     },
@@ -605,6 +617,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_geolosys_nether_gold_ore",
       "required": false
     },
@@ -746,6 +762,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_psg_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_azurite_ore",
       "required": false
     },
     {
@@ -926,6 +946,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_psg_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_crystals_overhauled_azurite_ore",
       "required": false
     },
     {

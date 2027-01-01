@@ -290,6 +290,17 @@ Create: TFMG by DrMangoTea, Pepa, Luna, MIT:
   assets/seamlessores/textures/block/lithium_overlay.png
   assets/seamlessores/textures/block/nickel_overlay.png
 
+Crystals Overhauled by superscratch4, All Rights Reserved, used with permission: https://modrinth.com/mod/crystals-overhauled
+  assets/seamlessores/textures/block/crystals_overhauled_azurite_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_celestite_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_citrine_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_heliodor_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_malachite_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_onyx_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_peridotite_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_rhodochrosite_overlay.png
+  assets/seamlessores/textures/block/crystals_overhauled_sapphire_overlay.png
+
 DarkBlades by GamerPotion, All Rights Reserved, used with permission: https://modrinth.com/mod/darkblades
   assets/seamlessores/textures/block/darkblades_dark_overlay.png
 

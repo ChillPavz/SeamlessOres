@@ -63,6 +63,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_darkblades_dark_ore",
       "required": false
     },
@@ -426,6 +434,10 @@
     },
     {
       "id": "seamlessores:atmospheric_arid_sandstone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_crystals_overhauled_citrine_ore",
       "required": false
     },
     {
@@ -1045,6 +1057,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1318,6 +1334,10 @@
     },
     {
       "id": "seamlessores:basalt_cobblemon_nether_fire_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_crystals_overhauled_azurite_ore",
       "required": false
     },
     {
@@ -2339,6 +2359,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_darkblades_dark_ore",
       "required": false
     },
@@ -3241,6 +3285,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_darkblades_dark_ore",
       "required": false
     },
@@ -3550,6 +3610,18 @@
     },
     {
       "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -3978,6 +4050,22 @@
     },
     {
       "id": "seamlessores:create_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -4413,6 +4501,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_deepresonance_resonating_nether_ore",
       "required": false
     },
@@ -4610,6 +4702,30 @@
     },
     {
       "id": "seamlessores:create_scoria_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_crystals_overhauled_saphire_ore",
       "required": false
     },
     {
@@ -5337,6 +5453,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_darkblades_dark_ore",
       "required": false
     },
@@ -5637,6 +5765,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_darkblades_dark_ore",
       "required": false
     },
@@ -5916,6 +6048,14 @@
     },
     {
       "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -6351,6 +6491,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_densemekanism_dense_fluorite_ore",
       "required": false
     },
@@ -6605,6 +6749,26 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_crystals_overhauled_saphire_ore",
       "required": false
     },
     {
@@ -6953,6 +7117,18 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_crystals_overhauled_heliodor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -7384,6 +7560,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_larvikite_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -7696,6 +7880,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_crystals_overhauled_heliodor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_deepresonance_resonating_ore",
       "required": false
     },
@@ -7916,6 +8112,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
       "required": false
     },
@@ -8084,6 +8284,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pastel_pink_salt_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_electrodynamics_lithium_ore",
       "required": false
     },
@@ -8164,6 +8368,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_electrodynamics_lithium_ore",
       "required": false
     },
@@ -8241,6 +8449,10 @@
     },
     {
       "id": "seamlessores:galosphere_rose_pink_salt_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_crystals_overhauled_celestite_ore",
       "required": false
     },
     {
@@ -8399,6 +8611,18 @@
     },
     {
       "id": "seamlessores:granite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_crystals_overhauled_heliodor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -8976,6 +9200,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:legendary_monsters_enderstone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:legendary_monsters_enderstone_epicpaladins_jade_ore",
       "required": false
     },
@@ -9145,6 +9373,18 @@
     },
     {
       "id": "seamlessores:meadow_limestone_createnuclear_nitrate_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -9577,6 +9817,14 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -10300,6 +10548,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:nomansland_siltstone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:nomansland_siltstone_darkblades_dark_ore",
       "required": false
     },
@@ -10565,6 +10825,18 @@
     },
     {
       "id": "seamlessores:promenade_asphalt_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -10837,6 +11109,14 @@
     },
     {
       "id": "seamlessores:promenade_blunite_createpropulsion_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -11132,6 +11412,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -11365,6 +11657,22 @@
     },
     {
       "id": "seamlessores:quark_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -11772,6 +12080,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_darkblades_dark_ore",
       "required": false
     },
@@ -12089,6 +12413,22 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -12576,6 +12916,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_crystals_overhauled_heliodor_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_darkblades_dark_ore",
       "required": false
     },
@@ -12897,6 +13241,30 @@
     },
     {
       "id": "seamlessores:smooth_basalt_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_crystals_overhauled_saphire_ore",
       "required": false
     },
     {
@@ -13353,6 +13721,18 @@
     },
     {
       "id": "seamlessores:spawn_reefstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_crystals_overhauled_celestite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_crystals_overhauled_malachite_ore",
       "required": false
     },
     {
@@ -13960,6 +14340,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_bauxite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_denseores_dense_copper_ore",
       "required": false
     },
@@ -14137,6 +14529,18 @@
     },
     {
       "id": "seamlessores:tfmg_galena_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -14421,6 +14825,18 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -14747,6 +15163,10 @@
     },
     {
       "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -15232,6 +15652,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_bloodstone_crystals_overhauled_azurite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_deepresonance_resonating_nether_ore",
       "required": false
     },
@@ -15453,6 +15877,18 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },
     {
@@ -15901,6 +16337,26 @@
     },
     {
       "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_heliodor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_crystals_overhauled_saphire_ore",
       "required": false
     },
     {
@@ -16408,6 +16864,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gloopslate_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopslate_epicpaladins_jade_ore",
       "required": false
     },
@@ -16585,6 +17045,10 @@
     },
     {
       "id": "seamlessores:unusualend_gloopstone_bigreactors_anglesite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_crystals_overhauled_onyx_ore",
       "required": false
     },
     {
@@ -16768,6 +17232,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gneiss_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gneiss_epicpaladins_jade_ore",
       "required": false
     },
@@ -16892,6 +17360,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_raw_purpur_block_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_raw_purpur_block_epicpaladins_jade_ore",
       "required": false
     },
@@ -17005,6 +17477,10 @@
     },
     {
       "id": "seamlessores:unusualend_warped_stone_beo_end_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_crystals_overhauled_onyx_ore",
       "required": false
     },
     {
@@ -17273,6 +17749,14 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_crystals_overhauled_malachite_ore",
       "required": false
     },
     {

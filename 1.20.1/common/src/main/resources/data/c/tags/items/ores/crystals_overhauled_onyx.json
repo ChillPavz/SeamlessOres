@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:betterend_flavolite_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_violecite_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_azure_jadestone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sandy_jadestone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_virid_jadestone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_violite_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_rose_tangled_violite_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_mint_tangled_violite_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_cobalt_tangled_violite_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:outer_end_ancient_stone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_slipstone_crystals_overhauled_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_arkan_crystals_overhauled_onyx_ore",
+      "required": false
+    }
+  ]
+}
