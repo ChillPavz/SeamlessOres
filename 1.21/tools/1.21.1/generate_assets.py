@@ -2880,6 +2880,7 @@ def generate_data():
     trees += [os.path.join(os.path.dirname(tree), "recipe") for tree in list(trees)]
     for tree in trees:
         assetgen.clear(tree)
+    assetgen.clear_tags(resources_dir())
 
     if not os.path.exists(CLIENT_JAR):
         sys.exit(f"Client jar not found at {CLIENT_JAR} - needed to copy vanilla loot tables")

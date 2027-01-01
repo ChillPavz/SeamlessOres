@@ -2865,6 +2865,7 @@ def generate_versioned_data():
             for tree in ("loot_table", "recipe"):
                 loot = os.path.join(resources, folder, "data", MOD_ID, tree)
                 assetgen.clear(loot)
+            assetgen.clear_tags(os.path.join(resources, folder))
 
     for path, (_version, data) in base.items():
         write_json(path, data)

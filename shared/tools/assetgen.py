@@ -155,6 +155,15 @@ def clear(tree):
         _HELD.update(zip(texts, pool.map(_read, (found[name] for name in texts))))
 
 
+def clear_tags(resources):
+    """The block and item tags under one resources folder go the same way. They were only ever added to: a run with the
+    unfinished ores in it (SO_STAND_INS) left their variants in tags the next run did not write (1 Jan 2027)."""
+    data = os.path.join(resources, "data")
+    for namespace in os.listdir(data) if os.path.isdir(data) else ():
+        for kind in ("block", "blocks", "item", "items"):
+            clear(os.path.join(data, namespace, "tags", kind))
+
+
 def drop_old(under=None):
     """Deletes what clear() named and this run did not write (only below `under`, if given), and the folders that
     leaves empty."""
