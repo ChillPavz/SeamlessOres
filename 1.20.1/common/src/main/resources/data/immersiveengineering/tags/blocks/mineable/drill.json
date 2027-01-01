@@ -458,6 +458,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

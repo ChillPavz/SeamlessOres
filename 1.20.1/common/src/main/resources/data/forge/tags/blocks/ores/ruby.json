@@ -141,6 +141,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_ruby_ore",
       "required": false
     },

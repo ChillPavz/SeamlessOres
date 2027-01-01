@@ -5956,6 +5956,118 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cobblemon_ice_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cobblemon_shiny_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cobblemon_water_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_boh_spinel_ore_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
       "required": false
     },

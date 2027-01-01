@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_allomancy_tin_ore",
       "required": false
     },

@@ -118,6 +118,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },

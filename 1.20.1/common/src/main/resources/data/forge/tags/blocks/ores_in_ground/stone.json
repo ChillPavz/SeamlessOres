@@ -10260,6 +10260,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_boh_spinel_ore_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },

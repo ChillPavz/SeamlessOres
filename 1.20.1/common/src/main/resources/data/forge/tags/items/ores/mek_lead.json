@@ -97,6 +97,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_mekanism_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mekanism_lead_ore",
       "required": false
     },

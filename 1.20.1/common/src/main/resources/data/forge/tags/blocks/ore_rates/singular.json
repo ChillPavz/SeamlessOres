@@ -1421,6 +1421,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

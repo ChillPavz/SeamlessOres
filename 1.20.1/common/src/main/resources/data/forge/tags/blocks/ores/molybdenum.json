@@ -11,6 +11,10 @@
     {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_molybdenum_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_electrodynamics_molybdenum_ore",
+      "required": false
     }
   ]
 }

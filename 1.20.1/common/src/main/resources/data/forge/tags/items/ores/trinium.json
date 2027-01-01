@@ -39,6 +39,10 @@
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_sgjourney_trinium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_sgjourney_trinium_ore",
+      "required": false
     }
   ]
 }

@@ -683,6 +683,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_geolosys_bauxite_ore",
       "required": false
     },

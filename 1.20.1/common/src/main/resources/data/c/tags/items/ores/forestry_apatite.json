@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_forestry_apatite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_forestry_apatite_ore",
       "required": false
     },

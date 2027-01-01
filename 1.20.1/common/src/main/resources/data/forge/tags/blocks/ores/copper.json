@@ -118,6 +118,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },
@@ -499,6 +503,14 @@
     },
     {
       "id": "seamlessores:regions_unexplored_chalk_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_geolosys_malachite_ore",
       "required": false
     },
     {

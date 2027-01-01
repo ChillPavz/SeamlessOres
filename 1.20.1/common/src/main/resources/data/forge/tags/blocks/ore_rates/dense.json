@@ -937,6 +937,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_densemekanism_dense_osmium_ore",
       "required": false
     },

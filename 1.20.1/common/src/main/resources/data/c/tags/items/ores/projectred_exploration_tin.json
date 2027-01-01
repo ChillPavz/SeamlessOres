@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_projectred_exploration_tin_ore",
       "required": false
     },

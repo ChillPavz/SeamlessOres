@@ -273,6 +273,10 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean bluepowerMarble = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean forbiddenArcanusDarkstone = true;
 
     @ConfigEntry.Category("modded_stones")
@@ -1196,6 +1200,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("regions_unexplored_mossy_stone", regionsUnexploredMossyStone);
         values.hosts.put("regions_unexplored_argillite", regionsUnexploredArgillite);
         values.hosts.put("regions_unexplored_chalk", regionsUnexploredChalk);
+        values.hosts.put("bluepower_marble", bluepowerMarble);
         values.hosts.put("forbidden_arcanus_darkstone", forbiddenArcanusDarkstone);
         values.hosts.put("meadow_limestone", meadowLimestone);
         values.hosts.put("mythicupgrades_aquamarine_schist", mythicupgradesAquamarineSchist);

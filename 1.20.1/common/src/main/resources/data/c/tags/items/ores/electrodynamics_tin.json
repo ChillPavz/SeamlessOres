@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_tin_ore",
       "required": false
     },

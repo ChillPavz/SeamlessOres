@@ -35,6 +35,10 @@
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_cobblemon_shiny_stone_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cobblemon_shiny_stone_ore",
+      "required": false
     }
   ]
 }

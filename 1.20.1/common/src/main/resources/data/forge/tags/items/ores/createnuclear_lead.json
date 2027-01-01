@@ -101,6 +101,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
       "required": false
     },

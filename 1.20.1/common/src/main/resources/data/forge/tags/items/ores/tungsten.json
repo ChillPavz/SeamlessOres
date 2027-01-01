@@ -105,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_superbwarfare_scheelite_ore",
       "required": false
     },

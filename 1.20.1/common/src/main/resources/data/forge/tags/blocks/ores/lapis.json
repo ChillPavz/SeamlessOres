@@ -30,6 +30,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_lapis_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_denseores_dense_lapis_ore",
       "required": false
     },
@@ -55,6 +59,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_denseores_dense_lapis_ore",
       "required": false
     },
     {

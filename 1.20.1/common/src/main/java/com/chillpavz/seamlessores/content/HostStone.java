@@ -211,6 +211,13 @@ public final class HostStone {
             OreTier.STONE, MapColor.STONE,
             COAL, IRON, COPPER, GOLD, EMERALD);
 
+    // Blue Power (Forge, 0.10): one minecraft:ore blob on base_stone_overworld at underground_ores, AFTER the game's
+    // ores, which stay inside it. Every Overworld biome, y 46 to 128. Hardness 5 (BlockStoneOre), so the deepslate
+    // form; no map colour.
+    public static final HostStone BLUEPOWER_MARBLE = placed("bluepower", "marble",
+            OreTier.DEEPSLATE, MapColor.NONE,
+            COAL, IRON, COPPER, GOLD, EMERALD, LAPIS, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -407,6 +414,7 @@ public final class HostStone {
             TWIGS_BLOODSTONE, BORN_IN_CHAOS_V1_BLACK_ARGILLITE, EMBELLISHCRAFT_BASALT, EMBELLISHCRAFT_SLATE, EMBELLISHCRAFT_MARBLE, EMBELLISHCRAFT_GNEISS, EMBELLISHCRAFT_JADE, EMBELLISHCRAFT_LARVIKITE,
             QUARK_LIMESTONE, QUARK_JASPER, QUARK_SHALE,
             REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,
+            BLUEPOWER_MARBLE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, PROMENADE_ASPHALT, PROMENADE_BLUNITE, SPAWN_REEFSTONE,

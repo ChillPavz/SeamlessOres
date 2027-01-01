@@ -109,6 +109,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },
@@ -1346,6 +1350,34 @@
     },
     {
       "id": "seamlessores:regions_unexplored_chalk_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:bluepower_marble_createnuclear_lead_ore",
       "required": false
     },
     {

@@ -93,6 +93,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:bluepower_marble_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_werewolves_silver_ore",
       "required": false
     },
