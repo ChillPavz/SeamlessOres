@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:outer_end_ancient_stone_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:enlightened_end_palerock_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_slipstone_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:endlessbiomes_arkan_legendary_monsters_enderitium_ore",
+      "required": false
+    }
+  ]
+}

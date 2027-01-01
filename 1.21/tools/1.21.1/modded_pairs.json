@@ -1479,6 +1479,12 @@
     "cobblemon:deepslate_leaf_stone_ore"
    ]
   },
+  "legendary_monsters_enderitium": {
+   "mod": "legendary_monsters",
+   "forms": [
+    "legendary_monsters:enderitium_ore"
+   ]
+  },
   "lignite_coal": {
    "mod": "modern_industrialization",
    "forms": [
@@ -35132,6 +35138,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.21
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.86
    },
    "oritech_end_platinum": {
     "where": [
@@ -72829,6 +72841,12 @@
     ],
     "rate": 32.83
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.07
+   },
    "oritech_end_platinum": {
     "where": [
      "1.21.1 neoforge"
@@ -73112,6 +73130,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 32.83
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.07
    },
    "oritech_end_platinum": {
     "where": [
@@ -73397,6 +73421,12 @@
     ],
     "rate": 16.41
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.03
+   },
    "oritech_end_platinum": {
     "where": [
      "1.21.1 neoforge"
@@ -73681,6 +73711,12 @@
     ],
     "rate": 16.41
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.03
+   },
    "oritech_end_platinum": {
     "where": [
      "1.21.1 neoforge"
@@ -73964,6 +74000,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.41
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.03
    },
    "oritech_end_platinum": {
     "where": [

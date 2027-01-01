@@ -250,7 +250,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "dungeons_and_combat": pick("dungeons_and_combat", "1.20.1", "forge"),
             "psg": pick("psg", "1.20.1", "forge"),
             "crystals_overhauled": pick("crystals_overhauled", "1.20.1", "forge"),
-            "aoa3": pick("aoa3", "1.20.1", "forge")}
+            "aoa3": pick("aoa3", "1.20.1", "forge"),
+            "legendary_monsters": pick("legendary_monsters", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -712,6 +713,9 @@ MODS = {
     "aoa3": {"display": "Advent of Ascension", "category": "aoa3",
                        "licence": "All Rights Reserved, used with permission", "author": "Tslat",
                        "link": "https://modrinth.com/mod/adventofascension"},
+    "legendary_monsters": {"display": "Legendary Monsters", "category": "legendary_monsters",
+                       "licence": "All Rights Reserved, used with permission", "author": "Miauczel",
+                       "link": "https://modrinth.com/mod/legendary-monsters"},
 }
 
 ORE_DEFS = [
@@ -2234,6 +2238,10 @@ ORE_DEFS = [
     {"name": "aoa3_emberstone", "overlay": "aoa3_emberstone", "source": "emberstone_ore", "base": "netherrack",
      "mod": "aoa3",
      "tiers": {"nether": "emberstone_ore"}},
+    # --- Legendary Monsters (mod id legendary_monsters, All Rights Reserved, used with permission): enderitium in end stone ---
+    {"name": "legendary_monsters_enderitium", "overlay": "legendary_monsters_enderitium", "source": "enderitium_ore", "base": "end_stone",
+     "mod": "legendary_monsters",
+     "tiers": {"end": "enderitium_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2597,6 +2605,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.legendary_monsters": "Legendary Monsters",
         f"text.autoconfig.{MOD_ID}.category.aoa3": "Advent of Ascension",
         f"text.autoconfig.{MOD_ID}.category.crystals_overhauled": "Crystals Overhauled",
         f"text.autoconfig.{MOD_ID}.category.psg": "Potassium 'n' Sulfur's Gunpowder",
@@ -2698,6 +2707,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.legendaryMonsters": "Legendary Monsters: variants",
+        f"text.autoconfig.{MOD_ID}.option.legendaryMonsters.@Tooltip":
+            "Generate host-matched enderitium ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.aoa3": "Advent of Ascension: variants",
         f"text.autoconfig.{MOD_ID}.option.aoa3.@Tooltip":

@@ -15364,6 +15364,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:legendary_monsters_enderstone_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopstone_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -15540,6 +15544,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:unusualend_gloopstone_legendary_monsters_enderitium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:unusualend_gloopslate_mythicupgrades_ametrine_ore",
       "required": false
     },
@@ -15713,6 +15721,10 @@
     },
     {
       "id": "seamlessores:unusualend_gloopslate_beo_end_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_legendary_monsters_enderitium_ore",
       "required": false
     },
     {
@@ -16005,6 +16017,10 @@
     },
     {
       "id": "seamlessores:unusualend_gneiss_beo_end_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_legendary_monsters_enderitium_ore",
       "required": false
     },
     {

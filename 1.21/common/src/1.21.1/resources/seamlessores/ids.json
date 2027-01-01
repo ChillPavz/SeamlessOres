@@ -1196,6 +1196,9 @@
     "witcher_rpg_silver": [
       "witcher_rpg:silver_ore",
       "witcher_rpg:deepslate_silver_ore"
+    ],
+    "legendary_monsters_enderitium": [
+      "legendary_monsters:enderitium_ore"
     ]
   },
   "ids": {
@@ -5072,6 +5075,7 @@
     "legendary_monsters_enderstone|beo_tin": "legendary_monsters_enderstone_beo_end_tin_ore",
     "legendary_monsters_enderstone|beo_uranium": "legendary_monsters_enderstone_beo_end_uranium_ore",
     "legendary_monsters_enderstone|beo_zinc": "legendary_monsters_enderstone_beo_end_zinc_ore",
+    "legendary_monsters_enderstone|legendary_monsters_enderitium": "legendary_monsters_enderstone_legendary_monsters_enderitium_ore",
     "unusualend_gloopstone|ametrine": "unusualend_gloopstone_mythicupgrades_ametrine_ore",
     "unusualend_gloopstone|end_alexandrite": "unusualend_gloopstone_silentgems_end_alexandrite_ore",
     "unusualend_gloopstone|end_ammolite": "unusualend_gloopstone_silentgems_end_ammolite_ore",
@@ -5116,6 +5120,7 @@
     "unusualend_gloopstone|beo_tin": "unusualend_gloopstone_beo_end_tin_ore",
     "unusualend_gloopstone|beo_uranium": "unusualend_gloopstone_beo_end_uranium_ore",
     "unusualend_gloopstone|beo_zinc": "unusualend_gloopstone_beo_end_zinc_ore",
+    "unusualend_gloopstone|legendary_monsters_enderitium": "unusualend_gloopstone_legendary_monsters_enderitium_ore",
     "unusualend_gloopslate|ametrine": "unusualend_gloopslate_mythicupgrades_ametrine_ore",
     "unusualend_gloopslate|end_alexandrite": "unusualend_gloopslate_silentgems_end_alexandrite_ore",
     "unusualend_gloopslate|end_ammolite": "unusualend_gloopslate_silentgems_end_ammolite_ore",
@@ -5160,6 +5165,7 @@
     "unusualend_gloopslate|beo_tin": "unusualend_gloopslate_beo_end_tin_ore",
     "unusualend_gloopslate|beo_uranium": "unusualend_gloopslate_beo_end_uranium_ore",
     "unusualend_gloopslate|beo_zinc": "unusualend_gloopslate_beo_end_zinc_ore",
+    "unusualend_gloopslate|legendary_monsters_enderitium": "unusualend_gloopslate_legendary_monsters_enderitium_ore",
     "unusualend_warped_stone|ametrine": "unusualend_warped_stone_mythicupgrades_ametrine_ore",
     "unusualend_warped_stone|end_alexandrite": "unusualend_warped_stone_silentgems_end_alexandrite_ore",
     "unusualend_warped_stone|end_ammolite": "unusualend_warped_stone_silentgems_end_ammolite_ore",
@@ -5233,6 +5239,7 @@
     "unusualend_gneiss|beo_tin": "unusualend_gneiss_beo_end_tin_ore",
     "unusualend_gneiss|beo_uranium": "unusualend_gneiss_beo_end_uranium_ore",
     "unusualend_gneiss|beo_zinc": "unusualend_gneiss_beo_end_zinc_ore",
+    "unusualend_gneiss|legendary_monsters_enderitium": "unusualend_gneiss_legendary_monsters_enderitium_ore",
     "unusualend_raw_purpur_block|ametrine": "unusualend_raw_purpur_block_mythicupgrades_ametrine_ore",
     "unusualend_raw_purpur_block|end_alexandrite": "unusualend_raw_purpur_block_silentgems_end_alexandrite_ore",
     "unusualend_raw_purpur_block|end_ammolite": "unusualend_raw_purpur_block_silentgems_end_ammolite_ore",

@@ -405,6 +405,9 @@ Just Enough Guns by MigaMi, GPL-3.0:
   assets/seamlessores/textures/block/jeg_scrap_deepslate_overlay.png
   assets/seamlessores/textures/block/jeg_scrap_overlay.png
 
+Legendary Monsters by Miauczel, All Rights Reserved, used with permission: https://modrinth.com/mod/legendary-monsters
+  assets/seamlessores/textures/block/legendary_monsters_enderitium_overlay.png
+
 Malum by Sammy Semicolon, All Rights Reserved, used with permission: https://modrinth.com/mod/malum
   assets/seamlessores/textures/block/blazing_quartz_overlay.png
   assets/seamlessores/textures/block/brilliant_overlay.png

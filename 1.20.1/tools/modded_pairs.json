@@ -1482,6 +1482,12 @@
     "cobblemon:deepslate_leaf_stone_ore"
    ]
   },
+  "legendary_monsters_enderitium": {
+   "mod": "legendary_monsters",
+   "forms": [
+    "legendary_monsters:enderitium_ore"
+   ]
+  },
   "lignite_coal": {
    "mod": "modern_industrialization",
    "forms": [
@@ -32575,6 +32581,12 @@
     ],
     "rate": 49.24
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -32835,6 +32847,12 @@
     ],
     "rate": 49.24
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -33088,6 +33106,12 @@
      "1.20.1 forge"
     ],
     "rate": 65.66
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.69
    },
    "nuclearcraft_boron": {
     "where": [
@@ -39866,6 +39890,12 @@
      "1.20.1 forge"
     ],
     "rate": 8.21
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.86
    },
    "nuclearcraft_boron": {
     "where": [
@@ -52516,6 +52546,12 @@
     ],
     "rate": 49.24
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.1
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -52781,6 +52817,12 @@
      "1.20.1 forge"
     ],
     "rate": 98.49
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.31
    },
    "nuclearcraft_boron": {
     "where": [
@@ -53048,6 +53090,12 @@
     ],
     "rate": 98.49
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.31
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -53314,6 +53362,12 @@
     ],
     "rate": 98.49
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.31
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -53579,6 +53633,12 @@
      "1.20.1 forge"
     ],
     "rate": 98.49
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.31
    },
    "nuclearcraft_boron": {
     "where": [
@@ -71658,6 +71718,12 @@
     ],
     "rate": 32.83
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.07
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -71917,6 +71983,12 @@
      "1.20.1 forge"
     ],
     "rate": 32.83
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.07
    },
    "nuclearcraft_boron": {
     "where": [
@@ -72178,6 +72250,12 @@
     ],
     "rate": 16.41
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.03
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -72438,6 +72516,12 @@
     ],
     "rate": 16.41
    },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.03
+   },
    "nuclearcraft_boron": {
     "where": [
      "1.20.1 forge"
@@ -72697,6 +72781,12 @@
      "1.20.1 forge"
     ],
     "rate": 16.41
+   },
+   "legendary_monsters_enderitium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.03
    },
    "nuclearcraft_boron": {
     "where": [

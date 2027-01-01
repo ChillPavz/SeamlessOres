@@ -1362,6 +1362,9 @@
     "witcher_rpg_silver": [
       "witcher_rpg:silver_ore",
       "witcher_rpg:deepslate_silver_ore"
+    ],
+    "legendary_monsters_enderitium": [
+      "legendary_monsters:enderitium_ore"
     ]
   },
   "ids": {
@@ -5731,12 +5734,14 @@
     "outer_end_ancient_stone|terramity_iridium": "outer_end_ancient_stone_terramity_nether_iridium_ore",
     "outer_end_ancient_stone|terramity_onyx": "outer_end_ancient_stone_terramity_end_onyx_ore",
     "outer_end_ancient_stone|armageddon_voiderite": "outer_end_ancient_stone_armageddon_mod_voiderite_ore",
+    "outer_end_ancient_stone|legendary_monsters_enderitium": "outer_end_ancient_stone_legendary_monsters_enderitium_ore",
     "enlightened_end_palerock|anglesite": "enlightened_end_palerock_bigreactors_anglesite_ore",
     "enlightened_end_palerock|beo_coal": "enlightened_end_palerock_beo_end_coal_ore",
     "enlightened_end_palerock|beo_copper": "enlightened_end_palerock_beo_end_copper_ore",
     "enlightened_end_palerock|beo_iron": "enlightened_end_palerock_beo_end_iron_ore",
     "enlightened_end_palerock|terramity_iridium": "enlightened_end_palerock_terramity_nether_iridium_ore",
     "enlightened_end_palerock|armageddon_voiderite": "enlightened_end_palerock_armageddon_mod_voiderite_ore",
+    "enlightened_end_palerock|legendary_monsters_enderitium": "enlightened_end_palerock_legendary_monsters_enderitium_ore",
     "legendary_monsters_enderstone|ametrine": "legendary_monsters_enderstone_mythicupgrades_ametrine_ore",
     "legendary_monsters_enderstone|end_alexandrite": "legendary_monsters_enderstone_silentgems_alexandrite_end_ore",
     "legendary_monsters_enderstone|end_ammolite": "legendary_monsters_enderstone_silentgems_ammolite_end_ore",
@@ -5768,6 +5773,7 @@
     "legendary_monsters_enderstone|terramity_iridium": "legendary_monsters_enderstone_terramity_nether_iridium_ore",
     "legendary_monsters_enderstone|terramity_onyx": "legendary_monsters_enderstone_terramity_end_onyx_ore",
     "legendary_monsters_enderstone|armageddon_voiderite": "legendary_monsters_enderstone_armageddon_mod_voiderite_ore",
+    "legendary_monsters_enderstone|legendary_monsters_enderitium": "legendary_monsters_enderstone_legendary_monsters_enderitium_ore",
     "unusualend_gloopstone|ametrine": "unusualend_gloopstone_mythicupgrades_ametrine_ore",
     "unusualend_gloopstone|end_alexandrite": "unusualend_gloopstone_silentgems_alexandrite_end_ore",
     "unusualend_gloopstone|end_ammolite": "unusualend_gloopstone_silentgems_ammolite_end_ore",
@@ -5798,6 +5804,7 @@
     "unusualend_gloopstone|beo_redstone": "unusualend_gloopstone_beo_end_redstone_ore",
     "unusualend_gloopstone|terramity_onyx": "unusualend_gloopstone_terramity_end_onyx_ore",
     "unusualend_gloopstone|armageddon_voiderite": "unusualend_gloopstone_armageddon_mod_voiderite_ore",
+    "unusualend_gloopstone|legendary_monsters_enderitium": "unusualend_gloopstone_legendary_monsters_enderitium_ore",
     "unusualend_gloopslate|ametrine": "unusualend_gloopslate_mythicupgrades_ametrine_ore",
     "unusualend_gloopslate|end_alexandrite": "unusualend_gloopslate_silentgems_alexandrite_end_ore",
     "unusualend_gloopslate|end_ammolite": "unusualend_gloopslate_silentgems_ammolite_end_ore",
@@ -5828,6 +5835,7 @@
     "unusualend_gloopslate|beo_redstone": "unusualend_gloopslate_beo_end_redstone_ore",
     "unusualend_gloopslate|terramity_onyx": "unusualend_gloopslate_terramity_end_onyx_ore",
     "unusualend_gloopslate|armageddon_voiderite": "unusualend_gloopslate_armageddon_mod_voiderite_ore",
+    "unusualend_gloopslate|legendary_monsters_enderitium": "unusualend_gloopslate_legendary_monsters_enderitium_ore",
     "unusualend_warped_stone|ametrine": "unusualend_warped_stone_mythicupgrades_ametrine_ore",
     "unusualend_warped_stone|end_alexandrite": "unusualend_warped_stone_silentgems_alexandrite_end_ore",
     "unusualend_warped_stone|end_ammolite": "unusualend_warped_stone_silentgems_ammolite_end_ore",
@@ -5882,6 +5890,7 @@
     "unusualend_gneiss|beo_redstone": "unusualend_gneiss_beo_end_redstone_ore",
     "unusualend_gneiss|terramity_onyx": "unusualend_gneiss_terramity_end_onyx_ore",
     "unusualend_gneiss|armageddon_voiderite": "unusualend_gneiss_armageddon_mod_voiderite_ore",
+    "unusualend_gneiss|legendary_monsters_enderitium": "unusualend_gneiss_legendary_monsters_enderitium_ore",
     "unusualend_raw_purpur_block|ametrine": "unusualend_raw_purpur_block_mythicupgrades_ametrine_ore",
     "unusualend_raw_purpur_block|end_alexandrite": "unusualend_raw_purpur_block_silentgems_alexandrite_end_ore",
     "unusualend_raw_purpur_block|end_ammolite": "unusualend_raw_purpur_block_silentgems_ammolite_end_ore",
@@ -5936,6 +5945,7 @@
     "endlessbiomes_slipstone|beo_redstone": "endlessbiomes_slipstone_beo_end_redstone_ore",
     "endlessbiomes_slipstone|terramity_onyx": "endlessbiomes_slipstone_terramity_end_onyx_ore",
     "endlessbiomes_slipstone|armageddon_voiderite": "endlessbiomes_slipstone_armageddon_mod_voiderite_ore",
+    "endlessbiomes_slipstone|legendary_monsters_enderitium": "endlessbiomes_slipstone_legendary_monsters_enderitium_ore",
     "endlessbiomes_arkan|ametrine": "endlessbiomes_arkan_mythicupgrades_ametrine_ore",
     "endlessbiomes_arkan|end_alexandrite": "endlessbiomes_arkan_silentgems_alexandrite_end_ore",
     "endlessbiomes_arkan|end_ammolite": "endlessbiomes_arkan_silentgems_ammolite_end_ore",
@@ -5965,7 +5975,8 @@
     "endlessbiomes_arkan|beo_lapis": "endlessbiomes_arkan_beo_end_lapis_ore",
     "endlessbiomes_arkan|beo_redstone": "endlessbiomes_arkan_beo_end_redstone_ore",
     "endlessbiomes_arkan|terramity_onyx": "endlessbiomes_arkan_terramity_end_onyx_ore",
-    "endlessbiomes_arkan|armageddon_voiderite": "endlessbiomes_arkan_armageddon_mod_voiderite_ore"
+    "endlessbiomes_arkan|armageddon_voiderite": "endlessbiomes_arkan_armageddon_mod_voiderite_ore",
+    "endlessbiomes_arkan|legendary_monsters_enderitium": "endlessbiomes_arkan_legendary_monsters_enderitium_ore"
   },
   "renamed": {
     "andesite_adamantite_ore": "andesite_mythicmetals_adamantite_ore",
