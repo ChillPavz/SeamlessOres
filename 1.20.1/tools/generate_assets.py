@@ -246,7 +246,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "forestry": pick("forestry", "1.20.1", "forge"),
             "evolvedmekanism": pick("evolvedmekanism", "1.20.1", "forge"),
             "nuclearcraft": pick("nuclearcraft", "1.20.1", "forge"),
-            "pixelmon": pick("pixelmon", "1.20.1", "forge")}
+            "pixelmon": pick("pixelmon", "1.20.1", "forge"),
+            "dungeons_and_combat": pick("dungeons_and_combat", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -696,6 +697,9 @@ MODS = {
     "pixelmon": {"display": "Pixelmon", "category": "pixelmon",
                        "licence": "All Rights Reserved, used with permission", "author": "the Pixelmon team",
                        "link": "https://modrinth.com/mod/pixelmon"},
+    "dungeons_and_combat": {"display": "Dungeons and Combat", "category": "dungeons_and_combat",
+                       "licence": "All Rights Reserved, used with permission", "author": "Tohirogosu",
+                       "link": "https://modrinth.com/mod/dungeons-and-combat"},
 }
 
 ORE_DEFS = [
@@ -2148,6 +2152,19 @@ ORE_DEFS = [
     {"name": "pixelmon_silver", "overlay": "pixelmon_silver", "deepslate_overlay": "pixelmon_silver_deepslate", "source": "silver_ore", "base": "stone",
      "mod": "pixelmon",
      "tiers": {"stone": "silver_ore", "deepslate": "silver_ore"}},
+    # --- Dungeons and Combat (mod id dungeons_and_combat, All Rights Reserved, used with permission): silver, titanium, and ebony and igneous ore in the Nether (igneous has a blackstone form of its own) ---
+    {"name": "dungeons_and_combat_silver", "overlay": "dungeons_and_combat_silver", "source": "silver_ore", "base": "stone",
+     "mod": "dungeons_and_combat",
+     "tiers": {"stone": "silver_ore", "deepslate": "silver_deepslate_ore"}},
+    {"name": "dungeons_and_combat_titanium", "overlay": "dungeons_and_combat_titanium", "source": "titanium_ore", "base": "stone",
+     "mod": "dungeons_and_combat",
+     "tiers": {"stone": "titanium_ore", "deepslate": "titanium_deepslate_ore"}},
+    {"name": "dungeons_and_combat_ebony", "overlay": "dungeons_and_combat_ebony", "source": "ebony_ore", "base": "netherrack",
+     "mod": "dungeons_and_combat",
+     "tiers": {"nether": "ebony_ore"}},
+    {"name": "dungeons_and_combat_igneous", "overlay": "dungeons_and_combat_igneous", "skip_hosts": ["blackstone"], "source": "igneous_ore_netherrack", "base": "netherrack",
+     "mod": "dungeons_and_combat",
+     "tiers": {"nether": "igneous_ore_netherrack"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2364,6 +2381,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "evolvedmekanism": ('forge',),
     "nuclearcraft": ('forge',),
     "pixelmon": ('forge',),
+    "dungeons_and_combat": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2507,6 +2525,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.dungeons_and_combat": "Dungeons and Combat",
         f"text.autoconfig.{MOD_ID}.category.pixelmon": "Pixelmon",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.evolvedmekanism": "Evolved Mekanism",
@@ -2604,6 +2623,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.dungeonsAndCombat": "Dungeons and Combat: variants",
+        f"text.autoconfig.{MOD_ID}.option.dungeonsAndCombat.@Tooltip":
+            "Generate host-matched silver, titanium and Nether ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.pixelmonMod": "Pixelmon: variants",
         f"text.autoconfig.{MOD_ID}.option.pixelmonMod.@Tooltip":

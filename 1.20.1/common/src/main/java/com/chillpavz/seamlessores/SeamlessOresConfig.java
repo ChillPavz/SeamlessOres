@@ -427,6 +427,9 @@ public final class SeamlessOresConfig {
     /** Whether Pixelmon variants generate. Pure restyle. */
     public static boolean pixelmonMod = true;
 
+    /** Whether Dungeons and Combat variants generate. Pure restyle. */
+    public static boolean dungeonsAndCombat = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -540,6 +543,7 @@ public final class SeamlessOresConfig {
             case "evolvedmekanism" -> evolvedmekanism;
             case "nuclearcraft" -> nuclearcraft;
             case "pixelmon" -> pixelmonMod;
+            case "dungeons_and_combat" -> dungeonsAndCombat;
             default -> true;
         };
     }
@@ -807,6 +811,7 @@ public final class SeamlessOresConfig {
         public boolean evolvedmekanism = true;
         public boolean nuclearcraft = true;
         public boolean pixelmonMod = true;
+        public boolean dungeonsAndCombat = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -942,6 +947,7 @@ public final class SeamlessOresConfig {
         evolvedmekanism = values.evolvedmekanism;
         nuclearcraft = values.nuclearcraft;
         pixelmonMod = values.pixelmonMod;
+        dungeonsAndCombat = values.dungeonsAndCombat;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

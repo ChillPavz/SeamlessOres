@@ -624,6 +624,32 @@
     "divinerpg:torridite_ore"
    ]
   },
+  "dungeons_and_combat_ebony": {
+   "mod": "dungeons_and_combat",
+   "forms": [
+    "dungeons_and_combat:ebony_ore"
+   ]
+  },
+  "dungeons_and_combat_igneous": {
+   "mod": "dungeons_and_combat",
+   "forms": [
+    "dungeons_and_combat:igneous_ore_netherrack"
+   ]
+  },
+  "dungeons_and_combat_silver": {
+   "mod": "dungeons_and_combat",
+   "forms": [
+    "dungeons_and_combat:silver_ore",
+    "dungeons_and_combat:silver_deepslate_ore"
+   ]
+  },
+  "dungeons_and_combat_titanium": {
+   "mod": "dungeons_and_combat",
+   "forms": [
+    "dungeons_and_combat:titanium_ore",
+    "dungeons_and_combat:titanium_deepslate_ore"
+   ]
+  },
   "dusk_stone": {
    "mod": "cobblemon",
    "forms": [
@@ -9720,6 +9746,18 @@
     ],
     "rate": 2.07
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 58.89
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 38.39
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -11098,6 +11136,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.09
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.53
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.31
    },
    "dusk_stone": {
     "where": [
@@ -12838,6 +12888,18 @@
     ],
     "rate": 2.67
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.6
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.68
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -14576,6 +14638,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.78
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.22
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.65
    },
    "dusk_stone": {
     "where": [
@@ -16316,6 +16390,18 @@
     ],
     "rate": 1.81
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.2
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.73
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -17790,6 +17876,12 @@
     ],
     "rate": 20.25
    },
+   "dungeons_and_combat_igneous": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 123.38
+   },
    "evolvedmekanism_nether_fluorite": {
     "where": [
      "1.20.1 forge"
@@ -18630,6 +18722,24 @@
      "1.20.1 forge"
     ],
     "rate": 13.31
+   },
+   "dungeons_and_combat_igneous": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.08
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.36
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.17
    },
    "dusk_stone": {
     "where": [
@@ -20633,6 +20743,18 @@
     ],
     "rate": 1.98
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.76
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.25
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -22291,6 +22413,18 @@
     ],
     "rate": 1.13
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.06
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.56
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -23594,6 +23728,18 @@
      "1.20.1 forge"
     ],
     "rate": 68.68
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 186.42
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 277.99
    },
    "dusk_stone": {
     "where": [
@@ -24922,6 +25068,18 @@
      "1.20.1 forge"
     ],
     "rate": 4.5
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.22
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.23
    },
    "dusk_stone": {
     "where": [
@@ -26257,6 +26415,18 @@
     ],
     "rate": 37.12
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 147.65
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 177.78
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -27554,6 +27724,12 @@
      "1.20.1 forge"
     ],
     "rate": 25.74
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.7
    },
    "dusk_stone": {
     "where": [
@@ -29921,6 +30097,12 @@
     ],
     "rate": 0.75
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.86
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -31639,6 +31821,18 @@
     ],
     "rate": 162.14
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 228.01
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 349.86
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -32705,6 +32899,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.13
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.18
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.39
    },
    "dusk_stone": {
     "where": [
@@ -34451,6 +34657,18 @@
     ],
     "rate": 2.13
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.18
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.39
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -36195,6 +36413,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.13
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.18
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.39
    },
    "dusk_stone": {
     "where": [
@@ -38183,6 +38413,18 @@
     ],
     "rate": 24.89
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.14
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.69
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -39769,6 +40011,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.5
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.55
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.13
    },
    "dusk_stone": {
     "where": [
@@ -41484,6 +41738,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.22
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.06
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.31
    },
    "dusk_stone": {
     "where": [
@@ -43223,6 +43489,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.07
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.22
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.12
    },
    "dusk_stone": {
     "where": [
@@ -45084,6 +45362,24 @@
      "1.20.1 forge"
     ],
     "rate": 5.96
+   },
+   "dungeons_and_combat_igneous": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.28
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.03
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.82
    },
    "dusk_stone": {
     "where": [
@@ -47051,6 +47347,12 @@
      "1.20.1 forge"
     ],
     "rate": 6.74
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.69
    },
    "dusk_stone": {
     "where": [
@@ -52378,6 +52680,18 @@
     ],
     "rate": 246.18
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 159.06
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.17
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -53622,6 +53936,18 @@
     ],
     "rate": 718.03
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 463.93
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 32.59
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -54859,6 +55185,18 @@
      "1.20.1 forge"
     ],
     "rate": 246.18
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 159.06
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.17
    },
    "dusk_stone": {
     "where": [
@@ -56106,6 +56444,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.38
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.52
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.39
    },
    "dusk_stone": {
     "where": [
@@ -58425,6 +58775,18 @@
     ],
     "rate": 35.84
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.35
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.54
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 fabric",
@@ -59910,6 +60272,18 @@
     ],
     "rate": 2.59
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.28
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.9
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -61333,6 +61707,18 @@
      "1.20.1 forge"
     ],
     "rate": 2.59
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.28
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.9
    },
    "dusk_stone": {
     "where": [
@@ -62758,6 +63144,18 @@
     ],
     "rate": 2.59
    },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.28
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.9
+   },
    "dusk_stone": {
     "where": [
      "1.20.1 forge"
@@ -63968,6 +64366,18 @@
     ],
     "rate": 3.94
    },
+   "dungeons_and_combat_ebony": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.89
+   },
+   "dungeons_and_combat_igneous": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.57
+   },
    "evolvedmekanism_nether_fluorite": {
     "where": [
      "1.20.1 forge"
@@ -64609,6 +65019,18 @@
      "1.20.1 forge"
     ],
     "rate": 12.08
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.25
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.9
    },
    "dusk_stone": {
     "where": [
@@ -66286,6 +66708,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.1
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.75
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.75
    },
    "dusk_stone": {
     "where": [
@@ -69307,6 +69741,18 @@
      "1.20.1 forge"
     ],
     "rate": 4.95
+   },
+   "dungeons_and_combat_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 51.44
+   },
+   "dungeons_and_combat_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.95
    },
    "dusk_stone": {
     "where": [

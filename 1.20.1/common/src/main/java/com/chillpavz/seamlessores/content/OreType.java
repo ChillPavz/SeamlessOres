@@ -2191,6 +2191,28 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(5.0F, 0.0F, 5.0F, 0.0F);
 
+    // --- Dungeons and Combat (mod id dungeons_and_combat, All Rights Reserved, used with permission): silver, titanium, and ebony and igneous ore in the Nether (igneous has a blackstone form of its own) ---
+    public static final OreType DNC_SILVER = ore(
+            "dungeons_and_combat_silver", "dungeons_and_combat_silver", null, "dungeons_and_combat",
+            of("dungeons_and_combat", "silver_ore"), of("dungeons_and_combat", "silver_deepslate_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.0F, 10.0F, 2.0F, 10.0F);
+    public static final OreType DNC_TITANIUM = ore(
+            "dungeons_and_combat_titanium", "dungeons_and_combat_titanium", null, "dungeons_and_combat",
+            of("dungeons_and_combat", "titanium_ore"), of("dungeons_and_combat", "titanium_deepslate_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.0F, 10.0F, 2.0F, 10.0F);
+    public static final OreType DNC_EBONY = ore(
+            "dungeons_and_combat_ebony", "dungeons_and_combat_ebony", null, "dungeons_and_combat",
+            null, null, of("dungeons_and_combat", "ebony_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(10.0F, 99.0F);
+    public static final OreType DNC_IGNEOUS = ore(
+            "dungeons_and_combat_igneous", "dungeons_and_combat_igneous", null, "dungeons_and_combat",
+            null, null, of("dungeons_and_combat", "igneous_ore_netherrack"),
+            ConstantInt.of(4), null, false, Set.of("blackstone"))
+            .withStrength(2.0F, 10.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2294,7 +2316,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     FOR_APATITE, FOR_TIN,
                     EMK_N_FLUORITE, EMK_N_LEAD, EMK_N_OSMIUM, EMK_N_TIN, EMK_N_URANIUM,
                     NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM,
-                    PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER);
+                    PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER,
+                    DNC_SILVER, DNC_TITANIUM, DNC_EBONY, DNC_IGNEOUS);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
