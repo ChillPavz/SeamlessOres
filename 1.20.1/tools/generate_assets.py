@@ -232,7 +232,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "hbm": pick("hbm", "1.20.1", "forge"),
             "irons_spellbooks": pick("irons_spellbooks", "1.20.1", "forge"),
             "sgjourney": pick("sgjourney", "1.20.1", "forge"),
-            "allomancy": pick("allomancy", "1.20.1", "forge")}
+            "allomancy": pick("allomancy", "1.20.1", "forge"),
+            "bluepower": pick("bluepower", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -639,6 +640,9 @@ MODS = {
     "allomancy": {"display": "Allomancy", "category": "allomancy",
                        "licence": "GPL-3.0", "author": "legobmw99",
                        "link": "https://modrinth.com/mod/allomancy"},
+    "bluepower": {"display": "Blue Power", "category": "bluepower",
+                       "licence": "GPL-3.0", "author": "the Blue Power team",
+                       "link": "https://www.curseforge.com/minecraft/mc-mods/blue-power"},
 }
 
 ORE_DEFS = [
@@ -1936,6 +1940,31 @@ ORE_DEFS = [
     {"name": "allomancy_zinc", "overlay": "allomancy_zinc", "source": "zinc_ore", "base": "stone",
      "mod": "allomancy",
      "tiers": {"stone": "zinc_ore", "deepslate": "deepslate_zinc_ore"}},
+    # --- Blue Power (mod id bluepower, GPL-3.0): teslatite, four gems and three metals ---
+    {"name": "bluepower_teslatite", "overlay": "bluepower_teslatite", "source": "teslatite_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "teslatite_ore", "deepslate": "teslatite_deepslate"}},
+    {"name": "bluepower_ruby", "overlay": "bluepower_ruby", "source": "ruby_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "ruby_ore", "deepslate": "ruby_deepslate"}},
+    {"name": "bluepower_sapphire", "overlay": "bluepower_sapphire", "source": "sapphire_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "sapphire_deepslate"}},
+    {"name": "bluepower_green_sapphire", "overlay": "bluepower_green_sapphire", "source": "green_sapphire_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "green_sapphire_ore", "deepslate": "green_sapphire_deepslate"}},
+    {"name": "bluepower_amethyst", "overlay": "bluepower_amethyst", "source": "amethyst_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "amethyst_ore", "deepslate": "amethyst_deepslate"}},
+    {"name": "bluepower_silver", "overlay": "bluepower_silver", "source": "silver_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "silver_ore", "deepslate": "silver_deepslate"}},
+    {"name": "bluepower_tungsten", "overlay": "bluepower_tungsten", "source": "tungsten_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "tungsten_ore", "deepslate": "tungsten_deepslate"}},
+    {"name": "bluepower_zinc", "overlay": "bluepower_zinc", "source": "zinc_ore", "base": "stone",
+     "mod": "bluepower",
+     "tiers": {"stone": "zinc_ore", "deepslate": "zinc_deepslate"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2138,6 +2167,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "irons_spellbooks": ('forge',),
     "sgjourney": ('forge',),
     "allomancy": ('forge',),
+    "bluepower": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2281,6 +2311,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.bluepower": "Blue Power",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.sgjourney": "Stargate Journey",
         f"text.autoconfig.{MOD_ID}.category.irons_spellbooks": "Iron's Spells 'n Spellbooks",
@@ -2364,6 +2395,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.bluepower": "Blue Power: variants",
+        f"text.autoconfig.{MOD_ID}.option.bluepower.@Tooltip":
+            "Generate host-matched teslatite, gem and metal ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.allomancy": "Allomancy: variants",
         f"text.autoconfig.{MOD_ID}.option.allomancy.@Tooltip":

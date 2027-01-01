@@ -385,6 +385,9 @@ public final class SeamlessOresConfig {
     /** Whether Allomancy variants generate. Pure restyle. */
     public static boolean allomancy = true;
 
+    /** Whether Blue Power variants generate. Pure restyle. */
+    public static boolean bluepower = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -484,6 +487,7 @@ public final class SeamlessOresConfig {
             case "irons_spellbooks" -> ironsSpellbooks;
             case "sgjourney" -> sgjourney;
             case "allomancy" -> allomancy;
+            case "bluepower" -> bluepower;
             default -> true;
         };
     }
@@ -737,6 +741,7 @@ public final class SeamlessOresConfig {
         public boolean ironsSpellbooks = true;
         public boolean sgjourney = true;
         public boolean allomancy = true;
+        public boolean bluepower = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -858,6 +863,7 @@ public final class SeamlessOresConfig {
         ironsSpellbooks = values.ironsSpellbooks;
         sgjourney = values.sgjourney;
         allomancy = values.allomancy;
+        bluepower = values.bluepower;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

@@ -147,6 +147,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("irons_spellbooks", "irons_spellbooks");
         MOD_CATEGORIES.put("sgjourney", "sgjourney");
         MOD_CATEGORIES.put("allomancy", "allomancy");
+        MOD_CATEGORIES.put("bluepower", "bluepower");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

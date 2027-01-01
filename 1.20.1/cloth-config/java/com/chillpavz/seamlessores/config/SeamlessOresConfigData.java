@@ -1011,6 +1011,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean allomancy = true;
 
+    // --- Blue Power ----------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("bluepower")
+    @ConfigEntry.Gui.Tooltip
+    public boolean bluepower = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1234,6 +1240,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.ironsSpellbooks = ironsSpellbooks;
         values.sgjourney = sgjourney;
         values.allomancy = allomancy;
+        values.bluepower = bluepower;
 
         SeamlessOresConfig.apply(values);
     }

@@ -1934,6 +1934,48 @@ public record OreType(String name, String key, String overlay, String deepslateO
             of("allomancy", "zinc_ore"), of("allomancy", "deepslate_zinc_ore"), null,
             NONE, null, false, Set.of());
 
+    // --- Blue Power (mod id bluepower, GPL-3.0): teslatite, four gems and three metals ---
+    public static final OreType BLP_TESLATITE = ore(
+            "bluepower_teslatite", "bluepower_teslatite", null, "bluepower",
+            of("bluepower", "teslatite_ore"), of("bluepower", "teslatite_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_RUBY = ore(
+            "bluepower_ruby", "bluepower_ruby", null, "bluepower",
+            of("bluepower", "ruby_ore"), of("bluepower", "ruby_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_SAPPHIRE = ore(
+            "bluepower_sapphire", "bluepower_sapphire", null, "bluepower",
+            of("bluepower", "sapphire_ore"), of("bluepower", "sapphire_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_GREEN_SAPPHIRE = ore(
+            "bluepower_green_sapphire", "bluepower_green_sapphire", null, "bluepower",
+            of("bluepower", "green_sapphire_ore"), of("bluepower", "green_sapphire_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_AMETHYST = ore(
+            "bluepower_amethyst", "bluepower_amethyst", null, "bluepower",
+            of("bluepower", "amethyst_ore"), of("bluepower", "amethyst_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_SILVER = ore(
+            "bluepower_silver", "bluepower_silver", null, "bluepower",
+            of("bluepower", "silver_ore"), of("bluepower", "silver_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_TUNGSTEN = ore(
+            "bluepower_tungsten", "bluepower_tungsten", null, "bluepower",
+            of("bluepower", "tungsten_ore"), of("bluepower", "tungsten_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+    public static final OreType BLP_ZINC = ore(
+            "bluepower_zinc", "bluepower_zinc", null, "bluepower",
+            of("bluepower", "zinc_ore"), of("bluepower", "zinc_deepslate"), null,
+            UniformInt.of(4, 8), null, false, Set.of())
+            .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2023,7 +2065,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     HBM_URANIUM, HBM_THORIUM, HBM_TITANIUM, HBM_SULFUR, HBM_ALUMINIUM, HBM_FLUORITE, HBM_NITER, HBM_TUNGSTEN, HBM_LEAD, HBM_BERYLLIUM, HBM_RARE_EARTH, HBM_LIGNITE, HBM_ASBESTOS, HBM_CINNABAR, HBM_COBALT, HBM_IRON_CLUSTER, HBM_TITANIUM_CLUSTER, HBM_ALUMINIUM_CLUSTER, HBM_COPPER_CLUSTER, HBM_N_URANIUM, HBM_N_TUNGSTEN, HBM_N_SULFUR, HBM_N_PHOSPHORUS, HBM_N_COAL, HBM_N_COBALT, HBM_N_PLUTONIUM,
                     ISS_MITHRIL,
                     SGJ_NAQUADAH, SGJ_N_NAQUADAH, SGJ_TRINIUM,
-                    ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC);
+                    ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC,
+                    BLP_TESLATITE, BLP_RUBY, BLP_SAPPHIRE, BLP_GREEN_SAPPHIRE, BLP_AMETHYST, BLP_SILVER, BLP_TUNGSTEN, BLP_ZINC);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
