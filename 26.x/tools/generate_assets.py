@@ -151,6 +151,7 @@ PROFILES = {
             "werewolves": pick("werewolves", "26.1.2", "neoforge"),
             "hbm": pick("hbm", "26.1.2", "neoforge"),
             "allomancy": pick("allomancy", "26.1.2", "neoforge"),
+            "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -190,6 +191,7 @@ PROFILES = {
             "werewolves": ('neoforge',),
             "hbm": ('fabric', 'neoforge'),
             "allomancy": ('neoforge',),
+            "growthcraft": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -234,6 +236,7 @@ PROFILES = {
             "werewolves": pick("werewolves", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "hbm": pick("hbm", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "allomancy": pick("allomancy", "26.2", "neoforge"),
+            "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -307,6 +310,7 @@ PROFILES = {
             "werewolves": pick("werewolves", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "hbm": pick("hbm", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "allomancy": pick("allomancy", "26.3", "neoforge"),
+            "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
         },
         "available": {
             "powah": ("neoforge",),
@@ -632,6 +636,9 @@ MODS = {
     "allomancy": {"display": "Allomancy", "category": "allomancy",
                        "licence": "GPL-3.0", "author": "legobmw99",
                        "link": "https://modrinth.com/mod/allomancy"},
+    "growthcraft": {"display": "Growthcraft Community Edition", "category": "growthcraft",
+                       "licence": "MPL-2.0, art CC BY-SA 4.0", "author": "Alatyami and the Growthcraft team",
+                       "link": "https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition"},
 }
 
 ORE_DEFS = [
@@ -1365,6 +1372,16 @@ ORE_DEFS = [
     {"name": "allomancy_zinc", "overlay": "allomancy_zinc", "source": "zinc_ore", "base": "stone",
      "mod": "allomancy",
      "tiers": {"stone": "zinc_ore", "deepslate": "deepslate_zinc_ore"}},
+    # --- Growthcraft Community Edition (mod id growthcraft, MPL-2.0, art CC BY-SA 4.0): salt in stone, deepslate, netherrack and end stone ---
+    {"name": "growthcraft_salt", "overlay": "growthcraft_salt", "source": "salt_ore", "base": "stone",
+     "mod": "growthcraft",
+     "tiers": {"stone": "salt_ore", "deepslate": "salt_ore_deepslate"}},
+    {"name": "growthcraft_nether_salt", "key": "growthcraft_nether_salt", "overlay": "growthcraft_salt", "source": "salt_ore_nether", "base": "netherrack",
+     "mod": "growthcraft",
+     "tiers": {"nether": "salt_ore_nether"}},
+    {"name": "growthcraft_end_salt", "key": "growthcraft_end_salt", "overlay": "growthcraft_salt", "source": "salt_ore_end", "base": "end_stone",
+     "mod": "growthcraft",
+     "tiers": {"end": "salt_ore_end"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1474,6 +1491,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "werewolves": ('neoforge',),
     "hbm": ('fabric', 'neoforge'),
     "allomancy": ('neoforge',),
+    "growthcraft": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1636,6 +1654,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.hbm": "HBM's Nuclear Tech: Continuum",
         f"text.autoconfig.{MOD_ID}.category.werewolves": "Werewolves: Become a Beast",
@@ -1677,6 +1696,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.growthcraft": "Growthcraft Community Edition: variants",
+        f"text.autoconfig.{MOD_ID}.option.growthcraft.@Tooltip":
+            "Generate host-matched salt ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.allomancy": "Allomancy: variants",
         f"text.autoconfig.{MOD_ID}.option.allomancy.@Tooltip":

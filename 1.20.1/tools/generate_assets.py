@@ -233,7 +233,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "irons_spellbooks": pick("irons_spellbooks", "1.20.1", "forge"),
             "sgjourney": pick("sgjourney", "1.20.1", "forge"),
             "allomancy": pick("allomancy", "1.20.1", "forge"),
-            "bluepower": pick("bluepower", "1.20.1", "forge")}
+            "bluepower": pick("bluepower", "1.20.1", "forge"),
+            "growthcraft": pick("growthcraft", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -643,6 +644,9 @@ MODS = {
     "bluepower": {"display": "Blue Power", "category": "bluepower",
                        "licence": "GPL-3.0", "author": "the Blue Power team",
                        "link": "https://www.curseforge.com/minecraft/mc-mods/blue-power"},
+    "growthcraft": {"display": "Growthcraft Community Edition", "category": "growthcraft",
+                       "licence": "MPL-2.0, art CC BY-SA 4.0", "author": "Alatyami and the Growthcraft team",
+                       "link": "https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition"},
 }
 
 ORE_DEFS = [
@@ -1965,6 +1969,16 @@ ORE_DEFS = [
     {"name": "bluepower_zinc", "overlay": "bluepower_zinc", "source": "zinc_ore", "base": "stone",
      "mod": "bluepower",
      "tiers": {"stone": "zinc_ore", "deepslate": "zinc_deepslate"}},
+    # --- Growthcraft Community Edition (mod id growthcraft, MPL-2.0, art CC BY-SA 4.0): salt in stone, deepslate, netherrack and end stone ---
+    {"name": "growthcraft_salt", "overlay": "growthcraft_salt", "source": "salt_ore", "base": "stone",
+     "mod": "growthcraft",
+     "tiers": {"stone": "salt_ore", "deepslate": "salt_ore_deepslate"}},
+    {"name": "growthcraft_nether_salt", "key": "growthcraft_nether_salt", "overlay": "growthcraft_salt", "source": "salt_ore_nether", "base": "netherrack",
+     "mod": "growthcraft",
+     "tiers": {"nether": "salt_ore_nether"}},
+    {"name": "growthcraft_end_salt", "key": "growthcraft_end_salt", "overlay": "growthcraft_salt", "source": "salt_ore_end", "base": "end_stone",
+     "mod": "growthcraft",
+     "tiers": {"end": "salt_ore_end"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2168,6 +2182,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "sgjourney": ('forge',),
     "allomancy": ('forge',),
     "bluepower": ('forge',),
+    "growthcraft": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2311,6 +2326,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.bluepower": "Blue Power",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.sgjourney": "Stargate Journey",
@@ -2395,6 +2411,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.growthcraft": "Growthcraft Community Edition: variants",
+        f"text.autoconfig.{MOD_ID}.option.growthcraft.@Tooltip":
+            "Generate host-matched salt ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.bluepower": "Blue Power: variants",
         f"text.autoconfig.{MOD_ID}.option.bluepower.@Tooltip":

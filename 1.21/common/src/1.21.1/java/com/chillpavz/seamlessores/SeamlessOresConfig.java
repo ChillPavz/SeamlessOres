@@ -339,6 +339,9 @@ public final class SeamlessOresConfig {
     /** Whether Allomancy variants generate. Pure restyle. */
     public static boolean allomancy = true;
 
+    /** Whether Growthcraft Community Edition variants generate. Pure restyle. */
+    public static boolean growthcraft = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -423,6 +426,7 @@ public final class SeamlessOresConfig {
             case "irons_spellbooks" -> ironsSpellbooks;
             case "sgjourney" -> sgjourney;
             case "allomancy" -> allomancy;
+            case "growthcraft" -> growthcraft;
             default -> true;
         };
     }
@@ -661,6 +665,7 @@ public final class SeamlessOresConfig {
         public boolean ironsSpellbooks = true;
         public boolean sgjourney = true;
         public boolean allomancy = true;
+        public boolean growthcraft = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -767,6 +772,7 @@ public final class SeamlessOresConfig {
         ironsSpellbooks = values.ironsSpellbooks;
         sgjourney = values.sgjourney;
         allomancy = values.allomancy;
+        growthcraft = values.growthcraft;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

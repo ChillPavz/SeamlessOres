@@ -963,6 +963,25 @@
     "minecraft:deepslate_gold_ore"
    ]
   },
+  "growthcraft_end_salt": {
+   "mod": "growthcraft",
+   "forms": [
+    "growthcraft:salt_ore_end"
+   ]
+  },
+  "growthcraft_nether_salt": {
+   "mod": "growthcraft",
+   "forms": [
+    "growthcraft:salt_ore_nether"
+   ]
+  },
+  "growthcraft_salt": {
+   "mod": "growthcraft",
+   "forms": [
+    "growthcraft:salt_ore",
+    "growthcraft:salt_ore_deepslate"
+   ]
+  },
   "hbm_aluminium": {
    "mod": "hbm",
    "forms": [
@@ -2520,6 +2539,12 @@
     ],
     "rate": 4.11
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.46
+   },
    "hbm_iron_cluster": {
     "where": [
      "1.20.1 forge"
@@ -2894,6 +2919,12 @@
     ],
     "rate": 0.23
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -3190,6 +3221,12 @@
     ],
     "rate": 0.23
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -3485,6 +3522,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
    },
    "ice_stone": {
     "where": [
@@ -3835,6 +3878,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.37
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.15
    },
    "hbm_iron_cluster": {
     "where": [
@@ -4203,6 +4252,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.23
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
    },
    "ice_stone": {
     "where": [
@@ -6086,6 +6141,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.45
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.69
    },
    "ice_stone": {
     "where": [
@@ -8999,6 +9060,12 @@
     ],
     "rate": 1.51
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 98.67
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -10328,6 +10395,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.25
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 86.25
    },
    "hbm_aluminium": {
     "where": [
@@ -11931,6 +12004,12 @@
     ],
     "rate": 1.6
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 110.28
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -13532,6 +13611,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.67
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 114.59
    },
    "hbm_aluminium": {
     "where": [
@@ -15135,6 +15220,12 @@
     ],
     "rate": 1.09
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 74.75
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -16270,6 +16361,12 @@
     ],
     "rate": 6.24
    },
+   "growthcraft_nether_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 114.83
+   },
    "hbm_nether_coal": {
     "where": [
      "1.20.1 fabric",
@@ -17257,6 +17354,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.44
+   },
+   "growthcraft_nether_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 75.46
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 99.04
    },
    "hbm_aluminium": {
     "where": [
@@ -19080,6 +19189,12 @@
     ],
     "rate": 1.19
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 81.55
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -20542,6 +20657,12 @@
     ],
     "rate": 0.27
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.6
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -21743,6 +21864,12 @@
      "1.20.1 forge"
     ],
     "rate": 16.5
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 280.67
    },
    "hbm_aluminium": {
     "where": [
@@ -22957,6 +23084,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.08
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.4
    },
    "hbm_aluminium": {
     "where": [
@@ -24178,6 +24311,12 @@
     ],
     "rate": 10.18
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 215.15
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -25320,6 +25459,12 @@
     ],
     "rate": 19.56
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 76.6
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -26404,6 +26549,12 @@
     ],
     "rate": 2.32
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.94
+   },
    "hbm_aluminium_cluster": {
     "where": [
      "1.20.1 forge"
@@ -26843,6 +26994,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.03
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.26
    },
    "ice_stone": {
     "where": [
@@ -27421,6 +27578,12 @@
      "1.20.1 forge"
     ],
     "rate": 16.55
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 59.68
    },
    "hbm_aluminium": {
     "where": [
@@ -28102,6 +28265,12 @@
     ],
     "rate": 13.5
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.51
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -28290,6 +28459,12 @@
     ],
     "rate": 13.5
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.51
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -28471,6 +28646,12 @@
      "1.20.1 forge"
     ],
     "rate": 60.0
+   },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.4
    },
    "jade": {
     "where": [
@@ -29935,6 +30116,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.58
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.8
    },
    "hbm_aluminium": {
     "where": [
@@ -31544,6 +31731,12 @@
     ],
     "rate": 0.58
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.8
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -33152,6 +33345,12 @@
     ],
     "rate": 0.58
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.8
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -34338,6 +34537,12 @@
     ],
     "rate": 75.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.75
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -34886,6 +35091,12 @@
      "1.20.1 fabric"
     ],
     "rate": 3.69
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 53.24
    },
    "hbm_aluminium": {
     "where": [
@@ -36392,6 +36603,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.11
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.56
    },
    "hbm_aluminium": {
     "where": [
@@ -37982,6 +38199,12 @@
      "1.20.1 forge"
     ],
     "rate": 0.73
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.52
    },
    "hbm_aluminium": {
     "where": [
@@ -39584,6 +39807,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.24
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 85.43
    },
    "hbm_aluminium": {
     "where": [
@@ -41302,6 +41531,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.16
+   },
+   "growthcraft_nether_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.77
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 79.61
    },
    "hbm_aluminium": {
     "where": [
@@ -43029,6 +43270,12 @@
     ],
     "rate": 32.77
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 70.39
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -43899,6 +44146,12 @@
     ],
     "rate": 0.38
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.58
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -44371,6 +44624,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.2
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.85
    },
    "ice_stone": {
     "where": [
@@ -44863,6 +45122,12 @@
     ],
     "rate": 0.11
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.17
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -45311,6 +45576,12 @@
     ],
     "rate": 9.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.65
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -45504,6 +45775,12 @@
      "1.20.1 forge"
     ],
     "rate": 27.0
+   },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.95
    },
    "jade": {
     "where": [
@@ -45699,6 +45976,12 @@
     ],
     "rate": 27.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.95
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -45893,6 +46176,12 @@
     ],
     "rate": 27.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.95
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -46086,6 +46375,12 @@
      "1.20.1 forge"
     ],
     "rate": 27.0
+   },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.95
    },
    "jade": {
     "where": [
@@ -47707,6 +48002,12 @@
     ],
     "rate": 9.44
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 509.7
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -48837,6 +49138,12 @@
     ],
     "rate": 27.54
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1486.62
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -49960,6 +50267,12 @@
      "1.20.1 forge"
     ],
     "rate": 9.44
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 509.7
    },
    "hbm_aluminium": {
     "where": [
@@ -51139,6 +51452,12 @@
      "1.20.1 fabric"
     ],
     "rate": 0.11
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.91
    },
    "hbm_aluminium": {
     "where": [
@@ -52460,6 +52779,12 @@
     ],
     "rate": 0.46
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.71
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -53233,6 +53558,12 @@
      "1.20.1 fabric"
     ],
     "rate": 2.45
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 77.83
    },
    "hbm_aluminium": {
     "where": [
@@ -54621,6 +54952,12 @@
     ],
     "rate": 1.55
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 106.79
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -55912,6 +56249,12 @@
      "1.20.1 forge"
     ],
     "rate": 1.55
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 106.79
    },
    "hbm_aluminium": {
     "where": [
@@ -57205,6 +57548,12 @@
     ],
     "rate": 1.55
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 106.79
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 forge"
@@ -58110,6 +58459,12 @@
     ],
     "rate": 1.21
    },
+   "growthcraft_nether_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.91
+   },
    "hbm_nether_coal": {
     "where": [
      "1.20.1 fabric",
@@ -58885,6 +59240,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.63
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.32
    },
    "hbm_aluminium": {
     "where": [
@@ -60451,6 +60812,12 @@
     ],
     "rate": 0.24
    },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.63
+   },
    "hbm_aluminium": {
     "where": [
      "1.20.1 fabric",
@@ -61643,6 +62010,12 @@
     ],
     "rate": 6.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.49
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -61830,6 +62203,12 @@
      "1.20.1 forge"
     ],
     "rate": 6.0
+   },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.49
    },
    "jade": {
     "where": [
@@ -62019,6 +62398,12 @@
     ],
     "rate": 3.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.74
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -62207,6 +62592,12 @@
     ],
     "rate": 3.0
    },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.74
+   },
    "jade": {
     "where": [
      "1.20.1 forge"
@@ -62394,6 +62785,12 @@
      "1.20.1 forge"
     ],
     "rate": 3.0
+   },
+   "growthcraft_end_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.74
    },
    "jade": {
     "where": [
@@ -63004,6 +63401,12 @@
      "1.20.1 forge"
     ],
     "rate": 2.46
+   },
+   "growthcraft_salt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 125.3
    },
    "hbm_aluminium": {
     "where": [

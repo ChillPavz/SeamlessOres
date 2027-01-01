@@ -388,6 +388,9 @@ public final class SeamlessOresConfig {
     /** Whether Blue Power variants generate. Pure restyle. */
     public static boolean bluepower = true;
 
+    /** Whether Growthcraft Community Edition variants generate. Pure restyle. */
+    public static boolean growthcraft = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -488,6 +491,7 @@ public final class SeamlessOresConfig {
             case "sgjourney" -> sgjourney;
             case "allomancy" -> allomancy;
             case "bluepower" -> bluepower;
+            case "growthcraft" -> growthcraft;
             default -> true;
         };
     }
@@ -742,6 +746,7 @@ public final class SeamlessOresConfig {
         public boolean sgjourney = true;
         public boolean allomancy = true;
         public boolean bluepower = true;
+        public boolean growthcraft = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -864,6 +869,7 @@ public final class SeamlessOresConfig {
         sgjourney = values.sgjourney;
         allomancy = values.allomancy;
         bluepower = values.bluepower;
+        growthcraft = values.growthcraft;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

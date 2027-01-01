@@ -106,6 +106,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("werewolves", "werewolves");
         MOD_CATEGORIES.put("hbm", "hbm");
         MOD_CATEGORIES.put("allomancy", "allomancy");
+        MOD_CATEGORIES.put("growthcraft", "growthcraft");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

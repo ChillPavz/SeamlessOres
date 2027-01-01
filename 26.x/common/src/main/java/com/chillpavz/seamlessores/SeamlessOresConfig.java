@@ -235,6 +235,9 @@ public final class SeamlessOresConfig {
     /** Whether Allomancy variants generate. Pure restyle. */
     public static boolean allomancy = true;
 
+    /** Whether Growthcraft Community Edition variants generate. Pure restyle. */
+    public static boolean growthcraft = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -290,6 +293,7 @@ public final class SeamlessOresConfig {
             case "werewolves" -> werewolves;
             case "hbm" -> hbm;
             case "allomancy" -> allomancy;
+            case "growthcraft" -> growthcraft;
             default -> true;
         };
     }
@@ -498,6 +502,7 @@ public final class SeamlessOresConfig {
         public boolean werewolves = true;
         public boolean hbm = true;
         public boolean allomancy = true;
+        public boolean growthcraft = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -574,6 +579,7 @@ public final class SeamlessOresConfig {
         werewolves = values.werewolves;
         hbm = values.hbm;
         allomancy = values.allomancy;
+        growthcraft = values.growthcraft;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

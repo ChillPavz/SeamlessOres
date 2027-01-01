@@ -1976,6 +1976,23 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(4, 8), null, false, Set.of())
             .withStrength(5.0F, 5.0F, 5.0F, 5.0F);
 
+    // --- Growthcraft Community Edition (mod id growthcraft, MPL-2.0, art CC BY-SA 4.0): salt in stone, deepslate, netherrack and end stone ---
+    public static final OreType GRC_SALT = ore(
+            "growthcraft_salt", "growthcraft_salt", null, "growthcraft",
+            of("growthcraft", "salt_ore"), of("growthcraft", "salt_ore_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+    public static final OreType GRC_N_SALT = ore(
+            "growthcraft_nether_salt", "growthcraft_salt", null, "growthcraft",
+            null, null, of("growthcraft", "salt_ore_nether"),
+            NONE, null, false, Set.of())
+            .withKey("growthcraft_nether_salt")
+            .withStrength(3.0F, 3.0F);
+    public static final OreType GRC_E_SALT = new OreType(
+            "growthcraft_end_salt", "growthcraft_end_salt", "growthcraft_salt", null, "growthcraft", null, null, null,
+            NONE, null, false, Set.of(), null, of("growthcraft", "salt_ore_end"))
+            .withStrength(3.0F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2066,7 +2083,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     ISS_MITHRIL,
                     SGJ_NAQUADAH, SGJ_N_NAQUADAH, SGJ_TRINIUM,
                     ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC,
-                    BLP_TESLATITE, BLP_RUBY, BLP_SAPPHIRE, BLP_GREEN_SAPPHIRE, BLP_AMETHYST, BLP_SILVER, BLP_TUNGSTEN, BLP_ZINC);
+                    BLP_TESLATITE, BLP_RUBY, BLP_SAPPHIRE, BLP_GREEN_SAPPHIRE, BLP_AMETHYST, BLP_SILVER, BLP_TUNGSTEN, BLP_ZINC,
+                    GRC_SALT, GRC_N_SALT, GRC_E_SALT);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

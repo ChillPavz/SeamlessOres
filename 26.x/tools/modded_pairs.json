@@ -3250,6 +3250,27 @@
    "deepslate_xp": null,
    "strength": null,
    "deepslate_overlay": null
+  },
+  "growthcraft_salt": {
+   "mod": "growthcraft",
+   "seamless_ores_name": "growthcraft_salt",
+   "forms": [
+    "growthcraft:salt_ore",
+    "growthcraft:salt_ore_deepslate"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    3.0,
+    4.5,
+    3.0
+   ],
+   "deepslate_overlay": null
   }
  },
  "hosts": {
@@ -9155,6 +9176,12 @@
     ],
     "rate": 0.73
    },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 1.78
+   },
    "hbm_aluminium": {
     "where": [
      "26.1.x fabric",
@@ -11587,6 +11614,12 @@
     ],
     "rate": 55.73
    },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 35.19
+   },
    "hbm_aluminium": {
     "where": [
      "26.1.x fabric",
@@ -12067,6 +12100,12 @@
     ],
     "rate": 1.95
    },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.29
+   },
    "iceandfire_sapphire": {
     "where": [
      "26.1.x neoforge"
@@ -12288,6 +12327,12 @@
      "26.1.x neoforge"
     ],
     "rate": 6.2
+   },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.93
    },
    "iceandfire_sapphire": {
     "where": [
@@ -14157,6 +14202,12 @@
     ],
     "rate": 0.24
    },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.45
+   },
    "hbm_aluminium": {
     "where": [
      "26.1.x fabric",
@@ -14812,6 +14863,12 @@
      "26.1.x neoforge"
     ],
     "rate": 2.37
+   },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.35
    },
    "iceandfire_sapphire": {
     "where": [
@@ -15933,6 +15990,12 @@
      "26.1.x neoforge"
     ],
     "rate": 43.9
+   },
+   "growthcraft_salt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 62.65
    },
    "hbm_aluminium": {
     "where": [
