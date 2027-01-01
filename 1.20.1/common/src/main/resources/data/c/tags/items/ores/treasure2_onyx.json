@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_treasure2_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_treasure2_onyx_ore",
       "required": false
     },

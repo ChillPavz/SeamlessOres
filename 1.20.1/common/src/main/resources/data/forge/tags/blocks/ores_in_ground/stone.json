@@ -13660,6 +13660,450 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_mythicupgrades_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_silentgems_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_silentgems_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_cobblemon_dusk_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_cobblemon_fire_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_cobblemon_sun_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_embers_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_create_tank_defenses_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_epicpaladins_bloodstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_theurgy_sal_ammoniac_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_evilcraft_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_treasure2_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_treasure2_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_treasure2_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_electrotine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_miningmaster_fire_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_miningmaster_haste_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_miningmaster_ice_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_miningmaster_lucky_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_valoria_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_samurai_dynasty_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_green_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_dungeons_and_combat_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_psg_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },

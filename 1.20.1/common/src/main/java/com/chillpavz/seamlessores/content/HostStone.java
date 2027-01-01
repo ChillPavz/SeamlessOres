@@ -271,6 +271,13 @@ public final class HostStone {
             OreTier.STONE, MapColor.COLOR_BLACK,
             IRON, COPPER, GOLD, REDSTONE, LAPIS, DIAMOND, ZINC);
 
+    // Terramity (Forge): igneostone is a replace blob of radius 5 over plain stone at underground_decoration, a step
+    // AFTER the ores, which stay inside it. Every Overworld biome, one a chunk, y -60 to 64. Its own ruby has a block
+    // in it already. Hardness 2.5, no map colour (IgneostoneBlock).
+    public static final HostStone TERRAMITY_IGNEOSTONE = placed("terramity", "igneostone",
+            OreTier.STONE, MapColor.NONE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -475,6 +482,7 @@ public final class HostStone {
             RAILCRAFT_QUARRIED_STONE,
             CREATENUCLEAR_AUTUNITE,
             FOSSIL_VOLCANIC_ROCK,
+            TERRAMITY_IGNEOSTONE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, PROMENADE_ASPHALT, PROMENADE_BLUNITE, SPAWN_REEFSTONE,

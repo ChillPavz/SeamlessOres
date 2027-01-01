@@ -968,6 +968,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mekanism_osmium_ore",
       "required": false
     },

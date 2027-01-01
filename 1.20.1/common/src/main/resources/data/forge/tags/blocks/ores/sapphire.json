@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_silentgems_sapphire_ore",
       "required": false
     },
@@ -146,6 +150,14 @@
     },
     {
       "id": "seamlessores:fossil_volcanic_rock_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_sapphire_ore",
       "required": false
     },
     {

@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_terramity_sapphire_ore",
       "required": false
     }

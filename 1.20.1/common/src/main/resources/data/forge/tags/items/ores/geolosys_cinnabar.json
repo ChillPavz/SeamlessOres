@@ -93,6 +93,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_geolosys_cinnabar_ore",
       "required": false
     },

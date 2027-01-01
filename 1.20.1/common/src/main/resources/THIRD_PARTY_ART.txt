@@ -90,6 +90,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/dusk_stone_regions_unexplored_argillite_overlay.png
   assets/seamlessores/textures/block/dusk_stone_regions_unexplored_mossy_stone_overlay.png
   assets/seamlessores/textures/block/dusk_stone_scguns_phosphorite_overlay.png
+  assets/seamlessores/textures/block/dusk_stone_terramity_igneostone_overlay.png
   assets/seamlessores/textures/block/dusk_stone_tfmg_lignite_overlay.png
   assets/seamlessores/textures/block/dusk_stone_tuff_overlay.png
   assets/seamlessores/textures/block/fire_stone_andesite_overlay.png
@@ -113,6 +114,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/fire_stone_minecraft_blackstone_overlay.png
   assets/seamlessores/textures/block/fire_stone_minecraft_smooth_basalt_overlay.png
   assets/seamlessores/textures/block/fire_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/fire_stone_terramity_igneostone_overlay.png
   assets/seamlessores/textures/block/fire_stone_tfmg_galena_0_overlay.png
   assets/seamlessores/textures/block/fire_stone_tfmg_galena_1_overlay.png
   assets/seamlessores/textures/block/fire_stone_tfmg_galena_2_overlay.png
@@ -232,6 +234,7 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/sun_stone_minecraft_blackstone_overlay.png
   assets/seamlessores/textures/block/sun_stone_minecraft_smooth_basalt_overlay.png
   assets/seamlessores/textures/block/sun_stone_regions_unexplored_mossy_stone_overlay.png
+  assets/seamlessores/textures/block/sun_stone_terramity_igneostone_overlay.png
   assets/seamlessores/textures/block/sun_stone_tuff_overlay.png
   assets/seamlessores/textures/block/sun_stone_twigs_rhyolite_end_overlay.png
   assets/seamlessores/textures/block/sun_stone_twigs_rhyolite_overlay.png

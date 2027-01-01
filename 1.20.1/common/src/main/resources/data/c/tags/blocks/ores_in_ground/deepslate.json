@@ -2645,6 +2645,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_silentcompat_voidmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_crystals_overhauled_peridotite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_crystals_overhauled_saphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

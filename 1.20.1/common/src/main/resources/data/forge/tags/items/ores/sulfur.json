@@ -225,6 +225,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_scguns_sulfur_ore",
       "required": false
     },

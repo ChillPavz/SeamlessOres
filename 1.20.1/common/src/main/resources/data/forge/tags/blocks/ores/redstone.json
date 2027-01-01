@@ -66,6 +66,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_redstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_redstone_ore",
       "required": false
     },
@@ -263,6 +267,14 @@
     },
     {
       "id": "seamlessores:fossil_volcanic_rock_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_cinnabar_ore",
       "required": false
     },
     {

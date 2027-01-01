@@ -55,6 +55,10 @@
     {
       "id": "seamlessores:fossil_volcanic_rock_bluepower_teslatite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_teslatite_ore",
+      "required": false
     }
   ]
 }

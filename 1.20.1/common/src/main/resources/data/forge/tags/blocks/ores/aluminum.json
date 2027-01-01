@@ -465,6 +465,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_aluminum_ore",
       "required": false
     },

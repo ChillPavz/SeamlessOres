@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_silentgems_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_sapphire_schist_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -202,6 +206,18 @@
     },
     {
       "id": "seamlessores:fossil_volcanic_rock_bluepower_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_ruby_ore",
       "required": false
     },
     {

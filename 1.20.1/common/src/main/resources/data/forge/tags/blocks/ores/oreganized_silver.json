@@ -129,6 +129,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_oreganized_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_silver_ore",
       "required": false
     },

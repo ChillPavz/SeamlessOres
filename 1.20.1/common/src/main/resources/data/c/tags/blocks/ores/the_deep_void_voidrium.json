@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_the_deep_void_voidrium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_the_deep_void_voidrium_ore",
       "required": false
     },

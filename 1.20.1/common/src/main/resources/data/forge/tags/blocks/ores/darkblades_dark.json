@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_darkblades_dark_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_darkblades_dark_ore",
       "required": false
     },

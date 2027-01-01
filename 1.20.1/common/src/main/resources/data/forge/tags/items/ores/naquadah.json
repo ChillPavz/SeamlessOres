@@ -85,6 +85,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_sgjourney_naquadah_ore",
       "required": false
     }

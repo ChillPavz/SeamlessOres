@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_dark_iron_ore",
       "required": false
     },

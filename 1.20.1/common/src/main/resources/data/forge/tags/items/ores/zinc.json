@@ -153,6 +153,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:terramity_igneostone_create_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
@@ -678,6 +682,22 @@
     },
     {
       "id": "seamlessores:fossil_volcanic_rock_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:terramity_igneostone_geolosys_sphalerite_ore",
       "required": false
     },
     {
