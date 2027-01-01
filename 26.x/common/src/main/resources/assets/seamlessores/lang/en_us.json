@@ -1588,7 +1588,7 @@
   "text.autoconfig.seamlessores.option.primalmagickMarble.@Tooltip": "Ore generated in Primal Magick marble matches the stone. Off: it keeps its own look. Applies to newly generated chunks, from the next world load.",
   "text.autoconfig.seamlessores.option.samuraiDynastySpiritStone": "Spirit Stone",
   "text.autoconfig.seamlessores.option.samuraiDynastySpiritStone.@Tooltip": "Ore generated in Samurai Dynasty spirit stone matches the stone. Off: it keeps its own look. Applies to newly generated chunks, from the next world load.",
-  "text.autoconfig.seamlessores.option.hbmStoneResourceLimestone": "Limestone",
+  "text.autoconfig.seamlessores.option.hbmStoneResourceLimestone": "Limestone (HBM's Nuclear Tech: Continuum)",
   "text.autoconfig.seamlessores.option.hbmStoneResourceLimestone.@Tooltip": "Ore generated in HBM's Nuclear Tech: Continuum limestone matches the stone. Off: it keeps its own look. Applies to newly generated chunks, from the next world load.",
   "text.autoconfig.seamlessores.option.betterendFlavolite": "Flavolite",
   "text.autoconfig.seamlessores.option.betterendFlavolite.@Tooltip": "Lets ore form in BetterEnd flavolite, which ore never reaches otherwise, so this ADDS ore. Off by default. Applies to newly generated chunks, from the next world load.",

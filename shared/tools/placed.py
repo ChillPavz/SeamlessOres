@@ -436,15 +436,16 @@ def host_stone_name(cfg):
 def switch_lang(hosts, stone_mods):
     """The Modded Stones category's strings: one switch per stone another mod places. Field names follow
     SeamlessOresConfigData: the host's name in camelCase. Create and Blockus both have a limestone, so a
-    clashing stone name carries its mod here, where both switches sit in one list."""
+    stone name two of them share carries its mod here, where both switches sit in one list. By the name as it is
+    shown: Primal Magick's marble_raw reads Marble, as Blockus' does."""
     cfg = f"text.autoconfig.{MOD_ID}"
     lang = {f"{cfg}.category.modded_stones": "Modded Stones"}
     placed = hosts.placed()
-    paths = [c["path"] for c in placed]
+    names = [host_stone_name(c) for c in placed]
     for c in placed:
         field = camel(c["name"])
         display = stone_mods[c["placed_by"]]["display"]
-        clash = f" ({display})" if paths.count(c["path"]) > 1 else ""
+        clash = f" ({display})" if names.count(host_stone_name(c)) > 1 else ""
         lang[f"{cfg}.option.{field}"] = f"{host_stone_name(c)}{clash}"
         where = display if c["placed_by"] == c["ns"] else f"{display}'s layers of"
         if c.get("adds"):
