@@ -735,7 +735,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
 
     // --- Stellaris (mod id stellaris, MIT from its 26.1.2 line; its 1.21.1 line is CC BY-NC-SA with other ores): overworld titanium, a copy of iron ore, drawn apart in deepslate. Its moon ores lie in moon stone: no variants. Fabric and NeoForge at 26.1; its 26.1.2 jar stands in for 26.2 and 26.3 ---
     public static final OreType STL_TITANIUM = ore(
-            "stellaris_titanium", "stellaris_titanium", "stellaris_titanium_deepslate", "stellaris",
+            "stellaris_titanium", "stellaris_titanium", null, "stellaris",
             of("stellaris", "titanium_ore"), of("stellaris", "deepslate_titanium_ore"), null,
             NONE, null, false, Set.of())
             .withStrength(3.0F, 3.0F, 4.5F, 3.0F);

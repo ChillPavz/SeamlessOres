@@ -316,6 +316,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:andesite_railcraft_lead_ore",
       "required": false
     },
@@ -525,6 +529,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_psg_potassium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_arid_sandstone_railcraft_lead_ore",
       "required": false
     },
@@ -662,6 +670,14 @@
     },
     {
       "id": "seamlessores:atmospheric_ivory_travertine_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_psg_sulphur_ore",
       "required": false
     },
     {
@@ -809,6 +825,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_peach_travertine_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_peach_travertine_railcraft_sulfur_ore",
       "required": false
     },
@@ -953,6 +977,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_persimmon_travertine_railcraft_sulfur_ore",
       "required": false
     },
@@ -1070,6 +1102,10 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_psg_potassium_ore",
       "required": false
     },
     {
@@ -1213,6 +1249,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_saffron_travertine_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_saffron_travertine_railcraft_sulfur_ore",
       "required": false
     },
@@ -1352,6 +1396,10 @@
     "seamlessores:basalt_nether_quartz_ore",
     {
       "id": "seamlessores:basalt_oresabovediamonds_nether_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_psg_nether_sulphur_ore",
       "required": false
     },
     {
@@ -1795,6 +1843,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_dacite_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_railcraft_sulfur_ore",
       "required": false
     },
@@ -1908,6 +1960,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_red_rock_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_red_rock_psg_potassium_ore",
       "required": false
     },
     {
@@ -2056,6 +2112,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_white_dacite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_psg_sulphur_ore",
       "required": false
     },
     {
@@ -2514,6 +2574,14 @@
     },
     {
       "id": "seamlessores:blackstone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_psg_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_psg_sulphur_ore",
       "required": false
     },
     {
@@ -4541,6 +4609,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_limestone_railcraft_lead_ore",
       "required": false
     },
@@ -4802,6 +4878,10 @@
     },
     {
       "id": "seamlessores:create_scorchia_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_psg_nether_sulphur_ore",
       "required": false
     },
     {
@@ -5294,6 +5374,14 @@
     },
     {
       "id": "seamlessores:create_scoria_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_psg_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_psg_sulphur_ore",
       "required": false
     },
     {
@@ -6054,6 +6142,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_psg_sulphur_ore",
       "required": false
     },
     {
@@ -7159,6 +7251,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_psg_potassium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_railcraft_lead_ore",
       "required": false
     },
@@ -7445,6 +7541,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_psg_sulphur_ore",
       "required": false
     },
     {
@@ -9232,6 +9332,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pastel_pink_salt_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_railcraft_sulfur_ore",
       "required": false
     },
@@ -9320,6 +9428,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_railcraft_sulfur_ore",
       "required": false
     },
@@ -9405,6 +9521,14 @@
     },
     {
       "id": "seamlessores:galosphere_rose_pink_salt_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_psg_sulphur_ore",
       "required": false
     },
     {
@@ -10524,6 +10648,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_railcraft_lead_ore",
       "required": false
     },
@@ -11036,6 +11168,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_pink_sandstone_psg_potassium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_tfmg_lead_ore",
       "required": false
     },
@@ -11225,6 +11361,14 @@
     },
     {
       "id": "seamlessores:natures_spirit_travertine_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_psg_sulphur_ore",
       "required": false
     },
     {
@@ -11429,6 +11573,14 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_psg_sulphur_ore",
       "required": false
     },
     {
@@ -12720,6 +12872,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_railcraft_lead_ore",
       "required": false
     },
@@ -13584,6 +13744,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_chalk_psg_potassium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_railcraft_sulfur_ore",
       "required": false
     },
@@ -13869,6 +14033,14 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_psg_sulphur_ore",
       "required": false
     },
     {
@@ -14369,6 +14541,14 @@
     },
     {
       "id": "seamlessores:smooth_basalt_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_psg_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_psg_sulphur_ore",
       "required": false
     },
     {
@@ -14948,6 +15128,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_psg_potassium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_railcraft_lead_ore",
       "required": false
     },
@@ -15405,6 +15593,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_psg_sulphur_ore",
       "required": false
     },
     {
@@ -16135,6 +16327,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_railcraft_lead_ore",
       "required": false
     },
@@ -16409,6 +16605,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_psg_nether_sulphur_ore",
       "required": false
     },
     {
@@ -16813,6 +17013,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_psg_sulphur_ore",
       "required": false
     },
     {
@@ -18385,6 +18589,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_psg_potassium_ore",
       "required": false
     },
     {

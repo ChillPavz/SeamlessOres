@@ -4,7 +4,7 @@
     "particle": "wilderwild:block/gabbro",
     "side": "wilderwild:block/gabbro",
     "end": "wilderwild:block/gabbro",
-    "overlay": "seamlessores:block/stellaris_titanium_deepslate_overlay"
+    "overlay": "seamlessores:block/stellaris_titanium_overlay"
   },
   "elements": [
     {

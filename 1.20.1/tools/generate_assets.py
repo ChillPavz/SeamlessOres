@@ -2185,7 +2185,7 @@ ORE_DEFS = [
     {"name": "psg_potassium", "overlay": "psg_potassium", "source": "potassium_ore", "base": "stone",
      "mod": "psg",
      "tiers": {"stone": "potassium_ore"}},
-    {"name": "psg_sulphur", "overlay": "psg_sulphur", "deepslate_overlay": "psg_sulphur_deepslate", "source": "sulphur_ore", "base": "stone",
+    {"name": "psg_sulphur", "overlay": "psg_sulphur", "source": "sulphur_ore", "base": "stone",
      "mod": "psg",
      "tiers": {"stone": "sulphur_ore", "deepslate": "deepslate_sulphur_ore"}},
     {"name": "psg_nether_sulphur", "overlay": "psg_nether_sulphur", "source": "nether_sulphur_ore", "base": "netherrack",

@@ -1964,7 +1964,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             of("psg", "potassium_ore"), null, null,
             NONE, null, false, Set.of());
     public static final OreType PSG_SULPHUR = ore(
-            "psg_sulphur", "psg_sulphur", "psg_sulphur_deepslate", "psg",
+            "psg_sulphur", "psg_sulphur", null, "psg",
             of("psg", "sulphur_ore"), of("psg", "deepslate_sulphur_ore"), null,
             NONE, null, false, Set.of())
             .withStrength(3.0F, 8.2F, 4.5F, 3.0F);

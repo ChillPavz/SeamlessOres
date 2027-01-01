@@ -500,6 +500,11 @@ Ores Above Diamonds by Squidsword, MIT:
   assets/seamlessores/textures/block/amethyst_overlay.png
   assets/seamlessores/textures/block/black_opal_overlay.png
 
+Potassium 'n' Sulfur's Gunpowder by Alessandra, All Rights Reserved, used with permission: https://modrinth.com/mod/potassium-sulfur-gunpowder-psg
+  assets/seamlessores/textures/block/psg_nether_sulphur_overlay.png
+  assets/seamlessores/textures/block/psg_potassium_overlay.png
+  assets/seamlessores/textures/block/psg_sulphur_overlay.png
+
 Powah by owmii, Technici4n, shartte, LGPL-3.0:
   assets/seamlessores/textures/block/uraninite_dense_overlay.png
   assets/seamlessores/textures/block/uraninite_overlay.png

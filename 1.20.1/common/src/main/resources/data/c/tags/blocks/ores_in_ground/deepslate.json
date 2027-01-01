@@ -529,6 +529,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -974,6 +978,10 @@
     },
     {
       "id": "seamlessores:blackstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_psg_sulphur_ore",
       "required": false
     },
     {
@@ -2162,6 +2170,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_psg_sulphur_ore",
       "required": false
     },
     {

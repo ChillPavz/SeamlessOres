@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.7,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "seamlessores:galosphere_pastel_pink_salt_psg_potassium_ore"
+  },
+  "result": "psg:potassium"
+}

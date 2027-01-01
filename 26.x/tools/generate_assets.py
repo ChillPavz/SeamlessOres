@@ -1173,7 +1173,7 @@ ORE_DEFS = [
      "mod": "gemsandcrystals",
      "tiers": {"stone": "topaz_ore", "deepslate": "deepslate_topaz_ore"}},
     # --- Stellaris (mod id stellaris, MIT from its 26.1.2 line; its 1.21.1 line is CC BY-NC-SA with other ores): overworld titanium, a copy of iron ore, drawn apart in deepslate. Its moon ores lie in moon stone: no variants. Fabric and NeoForge at 26.1; its 26.1.2 jar stands in for 26.2 and 26.3 ---
-    {"name": "stellaris_titanium", "overlay": "stellaris_titanium", "deepslate_overlay": "stellaris_titanium_deepslate", "source": "titanium_ore", "base": "stone",
+    {"name": "stellaris_titanium", "overlay": "stellaris_titanium", "source": "titanium_ore", "base": "stone",
      "mod": "stellaris",
      "tiers": {"stone": "titanium_ore", "deepslate": "deepslate_titanium_ore"}},
     # --- SimpleOres (mod id simpleores; SimpleOres2 is LGPL-3.0, its Recontinued line CC0 with the same block ids, so shipped as LGPL-3.0, the stricter): onyx is a Nether ore, its basalt form its own. Forge (SimpleOres2) and Fabric at 1.20.1, Fabric and NeoForge from 1.21.1 ---
