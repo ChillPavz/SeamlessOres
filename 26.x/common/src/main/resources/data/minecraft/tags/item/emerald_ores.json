@@ -36,6 +36,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_emerald_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_emerald_ore",
+      "required": false
     }
   ]
 }

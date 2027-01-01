@@ -5112,6 +5112,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:hbm_stone_resource_limestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

@@ -310,6 +310,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:hbm_stone_resource_limestone_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

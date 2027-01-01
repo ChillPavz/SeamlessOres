@@ -87,6 +87,10 @@
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_create_zinc_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_create_zinc_ore",
+      "required": false
     }
   ]
 }

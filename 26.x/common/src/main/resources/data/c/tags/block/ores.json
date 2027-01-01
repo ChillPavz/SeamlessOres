@@ -2685,6 +2685,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:hbm_stone_resource_limestone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:minecraft_blackstone_gold_ore",
       "required": false
     },

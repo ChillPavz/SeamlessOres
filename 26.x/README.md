@@ -37,7 +37,7 @@ touching ore of the same type across different host stones.
 <summary>Show the full block list</summary>
 
 <!-- BEGIN GENERATED block-list -->
-**1297 blocks** in the `seamlessores` namespace.
+**1304 blocks** in the `seamlessores` namespace.
 
 **Vanilla, Overworld**
 
@@ -497,7 +497,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**884 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**891 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, every 26.x version, both loaders)
 
@@ -1125,6 +1125,20 @@ Stones: Spirit Stone `samurai_dynasty_spirit_stone`
 | Resonating | `deepresonance_resonating` | Deep Resonance `deepresonance` | Spirit Stone |
 | Jade | `samurai_dynasty_jade` |  | Spirit Stone |
 
+**HBM's Nuclear Tech: Continuum, requires `hbm`** (Fabric and NeoForge, 26.1.x)
+
+Stones: Limestone `hbm_stone_resource_limestone`
+
+| Ore | `<ore>` | Also requires | In |
+|---|---|---|---|
+| Coal | `coal` |  | Limestone |
+| Iron | `iron` |  | Limestone |
+| Copper | `copper` |  | Limestone |
+| Gold | `gold` |  | Limestone |
+| Emerald | `emerald` |  | Limestone |
+| Zinc | `zinc` | Create `create` | Limestone |
+| Inferium | `inferium` | Mystical Agriculture `mysticalagriculture` | Limestone |
+
 **BetterEnd, requires `betterend`** (Fabric 26.1.x to 26.4.1, NeoForge 26.3)
 
 Stones: Flavolite `betterend_flavolite`, Violecite `betterend_violecite`, Sulphuric Rock `betterend_sulphuric_rock`, Brimstone `betterend_brimstone`, Umbralith `betterend_umbralith`, Azure Jadestone `betterend_azure_jadestone`, Sandy Jadestone `betterend_sandy_jadestone`, Virid Jadestone `betterend_virid_jadestone`
@@ -1159,7 +1173,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 1297 blocks takes **183 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 1304 blocks takes **183 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png

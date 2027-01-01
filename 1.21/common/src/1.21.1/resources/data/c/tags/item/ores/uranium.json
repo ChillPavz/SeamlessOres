@@ -617,6 +617,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:hbm_stone_resource_limestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

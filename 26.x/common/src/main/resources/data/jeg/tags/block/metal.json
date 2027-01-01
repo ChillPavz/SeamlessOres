@@ -360,6 +360,18 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_gold_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_gold_ore",
+      "required": false
     }
   ]
 }

@@ -274,6 +274,14 @@ public final class HostStone {
             OreTier.STONE, MapColor.COLOR_GREEN,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // HBM's Nuclear Tech: Continuum (both loaders): its limestone is a small ore blob on base_stone_overworld at
+    // underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome, y 25 to 54. Hardness 5
+    // (ModOreBlocks), so the deepslate form. Its pairs are the game's ores, zinc and the largest mods' ores only
+    // (shared/tools/approved.py, SMALL).
+    public static final HostStone HBM_STONE_RESOURCE_LIMESTONE = placed("hbm", "stone_resource_limestone",
+            OreTier.DEEPSLATE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, EMERALD, LAPIS, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -478,6 +486,7 @@ public final class HostStone {
             VALORIA_LIMESTONE, VALORIA_ANCIENT_STONE,
             SAMURAI_DYNASTY_SPIRIT_STONE,
             CREATENUCLEAR_AUTUNITE,
+            HBM_STONE_RESOURCE_LIMESTONE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,

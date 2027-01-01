@@ -234,6 +234,14 @@ public final class HostStone {
             OreTier.DEEPSLATE, MapColor.STONE,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND);
 
+    // HBM's Nuclear Tech: Continuum (both loaders): its limestone is a small ore blob on base_stone_overworld at
+    // underground_ores, AFTER the game's ores, which stay inside. Every Overworld biome, y 25 to 54. Hardness 5
+    // (ModOreBlocks), so the deepslate form. Its pairs are the game's ores, zinc and the largest mods' ores only
+    // (shared/tools/approved.py, SMALL).
+    public static final HostStone HBM_STONE_RESOURCE_LIMESTONE = placed("hbm", "stone_resource_limestone",
+            OreTier.DEEPSLATE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, EMERALD, LAPIS, ZINC);
+
     // BetterEnd (Fabric only, every band): its End biomes' surface rules lay these, before every feature, in no
     // ore tag, so the End's ores never form in them and a variant ADDS ore (switches Off by default). Brimstone
     // takes its inactive look, the one it is laid in. Umbralith picks one of seven textures by weight, as
@@ -266,6 +274,7 @@ public final class HostStone {
             NATURES_SPIRIT_PINK_SANDSTONE,
             PRIMALMAGICK_MARBLE,
             SAMURAI_DYNASTY_SPIRIT_STONE,
+            HBM_STONE_RESOURCE_LIMESTONE,
             BETTEREND_FLAVOLITE, BETTEREND_VIOLECITE, BETTEREND_SULPHURIC_ROCK, BETTEREND_BRIMSTONE,
             BETTEREND_UMBRALITH, BETTEREND_AZURE_JADESTONE, BETTEREND_SANDY_JADESTONE, BETTEREND_VIRID_JADESTONE);
 

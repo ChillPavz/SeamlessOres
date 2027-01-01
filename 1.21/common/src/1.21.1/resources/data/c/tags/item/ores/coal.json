@@ -170,6 +170,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:hbm_stone_resource_limestone_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_coal_ore",
       "required": false
     },

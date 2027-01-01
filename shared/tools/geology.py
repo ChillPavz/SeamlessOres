@@ -148,7 +148,9 @@ CLASSES = {
              # Subterrous' marlstones (owner, 1 Jan 2027): marl is lime mud, hardened
              "subterrous_marlstone", "subterrous_green_marlstone",
              # Valoria's limestone (1 Jan 2027)
-             "valoria_limestone"],
+             "valoria_limestone",
+             # HBM Continuum's limestone (1 Jan 2027)
+             "hbm_stone_resource_limestone"],
     "CALC": ["minecraft_calcite"],
     # sedimentary hydrocarbon: asphalt, and TFMG's lignite (brown coal)
     "ASPH": ["promenade_asphalt", "tfmg_lignite"],

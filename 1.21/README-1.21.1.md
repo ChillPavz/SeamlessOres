@@ -794,7 +794,7 @@ veridium each keep only the ore Create ties them to.
 <summary>Show the blocks in modded stones</summary>
 
 <!-- BEGIN GENERATED modded-stone-list -->
-**4561 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
+**4574 blocks**, plus the dripstone ones listed above. Each exists only when the mod that places its stone is installed, and one of another mod's ore only with that mod as well. A block's id is `<stone>_<ore>_ore`, from the two columns below: `blockus_limestone` and `iron` make `blockus_limestone_iron_ore`.
 
 **Terralith** (its mod or datapack, Fabric and NeoForge)
 
@@ -2594,6 +2594,26 @@ Stones: Autunite `createnuclear_autunite`
 | Gold | `geolosys_gold` | Geolosys `geolosys` | Autunite |
 | Limonite | `geolosys_limonite` | Geolosys `geolosys` | Autunite |
 
+**HBM's Nuclear Tech: Continuum, requires `hbm`** (Fabric and NeoForge)
+
+Stones: Limestone `hbm_stone_resource_limestone`
+
+| Ore | `<ore>` | Also requires | In |
+|---|---|---|---|
+| Coal | `coal` |  | Limestone |
+| Iron | `iron` |  | Limestone |
+| Copper | `copper` |  | Limestone |
+| Gold | `gold` |  | Limestone |
+| Emerald | `emerald` |  | Limestone |
+| Zinc | `zinc` | Create `create` | Limestone |
+| Yellorite | `yellorite` | Extreme Reactors `bigreactors` | Limestone |
+| Inferium | `inferium` | Mystical Agriculture `mysticalagriculture` | Limestone |
+| Aluminum | `ie_aluminum` | Immersive Engineering `immersiveengineering` | Limestone |
+| Lead | `ie_lead` | Immersive Engineering `immersiveengineering` | Limestone |
+| Silver | `ie_silver` | Immersive Engineering `immersiveengineering` | Limestone |
+| Lead | `mek_lead` | Mekanism `mekanism` | Limestone |
+| Tin | `mek_tin` | Mekanism `mekanism` | Limestone |
+
 **Forbidden and Arcanus, requires `forbidden_arcanus`** (NeoForge)
 
 Stones: Darkstone `forbidden_arcanus_darkstone`
@@ -3742,7 +3762,7 @@ Settings take effect the next time a world is loaded, because the injection runs
 ## For resource pack authors
 
 <!-- BEGIN GENERATED overlay-list -->
-Every variant of one ore shares a single overlay texture, so covering all 5258 blocks takes **582 PNG files**:
+Every variant of one ore shares a single overlay texture, so covering all 5271 blocks takes **582 PNG files**:
 
 ```
 assets/seamlessores/textures/block/<ore>_overlay.png

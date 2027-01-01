@@ -36,6 +36,10 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_coal_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_coal_ore",
+      "required": false
     }
   ]
 }

@@ -473,6 +473,7 @@ HOST_LOOK = {
     "natures_spirit:pink_sandstone": ("bottom_top", "natures_spirit:block/pink_sandstone", "natures_spirit:block/pink_sandstone_top", "natures_spirit:block/pink_sandstone_bottom"),
     "primalmagick:marble": ("single", "primalmagick:block/marble"),
     "samurai_dynasty:spirit_stone": ("single", "samurai_dynasty:block/spirit_stone"),
+    "hbm:stone_resource_limestone": ("single", "hbm:blocks/stone_resource.limestone"),
     "betterend:flavolite": ("single", "betterend:block/flavolite"),
     "betterend:violecite": ("single", "betterend:block/violecite"),
     "betterend:sulphuric_rock": ("turned4", "betterend:block/sulphuric_rock", "betterend:block/sulphuric_rock_top"),
@@ -502,6 +503,7 @@ STONE_MODS = {
     "natures_spirit": {"display": "Nature's Spirit", "bands": "Fabric and NeoForge, 26.1.x"},
     "primalmagick": {"display": "Primal Magick", "bands": "NeoForge, 26.1.x"},
     "samurai_dynasty": {"display": "Samurai Dynasty", "bands": "NeoForge, 26.3"},
+    "hbm": {"display": "HBM's Nuclear Tech: Continuum", "bands": "Fabric and NeoForge, 26.1.x"},
     "betterend": {"display": "BetterEnd", "bands": "Fabric 26.1.x to 26.4.1, NeoForge 26.3"},
 }
 

@@ -19,6 +19,10 @@
     {
       "id": "seamlessores:natures_spirit_white_chalk_mysticalagriculture_inferium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:hbm_stone_resource_limestone_mysticalagriculture_inferium_ore",
+      "required": false
     }
   ]
 }

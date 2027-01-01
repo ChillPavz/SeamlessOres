@@ -255,7 +255,8 @@ MOD_RENAMES = (("denseores_ancient_", "ancient_"), ("denseores_", "dense_"))
 # By block path, or by host name where one block hosts twice (deep blackstone, besides the Nether one).
 STONE_NAMES = {"dripstone_block": "Dripstone", "minecraft_blackstone": "Deep Blackstone",
                "marble_raw": "Marble",
-               "spirit_stone_base": "Spirit Stone"}
+               "spirit_stone_base": "Spirit Stone",
+               "stone_resource_limestone": "Limestone"}
 
 
 def write_art_notice(path, ore_defs, mods):

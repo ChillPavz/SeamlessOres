@@ -54,6 +54,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:hbm_stone_resource_limestone_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_coal_ore",
       "required": false
     },
