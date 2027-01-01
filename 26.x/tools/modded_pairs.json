@@ -3313,6 +3313,47 @@
     3.0
    ],
    "deepslate_overlay": null
+  },
+  "deepresonance_nether_resonating": {
+   "mod": "deepresonance",
+   "seamless_ores_name": "deepresonance_nether_resonating",
+   "forms": [
+    "deepresonance:resonating_ore_nether"
+   ],
+   "nether": true,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    3.0,
+    5.0
+   ],
+   "deepslate_overlay": null
+  },
+  "deepresonance_resonating": {
+   "mod": "deepresonance",
+   "seamless_ores_name": "deepresonance_resonating",
+   "forms": [
+    "deepresonance:resonating_ore_stone",
+    "deepresonance:resonating_ore_deepslate"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.0,
+    5.0,
+    3.0,
+    5.0
+   ],
+   "deepslate_overlay": null
   }
  },
  "hosts": {
@@ -3781,6 +3822,14 @@
     ],
     "rate": 2.14
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 85.34
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -4158,6 +4207,14 @@
      "26.3 fabric"
     ],
     "rate": 1.11
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 46.24
    },
    "denseores_coal": {
     "where": [
@@ -4625,6 +4682,14 @@
     ],
     "rate": 1.11
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 46.24
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -5079,6 +5144,14 @@
     ],
     "rate": 1.96
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 23.21
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -5452,6 +5525,13 @@
      "26.2 fabric"
     ],
     "rate": 0.83
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 34.51
    },
    "denseores_coal": {
     "where": [
@@ -5909,6 +5989,13 @@
     ],
     "rate": 0.83
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 34.51
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -6364,6 +6451,13 @@
      "26.2 fabric"
     ],
     "rate": 1.1
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 45.85
    },
    "denseores_coal": {
     "where": [
@@ -6821,6 +6915,13 @@
     ],
     "rate": 0.72
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 29.91
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -7263,6 +7364,13 @@
     ],
     "rate": 43.69
    },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.24
+   },
    "denseores_ancient_nether": {
     "where": [
      "26.1.x fabric",
@@ -7468,6 +7576,20 @@
      "26.2 fabric"
     ],
     "rate": 0.69
+   },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.88
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 28.95
    },
    "denseores_ancient_nether": {
     "where": [
@@ -8059,6 +8181,13 @@
     ],
     "rate": 0.78
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 32.63
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -8521,6 +8650,12 @@
     ],
     "rate": 392.78
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 284.61
+   },
    "denseores_coal": {
     "where": [
      "26.1.x neoforge"
@@ -8946,6 +9081,17 @@
      "26.2 neoforge"
     ],
     "rate": 3.2
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 2.98
    },
    "denseores_coal": {
     "where": [
@@ -9858,6 +10004,13 @@
     ],
     "rate": 0.48
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 20.22
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -10313,6 +10466,13 @@
      "26.2 fabric"
     ],
     "rate": 0.31
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 12.82
    },
    "denseores_coal": {
     "where": [
@@ -10797,6 +10957,20 @@
      "26.2 fabric"
     ],
     "rate": 0.25
+   },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 3.77
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.49
    },
    "denseores_ancient_nether": {
     "where": [
@@ -11502,6 +11676,13 @@
      "26.1.x neoforge"
     ],
     "rate": 42.34
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 8.22
    },
    "denseores_coal": {
     "where": [
@@ -12840,6 +13021,15 @@
     ],
     "rate": 41.73
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 36.95
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -13483,6 +13673,15 @@
     ],
     "rate": 41.81
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 36.95
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -14104,6 +14303,13 @@
      "26.1.x neoforge"
     ],
     "rate": 0.68
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.6
    },
    "denseores_coal": {
     "where": [
@@ -15200,6 +15406,16 @@
     ],
     "rate": 7.42
    },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge",
+     "26.3 fabric",
+     "26.3 neoforge"
+    ],
+    "rate": 5.33
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -15910,6 +16126,13 @@
      "26.1.x neoforge"
     ],
     "rate": 81.86
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 57.45
    },
    "denseores_coal": {
     "where": [

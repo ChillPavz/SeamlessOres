@@ -409,6 +409,9 @@ public final class SeamlessOresConfig {
     /** Whether Mana and Artifice variants generate. Pure restyle. */
     public static boolean mna = true;
 
+    /** Whether Deep Resonance variants generate. Pure restyle. */
+    public static boolean deepresonance = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -516,6 +519,7 @@ public final class SeamlessOresConfig {
             case "legendary_monsters" -> legendaryMonsters;
             case "witcher_rpg" -> witcherRpg;
             case "mna" -> mna;
+            case "deepresonance" -> deepresonance;
             default -> true;
         };
     }
@@ -777,6 +781,7 @@ public final class SeamlessOresConfig {
         public boolean legendaryMonsters = true;
         public boolean witcherRpg = true;
         public boolean mna = true;
+        public boolean deepresonance = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -906,6 +911,7 @@ public final class SeamlessOresConfig {
         legendaryMonsters = values.legendaryMonsters;
         witcherRpg = values.witcherRpg;
         mna = values.mna;
+        deepresonance = values.deepresonance;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

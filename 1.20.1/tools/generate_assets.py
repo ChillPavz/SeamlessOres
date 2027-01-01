@@ -240,7 +240,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "primalmagick": pick("primalmagick", "1.20.1", "forge"),
             "soulsweapons": pick("soulsweapons", "1.20.1", "forge"),
             "witcher_rpg": pick("witcher_rpg", "1.20.1", "forge"),
-            "mna": pick("mna", "1.20.1", "forge")}
+            "mna": pick("mna", "1.20.1", "forge"),
+            "deepresonance": pick("deepresonance", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -672,6 +673,9 @@ MODS = {
     "mna": {"display": "Mana and Artifice", "category": "mna",
                        "licence": "All Rights Reserved, used with permission", "author": "Mithion",
                        "link": "https://modrinth.com/mod/mana-and-artifice"},
+    "deepresonance": {"display": "Deep Resonance", "category": "deepresonance",
+                       "licence": "MIT", "author": "McJty",
+                       "link": "https://modrinth.com/mod/deep-resonance"},
 }
 
 ORE_DEFS = [
@@ -2040,6 +2044,13 @@ ORE_DEFS = [
     {"name": "mna_vinteum", "overlay": "mna_vinteum", "source": "vinteum_ore", "base": "stone",
      "mod": "mna",
      "tiers": {"stone": "vinteum_ore", "deepslate": "vinteum_ore"}},
+    # --- Deep Resonance (mod id deepresonance, MIT): resonating ore in stone, deepslate and netherrack ---
+    {"name": "deepresonance_resonating", "overlay": "deepresonance_resonating", "source": "resonating_ore_stone", "base": "stone",
+     "mod": "deepresonance",
+     "tiers": {"stone": "resonating_ore_stone", "deepslate": "resonating_ore_deepslate"}},
+    {"name": "deepresonance_nether_resonating", "overlay": "deepresonance_nether_resonating", "source": "resonating_ore_nether", "base": "netherrack",
+     "mod": "deepresonance",
+     "tiers": {"nether": "resonating_ore_nether"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2250,6 +2261,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "soulsweapons": ('fabric', 'forge'),
     "witcher_rpg": ('fabric', 'forge'),
     "mna": ('forge',),
+    "deepresonance": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2393,6 +2405,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
         f"text.autoconfig.{MOD_ID}.category.mna": "Mana and Artifice",
         f"text.autoconfig.{MOD_ID}.category.witcher_rpg": "Witcher (RPG Series Plus)",
         f"text.autoconfig.{MOD_ID}.category.soulsweapons": "Marium's Soulslike Weaponry",
@@ -2484,6 +2497,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.deepresonance": "Deep Resonance: variants",
+        f"text.autoconfig.{MOD_ID}.option.deepresonance.@Tooltip":
+            "Generate host-matched resonating ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.mna": "Mana and Artifice: variants",
         f"text.autoconfig.{MOD_ID}.option.mna.@Tooltip":

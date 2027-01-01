@@ -1120,6 +1120,18 @@ public record OreType(String name, String key, String overlay, String deepslateO
             UniformInt.of(2, 5), null, false, Set.of())
             .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
+    // --- Deep Resonance (mod id deepresonance, MIT): resonating ore in stone, deepslate and netherrack ---
+    public static final OreType DRS_RESONATING = ore(
+            "deepresonance_resonating", "deepresonance_resonating", null, "deepresonance",
+            of("deepresonance", "resonating_ore_stone"), of("deepresonance", "resonating_ore_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 5.0F);
+    public static final OreType DRS_N_RESONATING = ore(
+            "deepresonance_nether_resonating", "deepresonance_nether_resonating", null, "deepresonance",
+            null, null, of("deepresonance", "resonating_ore_nether"),
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1167,7 +1179,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     HBM_URANIUM, HBM_THORIUM, HBM_TITANIUM, HBM_SULFUR, HBM_ALUMINIUM, HBM_FLUORITE, HBM_NITER, HBM_TUNGSTEN, HBM_LEAD, HBM_BERYLLIUM, HBM_RARE_EARTH, HBM_LIGNITE, HBM_ASBESTOS, HBM_CINNABAR, HBM_COBALT, HBM_IRON_CLUSTER, HBM_TITANIUM_CLUSTER, HBM_ALUMINIUM_CLUSTER, HBM_COPPER_CLUSTER, HBM_N_URANIUM, HBM_N_TUNGSTEN, HBM_N_SULFUR, HBM_N_PHOSPHORUS, HBM_N_COAL, HBM_N_COBALT, HBM_N_PLUTONIUM,
                     ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC,
                     GRC_SALT, GRC_N_SALT, GRC_E_SALT,
-                    PMG_ROCK_SALT, PMG_QUARTZ);
+                    PMG_ROCK_SALT, PMG_QUARTZ,
+                    DRS_RESONATING, DRS_N_RESONATING);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

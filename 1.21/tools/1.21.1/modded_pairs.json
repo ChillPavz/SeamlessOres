@@ -488,6 +488,19 @@
     "cobblemon:deepslate_dawn_stone_ore"
    ]
   },
+  "deepresonance_nether_resonating": {
+   "mod": "deepresonance",
+   "forms": [
+    "deepresonance:resonating_ore_nether"
+   ]
+  },
+  "deepresonance_resonating": {
+   "mod": "deepresonance",
+   "forms": [
+    "deepresonance:resonating_ore_stone",
+    "deepresonance:resonating_ore_deepslate"
+   ]
+  },
   "dense_fluorite": {
    "mod": "densemekanism",
    "forms": [
@@ -8603,6 +8616,12 @@
     ],
     "rate": 13.46
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.63
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -9696,6 +9715,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.82
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.51
    },
    "dense_fluorite": {
     "where": [
@@ -10875,6 +10900,12 @@
     ],
     "rate": 21.51
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.13
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -12052,6 +12083,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 22.35
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.85
    },
    "dense_fluorite": {
     "where": [
@@ -13231,6 +13268,12 @@
     ],
     "rate": 14.58
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.91
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -14337,6 +14380,12 @@
     ],
     "rate": 605.93
    },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.56
+   },
    "denseores_ancient_nether": {
     "where": [
      "1.21.1 neoforge"
@@ -14812,6 +14861,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 19.32
+   },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.88
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.63
    },
    "dense_fluorite": {
     "where": [
@@ -16171,6 +16232,12 @@
     ],
     "rate": 15.9
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.63
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -17325,6 +17392,12 @@
     ],
     "rate": 0.62
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.97
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -18394,6 +18467,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 38.1
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 303.03
    },
    "dense_fluorite": {
     "where": [
@@ -19489,6 +19568,12 @@
     ],
     "rate": 2.5
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.87
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -20577,6 +20662,12 @@
     ],
     "rate": 5.87
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.85
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -21658,6 +21749,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.88
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.85
    },
    "dense_fluorite": {
     "where": [
@@ -23641,6 +23738,12 @@
     ],
     "rate": 18.11
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
    "dense_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -24392,6 +24495,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 10.76
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 284.61
    },
    "dense_fluorite": {
     "where": [
@@ -25275,6 +25384,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.65
    },
    "dense_fluorite": {
     "where": [
@@ -26686,6 +26801,12 @@
     ],
     "rate": 4.64
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.65
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -28095,6 +28216,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.64
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.65
    },
    "dense_fluorite": {
     "where": [
@@ -29724,6 +29851,12 @@
     ],
     "rate": 65.67
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.32
+   },
    "dense_lead": {
     "where": [
      "1.21.1 neoforge"
@@ -30750,6 +30883,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.55
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.98
    },
    "dense_fluorite": {
     "where": [
@@ -32096,6 +32235,12 @@
     ],
     "rate": 9.85
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.22
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -33273,6 +33418,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.66
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.19
    },
    "dense_fluorite": {
     "where": [
@@ -34559,6 +34710,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 15.53
+   },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.87
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.85
    },
    "dense_fluorite": {
     "where": [
@@ -35966,6 +36129,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 52.66
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.22
    },
    "dense_lead": {
     "where": [
@@ -38322,6 +38491,12 @@
     ],
     "rate": 1286.16
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 437.16
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -39360,6 +39535,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 25.97
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.95
    },
    "dense_fluorite": {
     "where": [
@@ -40670,6 +40851,12 @@
     ],
     "rate": 27.3
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.95
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -41938,6 +42125,12 @@
     ],
     "rate": 177.67
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 136.24
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -42959,6 +43152,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 518.22
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 397.36
    },
    "dense_fluorite": {
     "where": [
@@ -43988,6 +44187,12 @@
     ],
     "rate": 296.12
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 227.06
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -45014,6 +45219,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.14
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.6
    },
    "dense_fluorite": {
     "where": [
@@ -46972,6 +47183,12 @@
     ],
     "rate": 16.71
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.52
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -47980,6 +48197,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.76
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
    },
    "dense_fluorite": {
     "where": [
@@ -49266,6 +49489,12 @@
     ],
     "rate": 13.58
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.44
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -50534,6 +50763,12 @@
     ],
     "rate": 10.29
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 121.63
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -51666,6 +51901,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.21
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.18
    },
    "dense_fluorite": {
     "where": [
@@ -53158,6 +53399,12 @@
     ],
     "rate": 0.76
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.99
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -54389,6 +54636,12 @@
     ],
     "rate": 20.83
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.73
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -55566,6 +55819,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 20.83
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.73
    },
    "dense_fluorite": {
     "where": [
@@ -56745,6 +57004,12 @@
     ],
     "rate": 20.83
    },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.73
+   },
    "dense_fluorite": {
     "where": [
      "1.21.1 neoforge"
@@ -57890,6 +58155,12 @@
     ],
     "rate": 5.55
    },
+   "deepresonance_nether_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.74
+   },
    "denseores_ancient_nether": {
     "where": [
      "1.21.1 neoforge"
@@ -58316,6 +58587,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.43
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.87
    },
    "dense_fluorite": {
     "where": [
@@ -59659,6 +59936,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.42
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.77
    },
    "dense_fluorite": {
     "where": [
@@ -62941,6 +63224,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.42
+   },
+   "deepresonance_resonating": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.45
    },
    "dense_fluorite": {
     "where": [

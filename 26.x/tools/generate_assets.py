@@ -153,6 +153,7 @@ PROFILES = {
             "allomancy": pick("allomancy", "26.1.2", "neoforge"),
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),
+            "deepresonance": pick("deepresonance", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -194,6 +195,7 @@ PROFILES = {
             "allomancy": ('neoforge',),
             "growthcraft": ('neoforge',),
             "primalmagick": ('neoforge',),
+            "deepresonance": ('fabric', 'neoforge'),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -240,6 +242,7 @@ PROFILES = {
             "allomancy": pick("allomancy", "26.2", "neoforge"),
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "deepresonance": pick("deepresonance", "26.2", "neoforge"),
         },
         "available": {
             "create": ("fabric",),
@@ -262,6 +265,7 @@ PROFILES = {
             "electrodynamics": ('neoforge',),
             "rftoolsbase": ('fabric', 'neoforge'),
             "allomancy": ('neoforge',),
+            "deepresonance": ('fabric', 'neoforge'),
         },
     },
     # 26.3 (data formats 121 and up): a new loot format, silk touch as a single "condition" (see
@@ -315,6 +319,7 @@ PROFILES = {
             "allomancy": pick("allomancy", "26.3", "neoforge"),
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "deepresonance": pick("deepresonance", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -334,6 +339,7 @@ PROFILES = {
             "electrodynamics": ('neoforge',),
             "rftoolsbase": ('fabric', 'neoforge'),
             "allomancy": ('neoforge',),
+            "deepresonance": ('fabric', 'neoforge'),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -646,6 +652,9 @@ MODS = {
     "primalmagick": {"display": "Primal Magick", "category": "primalmagick",
                        "licence": "MIT", "author": "daedalus4096",
                        "link": "https://modrinth.com/mod/primal-magick"},
+    "deepresonance": {"display": "Deep Resonance", "category": "deepresonance",
+                       "licence": "MIT", "author": "McJty",
+                       "link": "https://modrinth.com/mod/deep-resonance"},
 }
 
 ORE_DEFS = [
@@ -1396,6 +1405,13 @@ ORE_DEFS = [
     {"name": "primalmagick_quartz", "overlay": "primalmagick_quartz", "source": "quartz_ore", "base": "stone",
      "mod": "primalmagick",
      "tiers": {"stone": "quartz_ore", "deepslate": "quartz_ore"}},
+    # --- Deep Resonance (mod id deepresonance, MIT): resonating ore in stone, deepslate and netherrack ---
+    {"name": "deepresonance_resonating", "overlay": "deepresonance_resonating", "source": "resonating_ore_stone", "base": "stone",
+     "mod": "deepresonance",
+     "tiers": {"stone": "resonating_ore_stone", "deepslate": "resonating_ore_deepslate"}},
+    {"name": "deepresonance_nether_resonating", "overlay": "deepresonance_nether_resonating", "source": "resonating_ore_nether", "base": "netherrack",
+     "mod": "deepresonance",
+     "tiers": {"nether": "resonating_ore_nether"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1507,6 +1523,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "allomancy": ('neoforge',),
     "growthcraft": ('neoforge',),
     "primalmagick": ('neoforge',),
+    "deepresonance": ('fabric', 'neoforge'),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1669,6 +1686,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
         f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
@@ -1712,6 +1730,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.deepresonance": "Deep Resonance: variants",
+        f"text.autoconfig.{MOD_ID}.option.deepresonance.@Tooltip":
+            "Generate host-matched resonating ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.primalmagick": "Primal Magick: variants",
         f"text.autoconfig.{MOD_ID}.option.primalmagick.@Tooltip":

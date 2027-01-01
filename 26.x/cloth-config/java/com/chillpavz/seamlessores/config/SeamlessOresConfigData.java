@@ -573,6 +573,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean primalmagick = true;
 
+    // --- Deep Resonance ------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("deepresonance")
+    @ConfigEntry.Gui.Tooltip
+    public boolean deepresonance = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -707,6 +713,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.allomancy = allomancy;
         values.growthcraft = growthcraft;
         values.primalmagick = primalmagick;
+        values.deepresonance = deepresonance;
 
         SeamlessOresConfig.apply(values);
     }

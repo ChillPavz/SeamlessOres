@@ -138,6 +138,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("legendary_monsters", "legendary_monsters");
         MOD_CATEGORIES.put("witcher_rpg", "witcher_rpg");
         MOD_CATEGORIES.put("mna", "mna");
+        MOD_CATEGORIES.put("deepresonance", "deepresonance");
     }
 
     /** The config screen to open, given whatever screen the player came from. */
