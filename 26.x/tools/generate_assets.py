@@ -152,6 +152,7 @@ PROFILES = {
             "hbm": pick("hbm", "26.1.2", "neoforge"),
             "allomancy": pick("allomancy", "26.1.2", "neoforge"),
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),
+            "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -192,6 +193,7 @@ PROFILES = {
             "hbm": ('fabric', 'neoforge'),
             "allomancy": ('neoforge',),
             "growthcraft": ('neoforge',),
+            "primalmagick": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -237,6 +239,7 @@ PROFILES = {
             "hbm": pick("hbm", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "allomancy": pick("allomancy", "26.2", "neoforge"),
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
+            "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
         },
         "available": {
             "create": ("fabric",),
@@ -311,6 +314,7 @@ PROFILES = {
             "hbm": pick("hbm", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "allomancy": pick("allomancy", "26.3", "neoforge"),
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
         },
         "available": {
             "powah": ("neoforge",),
@@ -639,6 +643,9 @@ MODS = {
     "growthcraft": {"display": "Growthcraft Community Edition", "category": "growthcraft",
                        "licence": "MPL-2.0, art CC BY-SA 4.0", "author": "Alatyami and the Growthcraft team",
                        "link": "https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition"},
+    "primalmagick": {"display": "Primal Magick", "category": "primalmagick",
+                       "licence": "MIT", "author": "daedalus4096",
+                       "link": "https://modrinth.com/mod/primal-magick"},
 }
 
 ORE_DEFS = [
@@ -1382,6 +1389,13 @@ ORE_DEFS = [
     {"name": "growthcraft_end_salt", "key": "growthcraft_end_salt", "overlay": "growthcraft_salt", "source": "salt_ore_end", "base": "end_stone",
      "mod": "growthcraft",
      "tiers": {"end": "salt_ore_end"}},
+    # --- Primal Magick (mod id primalmagick, MIT): rock salt and quartz, one block each for stone and deepslate ---
+    {"name": "primalmagick_rock_salt", "overlay": "primalmagick_rock_salt", "source": "rock_salt_ore", "base": "stone",
+     "mod": "primalmagick",
+     "tiers": {"stone": "rock_salt_ore", "deepslate": "rock_salt_ore"}},
+    {"name": "primalmagick_quartz", "overlay": "primalmagick_quartz", "source": "quartz_ore", "base": "stone",
+     "mod": "primalmagick",
+     "tiers": {"stone": "quartz_ore", "deepslate": "quartz_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1492,6 +1506,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "hbm": ('fabric', 'neoforge'),
     "allomancy": ('neoforge',),
     "growthcraft": ('neoforge',),
+    "primalmagick": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1654,6 +1669,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.hbm": "HBM's Nuclear Tech: Continuum",
@@ -1696,6 +1712,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.primalmagick": "Primal Magick: variants",
+        f"text.autoconfig.{MOD_ID}.option.primalmagick.@Tooltip":
+            "Generate host-matched rock salt and quartz ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.growthcraft": "Growthcraft Community Edition: variants",
         f"text.autoconfig.{MOD_ID}.option.growthcraft.@Tooltip":

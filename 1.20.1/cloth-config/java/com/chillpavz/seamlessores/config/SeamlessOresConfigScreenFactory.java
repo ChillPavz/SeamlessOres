@@ -150,6 +150,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("bluepower", "bluepower");
         MOD_CATEGORIES.put("growthcraft", "growthcraft");
         MOD_CATEGORIES.put("roundabout", "roundabout");
+        MOD_CATEGORIES.put("primalmagick", "primalmagick");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

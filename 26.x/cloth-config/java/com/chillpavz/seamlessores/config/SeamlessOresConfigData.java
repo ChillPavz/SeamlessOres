@@ -567,6 +567,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean growthcraft = true;
 
+    // --- Primal Magick -------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("primalmagick")
+    @ConfigEntry.Gui.Tooltip
+    public boolean primalmagick = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -700,6 +706,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hbm = hbm;
         values.allomancy = allomancy;
         values.growthcraft = growthcraft;
+        values.primalmagick = primalmagick;
 
         SeamlessOresConfig.apply(values);
     }

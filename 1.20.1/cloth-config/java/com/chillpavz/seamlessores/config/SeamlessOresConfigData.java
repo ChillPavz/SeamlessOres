@@ -1029,6 +1029,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean roundabout = true;
 
+    // --- Primal Magick -------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("primalmagick")
+    @ConfigEntry.Gui.Tooltip
+    public boolean primalmagick = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1255,6 +1261,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.bluepower = bluepower;
         values.growthcraft = growthcraft;
         values.roundabout = roundabout;
+        values.primalmagick = primalmagick;
 
         SeamlessOresConfig.apply(values);
     }

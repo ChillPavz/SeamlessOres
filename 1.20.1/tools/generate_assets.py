@@ -236,7 +236,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "bluepower": pick("bluepower", "1.20.1", "forge"),
             "growthcraft": pick("growthcraft", "1.20.1", "forge"),
             "salt": jar("salt-1.20.1-1.2.6.jar"),
-            "roundabout": pick("roundabout", "1.20.1", "forge")}
+            "roundabout": pick("roundabout", "1.20.1", "forge"),
+            "primalmagick": pick("primalmagick", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -655,6 +656,9 @@ MODS = {
     "roundabout": {"display": "Roundabout: The JoJo Mod", "category": "roundabout",
                        "licence": "its own licence: free to use, credited", "author": "hydraheads42",
                        "link": "https://modrinth.com/mod/roundabout_the_jojo_mod"},
+    "primalmagick": {"display": "Primal Magick", "category": "primalmagick",
+                       "licence": "MIT", "author": "daedalus4096",
+                       "link": "https://modrinth.com/mod/primal-magick"},
 }
 
 ORE_DEFS = [
@@ -1995,6 +1999,13 @@ ORE_DEFS = [
     {"name": "roundabout_aja", "overlay": "roundabout_aja", "source": "aja_ore", "base": "stone",
      "mod": "roundabout",
      "tiers": {"stone": "aja_ore", "deepslate": "deepslate_aja_ore"}},
+    # --- Primal Magick (mod id primalmagick, MIT): rock salt and quartz, one block each for stone and deepslate ---
+    {"name": "primalmagick_rock_salt", "overlay": "primalmagick_rock_salt", "source": "rock_salt_ore", "base": "stone",
+     "mod": "primalmagick",
+     "tiers": {"stone": "rock_salt_ore", "deepslate": "rock_salt_ore"}},
+    {"name": "primalmagick_quartz", "overlay": "primalmagick_quartz", "source": "quartz_ore", "base": "stone",
+     "mod": "primalmagick",
+     "tiers": {"stone": "quartz_ore", "deepslate": "quartz_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2201,6 +2212,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "growthcraft": ('forge',),
     "salt": ('forge',),
     "roundabout": ('fabric', 'forge'),
+    "primalmagick": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2344,6 +2356,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.roundabout": "Roundabout: The JoJo Mod",
         f"text.autoconfig.{MOD_ID}.category.salt": "Salt",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
@@ -2431,6 +2444,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.primalmagick": "Primal Magick: variants",
+        f"text.autoconfig.{MOD_ID}.option.primalmagick.@Tooltip":
+            "Generate host-matched rock salt and quartz ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.roundabout": "Roundabout: The JoJo Mod: variants",
         f"text.autoconfig.{MOD_ID}.option.roundabout.@Tooltip":

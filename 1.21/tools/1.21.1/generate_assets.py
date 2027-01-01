@@ -185,7 +185,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "irons_spellbooks": pick("irons_spellbooks", "1.21.1", "neoforge"),
             "sgjourney": pick("sgjourney", "1.21.1", "neoforge"),
             "allomancy": pick("allomancy", "1.21.1", "neoforge"),
-            "growthcraft": pick("growthcraft", "1.21.1", "neoforge")}
+            "growthcraft": pick("growthcraft", "1.21.1", "neoforge"),
+            "primalmagick": pick("primalmagick", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -558,6 +559,9 @@ MODS = {
     "growthcraft": {"display": "Growthcraft Community Edition", "category": "growthcraft",
                        "licence": "MPL-2.0, art CC BY-SA 4.0", "author": "Alatyami and the Growthcraft team",
                        "link": "https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition"},
+    "primalmagick": {"display": "Primal Magick", "category": "primalmagick",
+                       "licence": "MIT", "author": "daedalus4096",
+                       "link": "https://modrinth.com/mod/primal-magick"},
 }
 
 ORE_DEFS = [
@@ -1732,6 +1736,13 @@ ORE_DEFS = [
     {"name": "growthcraft_end_salt", "key": "growthcraft_end_salt", "overlay": "growthcraft_salt", "source": "salt_ore_end", "base": "end_stone",
      "mod": "growthcraft",
      "tiers": {"end": "salt_ore_end"}},
+    # --- Primal Magick (mod id primalmagick, MIT): rock salt and quartz, one block each for stone and deepslate ---
+    {"name": "primalmagick_rock_salt", "overlay": "primalmagick_rock_salt", "source": "rock_salt_ore", "base": "stone",
+     "mod": "primalmagick",
+     "tiers": {"stone": "rock_salt_ore", "deepslate": "rock_salt_ore"}},
+    {"name": "primalmagick_quartz", "overlay": "primalmagick_quartz", "source": "quartz_ore", "base": "stone",
+     "mod": "primalmagick",
+     "tiers": {"stone": "quartz_ore", "deepslate": "quartz_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1905,6 +1916,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "sgjourney": ('neoforge',),
     "allomancy": ('neoforge',),
     "growthcraft": ('neoforge',),
+    "primalmagick": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -2013,6 +2025,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
         f"text.autoconfig.{MOD_ID}.category.allomancy": "Allomancy",
         f"text.autoconfig.{MOD_ID}.category.sgjourney": "Stargate Journey",
@@ -2082,6 +2095,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.primalmagick": "Primal Magick: variants",
+        f"text.autoconfig.{MOD_ID}.option.primalmagick.@Tooltip":
+            "Generate host-matched rock salt and quartz ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.growthcraft": "Growthcraft Community Edition: variants",
         f"text.autoconfig.{MOD_ID}.option.growthcraft.@Tooltip":

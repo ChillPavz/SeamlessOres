@@ -394,6 +394,9 @@ public final class SeamlessOresConfig {
     /** Whether Roundabout: The JoJo Mod variants generate. Pure restyle. */
     public static boolean roundabout = true;
 
+    /** Whether Primal Magick variants generate. Pure restyle. */
+    public static boolean primalmagick = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -496,6 +499,7 @@ public final class SeamlessOresConfig {
             case "bluepower" -> bluepower;
             case "growthcraft" -> growthcraft;
             case "roundabout" -> roundabout;
+            case "primalmagick" -> primalmagick;
             default -> true;
         };
     }
@@ -752,6 +756,7 @@ public final class SeamlessOresConfig {
         public boolean bluepower = true;
         public boolean growthcraft = true;
         public boolean roundabout = true;
+        public boolean primalmagick = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -876,6 +881,7 @@ public final class SeamlessOresConfig {
         bluepower = values.bluepower;
         growthcraft = values.growthcraft;
         roundabout = values.roundabout;
+        primalmagick = values.primalmagick;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

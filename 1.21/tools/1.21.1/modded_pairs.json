@@ -1617,6 +1617,20 @@
     "mythicmetals:platinum_ore"
    ]
   },
+  "primalmagick_quartz": {
+   "mod": "primalmagick",
+   "forms": [
+    "primalmagick:quartz_ore",
+    "primalmagick:quartz_ore"
+   ]
+  },
+  "primalmagick_rock_salt": {
+   "mod": "primalmagick",
+   "forms": [
+    "primalmagick:rock_salt_ore",
+    "primalmagick:rock_salt_ore"
+   ]
+  },
   "projectred_exploration_electrotine": {
    "mod": "projectred_exploration",
    "forms": [
@@ -2493,6 +2507,18 @@
     ],
     "rate": 100.65
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.31
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.14
+   },
    "projectred_exploration_peridot": {
     "where": [
      "1.21.1 neoforge"
@@ -2843,6 +2869,12 @@
     ],
     "rate": 1.31
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
    "railcraft_nickel": {
     "where": [
      "1.21.1 neoforge"
@@ -3139,6 +3171,12 @@
     ],
     "rate": 1.31
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
    "railcraft_nickel": {
     "where": [
      "1.21.1 neoforge"
@@ -3434,6 +3472,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.31
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
    },
    "railcraft_nickel": {
     "where": [
@@ -3815,6 +3859,18 @@
     ],
     "rate": 33.55
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.1
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.71
+   },
    "projectred_exploration_peridot": {
     "where": [
      "1.21.1 neoforge"
@@ -4158,6 +4214,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.31
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
    },
    "railcraft_nickel": {
     "where": [
@@ -5621,6 +5683,18 @@
     ],
     "rate": 8.37
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.43
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
    "railcraft_nickel": {
     "where": [
      "1.21.1 neoforge"
@@ -5992,6 +6066,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.72
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.96
    },
    "railcraft_nickel": {
     "where": [
@@ -6395,6 +6475,18 @@
      "1.21.1 fabric"
     ],
     "rate": 7.63
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.1
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
    },
    "railcraft_nickel": {
     "where": [
@@ -8884,6 +8976,18 @@
     ],
     "rate": 1.38
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.42
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.14
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -10019,6 +10123,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.83
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.67
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.34
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -11168,6 +11284,18 @@
     ],
     "rate": 1.06
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.74
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.45
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -12316,6 +12444,18 @@
     ],
     "rate": 1.1
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 76.62
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.36
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -13463,6 +13603,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.72
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.98
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.89
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -15154,6 +15306,18 @@
     ],
     "rate": 0.95
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.22
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.06
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -16332,6 +16496,18 @@
     ],
     "rate": 0.78
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.53
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.34
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -17389,6 +17565,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 7.94
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -18448,6 +18630,18 @@
     ],
     "rate": 484.23
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.11
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.7
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -19505,6 +19699,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 31.75
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.53
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -20570,6 +20776,18 @@
     ],
     "rate": 0.96
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.01
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.0
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -21526,6 +21744,18 @@
     ],
     "rate": 0.28
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.13
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.13
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -22014,6 +22244,18 @@
     ],
     "rate": 4.35
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.56
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
+   },
    "railcraft_nickel": {
     "where": [
      "1.21.1 neoforge"
@@ -22436,6 +22678,18 @@
     ],
     "rate": 33.18
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.61
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.55
+   },
    "projectred_exploration_peridot": {
     "where": [
      "1.21.1 neoforge"
@@ -22779,6 +23033,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.05
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.97
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.89
    },
    "railcraft_nickel": {
     "where": [
@@ -23357,6 +23623,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.44
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.05
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.59
    },
    "projectred_exploration_peridot": {
     "where": [
@@ -25286,6 +25564,18 @@
     ],
     "rate": 3.37
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.37
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.46
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -26651,6 +26941,18 @@
      "1.21.1 fabric"
     ],
     "rate": 3.37
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.37
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.46
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -28018,6 +28320,18 @@
     ],
     "rate": 3.37
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.37
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.46
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -29366,6 +29680,18 @@
     ],
     "rate": 0.28
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 59.81
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.7
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -30574,6 +30900,18 @@
      "1.21.1 fabric"
     ],
     "rate": 0.61
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.73
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.58
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -31811,6 +32149,18 @@
     ],
     "rate": 0.48
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.78
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.74
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -32958,6 +33308,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.82
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 57.12
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.16
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -34359,6 +34721,18 @@
     ],
     "rate": 0.76
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.23
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.92
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -35449,6 +35823,18 @@
     ],
     "rate": 4.2
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.65
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.99
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -36065,6 +36451,18 @@
     ],
     "rate": 6.39
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.46
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.47
+   },
    "railcraft_nickel": {
     "where": [
      "1.21.1 neoforge"
@@ -36491,6 +36889,18 @@
      "1.21.1 fabric"
     ],
     "rate": 20.36
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.94
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
    },
    "projectred_exploration_peridot": {
     "where": [
@@ -36924,6 +37334,18 @@
      "1.21.1 fabric"
     ],
     "rate": 1.92
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.54
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
    },
    "railcraft_nickel": {
     "where": [
@@ -37724,6 +38146,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 69.86
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2612.95
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 595.98
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -38866,6 +39300,18 @@
      "1.21.1 fabric"
     ],
     "rate": 21.48
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.84
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.08
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -40139,6 +40585,18 @@
     ],
     "rate": 21.48
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 113.95
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.2
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -41255,6 +41713,18 @@
     ],
     "rate": 27.21
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 573.23
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 157.77
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -42259,6 +42729,18 @@
     ],
     "rate": 27.21
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1671.91
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 460.17
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -43262,6 +43744,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.21
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 955.38
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 262.95
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -44337,6 +44831,18 @@
     ],
     "rate": 0.14
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -44899,6 +45405,12 @@
     ],
     "rate": 1.26
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.71
+   },
    "railcraft_nickel": {
     "where": [
      "1.21.1 neoforge"
@@ -45300,6 +45812,18 @@
      "1.21.1 fabric"
     ],
     "rate": 6.45
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.46
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
    },
    "railcraft_nickel": {
     "where": [
@@ -46106,6 +46630,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.34
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.25
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.59
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -47241,6 +47777,18 @@
      "1.21.1 fabric"
     ],
     "rate": 0.22
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.15
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.05
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -48478,6 +49026,18 @@
      "1.21.1 fabric"
     ],
     "rate": 19.41
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.62
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.54
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -50768,6 +51328,18 @@
     ],
     "rate": 1.13
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.12
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -51321,6 +51893,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.45
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.67
    },
    "railcraft_nickel": {
     "where": [
@@ -52231,6 +52809,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.0
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -53438,6 +54022,18 @@
     ],
     "rate": 1.02
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.4
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.7
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -54586,6 +55182,18 @@
     ],
     "rate": 1.02
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.4
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.7
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -55733,6 +56341,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.02
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.4
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.7
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -57327,6 +57947,18 @@
     ],
     "rate": 4.22
    },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.95
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.32
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -58662,6 +59294,18 @@
      "1.21.1 fabric"
     ],
     "rate": 1.4
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.68
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.4
    },
    "projectred_exploration_electrotine": {
     "where": [
@@ -61876,6 +62520,18 @@
      "1.21.1 fabric"
     ],
     "rate": 15.1
+   },
+   "primalmagick_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.42
+   },
+   "primalmagick_rock_salt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.14
    },
    "projectred_exploration_electrotine": {
     "where": [

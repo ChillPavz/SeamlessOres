@@ -107,6 +107,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("hbm", "hbm");
         MOD_CATEGORIES.put("allomancy", "allomancy");
         MOD_CATEGORIES.put("growthcraft", "growthcraft");
+        MOD_CATEGORIES.put("primalmagick", "primalmagick");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

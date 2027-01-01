@@ -1723,6 +1723,18 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("growthcraft", "salt_ore_end"))
             .withStrength(3.0F, 3.0F);
 
+    // --- Primal Magick (mod id primalmagick, MIT): rock salt and quartz, one block each for stone and deepslate ---
+    public static final OreType PMG_ROCK_SALT = ore(
+            "primalmagick_rock_salt", "primalmagick_rock_salt", null, "primalmagick",
+            of("primalmagick", "rock_salt_ore"), of("primalmagick", "rock_salt_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
+    public static final OreType PMG_QUARTZ = ore(
+            "primalmagick_quartz", "primalmagick_quartz", null, "primalmagick",
+            of("primalmagick", "quartz_ore"), of("primalmagick", "quartz_ore"), null,
+            UniformInt.of(2, 5), null, false, Set.of())
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1801,7 +1813,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     ISS_MITHRIL,
                     SGJ_NAQUADAH, SGJ_N_NAQUADAH, SGJ_TRINIUM,
                     ALL_ALUMINUM, ALL_CADMIUM, ALL_CHROMIUM, ALL_LEAD, ALL_SILVER, ALL_TIN, ALL_ZINC,
-                    GRC_SALT, GRC_N_SALT, GRC_E_SALT);
+                    GRC_SALT, GRC_N_SALT, GRC_E_SALT,
+                    PMG_ROCK_SALT, PMG_QUARTZ);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();
