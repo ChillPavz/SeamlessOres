@@ -1795,6 +1795,41 @@
     "mythicupgrades:deepslate_peridot_ore"
    ]
   },
+  "pixelmon_bauxite": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:bauxite_ore",
+    "pixelmon:bauxite_ore"
+   ]
+  },
+  "pixelmon_platinum": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:platinum_ore",
+    "pixelmon:platinum_ore"
+   ]
+  },
+  "pixelmon_ruby": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:ruby_ore",
+    "pixelmon:ruby_ore"
+   ]
+  },
+  "pixelmon_sapphire": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:sapphire_ore",
+    "pixelmon:sapphire_ore"
+   ]
+  },
+  "pixelmon_silver": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:silver_ore",
+    "pixelmon:silver_ore"
+   ]
+  },
   "plasteel": {
    "mod": "silentcompat",
    "forms": [
@@ -2889,6 +2924,18 @@
     ],
     "rate": 100.65
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.81
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 198.0
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -3287,6 +3334,18 @@
     ],
     "rate": 1.31
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.65
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -3619,6 +3678,18 @@
     ],
     "rate": 1.31
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.65
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -3950,6 +4021,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.31
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.65
    },
    "primalmagick_quartz": {
     "where": [
@@ -4379,6 +4462,18 @@
     ],
     "rate": 33.55
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.6
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.0
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -4770,6 +4865,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.31
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.65
    },
    "primalmagick_quartz": {
     "where": [
@@ -5881,6 +5988,18 @@
     ],
     "rate": 8.37
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 107.6
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 110.0
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -6322,6 +6441,18 @@
      "1.20.1 fabric"
     ],
     "rate": 0.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.24
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.8
    },
    "primalmagick_quartz": {
     "where": [
@@ -6801,6 +6932,18 @@
      "1.20.1 fabric"
     ],
     "rate": 7.63
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.68
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.0
    },
    "primalmagick_quartz": {
     "where": [
@@ -10093,6 +10236,36 @@
     ],
     "rate": 1.38
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 155.47
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.22
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.7
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.96
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.12
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -11667,6 +11840,36 @@
      "1.20.1 forge"
     ],
     "rate": 0.83
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 108.03
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.72
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.11
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.42
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 91.6
    },
    "plasteel": {
     "where": [
@@ -13377,6 +13580,36 @@
     ],
     "rate": 1.06
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 138.13
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.48
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.93
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.21
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 117.12
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -15086,6 +15319,36 @@
     ],
     "rate": 1.1
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 143.53
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.61
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.44
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 121.7
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -16794,6 +17057,36 @@
      "1.20.1 forge"
     ],
     "rate": 0.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 93.63
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.36
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.77
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.56
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 79.39
    },
    "plasteel": {
     "where": [
@@ -19261,6 +19554,36 @@
     ],
     "rate": 0.95
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 124.05
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.12
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.61
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.37
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 105.18
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -21052,6 +21375,36 @@
     ],
     "rate": 0.78
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 102.14
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.57
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.56
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.07
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 86.61
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -22448,6 +22801,36 @@
     ],
     "rate": 7.94
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.76
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.0
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.74
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.37
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.61
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -23733,6 +24116,36 @@
      "1.20.1 forge"
     ],
     "rate": 484.23
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 290.49
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 61.29
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 227.86
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 144.57
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 220.01
    },
    "plasteel": {
     "where": [
@@ -25031,6 +25444,36 @@
      "1.20.1 forge"
     ],
     "rate": 31.75
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.05
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.02
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.94
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.48
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.43
    },
    "plasteel": {
     "where": [
@@ -26348,6 +26791,36 @@
     ],
     "rate": 4.78
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 250.4
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.15
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 130.68
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 82.91
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 143.84
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -27484,6 +27957,18 @@
     ],
     "rate": 0.38
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 93.15
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.91
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -28086,6 +28571,18 @@
     ],
     "rate": 5.34
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.65
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.44
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -28543,6 +29040,18 @@
      "1.20.1 forge"
     ],
     "rate": 33.18
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.42
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.36
    },
    "primalmagick_quartz": {
     "where": [
@@ -29007,6 +29516,18 @@
      "1.20.1 forge"
     ],
     "rate": 9.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 206.03
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 226.88
    },
    "primalmagick_quartz": {
     "where": [
@@ -29753,6 +30274,18 @@
      "1.20.1 forge"
     ],
     "rate": 0.26
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 126.39
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 336.5
    },
    "primalmagick_quartz": {
     "where": [
@@ -31412,6 +31945,36 @@
     ],
     "rate": 9.14
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 184.92
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 121.68
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 452.41
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 287.05
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 205.88
+   },
    "projectred_exploration_peridot": {
     "where": [
      "1.20.1 forge"
@@ -32884,6 +33447,36 @@
      "1.20.1 forge"
     ],
     "rate": 37.51
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.92
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.04
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.6
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.0
    },
    "plasteel": {
     "where": [
@@ -34600,6 +35193,36 @@
     ],
     "rate": 37.51
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.92
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.04
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.6
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.0
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -36314,6 +36937,36 @@
      "1.20.1 forge"
     ],
     "rate": 37.51
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.92
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.04
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.6
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.0
    },
    "plasteel": {
     "where": [
@@ -38175,6 +38828,36 @@
     ],
     "rate": 12.61
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 853.02
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.33
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.21
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.77
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 814.84
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -39798,6 +40481,36 @@
      "1.20.1 forge"
     ],
     "rate": 3.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.44
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.46
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.7
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.08
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.94
    },
    "plasteel": {
     "where": [
@@ -41514,6 +42227,36 @@
     ],
     "rate": 0.48
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.28
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.59
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.92
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.76
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 53.65
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -43222,6 +43965,36 @@
      "1.20.1 forge"
     ],
     "rate": 0.82
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 107.0
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.69
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.02
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.36
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 90.73
    },
    "plasteel": {
     "where": [
@@ -45235,6 +46008,36 @@
     ],
     "rate": 0.76
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 99.71
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.51
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.33
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.92
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 84.55
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -46726,6 +47529,18 @@
     ],
     "rate": 6.57
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 183.86
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 372.89
+   },
    "platinum": {
     "where": [
      "1.20.1 fabric"
@@ -47486,6 +48301,18 @@
     ],
     "rate": 6.39
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.28
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 44.0
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -48002,6 +48829,18 @@
      "1.20.1 fabric"
     ],
     "rate": 20.36
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 105.81
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 176.0
    },
    "primalmagick_quartz": {
     "where": [
@@ -48530,6 +49369,18 @@
      "1.20.1 fabric"
     ],
     "rate": 1.92
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.78
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.2
    },
    "primalmagick_quartz": {
     "where": [
@@ -52013,6 +52864,36 @@
     ],
     "rate": 27.21
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 744.28
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.43
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.38
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1096.22
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -53227,6 +54108,36 @@
     ],
     "rate": 27.21
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2170.81
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.18
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 15.54
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.86
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3197.31
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -54434,6 +55345,36 @@
      "1.20.1 forge"
     ],
     "rate": 27.21
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 744.28
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.43
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.38
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1096.22
    },
    "primalmagick_quartz": {
     "where": [
@@ -55724,6 +56665,30 @@
     ],
     "rate": 0.72
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.32
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.27
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.17
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.58
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -56457,6 +57422,18 @@
     ],
     "rate": 1.26
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.14
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.5
+   },
    "primalmagick_quartz": {
     "where": [
      "1.20.1 forge"
@@ -56915,6 +57892,18 @@
      "1.20.1 fabric"
     ],
     "rate": 6.45
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.9
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.0
    },
    "primalmagick_quartz": {
     "where": [
@@ -58036,6 +59025,36 @@
      "1.20.1 forge"
     ],
     "rate": 1.34
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 104.0
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.11
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.41
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.26
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 95.18
    },
    "platinum": {
     "where": [
@@ -59485,6 +60504,36 @@
     ],
     "rate": 1.02
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 133.75
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.37
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.52
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.42
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -60879,6 +61928,36 @@
     ],
     "rate": 1.02
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 133.75
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.37
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.52
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.42
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -62272,6 +63351,36 @@
      "1.20.1 forge"
     ],
     "rate": 1.02
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 133.75
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.37
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.52
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 113.42
    },
    "plasteel": {
     "where": [
@@ -64200,6 +65309,36 @@
     ],
     "rate": 1.52
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 91.18
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.06
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.11
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.09
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.61
+   },
    "plasteel": {
     "where": [
      "1.20.1 forge"
@@ -65889,6 +67028,36 @@
      "1.20.1 forge"
     ],
     "rate": 1.67
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.13
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.01
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.74
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
    },
    "plasteel": {
     "where": [
@@ -68880,6 +70049,36 @@
      "1.20.1 forge"
     ],
     "rate": 68.85
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 156.16
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.6
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.81
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.2
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 110.8
    },
    "plasteel": {
     "where": [

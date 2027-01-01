@@ -2164,6 +2164,33 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(4.0F, 4.0F);
 
+    // --- Pixelmon (mod id pixelmon, All Rights Reserved, used with permission): metals, gems and, from 1.21.1, evolution stones in stone and deepslate ---
+    public static final OreType PXM_BAUXITE = ore(
+            "pixelmon_bauxite", "pixelmon_bauxite", "pixelmon_bauxite_deepslate", "pixelmon",
+            of("pixelmon", "bauxite_ore"), of("pixelmon", "bauxite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 0.0F, 5.0F, 0.0F);
+    public static final OreType PXM_PLATINUM = ore(
+            "pixelmon_platinum", "pixelmon_platinum", "pixelmon_platinum_deepslate", "pixelmon",
+            of("pixelmon", "platinum_ore"), of("pixelmon", "platinum_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 0.0F, 5.0F, 0.0F);
+    public static final OreType PXM_RUBY = ore(
+            "pixelmon_ruby", "pixelmon_ruby", "pixelmon_ruby_deepslate", "pixelmon",
+            of("pixelmon", "ruby_ore"), of("pixelmon", "ruby_ore"), null,
+            UniformInt.of(2, 4), null, false, Set.of())
+            .withStrength(5.0F, 0.0F, 5.0F, 0.0F);
+    public static final OreType PXM_SAPPHIRE = ore(
+            "pixelmon_sapphire", "pixelmon_sapphire", "pixelmon_sapphire_deepslate", "pixelmon",
+            of("pixelmon", "sapphire_ore"), of("pixelmon", "sapphire_ore"), null,
+            UniformInt.of(2, 4), null, false, Set.of())
+            .withStrength(5.0F, 0.0F, 5.0F, 0.0F);
+    public static final OreType PXM_SILVER = ore(
+            "pixelmon_silver", "pixelmon_silver", "pixelmon_silver_deepslate", "pixelmon",
+            of("pixelmon", "silver_ore"), of("pixelmon", "silver_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 0.0F, 5.0F, 0.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2266,7 +2293,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     FEY_GEM,
                     FOR_APATITE, FOR_TIN,
                     EMK_N_FLUORITE, EMK_N_LEAD, EMK_N_OSMIUM, EMK_N_TIN, EMK_N_URANIUM,
-                    NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM);
+                    NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM,
+                    PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

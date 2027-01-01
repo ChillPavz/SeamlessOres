@@ -245,7 +245,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "feywild": pick("feywild", "1.20.1", "forge"),
             "forestry": pick("forestry", "1.20.1", "forge"),
             "evolvedmekanism": pick("evolvedmekanism", "1.20.1", "forge"),
-            "nuclearcraft": pick("nuclearcraft", "1.20.1", "forge")}
+            "nuclearcraft": pick("nuclearcraft", "1.20.1", "forge"),
+            "pixelmon": pick("pixelmon", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -692,6 +693,9 @@ MODS = {
     "nuclearcraft": {"display": "NuclearCraft: Neoteric", "category": "nuclearcraft",
                        "licence": "MIT", "author": "igentuman",
                        "link": "https://modrinth.com/mod/nuclearcraft-neoteric"},
+    "pixelmon": {"display": "Pixelmon", "category": "pixelmon",
+                       "licence": "All Rights Reserved, used with permission", "author": "the Pixelmon team",
+                       "link": "https://modrinth.com/mod/pixelmon"},
 }
 
 ORE_DEFS = [
@@ -2128,6 +2132,22 @@ ORE_DEFS = [
     {"name": "nuclearcraft_platinum", "overlay": "nuclearcraft_platinum", "source": "platinum_deepslate_ore", "base": "deepslate",
      "mod": "nuclearcraft",
      "tiers": {"deepslate": "platinum_deepslate_ore"}},
+    # --- Pixelmon (mod id pixelmon, All Rights Reserved, used with permission): metals, gems and, from 1.21.1, evolution stones in stone and deepslate ---
+    {"name": "pixelmon_bauxite", "overlay": "pixelmon_bauxite", "deepslate_overlay": "pixelmon_bauxite_deepslate", "source": "bauxite_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "bauxite_ore", "deepslate": "bauxite_ore"}},
+    {"name": "pixelmon_platinum", "overlay": "pixelmon_platinum", "deepslate_overlay": "pixelmon_platinum_deepslate", "source": "platinum_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "platinum_ore", "deepslate": "platinum_ore"}},
+    {"name": "pixelmon_ruby", "overlay": "pixelmon_ruby", "deepslate_overlay": "pixelmon_ruby_deepslate", "source": "ruby_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "ruby_ore", "deepslate": "ruby_ore"}},
+    {"name": "pixelmon_sapphire", "overlay": "pixelmon_sapphire", "deepslate_overlay": "pixelmon_sapphire_deepslate", "source": "sapphire_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "sapphire_ore"}},
+    {"name": "pixelmon_silver", "overlay": "pixelmon_silver", "deepslate_overlay": "pixelmon_silver_deepslate", "source": "silver_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "silver_ore", "deepslate": "silver_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2343,6 +2363,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "forestry": ('forge',),
     "evolvedmekanism": ('forge',),
     "nuclearcraft": ('forge',),
+    "pixelmon": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2486,6 +2507,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.pixelmon": "Pixelmon",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.evolvedmekanism": "Evolved Mekanism",
         f"text.autoconfig.{MOD_ID}.category.forestry": "Forestry: Community Edition",
@@ -2582,6 +2604,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.pixelmonMod": "Pixelmon: variants",
+        f"text.autoconfig.{MOD_ID}.option.pixelmonMod.@Tooltip":
+            "Generate host-matched gem, metal and evolution stone ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.nuclearcraft": "NuclearCraft: Neoteric: variants",
         f"text.autoconfig.{MOD_ID}.option.nuclearcraft.@Tooltip":

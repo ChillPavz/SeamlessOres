@@ -1089,6 +1089,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean nuclearcraft = true;
 
+    // --- Pixelmon ------------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("pixelmon")
+    @ConfigEntry.Gui.Tooltip
+    public boolean pixelmonMod = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1325,6 +1331,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.forestryMod = forestryMod;
         values.evolvedmekanism = evolvedmekanism;
         values.nuclearcraft = nuclearcraft;
+        values.pixelmonMod = pixelmonMod;
 
         SeamlessOresConfig.apply(values);
     }

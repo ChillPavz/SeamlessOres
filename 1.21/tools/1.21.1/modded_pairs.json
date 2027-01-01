@@ -1754,6 +1754,97 @@
     "mythicupgrades:deepslate_peridot_ore"
    ]
   },
+  "pixelmon_bauxite": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:bauxite_ore",
+    "pixelmon:deepslate_bauxite_ore"
+   ]
+  },
+  "pixelmon_dawn_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:dawn_stone_ore",
+    "pixelmon:deepslate_dawn_stone_ore"
+   ]
+  },
+  "pixelmon_dusk_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:dusk_stone_ore",
+    "pixelmon:deepslate_dusk_stone_ore"
+   ]
+  },
+  "pixelmon_fire_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:fire_stone_ore",
+    "pixelmon:deepslate_fire_stone_ore"
+   ]
+  },
+  "pixelmon_leaf_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:leaf_stone_ore",
+    "pixelmon:deepslate_leaf_stone_ore"
+   ]
+  },
+  "pixelmon_moon_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:moon_stone_ore",
+    "pixelmon:deepslate_moon_stone_ore"
+   ]
+  },
+  "pixelmon_platinum": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:platinum_ore",
+    "pixelmon:deepslate_platinum_ore"
+   ]
+  },
+  "pixelmon_ruby": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:ruby_ore",
+    "pixelmon:deepslate_ruby_ore"
+   ]
+  },
+  "pixelmon_sapphire": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:sapphire_ore",
+    "pixelmon:deepslate_sapphire_ore"
+   ]
+  },
+  "pixelmon_shiny_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:shiny_stone_ore",
+    "pixelmon:deepslate_shiny_stone_ore"
+   ]
+  },
+  "pixelmon_silver": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:silver_ore",
+    "pixelmon:deepslate_silver_ore"
+   ]
+  },
+  "pixelmon_thunder_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:thunder_stone_ore",
+    "pixelmon:deepslate_thunder_stone_ore"
+   ]
+  },
+  "pixelmon_water_stone": {
+   "mod": "pixelmon",
+   "forms": [
+    "pixelmon:water_stone_ore",
+    "pixelmon:deepslate_water_stone_ore"
+   ]
+  },
   "platinum": {
    "mod": "mythicmetals",
    "forms": [
@@ -2768,6 +2859,60 @@
     ],
     "rate": 100.65
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.81
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.08
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.08
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.08
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 84.1
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.95
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.08
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.6
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.08
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -3142,6 +3287,60 @@
     ],
     "rate": 1.31
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -3456,6 +3655,60 @@
     ],
     "rate": 1.31
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -3769,6 +4022,60 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.31
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
    },
    "primalmagick_quartz": {
     "where": [
@@ -4240,6 +4547,60 @@
     ],
     "rate": 33.55
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.6
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.03
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.03
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.03
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.03
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.65
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.03
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.2
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.03
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -4607,6 +4968,60 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.31
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.57
    },
    "primalmagick_quartz": {
     "where": [
@@ -6088,6 +6503,60 @@
     ],
     "rate": 8.37
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 107.6
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.03
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.03
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.03
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.37
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.37
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.03
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.0
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.03
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -6489,6 +6958,60 @@
      "1.21.1 fabric"
     ],
     "rate": 0.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.24
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.82
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.82
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.82
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.43
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.82
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.82
    },
    "primalmagick_quartz": {
     "where": [
@@ -6916,6 +7439,60 @@
      "1.21.1 fabric"
     ],
     "rate": 7.63
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.68
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.52
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.52
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.52
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.36
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.44
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.52
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.2
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.52
    },
    "primalmagick_quartz": {
     "where": [
@@ -9591,6 +10168,84 @@
     ],
     "rate": 1.38
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 155.47
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.12
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.12
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.12
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.16
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.78
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.06
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.96
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.96
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.12
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.12
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.12
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.96
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -10840,6 +11495,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.83
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.03
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.46
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.46
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.46
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.94
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.4
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.87
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.42
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.42
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.46
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.83
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.46
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.24
    },
    "primalmagick_quartz": {
     "where": [
@@ -12109,6 +12842,84 @@
     ],
     "rate": 1.06
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 138.13
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.74
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.69
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.18
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.21
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.21
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.54
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.05
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.98
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -13377,6 +14188,84 @@
     ],
     "rate": 1.1
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 143.53
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.78
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.78
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.78
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.03
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.46
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.77
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.78
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.28
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.78
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.29
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -14644,6 +15533,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.63
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.86
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.86
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.86
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.81
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.35
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.29
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.56
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.56
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.86
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.19
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.86
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.41
    },
    "primalmagick_quartz": {
     "where": [
@@ -16533,6 +17500,84 @@
     ],
     "rate": 0.95
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 124.05
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.56
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.56
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.56
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.75
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.68
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.63
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.37
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.37
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.56
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.0
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.56
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.17
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -17837,6 +18882,84 @@
     ],
     "rate": 0.78
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 102.14
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.58
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.58
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.58
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.43
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.56
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.22
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.07
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.07
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.58
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.93
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.58
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.9
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -19009,6 +20132,84 @@
     ],
     "rate": 7.94
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.76
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.95
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.32
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.1
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.37
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.37
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.61
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.14
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -20174,6 +21375,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 484.23
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 290.49
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.66
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.66
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.66
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.22
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.51
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 189.01
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 144.57
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 144.57
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.66
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 220.01
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.66
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.3
    },
    "primalmagick_quartz": {
     "where": [
@@ -21346,6 +22625,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 31.75
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.05
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.86
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.86
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.86
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.82
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.28
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.39
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.48
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.48
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.86
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.43
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.86
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
    },
    "primalmagick_quartz": {
     "where": [
@@ -22525,6 +23882,84 @@
     ],
     "rate": 0.96
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.08
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.25
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.44
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.79
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.58
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.58
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.77
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.69
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.55
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -23595,6 +25030,66 @@
     ],
     "rate": 0.28
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.85
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.24
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.24
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.24
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.65
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.62
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.54
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.24
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.59
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.24
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -24106,6 +25601,60 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.35
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 85.41
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.17
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.17
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.17
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.89
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.38
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.17
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.91
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.17
    },
    "primalmagick_quartz": {
     "where": [
@@ -24625,6 +26174,60 @@
     ],
     "rate": 33.18
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.42
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.74
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.93
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.67
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -24992,6 +26595,60 @@
      "1.21.1 neoforge"
     ],
     "rate": 8.05
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 517.62
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.03
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.03
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.03
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.71
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.45
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.03
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.99
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.03
    },
    "primalmagick_quartz": {
     "where": [
@@ -25672,6 +27329,60 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.44
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 103.79
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.24
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.24
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.24
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.32
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.69
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.24
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.31
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.24
    },
    "primalmagick_quartz": {
     "where": [
@@ -26502,6 +28213,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.14
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 184.92
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 311.39
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 287.05
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 287.05
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 205.88
    },
    "projectred_exploration_peridot": {
     "where": [
@@ -27798,6 +29539,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 37.51
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.92
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.81
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.31
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.45
    },
    "platinum": {
     "where": [
@@ -29299,6 +31118,84 @@
     ],
     "rate": 37.51
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.92
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.81
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.31
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.45
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -30799,6 +32696,84 @@
     ],
     "rate": 37.51
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.92
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.38
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.81
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.22
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.82
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.31
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.53
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.45
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -32275,6 +34250,60 @@
     ],
     "rate": 0.25
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 379.25
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.47
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.47
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.47
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 144.62
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 102.16
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.47
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.58
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.47
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -33591,6 +35620,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.72
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.44
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.18
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.51
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.85
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.88
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.45
    },
    "platinum": {
     "where": [
@@ -34968,6 +37075,84 @@
     ],
     "rate": 0.48
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.28
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.18
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.18
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.18
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.91
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.02
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.95
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.76
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.76
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.18
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.4
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.18
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.66
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -36235,6 +38420,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.82
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 107.0
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.13
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.13
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.13
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.5
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.25
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.76
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.36
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.36
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.13
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.5
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.13
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.18
    },
    "primalmagick_quartz": {
     "where": [
@@ -37792,6 +40055,84 @@
     ],
     "rate": 0.76
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 99.71
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.8
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.8
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.8
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.4
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.21
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.96
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.92
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.92
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.8
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.15
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.8
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.76
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -38996,6 +41337,66 @@
     ],
     "rate": 6.57
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 183.86
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.91
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.91
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.91
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 149.22
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.18
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.75
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.91
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.2
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.91
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -39648,6 +42049,60 @@
     ],
     "rate": 6.39
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.28
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.93
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.93
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.93
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.23
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.61
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.93
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.8
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.93
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -40104,6 +42559,60 @@
      "1.21.1 fabric"
     ],
     "rate": 20.36
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.81
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.73
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.73
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.73
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.3
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.83
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.73
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.2
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.73
    },
    "primalmagick_quartz": {
     "where": [
@@ -40567,6 +43076,60 @@
      "1.21.1 fabric"
     ],
     "rate": 1.92
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.78
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.88
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.88
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.88
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.17
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.58
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.88
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.64
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.88
    },
    "primalmagick_quartz": {
     "where": [
@@ -41475,6 +44038,78 @@
      "1.21.1 neoforge"
     ],
     "rate": 69.86
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6246.43
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2534.67
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2534.67
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2534.67
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3379.56
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1682.13
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.6
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.24
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.24
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2534.67
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1809.21
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2534.67
    },
    "primalmagick_quartz": {
     "where": [
@@ -42719,6 +45354,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.89
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 176.85
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.36
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.36
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.36
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.82
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.68
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.44
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.78
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.78
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.36
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.73
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.36
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
    },
    "platinum": {
     "where": [
@@ -44113,6 +46826,84 @@
     ],
     "rate": 0.89
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 180.13
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.29
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.29
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.29
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 77.72
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.46
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.44
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.78
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.78
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.29
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.62
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.29
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -45356,6 +48147,78 @@
     ],
     "rate": 27.21
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 744.28
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 406.37
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 406.37
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 406.37
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 541.83
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 186.44
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.54
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 406.37
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 251.54
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 406.37
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -46468,6 +49331,78 @@
     ],
     "rate": 27.21
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2170.81
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1185.26
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1185.26
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1185.26
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1580.34
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 543.8
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.66
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.86
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.86
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1185.26
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 733.66
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1185.26
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -47579,6 +50514,78 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.21
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1240.46
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 677.29
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 677.29
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 677.29
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 903.05
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 310.74
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.23
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.63
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.63
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 677.29
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 419.23
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 677.29
    },
    "primalmagick_quartz": {
     "where": [
@@ -48756,6 +51763,84 @@
     ],
     "rate": 0.72
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.32
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -49374,6 +52459,60 @@
     ],
     "rate": 1.26
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.14
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.3
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.3
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.3
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.41
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.36
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.3
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.3
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.3
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -49799,6 +52938,60 @@
      "1.21.1 fabric"
     ],
     "rate": 6.45
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.9
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.97
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.97
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.97
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.62
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.78
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.97
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.6
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.97
    },
    "primalmagick_quartz": {
     "where": [
@@ -50713,6 +53906,78 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.34
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.0
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.25
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.25
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.25
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.34
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.2
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.03
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.25
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.03
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.25
    },
    "primalmagick_quartz": {
     "where": [
@@ -51950,6 +55215,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.46
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.41
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.17
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.31
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.51
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.51
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.18
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.44
    },
    "platinum": {
     "where": [
@@ -53310,6 +56653,84 @@
     ],
     "rate": 0.9
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 141.3
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.43
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.43
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.43
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.57
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.26
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.24
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.42
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.42
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.43
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.21
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.43
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -54574,6 +57995,84 @@
     ],
     "rate": 2.98
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.23
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.1
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.07
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.57
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.57
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 76.96
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.33
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.5
+   },
    "projectred_exploration_electrotine": {
     "where": [
      "1.21.1 neoforge"
@@ -55830,6 +59329,78 @@
     ],
     "rate": 1.31
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 61.16
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.4
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.4
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.4
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.2
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.06
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.4
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.65
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.4
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -56426,6 +59997,60 @@
      "1.21.1 fabric"
     ],
     "rate": 0.45
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.23
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.24
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.24
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.24
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.66
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.17
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.24
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.24
    },
    "primalmagick_quartz": {
     "where": [
@@ -57444,6 +61069,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.0
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.55
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.47
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.93
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.39
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.11
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.11
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.23
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.1
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
    },
    "primalmagick_quartz": {
     "where": [
@@ -58779,6 +62482,84 @@
     ],
     "rate": 1.02
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 133.75
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.88
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.07
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.7
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.13
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.73
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -60047,6 +63828,84 @@
     ],
     "rate": 1.02
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 133.75
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.88
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.07
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.7
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.13
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.73
+   },
    "primalmagick_quartz": {
     "where": [
      "1.21.1 neoforge"
@@ -61314,6 +65173,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.02
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 133.75
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.88
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.07
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.7
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.13
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.73
    },
    "primalmagick_quartz": {
     "where": [
@@ -63059,6 +66996,84 @@
     ],
     "rate": 1.52
    },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 91.18
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.36
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.36
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.36
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.81
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.97
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.39
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.09
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.09
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.36
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.61
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.36
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.03
+   },
    "platinum": {
     "where": [
      "1.21.1 fabric"
@@ -64528,6 +68543,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.67
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.13
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.61
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.61
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.61
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.15
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.19
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.38
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.61
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.03
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.61
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.02
    },
    "platinum": {
     "where": [
@@ -67900,6 +71993,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 68.85
+   },
+   "pixelmon_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 156.16
+   },
+   "pixelmon_dawn_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.38
+   },
+   "pixelmon_dusk_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.38
+   },
+   "pixelmon_fire_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.38
+   },
+   "pixelmon_leaf_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.18
+   },
+   "pixelmon_moon_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.49
+   },
+   "pixelmon_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.23
+   },
+   "pixelmon_ruby": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.2
+   },
+   "pixelmon_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.2
+   },
+   "pixelmon_shiny_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.38
+   },
+   "pixelmon_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.16
+   },
+   "pixelmon_thunder_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.38
+   },
+   "pixelmon_water_stone": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.98
    },
    "platinum": {
     "where": [

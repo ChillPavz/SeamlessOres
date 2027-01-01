@@ -1889,6 +1889,65 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(4.0F, 4.0F);
 
+    // --- Pixelmon (mod id pixelmon, All Rights Reserved, used with permission): metals, gems and, from 1.21.1, evolution stones in stone and deepslate ---
+    public static final OreType PXM_BAUXITE = ore(
+            "pixelmon_bauxite", "pixelmon_bauxite", "pixelmon_bauxite_deepslate", "pixelmon",
+            of("pixelmon", "bauxite_ore"), of("pixelmon", "deepslate_bauxite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 3.0F, 5.0F, 3.0F);
+    public static final OreType PXM_PLATINUM = ore(
+            "pixelmon_platinum", "pixelmon_platinum", "pixelmon_platinum_deepslate", "pixelmon",
+            of("pixelmon", "platinum_ore"), of("pixelmon", "deepslate_platinum_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 3.0F, 5.0F, 3.0F);
+    public static final OreType PXM_RUBY = ore(
+            "pixelmon_ruby", "pixelmon_ruby", "pixelmon_ruby_deepslate", "pixelmon",
+            of("pixelmon", "ruby_ore"), of("pixelmon", "deepslate_ruby_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 3.0F, 5.0F, 3.0F);
+    public static final OreType PXM_SAPPHIRE = ore(
+            "pixelmon_sapphire", "pixelmon_sapphire", "pixelmon_sapphire_deepslate", "pixelmon",
+            of("pixelmon", "sapphire_ore"), of("pixelmon", "deepslate_sapphire_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 3.0F, 5.0F, 3.0F);
+    public static final OreType PXM_SILVER = ore(
+            "pixelmon_silver", "pixelmon_silver", "pixelmon_silver_deepslate", "pixelmon",
+            of("pixelmon", "silver_ore"), of("pixelmon", "deepslate_silver_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 3.0F, 5.0F, 3.0F);
+    public static final OreType PXM_DAWN_STONE = ore(
+            "pixelmon_dawn_stone", "pixelmon_dawn_stone", "pixelmon_dawn_stone_deepslate", "pixelmon",
+            of("pixelmon", "dawn_stone_ore"), of("pixelmon", "deepslate_dawn_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_DUSK_STONE = ore(
+            "pixelmon_dusk_stone", "pixelmon_dusk_stone", "pixelmon_dusk_stone_deepslate", "pixelmon",
+            of("pixelmon", "dusk_stone_ore"), of("pixelmon", "deepslate_dusk_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_FIRE_STONE = ore(
+            "pixelmon_fire_stone", "pixelmon_fire_stone", "pixelmon_fire_stone_deepslate", "pixelmon",
+            of("pixelmon", "fire_stone_ore"), of("pixelmon", "deepslate_fire_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_LEAF_STONE = ore(
+            "pixelmon_leaf_stone", "pixelmon_leaf_stone", "pixelmon_leaf_stone_deepslate", "pixelmon",
+            of("pixelmon", "leaf_stone_ore"), of("pixelmon", "deepslate_leaf_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_MOON_STONE = ore(
+            "pixelmon_moon_stone", "pixelmon_moon_stone", "pixelmon_moon_stone_deepslate", "pixelmon",
+            of("pixelmon", "moon_stone_ore"), of("pixelmon", "deepslate_moon_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_SHINY_STONE = ore(
+            "pixelmon_shiny_stone", "pixelmon_shiny_stone", "pixelmon_shiny_stone_deepslate", "pixelmon",
+            of("pixelmon", "shiny_stone_ore"), of("pixelmon", "deepslate_shiny_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_THUNDER_STONE = ore(
+            "pixelmon_thunder_stone", "pixelmon_thunder_stone", "pixelmon_thunder_stone_deepslate", "pixelmon",
+            of("pixelmon", "thunder_stone_ore"), of("pixelmon", "deepslate_thunder_stone_ore"), null,
+            NONE, null, false, Set.of());
+    public static final OreType PXM_WATER_STONE = ore(
+            "pixelmon_water_stone", "pixelmon_water_stone", "pixelmon_water_stone_deepslate", "pixelmon",
+            of("pixelmon", "water_stone_ore"), of("pixelmon", "deepslate_water_stone_ore"), null,
+            NONE, null, false, Set.of());
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1977,7 +2036,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     FEY_GEM,
                     FOR_APATITE, FOR_TIN,
                     EMK_N_FLUORITE, EMK_N_LEAD, EMK_N_OSMIUM, EMK_N_TIN, EMK_N_URANIUM,
-                    NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM);
+                    NCN_URANIUM, NCN_THORIUM, NCN_BORON, NCN_SILVER, NCN_COBALT, NCN_MAGNESIUM, NCN_LEAD, NCN_TIN, NCN_ZINC, NCN_LITHIUM, NCN_PLATINUM,
+                    PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER, PXM_DAWN_STONE, PXM_DUSK_STONE, PXM_FIRE_STONE, PXM_LEAF_STONE, PXM_MOON_STONE, PXM_SHINY_STONE, PXM_THUNDER_STONE, PXM_WATER_STONE);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

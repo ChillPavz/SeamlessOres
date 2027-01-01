@@ -194,7 +194,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "feywild": pick("feywild", "1.21.1", "neoforge"),
             "forestry": pick("forestry", "1.21.1", "neoforge"),
             "evolvedmekanism": pick("evolvedmekanism", "1.21.1", "neoforge"),
-            "nuclearcraft": pick("nuclearcraft", "1.21.1", "neoforge")}
+            "nuclearcraft": pick("nuclearcraft", "1.21.1", "neoforge"),
+            "pixelmon": pick("pixelmon", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -595,6 +596,9 @@ MODS = {
     "nuclearcraft": {"display": "NuclearCraft: Neoteric", "category": "nuclearcraft",
                        "licence": "MIT", "author": "igentuman",
                        "link": "https://modrinth.com/mod/nuclearcraft-neoteric"},
+    "pixelmon": {"display": "Pixelmon", "category": "pixelmon",
+                       "licence": "All Rights Reserved, used with permission", "author": "the Pixelmon team",
+                       "link": "https://modrinth.com/mod/pixelmon"},
 }
 
 ORE_DEFS = [
@@ -1865,6 +1869,46 @@ ORE_DEFS = [
     {"name": "nuclearcraft_platinum", "overlay": "nuclearcraft_platinum", "source": "platinum_deepslate_ore", "base": "deepslate",
      "mod": "nuclearcraft",
      "tiers": {"deepslate": "platinum_deepslate_ore"}},
+    # --- Pixelmon (mod id pixelmon, All Rights Reserved, used with permission): metals, gems and, from 1.21.1, evolution stones in stone and deepslate ---
+    {"name": "pixelmon_bauxite", "overlay": "pixelmon_bauxite", "deepslate_overlay": "pixelmon_bauxite_deepslate", "source": "bauxite_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "bauxite_ore", "deepslate": "deepslate_bauxite_ore"}},
+    {"name": "pixelmon_platinum", "overlay": "pixelmon_platinum", "deepslate_overlay": "pixelmon_platinum_deepslate", "source": "platinum_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "platinum_ore", "deepslate": "deepslate_platinum_ore"}},
+    {"name": "pixelmon_ruby", "overlay": "pixelmon_ruby", "deepslate_overlay": "pixelmon_ruby_deepslate", "source": "ruby_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "ruby_ore", "deepslate": "deepslate_ruby_ore"}},
+    {"name": "pixelmon_sapphire", "overlay": "pixelmon_sapphire", "deepslate_overlay": "pixelmon_sapphire_deepslate", "source": "sapphire_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "sapphire_ore", "deepslate": "deepslate_sapphire_ore"}},
+    {"name": "pixelmon_silver", "overlay": "pixelmon_silver", "deepslate_overlay": "pixelmon_silver_deepslate", "source": "silver_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "silver_ore", "deepslate": "deepslate_silver_ore"}},
+    {"name": "pixelmon_dawn_stone", "overlay": "pixelmon_dawn_stone", "deepslate_overlay": "pixelmon_dawn_stone_deepslate", "source": "dawn_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "dawn_stone_ore", "deepslate": "deepslate_dawn_stone_ore"}},
+    {"name": "pixelmon_dusk_stone", "overlay": "pixelmon_dusk_stone", "deepslate_overlay": "pixelmon_dusk_stone_deepslate", "source": "dusk_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "dusk_stone_ore", "deepslate": "deepslate_dusk_stone_ore"}},
+    {"name": "pixelmon_fire_stone", "overlay": "pixelmon_fire_stone", "deepslate_overlay": "pixelmon_fire_stone_deepslate", "source": "fire_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "fire_stone_ore", "deepslate": "deepslate_fire_stone_ore"}},
+    {"name": "pixelmon_leaf_stone", "overlay": "pixelmon_leaf_stone", "deepslate_overlay": "pixelmon_leaf_stone_deepslate", "source": "leaf_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "leaf_stone_ore", "deepslate": "deepslate_leaf_stone_ore"}},
+    {"name": "pixelmon_moon_stone", "overlay": "pixelmon_moon_stone", "deepslate_overlay": "pixelmon_moon_stone_deepslate", "source": "moon_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "moon_stone_ore", "deepslate": "deepslate_moon_stone_ore"}},
+    {"name": "pixelmon_shiny_stone", "overlay": "pixelmon_shiny_stone", "deepslate_overlay": "pixelmon_shiny_stone_deepslate", "source": "shiny_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "shiny_stone_ore", "deepslate": "deepslate_shiny_stone_ore"}},
+    {"name": "pixelmon_thunder_stone", "overlay": "pixelmon_thunder_stone", "deepslate_overlay": "pixelmon_thunder_stone_deepslate", "source": "thunder_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "thunder_stone_ore", "deepslate": "deepslate_thunder_stone_ore"}},
+    {"name": "pixelmon_water_stone", "overlay": "pixelmon_water_stone", "deepslate_overlay": "pixelmon_water_stone_deepslate", "source": "water_stone_ore", "base": "stone",
+     "mod": "pixelmon",
+     "tiers": {"stone": "water_stone_ore", "deepslate": "deepslate_water_stone_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2047,6 +2091,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "forestry": ('neoforge',),
     "evolvedmekanism": ('neoforge',),
     "nuclearcraft": ('neoforge',),
+    "pixelmon": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -2155,6 +2200,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.pixelmon": "Pixelmon",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.evolvedmekanism": "Evolved Mekanism",
         f"text.autoconfig.{MOD_ID}.category.forestry": "Forestry: Community Edition",
@@ -2233,6 +2279,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.pixelmonMod": "Pixelmon: variants",
+        f"text.autoconfig.{MOD_ID}.option.pixelmonMod.@Tooltip":
+            "Generate host-matched gem, metal and evolution stone ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.nuclearcraft": "NuclearCraft: Neoteric: variants",
         f"text.autoconfig.{MOD_ID}.option.nuclearcraft.@Tooltip":

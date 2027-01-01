@@ -424,6 +424,9 @@ public final class SeamlessOresConfig {
     /** Whether NuclearCraft: Neoteric variants generate. Pure restyle. */
     public static boolean nuclearcraft = true;
 
+    /** Whether Pixelmon variants generate. Pure restyle. */
+    public static boolean pixelmonMod = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -536,6 +539,7 @@ public final class SeamlessOresConfig {
             case "forestry" -> forestryMod;
             case "evolvedmekanism" -> evolvedmekanism;
             case "nuclearcraft" -> nuclearcraft;
+            case "pixelmon" -> pixelmonMod;
             default -> true;
         };
     }
@@ -802,6 +806,7 @@ public final class SeamlessOresConfig {
         public boolean forestryMod = true;
         public boolean evolvedmekanism = true;
         public boolean nuclearcraft = true;
+        public boolean pixelmonMod = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -936,6 +941,7 @@ public final class SeamlessOresConfig {
         forestryMod = values.forestryMod;
         evolvedmekanism = values.evolvedmekanism;
         nuclearcraft = values.nuclearcraft;
+        pixelmonMod = values.pixelmonMod;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

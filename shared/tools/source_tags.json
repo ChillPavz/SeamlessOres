@@ -94,7 +94,8 @@
     "sgjourney:naquadah_ores": "Stargate Journey: its own group of its ores",
     "sgjourney:trinium_ores": "Stargate Journey's group, as above",
     "witcher_rpg:dark_iron_ore": "Witcher: its own group of its ores",
-    "witcher_rpg:silver_ore": "Witcher's group, as above"
+    "witcher_rpg:silver_ore": "Witcher's group, as above",
+    "pixelmon:spawning/*": "Pixelmon: blocks its spawning treats alike, the Nether's gold ore among them"
   },
   "skip": {
     "valoria:incorrect_for_*_tool": "names only the tier tags (needs_iron_tool and the like), which the variant joins by itself",

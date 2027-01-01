@@ -143,6 +143,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("forestry", "forestry");
         MOD_CATEGORIES.put("evolvedmekanism", "evolvedmekanism");
         MOD_CATEGORIES.put("nuclearcraft", "nuclearcraft");
+        MOD_CATEGORIES.put("pixelmon", "pixelmon");
     }
 
     /** The config screen to open, given whatever screen the player came from. */
