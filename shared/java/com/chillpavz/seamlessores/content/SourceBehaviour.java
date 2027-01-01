@@ -35,7 +35,9 @@ public final class SourceBehaviour {
         /** {@code spawnAfterBreak}: it was broken and its drops are out. */
         AFTER_BREAK,
         /** {@code getDrops}: the source's drops come from its code, not from a loot table. */
-        DROPS
+        DROPS,
+        /** An explosion reaches it and, instead of being destroyed, it blows up itself: {@code ChainExplodingOreBlock}. */
+        EXPLODED
     }
 
     private static final Map<String, Set<Hook>> HOOKS = Map.ofEntries(
@@ -59,6 +61,11 @@ public final class SourceBehaviour {
             Map.entry("hbm_titanium_cluster", EnumSet.of(Hook.DROPS)),
             Map.entry("hbm_aluminium_cluster", EnumSet.of(Hook.DROPS)),
             Map.entry("hbm_copper_cluster", EnumSet.of(Hook.DROPS)),
+            // Stargate Journey: an explosion makes naquadah ore unstable, and a moment later it blows up as well
+            Map.entry("sgjourney_naquadah", EnumSet.of(Hook.EXPLODED)),
+            Map.entry("sgjourney_nether_naquadah", EnumSet.of(Hook.EXPLODED)),
+            // Salt: dissolves in water, grows crystals under dripping water, and shows it
+            Map.entry("salt_rock_salt", EnumSet.of(Hook.RANDOM_TICKS, Hook.ANIMATED)),
             // RFTools Base: a burst of particles
             Map.entry("dimensional_shard", EnumSet.of(Hook.SHATTERED)),
             Map.entry("nether_dimensional_shard", EnumSet.of(Hook.SHATTERED)),

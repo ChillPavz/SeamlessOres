@@ -275,6 +275,9 @@ public final class SeamlessOresContent {
         if (GlowingOreBlock.handles(ore)) {
             return new GlowingOreBlock(variant, xp, properties);
         }
+        if (ChainExplodingOreBlock.handles(ore)) {
+            return new ChainExplodingOreBlock(variant, xp, properties);
+        }
         return OreGuard.handles(ore) ? new GuardedOreBlock(variant, xp, properties)
                 : new HostedOreBlock(variant, xp, properties);
     }

@@ -669,9 +669,10 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // Five of them also give off light: the lightLevel argument of those same helpers, identical on
     // stone and deepslate, and the nether fire stone sets 10 directly. A variant that did not match
     // would go dark the moment it replaced Cobblemon's ore.
-    private static final Map<String, Integer> LIGHT = Map.of(
-            "dawn_stone", 7, "fire_stone", 10, "shiny_stone", 12, "sun_stone", 2, "thunder_stone", 6,
-            "blazing_quartz", 6, "dimensional_shard", 7, "nether_dimensional_shard", 7, "armageddon_voiderite", 5);
+    private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("dawn_stone", 7), Map.entry("fire_stone", 10), Map.entry("shiny_stone", 12),
+            Map.entry("sun_stone", 2), Map.entry("thunder_stone", 6), Map.entry("blazing_quartz", 6),
+            Map.entry("dimensional_shard", 7), Map.entry("nether_dimensional_shard", 7), Map.entry("armageddon_voiderite", 5));
 
     /** Block light the counterpart ore emits in this host: 0 for almost every ore, the same on every tier but for unobtainium. */
     public int lightFor(HostStone host) {

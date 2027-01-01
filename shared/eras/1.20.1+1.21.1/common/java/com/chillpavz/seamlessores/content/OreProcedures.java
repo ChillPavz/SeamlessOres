@@ -40,7 +40,12 @@ public final class OreProcedures {
                     "MagmanumOreVileProcedure", null, "MagmanumBurnProcedure", false),
             // Sky's Overworld Netherite: experience and its advancement
             "overworld_netherite_ore_ancient_debris", new Names("net.mcreator.overworldnetheriteore.procedures.",
-                    "AncientDebrisOreBlockDestroyedByPlayerProcedure", null, null, false));
+                    "AncientDebrisOreBlockDestroyedByPlayerProcedure", null, null, false),
+            // Potassium 'n' Sulfur's Gunpowder: experience when mined, sulphur thrown out when blown up
+            "psg_sulphur", new Names("net.mcreator.potassiumandsulfurs.procedures.",
+                    "SulphurOreBrokenProcedure", "NethersulphurBlockDestroyedByExplosionProcedure", null, false),
+            "psg_nether_sulphur", new Names("net.mcreator.potassiumandsulfurs.procedures.",
+                    "NetherSulphurBrokenXPProcedure", "NethersulphurBlockDestroyedByExplosionProcedure", null, false));
 
     private static final MethodType BY_ENTITY = MethodType.methodType(void.class, LevelAccessor.class,
             double.class, double.class, double.class, Entity.class);

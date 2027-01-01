@@ -1691,7 +1691,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType TRM_SAPPHIRE = ore(
             "terramity_sapphire", "terramity_sapphire", null, "terramity",
             of("terramity", "sapphire_ore"), of("terramity", "deepslate_sapphire_ore"), null,
-            NONE, null, false, Set.of())
+            ConstantInt.of(7), null, false, Set.of())
             .withStrength(4.5F, 8.705505F, 6.0F, 8.705505F);
     public static final OreType TRM_TOPAZ = ore(
             "terramity_topaz", "terramity_topaz", null, "terramity",
@@ -1929,8 +1929,9 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // Block light the counterpart ore emits, by name: Malum's blazing quartz (6), RFTools' dimensional shard (7),
     // Armageddon's voiderite (5). Cobblemon 1.5.2's ores
     // emit none at this version (its evolutionStoneOre helper takes no light level here).
-    private static final Map<String, Integer> LIGHT = Map.of("blazing_quartz", 6,
-            "dimensional_shard", 7, "nether_dimensional_shard", 7, "armageddon_voiderite", 5);
+    private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("blazing_quartz", 6), Map.entry("dimensional_shard", 7), Map.entry("nether_dimensional_shard", 7),
+            Map.entry("armageddon_voiderite", 5));
 
     /** Block light the counterpart ore emits in this host: 0 for almost every ore, the same on every tier but for unobtainium. */
     public int lightFor(HostStone host) {
