@@ -3560,6 +3560,126 @@
     2.0
    ],
    "deepslate_overlay": null
+  },
+  "crystals_overhauled_azurite": {
+   "mod": "crystals_overhauled",
+   "seamless_ores_name": "crystals_overhauled_azurite",
+   "forms": [
+    "crystals_overhauled:azurite_ore"
+   ],
+   "nether": true,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    0.7,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "deepslate_overlay": null
+  },
+  "crystals_overhauled_celestite": {
+   "mod": "crystals_overhauled",
+   "seamless_ores_name": "crystals_overhauled_celestite",
+   "forms": [
+    "crystals_overhauled:celestite_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.2,
+    6.5,
+    4.2,
+    6.5
+   ],
+   "deepslate_overlay": null
+  },
+  "crystals_overhauled_citrine": {
+   "mod": "crystals_overhauled",
+   "seamless_ores_name": "crystals_overhauled_citrine",
+   "forms": [
+    "crystals_overhauled:citrine_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.3,
+    5.4,
+    3.3,
+    5.4
+   ],
+   "deepslate_overlay": null
+  },
+  "crystals_overhauled_heliodor": {
+   "mod": "crystals_overhauled",
+   "seamless_ores_name": "crystals_overhauled_heliodor",
+   "forms": [
+    "crystals_overhauled:heliodor_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    4.5,
+    6.9,
+    4.5,
+    6.9
+   ],
+   "deepslate_overlay": null
+  },
+  "crystals_overhauled_malachite": {
+   "mod": "crystals_overhauled",
+   "seamless_ores_name": "crystals_overhauled_malachite",
+   "forms": [
+    "crystals_overhauled:malachite_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    3.6,
+    5.8,
+    3.6,
+    5.8
+   ],
+   "deepslate_overlay": null
+  },
+  "crystals_overhauled_onyx": {
+   "mod": "crystals_overhauled",
+   "seamless_ores_name": "crystals_overhauled_onyx",
+   "forms": [
+    "crystals_overhauled:onyx_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    5.4,
+    8.0,
+    5.4,
+    8.0
+   ],
+   "deepslate_overlay": null
   }
  },
  "hosts": {
@@ -3570,6 +3690,14 @@
      "26.3 fabric"
     ],
     "rate": 82.07
+   },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
    },
    "end_starrite": {
     "where": [
@@ -3625,6 +3753,14 @@
     ],
     "rate": 82.07
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
+   },
    "end_starrite": {
     "where": [
      "26.1.x fabric"
@@ -3678,6 +3814,14 @@
      "26.3 fabric"
     ],
     "rate": 82.07
+   },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
    },
    "end_starrite": {
     "where": [
@@ -3733,6 +3877,14 @@
     ],
     "rate": 82.07
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
+   },
    "end_starrite": {
     "where": [
      "26.1.x fabric"
@@ -3786,6 +3938,14 @@
      "26.3 fabric"
     ],
     "rate": 82.07
+   },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
    },
    "end_starrite": {
     "where": [
@@ -3841,6 +4001,14 @@
     ],
     "rate": 82.07
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
+   },
    "end_starrite": {
     "where": [
      "26.1.x fabric"
@@ -3895,6 +4063,14 @@
     ],
     "rate": 82.07
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
+   },
    "end_starrite": {
     "where": [
      "26.1.x fabric"
@@ -3948,6 +4124,14 @@
      "26.3 fabric"
     ],
     "rate": 82.07
+   },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.3 fabric"
+    ],
+    "rate": 6.24
    },
    "end_starrite": {
     "where": [
@@ -4027,6 +4211,27 @@
      "26.3 fabric"
     ],
     "rate": 2.14
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 1.85
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 1.0
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 2.26
    },
    "deepresonance_resonating": {
     "where": [
@@ -4413,6 +4618,34 @@
      "26.3 fabric"
     ],
     "rate": 1.11
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 80.12
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 41.22
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 21.1
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 72.96
    },
    "deepresonance_resonating": {
     "where": [
@@ -4887,6 +5120,34 @@
      "26.3 fabric"
     ],
     "rate": 1.11
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 80.08
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 41.22
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 17.34
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 72.96
    },
    "deepresonance_resonating": {
     "where": [
@@ -5732,6 +5993,34 @@
     ],
     "rate": 0.83
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 31.78
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 16.38
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 8.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 29.11
+   },
    "deepresonance_resonating": {
     "where": [
      "26.1.x fabric",
@@ -6194,6 +6483,34 @@
      "26.2 fabric"
     ],
     "rate": 0.83
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 31.78
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 16.38
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 8.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 29.11
    },
    "deepresonance_resonating": {
     "where": [
@@ -6658,6 +6975,34 @@
     ],
     "rate": 1.1
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 42.22
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 21.76
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 11.17
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 38.68
+   },
    "deepresonance_resonating": {
     "where": [
      "26.1.x fabric",
@@ -7121,6 +7466,34 @@
     ],
     "rate": 0.72
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 27.54
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 14.19
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 7.29
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 25.23
+   },
    "deepresonance_resonating": {
     "where": [
      "26.1.x fabric",
@@ -7570,6 +7943,13 @@
     ],
     "rate": 43.69
    },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 70.27
+   },
    "deepresonance_nether_resonating": {
     "where": [
      "26.1.x fabric",
@@ -7782,6 +8162,41 @@
      "26.2 fabric"
     ],
     "rate": 0.69
+   },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 74.66
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 26.65
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 13.74
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 7.05
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 24.42
    },
    "deepresonance_nether_resonating": {
     "where": [
@@ -8386,6 +8801,34 @@
      "26.2 fabric"
     ],
     "rate": 0.78
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 30.05
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 15.48
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 7.95
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 27.53
    },
    "deepresonance_resonating": {
     "where": [
@@ -9332,6 +9775,33 @@
      "26.3 neoforge"
     ],
     "rate": 3.72
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 0.99
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 0.54
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 1.21
    },
    "dark": {
     "where": [
@@ -10340,6 +10810,34 @@
     ],
     "rate": 0.48
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 18.61
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.59
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 4.93
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 17.05
+   },
    "deepresonance_resonating": {
     "where": [
      "26.1.x fabric",
@@ -10802,6 +11300,34 @@
      "26.2 fabric"
     ],
     "rate": 0.31
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 11.8
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 6.08
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 3.12
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 10.81
    },
    "deepresonance_resonating": {
     "where": [
@@ -11293,6 +11819,41 @@
      "26.2 fabric"
     ],
     "rate": 0.25
+   },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 25.88
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 9.66
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 4.98
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 2.56
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 8.85
    },
    "deepresonance_nether_resonating": {
     "where": [
@@ -12001,6 +12562,34 @@
     ],
     "rate": 37.05
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 35.84
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 17.79
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 51.4
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 25.49
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
@@ -12670,6 +13259,13 @@
     ],
     "rate": 0.31
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 6.56
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
@@ -12910,6 +13506,13 @@
     ],
     "rate": 0.97
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 26.24
+   },
    "dark": {
     "where": [
      "26.1.x neoforge"
@@ -13143,6 +13746,13 @@
      "26.1.x neoforge"
     ],
     "rate": 0.82
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 1.97
    },
    "dark": {
     "where": [
@@ -13410,6 +14020,34 @@
      "26.3 neoforge"
     ],
     "rate": 0.89
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 63.17
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 33.02
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 14.46
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 58.63
    },
    "dark": {
     "where": [
@@ -14063,6 +14701,34 @@
     ],
     "rate": 0.89
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 63.17
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 33.02
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 15.87
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric"
+    ],
+    "rate": 58.63
+   },
    "dark": {
     "where": [
      "26.3 neoforge"
@@ -14687,6 +15353,27 @@
      "26.1.x neoforge"
     ],
     "rate": 0.65
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.28
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.15
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 0.34
    },
    "dark": {
     "where": [
@@ -15382,6 +16069,13 @@
     ],
     "rate": 0.5
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 2.46
+   },
    "denseores_coal": {
     "where": [
      "26.1.x fabric",
@@ -15572,6 +16266,13 @@
      "26.1.x neoforge"
     ],
     "rate": 0.37
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 4.92
    },
    "dark": {
     "where": [
@@ -15848,6 +16549,38 @@
      "26.1.x fabric"
     ],
     "rate": 0.39
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 3.55
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 1.83
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 0.76
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.2 fabric",
+     "26.2 neoforge"
+    ],
+    "rate": 3.25
    },
    "dark": {
     "where": [
@@ -16630,6 +17363,34 @@
      "26.1.x neoforge"
     ],
     "rate": 60.23
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 45.74
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 23.52
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 8.18
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "26.1.x fabric",
+     "26.1.x neoforge"
+    ],
+    "rate": 41.82
    },
    "dark": {
     "where": [

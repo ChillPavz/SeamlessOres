@@ -378,6 +378,9 @@ public final class SeamlessOresConfig {
     /** Whether Potassium 'n' Sulfur's Gunpowder variants generate. Pure restyle. */
     public static boolean psg = true;
 
+    /** Whether Crystals Overhauled variants generate. Pure restyle. */
+    public static boolean crystalsOverhauled = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -475,6 +478,7 @@ public final class SeamlessOresConfig {
             case "nuclearcraft" -> nuclearcraft;
             case "pixelmon" -> pixelmonMod;
             case "psg" -> psg;
+            case "crystals_overhauled" -> crystalsOverhauled;
             default -> true;
         };
     }
@@ -726,6 +730,7 @@ public final class SeamlessOresConfig {
         public boolean nuclearcraft = true;
         public boolean pixelmonMod = true;
         public boolean psg = true;
+        public boolean crystalsOverhauled = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -845,6 +850,7 @@ public final class SeamlessOresConfig {
         nuclearcraft = values.nuclearcraft;
         pixelmonMod = values.pixelmonMod;
         psg = values.psg;
+        crystalsOverhauled = values.crystalsOverhauled;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

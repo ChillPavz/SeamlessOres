@@ -467,6 +467,60 @@
     "epicpaladins:deepslate_cryorium_ore"
    ]
   },
+  "crystals_overhauled_azurite": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:azurite_ore"
+   ]
+  },
+  "crystals_overhauled_celestite": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:celestite_ore"
+   ]
+  },
+  "crystals_overhauled_citrine": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:citrine_ore"
+   ]
+  },
+  "crystals_overhauled_heliodor": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:heliodor_ore"
+   ]
+  },
+  "crystals_overhauled_malachite": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:malachite_ore"
+   ]
+  },
+  "crystals_overhauled_onyx": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:onyx_ore"
+   ]
+  },
+  "crystals_overhauled_peridotite": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:peridotite_ore"
+   ]
+  },
+  "crystals_overhauled_rhodochrosite": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:rhodochrosite_ore"
+   ]
+  },
+  "crystals_overhauled_sapphire": {
+   "mod": "crystals_overhauled",
+   "forms": [
+    "crystals_overhauled:saphire_ore"
+   ]
+  },
   "dark": {
    "mod": "evilcraft",
    "forms": [
@@ -2548,6 +2602,24 @@
     ],
     "rate": 1.19
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.25
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.42
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.52
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -3132,6 +3204,12 @@
     ],
     "rate": 0.12
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3512,6 +3590,12 @@
     ],
     "rate": 0.12
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -3891,6 +3975,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.12
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
    },
    "dawn_stone": {
     "where": [
@@ -4283,6 +4373,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.4
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.75
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.47
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.84
    },
    "dark": {
     "where": [
@@ -4861,6 +4969,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.12
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
    },
    "dawn_stone": {
     "where": [
@@ -6411,6 +6525,12 @@
     ],
     "rate": 5.71
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.4
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -6860,6 +6980,12 @@
      "1.21.1 fabric"
     ],
     "rate": 0.47
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.31
    },
    "dawn_stone": {
     "where": [
@@ -7316,6 +7442,12 @@
      "1.21.1 fabric"
     ],
     "rate": 5.0
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.84
    },
    "dark": {
     "where": [
@@ -9623,6 +9755,42 @@
     ],
     "rate": 21.67
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.12
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.68
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.06
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.55
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.37
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.12
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -10884,6 +11052,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.57
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.78
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.38
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.11
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.54
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.3
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.92
    },
    "dark": {
     "where": [
@@ -12243,6 +12453,48 @@
     ],
     "rate": 16.07
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.63
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.94
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.75
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.22
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.53
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.17
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.12
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -13600,6 +13852,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.69
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.22
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.76
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.17
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.68
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.7
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.68
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.52
    },
    "dark": {
     "where": [
@@ -14959,6 +15253,48 @@
     ],
     "rate": 10.89
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.54
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.19
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.29
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.23
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.92
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.86
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -16263,6 +16599,12 @@
     ],
     "rate": 605.93
    },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 113.61
+   },
    "deepresonance_nether_resonating": {
     "where": [
      "1.21.1 neoforge"
@@ -16762,6 +17104,54 @@
      "1.21.1 neoforge"
     ],
     "rate": 14.43
+   },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.66
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.49
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.8
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.66
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.43
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.06
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.82
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.09
    },
    "dark": {
     "where": [
@@ -18343,6 +18733,48 @@
     ],
     "rate": 11.88
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.05
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.48
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.53
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.74
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.49
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -19677,6 +20109,24 @@
     ],
     "rate": 1.87
    },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.6
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.91
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.53
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -20914,6 +21364,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 113.94
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 97.74
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 116.67
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.19
    },
    "dark": {
     "where": [
@@ -22177,6 +22645,24 @@
     ],
     "rate": 7.47
    },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.41
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.65
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.11
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -23432,6 +23918,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 14.98
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.75
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.57
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.79
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.6
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.17
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.25
    },
    "dark": {
     "where": [
@@ -24689,6 +25211,36 @@
     ],
     "rate": 3.93
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.39
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.35
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.63
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.69
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -25699,6 +26251,12 @@
     ],
     "rate": 7.09
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.09
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -26096,6 +26654,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.21
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.3
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.79
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.23
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
    },
    "dark": {
     "where": [
@@ -26723,6 +27305,12 @@
     ],
     "rate": 25.3
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.47
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -27108,6 +27696,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.74
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.95
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.37
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.75
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.09
    },
    "dark": {
     "where": [
@@ -28010,6 +28622,24 @@
      "1.21.1 neoforge"
     ],
     "rate": 143.4
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 76.11
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 117.29
    },
    "dark": {
     "where": [
@@ -29011,6 +29641,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.75
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.54
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.16
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.48
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.35
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.34
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.95
    },
    "dark": {
     "where": [
@@ -30602,6 +31274,48 @@
     ],
     "rate": 5.75
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.54
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.16
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.48
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.35
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.34
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.95
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -32192,6 +32906,48 @@
     ],
     "rate": 5.75
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.54
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.16
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.48
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.35
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.34
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.95
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -33701,6 +34457,12 @@
     ],
     "rate": 325.93
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.81
+   },
    "end_alexandrite": {
     "where": [
      "1.21.1 neoforge"
@@ -33999,6 +34761,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.1
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.81
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 69.12
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.66
    },
    "dark": {
     "where": [
@@ -35176,6 +35962,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.14
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.99
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.54
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.21
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.8
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.8
    },
    "dark": {
     "where": [
@@ -36698,6 +37520,48 @@
     ],
     "rate": 7.36
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.61
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.59
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.93
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.05
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.07
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.03
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.64
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -38055,6 +38919,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 12.45
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.48
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.22
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.33
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.84
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.51
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.2
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.84
    },
    "dark": {
     "where": [
@@ -39521,6 +40427,54 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.6
+   },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.41
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.33
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.11
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.76
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.87
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.27
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.5
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.31
    },
    "dark": {
     "where": [
@@ -41149,6 +42103,30 @@
     ],
     "rate": 2.32
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.84
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.79
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.4
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.49
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -42238,6 +43216,12 @@
     ],
     "rate": 4.19
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.56
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -42760,6 +43744,12 @@
      "1.21.1 fabric"
     ],
     "rate": 13.34
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.24
    },
    "dark": {
     "where": [
@@ -43301,6 +44291,12 @@
      "1.21.1 fabric"
     ],
     "rate": 1.26
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.97
    },
    "dark": {
     "where": [
@@ -43877,6 +44873,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 149.43
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 962.5
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 489.79
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1190.46
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 821.33
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.67
    },
    "dark": {
     "where": [
@@ -45082,6 +46108,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 13.05
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.17
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.02
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.46
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.63
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.01
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.85
    },
    "dark": {
     "where": [
@@ -46566,6 +47628,42 @@
     ],
     "rate": 13.05
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.17
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.02
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.87
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.63
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.01
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.85
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -48010,6 +49108,42 @@
     ],
     "rate": 47.43
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 268.85
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 137.6
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 137.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 238.36
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.96
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.07
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -49199,6 +50333,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 138.35
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 784.15
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 401.35
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 400.77
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 695.21
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.72
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.79
    },
    "dark": {
     "where": [
@@ -50396,6 +51566,42 @@
     ],
     "rate": 79.05
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 448.09
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 229.34
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 229.01
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 397.26
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.27
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.45
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -51588,6 +52794,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.22
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.28
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
    },
    "dark": {
     "where": [
@@ -52823,6 +54065,12 @@
     ],
     "rate": 0.86
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.46
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -53259,6 +54507,12 @@
      "1.21.1 fabric"
     ],
     "rate": 4.55
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.92
    },
    "dark": {
     "where": [
@@ -53859,6 +55113,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 6.7
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.92
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.36
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.08
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.08
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.83
    },
    "dark": {
     "where": [
@@ -55034,6 +56318,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 4.28
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.7
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.92
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.07
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.22
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
    },
    "dark": {
     "where": [
@@ -56494,6 +57814,42 @@
     ],
     "rate": 13.32
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.21
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.23
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.96
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.8
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.28
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -57930,6 +59286,24 @@
     ],
     "rate": 46.82
    },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.89
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.15
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.29
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -59231,6 +60605,42 @@
     ],
     "rate": 0.77
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.42
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.69
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.13
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -60484,6 +61894,12 @@
     ],
     "rate": 0.28
    },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.79
+   },
    "dawn_stone": {
     "where": [
      "1.21.1 fabric",
@@ -60955,6 +62371,30 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.79
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.75
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
    },
    "dark": {
     "where": [
@@ -62363,6 +63803,48 @@
     ],
     "rate": 15.56
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.35
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.05
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.75
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.8
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -63720,6 +65202,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 15.56
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.35
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.05
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.75
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.8
    },
    "dark": {
     "where": [
@@ -65079,6 +66603,48 @@
     ],
     "rate": 15.56
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.35
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.41
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.05
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.75
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.8
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -66422,6 +67988,12 @@
     ],
     "rate": 5.55
    },
+   "crystals_overhauled_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.86
+   },
    "deepresonance_nether_resonating": {
     "where": [
      "1.21.1 neoforge"
@@ -66870,6 +68442,42 @@
      "1.21.1 neoforge"
     ],
     "rate": 23.82
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.25
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.63
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.94
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.73
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.69
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.28
    },
    "dark": {
     "where": [
@@ -68388,6 +69996,48 @@
     ],
     "rate": 2.57
    },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.14
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.17
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.13
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.87
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.45
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.82
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.78
+   },
    "dark": {
     "where": [
      "1.21.1 neoforge"
@@ -69903,6 +71553,12 @@
     ],
     "rate": 34.9
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.66
+   },
    "end_alexandrite": {
     "where": [
      "1.21.1 neoforge"
@@ -70180,6 +71836,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 34.9
+   },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.66
    },
    "end_alexandrite": {
     "where": [
@@ -70459,6 +72121,12 @@
     ],
     "rate": 17.45
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
+   },
    "end_alexandrite": {
     "where": [
      "1.21.1 neoforge"
@@ -70737,6 +72405,12 @@
     ],
     "rate": 17.45
    },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
+   },
    "end_alexandrite": {
     "where": [
      "1.21.1 neoforge"
@@ -71014,6 +72688,12 @@
      "1.21.1 neoforge"
     ],
     "rate": 17.45
+   },
+   "crystals_overhauled_onyx": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
    },
    "end_alexandrite": {
     "where": [
@@ -71849,6 +73529,48 @@
      "1.21.1 neoforge"
     ],
     "rate": 21.01
+   },
+   "crystals_overhauled_celestite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.74
+   },
+   "crystals_overhauled_citrine": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.52
+   },
+   "crystals_overhauled_heliodor": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.18
+   },
+   "crystals_overhauled_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.82
+   },
+   "crystals_overhauled_peridotite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.68
+   },
+   "crystals_overhauled_rhodochrosite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.48
+   },
+   "crystals_overhauled_sapphire": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.8
    },
    "dark": {
     "where": [

@@ -585,6 +585,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean nuclearcraft = true;
 
+    // --- Crystals Overhauled -------------------------------------------------------------------------
+
+    @ConfigEntry.Category("crystals_overhauled")
+    @ConfigEntry.Gui.Tooltip
+    public boolean crystalsOverhauled = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -721,6 +727,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.primalmagick = primalmagick;
         values.deepresonance = deepresonance;
         values.nuclearcraft = nuclearcraft;
+        values.crystalsOverhauled = crystalsOverhauled;
 
         SeamlessOresConfig.apply(values);
     }

@@ -196,7 +196,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "evolvedmekanism": pick("evolvedmekanism", "1.21.1", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "1.21.1", "neoforge"),
             "pixelmon": pick("pixelmon", "1.21.1", "neoforge"),
-            "psg": pick("psg", "1.21.1", "neoforge")}
+            "psg": pick("psg", "1.21.1", "neoforge"),
+            "crystals_overhauled": pick("crystals_overhauled", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -603,6 +604,9 @@ MODS = {
     "psg": {"display": "Potassium 'n' Sulfur's Gunpowder", "category": "psg",
                        "licence": "All Rights Reserved, used with permission", "author": "Alessandra",
                        "link": "https://modrinth.com/mod/potassium-sulfur-gunpowder-psg"},
+    "crystals_overhauled": {"display": "Crystals Overhauled", "category": "crystals_overhauled",
+                       "licence": "All Rights Reserved, used with permission", "author": "superscratch4",
+                       "link": "https://modrinth.com/mod/crystals-overhauled"},
 }
 
 ORE_DEFS = [
@@ -1923,6 +1927,34 @@ ORE_DEFS = [
     {"name": "psg_nether_sulphur", "overlay": "psg_nether_sulphur", "source": "nether_sulphur_ore", "base": "netherrack",
      "mod": "psg",
      "tiers": {"nether": "nether_sulphur_ore"}},
+    # --- Crystals Overhauled (mod id crystals_overhauled, All Rights Reserved, used with permission): nine gems: four in stone, three in deepslate, one each in the Nether and the End ---
+    {"name": "crystals_overhauled_azurite", "overlay": "crystals_overhauled_azurite", "source": "azurite_ore", "base": "netherrack",
+     "mod": "crystals_overhauled",
+     "tiers": {"nether": "azurite_ore"}},
+    {"name": "crystals_overhauled_celestite", "overlay": "crystals_overhauled_celestite", "source": "celestite_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "celestite_ore"}},
+    {"name": "crystals_overhauled_citrine", "overlay": "crystals_overhauled_citrine", "source": "citrine_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "citrine_ore"}},
+    {"name": "crystals_overhauled_heliodor", "overlay": "crystals_overhauled_heliodor", "source": "heliodor_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "heliodor_ore"}},
+    {"name": "crystals_overhauled_malachite", "overlay": "crystals_overhauled_malachite", "source": "malachite_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "malachite_ore"}},
+    {"name": "crystals_overhauled_onyx", "overlay": "crystals_overhauled_onyx", "source": "onyx_ore", "base": "end_stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"end": "onyx_ore"}},
+    {"name": "crystals_overhauled_peridotite", "overlay": "crystals_overhauled_peridotite", "source": "peridotite_ore", "base": "deepslate",
+     "mod": "crystals_overhauled",
+     "tiers": {"deepslate": "peridotite_ore"}},
+    {"name": "crystals_overhauled_rhodochrosite", "overlay": "crystals_overhauled_rhodochrosite", "source": "rhodochrosite_ore", "base": "deepslate",
+     "mod": "crystals_overhauled",
+     "tiers": {"deepslate": "rhodochrosite_ore"}},
+    {"name": "crystals_overhauled_sapphire", "overlay": "crystals_overhauled_sapphire", "source": "saphire_ore", "base": "deepslate",
+     "mod": "crystals_overhauled",
+     "tiers": {"deepslate": "saphire_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2107,6 +2139,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "nuclearcraft": ('neoforge',),
     "pixelmon": ('neoforge',),
     "psg": ('neoforge',),
+    "crystals_overhauled": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -2215,6 +2248,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.crystals_overhauled": "Crystals Overhauled",
         f"text.autoconfig.{MOD_ID}.category.psg": "Potassium 'n' Sulfur's Gunpowder",
         f"text.autoconfig.{MOD_ID}.category.pixelmon": "Pixelmon",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
@@ -2295,6 +2329,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled": "Crystals Overhauled: variants",
+        f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled.@Tooltip":
+            "Generate host-matched gem ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.psg": "Potassium 'n' Sulfur's Gunpowder: variants",
         f"text.autoconfig.{MOD_ID}.option.psg.@Tooltip":

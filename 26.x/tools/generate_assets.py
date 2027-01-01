@@ -155,6 +155,7 @@ PROFILES = {
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),
             "deepresonance": pick("deepresonance", "26.1.2", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "26.1.2", "neoforge"),
+            "crystals_overhauled": pick("crystals_overhauled", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -198,6 +199,7 @@ PROFILES = {
             "primalmagick": ('neoforge',),
             "deepresonance": ('fabric', 'neoforge'),
             "nuclearcraft": ('neoforge',),
+            "crystals_overhauled": ('fabric', 'neoforge'),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -246,6 +248,7 @@ PROFILES = {
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "deepresonance": pick("deepresonance", "26.2", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "26.2", "neoforge"),
+            "crystals_overhauled": pick("crystals_overhauled", "26.2", "neoforge"),
         },
         "available": {
             "create": ("fabric",),
@@ -270,6 +273,7 @@ PROFILES = {
             "allomancy": ('neoforge',),
             "deepresonance": ('fabric', 'neoforge'),
             "nuclearcraft": ('neoforge',),
+            "crystals_overhauled": ('fabric', 'neoforge'),
         },
     },
     # 26.3 (data formats 121 and up): a new loot format, silk touch as a single "condition" (see
@@ -325,6 +329,7 @@ PROFILES = {
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "deepresonance": pick("deepresonance", "26.3", "neoforge"),
             "nuclearcraft": pick("nuclearcraft", "26.2", "neoforge"),   # no 26.3 build: stands in, inert
+            "crystals_overhauled": pick("crystals_overhauled", "26.3", "neoforge"),
         },
         "available": {
             "powah": ("neoforge",),
@@ -345,6 +350,7 @@ PROFILES = {
             "rftoolsbase": ('fabric', 'neoforge'),
             "allomancy": ('neoforge',),
             "deepresonance": ('fabric', 'neoforge'),
+            "crystals_overhauled": ('fabric', 'neoforge'),
         },
     },
     # 26.4 (data format 129): its own jar (-Pmc=26.4), but the SAME data overlay as 26.3. 26.4 changed no loot,
@@ -663,6 +669,9 @@ MODS = {
     "nuclearcraft": {"display": "NuclearCraft: Neoteric", "category": "nuclearcraft",
                        "licence": "MIT", "author": "igentuman",
                        "link": "https://modrinth.com/mod/nuclearcraft-neoteric"},
+    "crystals_overhauled": {"display": "Crystals Overhauled", "category": "crystals_overhauled",
+                       "licence": "All Rights Reserved, used with permission", "author": "superscratch4",
+                       "link": "https://modrinth.com/mod/crystals-overhauled"},
 }
 
 ORE_DEFS = [
@@ -1454,6 +1463,34 @@ ORE_DEFS = [
     {"name": "nuclearcraft_platinum", "overlay": "nuclearcraft_platinum", "source": "platinum_deepslate_ore", "base": "deepslate",
      "mod": "nuclearcraft",
      "tiers": {"deepslate": "platinum_deepslate_ore"}},
+    # --- Crystals Overhauled (mod id crystals_overhauled, All Rights Reserved, used with permission): nine gems: four in stone, three in deepslate, one each in the Nether and the End ---
+    {"name": "crystals_overhauled_azurite", "overlay": "crystals_overhauled_azurite", "source": "azurite_ore", "base": "netherrack",
+     "mod": "crystals_overhauled",
+     "tiers": {"nether": "azurite_ore"}},
+    {"name": "crystals_overhauled_celestite", "overlay": "crystals_overhauled_celestite", "source": "celestite_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "celestite_ore"}},
+    {"name": "crystals_overhauled_citrine", "overlay": "crystals_overhauled_citrine", "source": "citrine_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "citrine_ore"}},
+    {"name": "crystals_overhauled_heliodor", "overlay": "crystals_overhauled_heliodor", "source": "heliodor_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "heliodor_ore"}},
+    {"name": "crystals_overhauled_malachite", "overlay": "crystals_overhauled_malachite", "source": "malachite_ore", "base": "stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"stone": "malachite_ore"}},
+    {"name": "crystals_overhauled_onyx", "overlay": "crystals_overhauled_onyx", "source": "onyx_ore", "base": "end_stone",
+     "mod": "crystals_overhauled",
+     "tiers": {"end": "onyx_ore"}},
+    {"name": "crystals_overhauled_peridotite", "overlay": "crystals_overhauled_peridotite", "source": "peridotite_ore", "base": "deepslate",
+     "mod": "crystals_overhauled",
+     "tiers": {"deepslate": "peridotite_ore"}},
+    {"name": "crystals_overhauled_rhodochrosite", "overlay": "crystals_overhauled_rhodochrosite", "source": "rhodochrosite_ore", "base": "deepslate",
+     "mod": "crystals_overhauled",
+     "tiers": {"deepslate": "rhodochrosite_ore"}},
+    {"name": "crystals_overhauled_sapphire", "overlay": "crystals_overhauled_sapphire", "source": "saphire_ore", "base": "deepslate",
+     "mod": "crystals_overhauled",
+     "tiers": {"deepslate": "saphire_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1567,6 +1604,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "primalmagick": ('neoforge',),
     "deepresonance": ('fabric', 'neoforge'),
     "nuclearcraft": ('neoforge',),
+    "crystals_overhauled": ('fabric', 'neoforge'),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1729,6 +1767,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.crystals_overhauled": "Crystals Overhauled",
         f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
         f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
@@ -1774,6 +1813,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled": "Crystals Overhauled: variants",
+        f"text.autoconfig.{MOD_ID}.option.crystalsOverhauled.@Tooltip":
+            "Generate host-matched gem ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.nuclearcraft": "NuclearCraft: Neoteric: variants",
         f"text.autoconfig.{MOD_ID}.option.nuclearcraft.@Tooltip":

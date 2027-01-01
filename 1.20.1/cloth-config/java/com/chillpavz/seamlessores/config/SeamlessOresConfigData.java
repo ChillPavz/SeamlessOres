@@ -1107,6 +1107,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean psg = true;
 
+    // --- Crystals Overhauled -------------------------------------------------------------------------
+
+    @ConfigEntry.Category("crystals_overhauled")
+    @ConfigEntry.Gui.Tooltip
+    public boolean crystalsOverhauled = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1346,6 +1352,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.pixelmonMod = pixelmonMod;
         values.dungeonsAndCombat = dungeonsAndCombat;
         values.psg = psg;
+        values.crystalsOverhauled = crystalsOverhauled;
 
         SeamlessOresConfig.apply(values);
     }
