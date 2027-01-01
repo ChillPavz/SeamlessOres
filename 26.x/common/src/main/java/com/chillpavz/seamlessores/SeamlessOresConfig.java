@@ -244,6 +244,9 @@ public final class SeamlessOresConfig {
     /** Whether Deep Resonance variants generate. Pure restyle. */
     public static boolean deepresonance = true;
 
+    /** Whether NuclearCraft: Neoteric variants generate. Pure restyle. */
+    public static boolean nuclearcraft = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -302,6 +305,7 @@ public final class SeamlessOresConfig {
             case "growthcraft" -> growthcraft;
             case "primalmagick" -> primalmagick;
             case "deepresonance" -> deepresonance;
+            case "nuclearcraft" -> nuclearcraft;
             default -> true;
         };
     }
@@ -513,6 +517,7 @@ public final class SeamlessOresConfig {
         public boolean growthcraft = true;
         public boolean primalmagick = true;
         public boolean deepresonance = true;
+        public boolean nuclearcraft = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -592,6 +597,7 @@ public final class SeamlessOresConfig {
         growthcraft = values.growthcraft;
         primalmagick = values.primalmagick;
         deepresonance = values.deepresonance;
+        nuclearcraft = values.nuclearcraft;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

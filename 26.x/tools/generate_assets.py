@@ -154,6 +154,7 @@ PROFILES = {
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),
             "deepresonance": pick("deepresonance", "26.1.2", "neoforge"),
+            "nuclearcraft": pick("nuclearcraft", "26.1.2", "neoforge"),
         },
         # Which supported mods a player can ACTUALLY get here, and on which loader (Modrinth API, re-
         # queried 1 Oct 2026; never from a project's "loaders" array, which is the union over every
@@ -196,6 +197,7 @@ PROFILES = {
             "growthcraft": ('neoforge',),
             "primalmagick": ('neoforge',),
             "deepresonance": ('fabric', 'neoforge'),
+            "nuclearcraft": ('neoforge',),
         },
     },
     # 26.2 (data formats 107 to 120). Tech Reborn CHANGED ITS LOOT at 6.1.1: galena and bauxite drop
@@ -243,6 +245,7 @@ PROFILES = {
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.2 build: stands in, inert
             "deepresonance": pick("deepresonance", "26.2", "neoforge"),
+            "nuclearcraft": pick("nuclearcraft", "26.2", "neoforge"),
         },
         "available": {
             "create": ("fabric",),
@@ -266,6 +269,7 @@ PROFILES = {
             "rftoolsbase": ('fabric', 'neoforge'),
             "allomancy": ('neoforge',),
             "deepresonance": ('fabric', 'neoforge'),
+            "nuclearcraft": ('neoforge',),
         },
     },
     # 26.3 (data formats 121 and up): a new loot format, silk touch as a single "condition" (see
@@ -320,6 +324,7 @@ PROFILES = {
             "growthcraft": pick("growthcraft", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "primalmagick": pick("primalmagick", "26.1.2", "neoforge"),   # no 26.3 build: stands in, inert
             "deepresonance": pick("deepresonance", "26.3", "neoforge"),
+            "nuclearcraft": pick("nuclearcraft", "26.2", "neoforge"),   # no 26.3 build: stands in, inert
         },
         "available": {
             "powah": ("neoforge",),
@@ -655,6 +660,9 @@ MODS = {
     "deepresonance": {"display": "Deep Resonance", "category": "deepresonance",
                        "licence": "MIT", "author": "McJty",
                        "link": "https://modrinth.com/mod/deep-resonance"},
+    "nuclearcraft": {"display": "NuclearCraft: Neoteric", "category": "nuclearcraft",
+                       "licence": "MIT", "author": "igentuman",
+                       "link": "https://modrinth.com/mod/nuclearcraft-neoteric"},
 }
 
 ORE_DEFS = [
@@ -1412,6 +1420,40 @@ ORE_DEFS = [
     {"name": "deepresonance_nether_resonating", "overlay": "deepresonance_nether_resonating", "source": "resonating_ore_nether", "base": "netherrack",
      "mod": "deepresonance",
      "tiers": {"nether": "resonating_ore_nether"}},
+    # --- NuclearCraft: Neoteric (mod id nuclearcraft, MIT): eleven metals and minerals ---
+    {"name": "nuclearcraft_uranium", "overlay": "nuclearcraft_uranium", "deepslate_overlay": "nuclearcraft_uranium_deepslate", "source": "uranium_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "uranium_ore", "deepslate": "uranium_deepslate_ore"}},
+    {"name": "nuclearcraft_thorium", "overlay": "nuclearcraft_thorium", "source": "thorium_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "thorium_ore", "deepslate": "thorium_deepslate_ore"}},
+    {"name": "nuclearcraft_boron", "overlay": "nuclearcraft_boron", "source": "boron_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "boron_ore", "deepslate": "boron_deepslate_ore"}},
+    {"name": "nuclearcraft_silver", "overlay": "nuclearcraft_silver", "source": "silver_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "silver_ore", "deepslate": "silver_deepslate_ore"}},
+    {"name": "nuclearcraft_cobalt", "overlay": "nuclearcraft_cobalt", "source": "cobalt_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "cobalt_ore", "deepslate": "cobalt_deepslate_ore"}},
+    {"name": "nuclearcraft_magnesium", "overlay": "nuclearcraft_magnesium", "source": "magnesium_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "magnesium_ore", "deepslate": "magnesium_deepslate_ore"}},
+    {"name": "nuclearcraft_lead", "overlay": "nuclearcraft_lead", "source": "lead_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "lead_ore"}},
+    {"name": "nuclearcraft_tin", "overlay": "nuclearcraft_tin", "source": "tin_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "tin_ore"}},
+    {"name": "nuclearcraft_zinc", "overlay": "nuclearcraft_zinc", "source": "zinc_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "zinc_ore"}},
+    {"name": "nuclearcraft_lithium", "overlay": "nuclearcraft_lithium", "source": "lithium_ore", "base": "stone",
+     "mod": "nuclearcraft",
+     "tiers": {"stone": "lithium_ore"}},
+    {"name": "nuclearcraft_platinum", "overlay": "nuclearcraft_platinum", "source": "platinum_deepslate_ore", "base": "deepslate",
+     "mod": "nuclearcraft",
+     "tiers": {"deepslate": "platinum_deepslate_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1524,6 +1566,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "growthcraft": ('neoforge',),
     "primalmagick": ('neoforge',),
     "deepresonance": ('fabric', 'neoforge'),
+    "nuclearcraft": ('neoforge',),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1686,6 +1729,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.nuclearcraft": "NuclearCraft: Neoteric",
         f"text.autoconfig.{MOD_ID}.category.deepresonance": "Deep Resonance",
         f"text.autoconfig.{MOD_ID}.category.primalmagick": "Primal Magick",
         f"text.autoconfig.{MOD_ID}.category.growthcraft": "Growthcraft Community Edition",
@@ -1730,6 +1774,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.ice_and_fire": "Ice and Fire",
         f"text.autoconfig.{MOD_ID}.category.tech_reborn": "Tech Reborn",
         f"text.autoconfig.{MOD_ID}.category.mystical_agriculture": "Mystical Agriculture",
+
+        f"text.autoconfig.{MOD_ID}.option.nuclearcraft": "NuclearCraft: Neoteric: variants",
+        f"text.autoconfig.{MOD_ID}.option.nuclearcraft.@Tooltip":
+            "Generate host-matched nuclear and metal ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.deepresonance": "Deep Resonance: variants",
         f"text.autoconfig.{MOD_ID}.option.deepresonance.@Tooltip":

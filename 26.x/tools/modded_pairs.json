@@ -3354,6 +3354,212 @@
     5.0
    ],
    "deepslate_overlay": null
+  },
+  "nuclearcraft_boron": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_boron",
+   "forms": [
+    "nuclearcraft:boron_ore",
+    "nuclearcraft:boron_deepslate_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_cobalt": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_cobalt",
+   "forms": [
+    "nuclearcraft:cobalt_ore",
+    "nuclearcraft:cobalt_deepslate_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_lead": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_lead",
+   "forms": [
+    "nuclearcraft:lead_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_lithium": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_lithium",
+   "forms": [
+    "nuclearcraft:lithium_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_magnesium": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_magnesium",
+   "forms": [
+    "nuclearcraft:magnesium_ore",
+    "nuclearcraft:magnesium_deepslate_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_silver": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_silver",
+   "forms": [
+    "nuclearcraft:silver_ore",
+    "nuclearcraft:silver_deepslate_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_thorium": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_thorium",
+   "forms": [
+    "nuclearcraft:thorium_ore",
+    "nuclearcraft:thorium_deepslate_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_tin": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_tin",
+   "forms": [
+    "nuclearcraft:tin_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "deepslate_overlay": null
+  },
+  "nuclearcraft_uranium": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_uranium",
+   "forms": [
+    "nuclearcraft:uranium_ore",
+    "nuclearcraft:uranium_deepslate_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "deepslate_overlay": "nuclearcraft_uranium_deepslate"
+  },
+  "nuclearcraft_zinc": {
+   "mod": "nuclearcraft",
+   "seamless_ores_name": "nuclearcraft_zinc",
+   "forms": [
+    "nuclearcraft:zinc_ore"
+   ],
+   "nether": false,
+   "xp": [
+    0,
+    0
+   ],
+   "deepslate_xp": null,
+   "strength": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "deepslate_overlay": null
   }
  },
  "hosts": {
@@ -8824,6 +9030,66 @@
     ],
     "rate": 58.94
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 234.38
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 175.78
+   },
    "occultism_silver": {
     "where": [
      "26.1.x neoforge"
@@ -9609,6 +9875,76 @@
      "26.3 neoforge"
     ],
     "rate": 4.25
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 2.45
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "26.1.x neoforge",
+     "26.2 neoforge"
+    ],
+    "rate": 1.84
    },
    "occultism_silver": {
     "where": [
@@ -11995,6 +12331,66 @@
      "26.1.x fabric"
     ],
     "rate": 5.95
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 30.47
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 22.85
    },
    "occultism_silver": {
     "where": [
@@ -14665,6 +15061,66 @@
     ],
     "rate": 0.37
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.55
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 0.41
+   },
    "occultism_silver": {
     "where": [
      "26.1.x neoforge"
@@ -15836,6 +16292,66 @@
     ],
     "rate": 2.85
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 5.79
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "26.2 neoforge"
+    ],
+    "rate": 4.35
+   },
    "occultism_silver": {
     "where": [
      "26.2 neoforge",
@@ -16544,6 +17060,66 @@
      "26.1.x fabric"
     ],
     "rate": 6.29
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 65.45
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "26.1.x neoforge"
+    ],
+    "rate": 49.09
    },
    "occultism_silver": {
     "where": [

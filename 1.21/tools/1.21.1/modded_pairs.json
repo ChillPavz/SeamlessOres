@@ -1602,6 +1602,78 @@
     "tfmg:deepslate_nickel_ore"
    ]
   },
+  "nuclearcraft_boron": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:boron_ore",
+    "nuclearcraft:boron_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_cobalt": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:cobalt_ore",
+    "nuclearcraft:cobalt_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_lead": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:lead_ore"
+   ]
+  },
+  "nuclearcraft_lithium": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:lithium_ore"
+   ]
+  },
+  "nuclearcraft_magnesium": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:magnesium_ore",
+    "nuclearcraft:magnesium_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_platinum": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:platinum_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_silver": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:silver_ore",
+    "nuclearcraft:silver_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_thorium": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:thorium_ore",
+    "nuclearcraft:thorium_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_tin": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:tin_ore"
+   ]
+  },
+  "nuclearcraft_uranium": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:uranium_ore",
+    "nuclearcraft:uranium_deepslate_ore"
+   ]
+  },
+  "nuclearcraft_zinc": {
+   "mod": "nuclearcraft",
+   "forms": [
+    "nuclearcraft:zinc_ore"
+   ]
+  },
   "occultism_silver": {
    "mod": "occultism",
    "forms": [
@@ -2617,6 +2689,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.67
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.46
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.35
    },
    "occultism_silver": {
     "where": [
@@ -4023,6 +4161,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.22
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.49
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
    },
    "occultism_silver": {
     "where": [
@@ -9285,6 +9489,72 @@
     ],
     "rate": 56.97
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.46
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.6
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -10462,6 +10732,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.62
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.0
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.75
    },
    "occultism_silver": {
     "where": [
@@ -11665,6 +12001,72 @@
     ],
     "rate": 35.31
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.42
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -12867,6 +13269,72 @@
     ],
     "rate": 36.69
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.47
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.85
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -14068,6 +14536,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 23.94
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.53
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.65
    },
    "occultism_silver": {
     "where": [
@@ -15891,6 +16425,72 @@
     ],
     "rate": 31.71
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.08
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.31
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -17129,6 +17729,72 @@
     ],
     "rate": 26.11
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.76
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.07
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -18235,6 +18901,72 @@
     ],
     "rate": 4.91
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.09
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.07
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -19334,6 +20066,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 299.55
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 249.55
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 187.16
    },
    "occultism_silver": {
     "where": [
@@ -20440,6 +21238,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 19.64
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.36
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
    },
    "occultism_silver": {
     "where": [
@@ -21553,6 +22417,72 @@
     ],
     "rate": 39.39
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.81
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.61
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -22569,6 +23499,72 @@
     ],
     "rate": 3.45
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.83
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.37
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -23551,6 +24547,72 @@
     ],
     "rate": 3.8
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.66
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.74
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -24521,6 +25583,72 @@
     ],
     "rate": 18.11
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.91
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -25278,6 +26406,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 360.12
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 234.38
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 175.78
    },
    "occultism_silver": {
     "where": [
@@ -26482,6 +27676,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 13.38
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.36
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
    },
    "occultism_silver": {
     "where": [
@@ -27917,6 +29177,72 @@
     ],
     "rate": 13.38
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.36
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -29351,6 +30677,72 @@
     ],
     "rate": 13.38
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.36
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.27
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -30779,6 +32171,72 @@
     ],
     "rate": 0.23
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -32017,6 +33475,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.66
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.45
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
    },
    "occultism_silver": {
     "where": [
@@ -33336,6 +34860,72 @@
     ],
     "rate": 16.18
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.01
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.01
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -34537,6 +36127,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.36
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.61
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.46
    },
    "occultism_silver": {
     "where": [
@@ -36028,6 +37684,72 @@
     ],
     "rate": 25.49
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.84
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.38
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -37163,6 +38885,72 @@
      "1.21.1 fabric"
     ],
     "rate": 5.95
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.47
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.85
    },
    "occultism_silver": {
     "where": [
@@ -39586,6 +41374,72 @@
     ],
     "rate": 196.43
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 818.18
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 613.64
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -40743,6 +42597,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 23.25
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.23
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
    },
    "occultism_silver": {
     "where": [
@@ -42071,6 +43991,72 @@
     ],
     "rate": 23.25
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.24
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.43
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -43274,6 +45260,72 @@
     ],
     "rate": 74.82
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 228.54
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.4
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -44320,6 +46372,72 @@
     ],
     "rate": 218.22
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 666.57
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 499.93
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -45365,6 +47483,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 124.7
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 380.9
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 285.67
    },
    "occultism_silver": {
     "where": [
@@ -46467,6 +48651,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.51
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.55
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.41
    },
    "occultism_silver": {
     "where": [
@@ -48368,6 +50618,72 @@
     ],
     "rate": 9.23
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.64
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.73
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -49518,6 +51834,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 11.25
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.38
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.03
    },
    "occultism_silver": {
     "where": [
@@ -50818,6 +53200,72 @@
     ],
     "rate": 25.01
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.5
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.13
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -52016,6 +54464,72 @@
     ],
     "rate": 123.09
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.16
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.12
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -53205,6 +55719,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.46
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.15
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
    },
    "occultism_silver": {
     "where": [
@@ -54743,6 +57323,72 @@
     ],
     "rate": 2.05
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.64
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.23
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -56025,6 +58671,72 @@
     ],
     "rate": 34.2
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.76
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -57227,6 +59939,72 @@
     ],
     "rate": 34.2
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.76
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -58428,6 +61206,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 34.2
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.76
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.07
    },
    "occultism_silver": {
     "where": [
@@ -60099,6 +62943,72 @@
     ],
     "rate": 62.19
    },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.13
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.6
+   },
    "occultism_silver": {
     "where": [
      "1.21.1 neoforge"
@@ -61496,6 +64406,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 5.98
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.18
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.38
    },
    "occultism_silver": {
     "where": [
@@ -64802,6 +67778,72 @@
      "1.21.1 neoforge"
     ],
     "rate": 47.45
+   },
+   "nuclearcraft_boron": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.45
+   },
+   "nuclearcraft_lithium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_magnesium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_silver": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_tin": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
+   },
+   "nuclearcraft_zinc": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.09
    },
    "occultism_silver": {
     "where": [

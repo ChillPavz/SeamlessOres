@@ -1083,6 +1083,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean evolvedmekanism = true;
 
+    // --- NuclearCraft: Neoteric ----------------------------------------------------------------------
+
+    @ConfigEntry.Category("nuclearcraft")
+    @ConfigEntry.Gui.Tooltip
+    public boolean nuclearcraft = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1318,6 +1324,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.feywild = feywild;
         values.forestryMod = forestryMod;
         values.evolvedmekanism = evolvedmekanism;
+        values.nuclearcraft = nuclearcraft;
 
         SeamlessOresConfig.apply(values);
     }

@@ -579,6 +579,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean deepresonance = true;
 
+    // --- NuclearCraft: Neoteric ----------------------------------------------------------------------
+
+    @ConfigEntry.Category("nuclearcraft")
+    @ConfigEntry.Gui.Tooltip
+    public boolean nuclearcraft = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -714,6 +720,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.growthcraft = growthcraft;
         values.primalmagick = primalmagick;
         values.deepresonance = deepresonance;
+        values.nuclearcraft = nuclearcraft;
 
         SeamlessOresConfig.apply(values);
     }
