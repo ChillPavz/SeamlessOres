@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_densemekanism_dense_tin_ore",
       "required": false
     },

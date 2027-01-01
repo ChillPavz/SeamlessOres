@@ -105,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_allomancy_silver_ore",
       "required": false
     },

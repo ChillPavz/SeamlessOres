@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_denseores_dense_iron_ore",
       "required": false
     },

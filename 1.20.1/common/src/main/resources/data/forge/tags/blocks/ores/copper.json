@@ -142,6 +142,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },
@@ -591,6 +595,14 @@
     },
     {
       "id": "seamlessores:scguns_phosphorite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_malachite_ore",
       "required": false
     },
     {

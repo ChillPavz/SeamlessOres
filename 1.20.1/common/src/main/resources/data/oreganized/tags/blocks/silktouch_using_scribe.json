@@ -257,6 +257,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_oreganized_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_lead_ore",
       "required": false
     },

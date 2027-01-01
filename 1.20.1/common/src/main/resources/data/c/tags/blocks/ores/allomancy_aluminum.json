@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_allomancy_aluminum_ore",
       "required": false
     },

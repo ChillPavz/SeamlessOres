@@ -113,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_geolosys_malachite_ore",
       "required": false
     },

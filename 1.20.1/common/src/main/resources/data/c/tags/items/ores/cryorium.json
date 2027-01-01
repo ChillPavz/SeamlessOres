@@ -23,6 +23,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_epicpaladins_cryorium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_epicpaladins_cryorium_ore",
+      "required": false
     }
   ]
 }

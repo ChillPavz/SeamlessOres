@@ -141,6 +141,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_create_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
@@ -618,6 +622,22 @@
     },
     {
       "id": "seamlessores:scguns_phosphorite_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_sphalerite_ore",
       "required": false
     },
     {

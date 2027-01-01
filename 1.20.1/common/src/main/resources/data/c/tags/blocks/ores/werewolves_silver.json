@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_werewolves_silver_ore",
       "required": false
     },

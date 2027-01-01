@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_ruby_ore",
       "required": false
     }

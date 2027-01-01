@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_allomancy_tin_ore",
       "required": false
     },

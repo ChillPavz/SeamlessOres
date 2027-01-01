@@ -1737,6 +1737,50 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentgems_silver_ore",
       "required": false
     },

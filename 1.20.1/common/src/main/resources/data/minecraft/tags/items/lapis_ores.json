@@ -42,6 +42,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_lapis_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_flavolite_beo_end_lapis_ore",
       "required": false
     },

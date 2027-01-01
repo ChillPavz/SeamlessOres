@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_bluepower_sapphire_ore",
       "required": false
     }

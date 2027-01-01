@@ -1109,6 +1109,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_create_tank_defenses_titanium_ore",
       "required": false
     },

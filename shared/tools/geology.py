@@ -156,7 +156,9 @@ CLASSES = {
              # Blue Power's marble (1 Jan 2027)
              "bluepower_marble",
              # Primal Magick's marble, under its older and its newer id (1 Jan 2027)
-             "primalmagick_marble_raw", "primalmagick_marble"],
+             "primalmagick_marble_raw", "primalmagick_marble",
+             # Railcraft's quarried stone, a white building stone (owner, 1 Jan 2027)
+             "railcraft_quarried_stone"],
     # metamorphic pelite
     # EmbellishCraft's slate is the same pelite at low grade
     "SCH": ["mythicupgrades_%s_schist" % g for g in ("aquamarine", "citrine", "peridot", "topaz")] + ["twigs_schist",

@@ -250,6 +250,13 @@ public final class HostStone {
             OreTier.STONE, MapColor.STONE,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Railcraft Reborn (Forge): quarried stone is a minecraft:ore blob on base_stone_overworld at underground_ores,
+    // AFTER the game's ores, which stay inside. Forests, y 20 to 80. A copy of stone. From 1.21.1 it is a patch at
+    // the surface that replaces ore too, so it hosts none there.
+    public static final HostStone RAILCRAFT_QUARRIED_STONE = placed("railcraft", "quarried_stone",
+            OreTier.STONE, MapColor.STONE,
+            COAL, IRON, COPPER, GOLD, EMERALD, LAPIS, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -451,6 +458,7 @@ public final class HostStone {
             VALORIA_LIMESTONE, VALORIA_ANCIENT_STONE,
             SAMURAI_DYNASTY_SPIRIT_STONE_BASE,
             SCGUNS_PHOSPHORITE,
+            RAILCRAFT_QUARRIED_STONE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, PROMENADE_ASPHALT, PROMENADE_BLUNITE, SPAWN_REEFSTONE,

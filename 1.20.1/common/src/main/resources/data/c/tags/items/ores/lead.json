@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },

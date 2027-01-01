@@ -146,6 +146,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },
@@ -555,6 +559,14 @@
     },
     {
       "id": "seamlessores:scguns_phosphorite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_hematite_ore",
       "required": false
     },
     {

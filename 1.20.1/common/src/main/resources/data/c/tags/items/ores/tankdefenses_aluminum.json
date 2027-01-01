@@ -137,6 +137,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_tank_defenses_aluminum_ore",
       "required": false
     },

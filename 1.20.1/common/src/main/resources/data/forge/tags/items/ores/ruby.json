@@ -57,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_silentgems_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_sapphire_schist_mythicupgrades_ruby_ore",
       "required": false
     },
@@ -178,6 +182,18 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_bluepower_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_ruby_ore",
       "required": false
     },
     {

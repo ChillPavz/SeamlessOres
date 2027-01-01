@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_water_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_cobblemon_water_stone_ore",
       "required": false
     },

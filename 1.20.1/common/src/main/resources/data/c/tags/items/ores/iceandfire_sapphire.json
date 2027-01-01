@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_iceandfire_sapphire_ore",
       "required": false
     }

@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_terramity_sapphire_ore",
       "required": false
     }

@@ -51,6 +51,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_cobblemon_shiny_stone_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_shiny_stone_ore",
+      "required": false
     }
   ]
 }

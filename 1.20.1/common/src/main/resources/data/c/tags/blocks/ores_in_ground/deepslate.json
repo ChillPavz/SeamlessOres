@@ -2589,6 +2589,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

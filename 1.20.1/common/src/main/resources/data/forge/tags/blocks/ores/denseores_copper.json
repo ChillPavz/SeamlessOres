@@ -137,6 +137,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_copper_ore",
       "required": false
     },

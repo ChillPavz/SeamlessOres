@@ -125,6 +125,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_lead_ore",
       "required": false
     },

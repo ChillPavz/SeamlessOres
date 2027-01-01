@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_railcraft_zinc_ore",
       "required": false
     },

@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.5,
+  "ingredient": [
+    {
+      "item": "seamlessores:railcraft_quarried_stone_forestry_apatite_ore"
+    }
+  ],
+  "result": "forestry:apatite"
+}

@@ -113,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_silver_ore",
       "required": false
     },

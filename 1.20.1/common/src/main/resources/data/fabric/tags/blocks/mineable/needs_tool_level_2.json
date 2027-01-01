@@ -345,6 +345,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_crystals_overhauled_celestite_ore",
       "required": false
     },

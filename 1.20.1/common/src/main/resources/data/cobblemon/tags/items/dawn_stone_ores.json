@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_cobblemon_dawn_stone_ore",
       "required": false
     },

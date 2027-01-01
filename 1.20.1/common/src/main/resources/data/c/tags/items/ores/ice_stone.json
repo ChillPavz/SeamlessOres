@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_ice_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_cobblemon_ice_stone_ore",
       "required": false
     }

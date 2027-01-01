@@ -105,6 +105,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mekanism_fluorite_ore",
       "required": false
     },

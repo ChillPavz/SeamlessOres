@@ -109,6 +109,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_dungeons_and_combat_silver_ore",
       "required": false
     },

@@ -142,6 +142,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },

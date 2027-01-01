@@ -133,6 +133,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_tfmg_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_tfmg_lead_ore",
       "required": false
     },
@@ -1630,6 +1634,50 @@
     },
     {
       "id": "seamlessores:scguns_phosphorite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_lead_ore",
       "required": false
     },
     {

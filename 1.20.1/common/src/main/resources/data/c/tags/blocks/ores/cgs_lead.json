@@ -129,6 +129,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_cgs_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_cgs_lead_ore",
       "required": false
     },

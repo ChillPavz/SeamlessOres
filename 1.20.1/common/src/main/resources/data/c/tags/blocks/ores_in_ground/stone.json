@@ -12216,6 +12216,378 @@
       "required": false
     },
     {
+      "id": "seamlessores:railcraft_quarried_stone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_silentgems_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_silentgems_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_ice_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_shiny_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cobblemon_water_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_biggerreactors_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_epicpaladins_cryorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_terramity_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_boh_spinel_ore_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_green_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_forestry_apatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:railcraft_quarried_stone_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
