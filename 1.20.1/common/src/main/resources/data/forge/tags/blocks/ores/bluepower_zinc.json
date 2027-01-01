@@ -1,0 +1,120 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_bluepower_zinc_ore",
+      "required": false
+    }
+  ]
+}

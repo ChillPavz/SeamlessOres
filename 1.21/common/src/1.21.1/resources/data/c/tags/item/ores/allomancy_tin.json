@@ -1,0 +1,72 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_tin_ore",
+      "required": false
+    }
+  ]
+}

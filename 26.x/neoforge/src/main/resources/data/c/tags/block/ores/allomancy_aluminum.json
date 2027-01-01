@@ -1,0 +1,64 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_aluminum_ore",
+      "required": false
+    }
+  ]
+}

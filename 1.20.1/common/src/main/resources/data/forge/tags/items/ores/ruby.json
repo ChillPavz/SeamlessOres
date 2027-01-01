@@ -73,11 +73,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_bluepower_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_projectred_exploration_ruby_ore",
       "required": false
     },
     {
       "id": "seamlessores:create_scoria_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_bluepower_ruby_ore",
       "required": false
     },
     {
@@ -89,11 +97,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_bluepower_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_projectred_exploration_ruby_ore",
       "required": false
     },
     {
       "id": "seamlessores:twigs_schist_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_bluepower_ruby_ore",
       "required": false
     },
     {
@@ -109,11 +125,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_bluepower_ruby_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_projectred_exploration_ruby_ore",
       "required": false
     },
     {
       "id": "seamlessores:embellishcraft_slate_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_bluepower_ruby_ore",
       "required": false
     },
     {
@@ -126,6 +150,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_samurai_dynasty_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_bluepower_ruby_ore",
       "required": false
     },
     {

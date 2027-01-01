@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_mysticalagriculture_prosperity_ore",
       "required": false
     },
@@ -777,6 +781,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_mysticalagriculture_prosperity_ore",
       "required": false
     },
@@ -830,6 +838,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_primalmagick_quartz_ore",
       "required": false
     },
     {
@@ -965,6 +977,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -1042,6 +1058,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_primalmagick_quartz_ore",
       "required": false
     },
     {
@@ -1270,6 +1290,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_quartz_ore",
       "required": false
     },
     {
@@ -1521,6 +1545,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_dacite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -1546,6 +1574,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_white_dacite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_primalmagick_quartz_ore",
       "required": false
     },
     {

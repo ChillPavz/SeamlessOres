@@ -401,6 +401,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -721,6 +753,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_sulfurpotassiummod_sulfur_ore",
       "required": false
     },
@@ -774,6 +826,10 @@
     },
     {
       "id": "seamlessores:blockus_viridite_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_viridite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -1045,6 +1101,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_hazennstuff_dreadstone_ore",
       "required": false
     },
@@ -1205,6 +1277,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_hazennstuff_dreadstone_ore",
       "required": false
     },
@@ -1294,6 +1378,18 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_darkblades_dark_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -1569,6 +1665,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_iron_ore",
       "required": false
     },
@@ -1817,6 +1933,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_iron_ore",
       "required": false
     },
@@ -2026,6 +2162,26 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_witcher_rpg_silver_ore",
       "required": false
     }
   ]

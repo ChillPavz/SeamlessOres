@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_soulsweapons_moonstone_ore",
+      "required": false
+    }
+  ]
+}

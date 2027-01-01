@@ -9,11 +9,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_silentcompat_arcmetal_ore",
       "required": false
     },
     {
       "id": "seamlessores:diorite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_irons_spellbooks_mithril_ore",
       "required": false
     },
     {
@@ -29,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_terramity_daemonium_ore",
       "required": false
     },
@@ -38,6 +50,10 @@
     },
     {
       "id": "seamlessores:blackstone_silentcompat_voidmetal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_asurine_irons_spellbooks_mithril_ore",
       "required": false
     },
     {
@@ -58,6 +74,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_irons_spellbooks_mithril_ore",
       "required": false
     },
     {
@@ -82,6 +102,10 @@
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_irons_spellbooks_mithril_ore",
       "required": false
     },
     {

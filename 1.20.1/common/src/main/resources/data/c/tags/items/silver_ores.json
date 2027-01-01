@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_mythicmetals_silver_ore",
       "required": false
     },
@@ -30,6 +34,10 @@
     },
     {
       "id": "seamlessores:diorite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -49,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_techreborn_silver_ore",
       "required": false
     },
@@ -58,6 +70,10 @@
     },
     {
       "id": "seamlessores:tuff_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -86,6 +102,10 @@
     },
     {
       "id": "seamlessores:blackstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -133,6 +153,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_bluestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_techreborn_silver_ore",
       "required": false
     },
@@ -142,6 +166,10 @@
     },
     {
       "id": "seamlessores:blockus_viridite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_viridite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -161,6 +189,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_mythicmetals_silver_ore",
       "required": false
     },
@@ -174,6 +206,10 @@
     },
     {
       "id": "seamlessores:create_scoria_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -193,6 +229,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:calcite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_mythicmetals_silver_ore",
       "required": false
     },
@@ -209,11 +249,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_oreganized_silver_ore",
       "required": false
     },
     {
       "id": "seamlessores:tfmg_bauxite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -225,11 +273,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_oreganized_silver_ore",
       "required": false
     },
     {
       "id": "seamlessores:tfmg_lignite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -242,6 +298,10 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -261,6 +321,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_oreganized_silver_ore",
       "required": false
     },
@@ -274,6 +338,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -325,11 +393,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_oreganized_silver_ore",
       "required": false
     },
     {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -421,11 +497,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_oreganized_silver_ore",
       "required": false
     },
     {
       "id": "seamlessores:darkerdepths_darkslate_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -437,11 +521,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_oreganized_silver_ore",
       "required": false
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_witcher_rpg_silver_ore",
       "required": false
     },
     {

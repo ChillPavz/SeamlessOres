@@ -70,6 +70,10 @@
       "id": "seamlessores:basalt_rftoolsbase_dimensionalshard_nether_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_growthcraft_salt_nether_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -138,6 +142,10 @@
     },
     {
       "id": "seamlessores:blackstone_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_growthcraft_salt_nether_ore",
       "required": false
     },
     {

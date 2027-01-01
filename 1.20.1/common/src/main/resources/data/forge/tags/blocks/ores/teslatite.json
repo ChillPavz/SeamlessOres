@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_crimsite_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_bluepower_teslatite_ore",
+      "required": false
+    }
+  ]
+}

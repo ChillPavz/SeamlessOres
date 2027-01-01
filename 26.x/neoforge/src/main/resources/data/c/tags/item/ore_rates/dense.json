@@ -173,6 +173,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:basalt_denseores_dense_nether_gold_ore",
       "required": false
     },
@@ -401,6 +405,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_denseores_dense_coal_ore",
       "required": false
     },
@@ -481,6 +489,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_denseores_dense_copper_ore",
       "required": false
     },
@@ -509,6 +521,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_denseores_dense_coal_ore",
       "required": false
     },
@@ -529,11 +545,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_denseores_dense_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_primalmagick_rock_salt_ore",
       "required": false
     }
   ]

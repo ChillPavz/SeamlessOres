@@ -2311,6 +2311,11 @@ def generate_data():
                     silk_touch_to(table, source_id, our_id, name, CURRENT_PROFILE)
                     # Non-Silk-Touch drops run the source ore's own table, so pack edits to it carry over.
                     table = defer_to_source(table, source_id, our_id, "value")
+                if version_key(CURRENT_PROFILE) >= (26, 3) and "functions" in json.dumps(table) and our_id not in json.dumps(table):
+                    # An older jar stands in, and its drops use functions 26.3 spells another way (Growthcraft's salt: no
+                    # Silk Touch drop, two to four salt). Nothing in them is ours, so the variant runs the source's table.
+                    table["pools"] = [{"rolls": 1.0, "bonus_rolls": 0.0, "entries": [
+                        {"type": "minecraft:loot_table", "value": "{}:blocks/{}".format(*source_id.split(":", 1))}]}]
                 table["random_sequence"] = f"{MOD_ID}:blocks/{name}"
                 in_profile_format(table, recipes, name, jar_path)
 

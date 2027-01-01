@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_crimsite_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_roundabout_aja_ore",
+      "required": false
+    }
+  ]
+}

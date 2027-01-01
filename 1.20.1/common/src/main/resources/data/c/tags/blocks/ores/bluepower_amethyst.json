@@ -1,0 +1,64 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:forbidden_arcanus_darkstone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_bluepower_amethyst_ore",
+      "required": false
+    }
+  ]
+}

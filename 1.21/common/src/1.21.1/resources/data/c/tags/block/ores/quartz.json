@@ -1,5 +1,9 @@
 {
   "values": [
+    {
+      "id": "seamlessores:granite_primalmagick_quartz_ore",
+      "required": false
+    },
     "seamlessores:basalt_nether_quartz_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -15,7 +19,39 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_primalmagick_quartz_ore",
       "required": false
     }
   ]

@@ -189,6 +189,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:cinnabar_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -302,6 +306,10 @@
     },
     {
       "id": "seamlessores:create_limestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -789,6 +797,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -913,6 +925,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_densemekanism_dense_osmium_ore",
       "required": false
     },
@@ -938,6 +954,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -1077,6 +1097,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_thesilverage_silver_ore",
       "required": false
     },
@@ -1125,11 +1149,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_railcraft_sulfur_ore",
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -1145,6 +1181,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -1154,6 +1194,10 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -1254,6 +1298,10 @@
     },
     {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -1369,6 +1417,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_densemekanism_dense_tin_ore",
       "required": false
     },
@@ -1393,11 +1445,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_denseores_dense_copper_ore",
       "required": false
     },
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_primalmagick_rock_salt_ore",
       "required": false
     }
   ]

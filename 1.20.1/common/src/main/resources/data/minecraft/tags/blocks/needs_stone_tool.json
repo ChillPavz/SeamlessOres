@@ -171,6 +171,34 @@
       "id": "seamlessores:granite_survival_instinct_steellium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_primalmagick_quartz_ore",
+      "required": false
+    },
     "seamlessores:diorite_iron_ore",
     "seamlessores:diorite_copper_ore",
     "seamlessores:diorite_lapis_ore",
@@ -272,6 +300,26 @@
     },
     {
       "id": "seamlessores:diorite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_zinc_ore",
       "required": false
     },
     "seamlessores:andesite_iron_ore",
@@ -391,6 +439,26 @@
     },
     {
       "id": "seamlessores:andesite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_zinc_ore",
       "required": false
     },
     "seamlessores:tuff_iron_ore",
@@ -524,6 +592,26 @@
       "id": "seamlessores:tuff_survival_instinct_sulfur_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:tuff_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_zinc_ore",
+      "required": false
+    },
     "seamlessores:dripstone_iron_ore",
     "seamlessores:dripstone_copper_ore",
     "seamlessores:dripstone_lapis_ore",
@@ -636,6 +724,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:dripstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:cinnabar_iron_ore",
       "required": false
     },
@@ -684,6 +796,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_growthcraft_salt_nether_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_scguns_nether_sulfur_ore",
       "required": false
     },
@@ -701,6 +817,10 @@
     },
     {
       "id": "seamlessores:blackstone_createloveandwar_nether_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_growthcraft_salt_nether_ore",
       "required": false
     },
     {
@@ -797,6 +917,18 @@
     },
     {
       "id": "seamlessores:blackstone_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_silver_ore",
       "required": false
     },
     {
@@ -1208,6 +1340,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_ochrum_cobblemon_sun_stone_ore",
       "required": false
     },
@@ -1364,6 +1528,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_copper_ore",
       "required": false
     },
@@ -1489,6 +1673,26 @@
     },
     {
       "id": "seamlessores:calcite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -1620,6 +1824,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_iron_ore",
       "required": false
     },
@@ -1661,6 +1885,14 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_allomancy_silver_ore",
       "required": false
     },
     {
@@ -1768,6 +2000,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_iron_ore",
       "required": false
     },
@@ -1849,6 +2101,26 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -2016,6 +2288,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_rhyolite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_iron_ore",
       "required": false
     },
@@ -2132,6 +2420,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_bloodstone_cobblemon_fire_stone_ore",
       "required": false
     },
@@ -2221,6 +2533,18 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_silver_ore",
       "required": false
     },
     {
@@ -2320,6 +2644,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_iron_ore",
       "required": false
     },
@@ -2400,6 +2736,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_iron_ore",
       "required": false
     },
@@ -2473,6 +2825,18 @@
     },
     {
       "id": "seamlessores:embellishcraft_marble_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -2608,6 +2972,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_iron_ore",
       "required": false
     },
@@ -2637,6 +3025,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_jade_railcraft_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_jade_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -2705,6 +3097,14 @@
     },
     {
       "id": "seamlessores:embellishcraft_larvikite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_larvikite_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -2860,6 +3260,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_jasper_iron_ore",
       "required": false
     },
@@ -2913,6 +3341,22 @@
     },
     {
       "id": "seamlessores:quark_jasper_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -3001,6 +3445,22 @@
     },
     {
       "id": "seamlessores:quark_shale_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -3176,6 +3636,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_iron_ore",
       "required": false
     },
@@ -3280,6 +3764,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_iron_ore",
       "required": false
     },
@@ -3361,6 +3857,18 @@
     },
     {
       "id": "seamlessores:regions_unexplored_chalk_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -3573,6 +4081,38 @@
     },
     {
       "id": "seamlessores:meadow_limestone_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -3864,6 +4404,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_iron_ore",
       "required": false
     },
@@ -3953,6 +4521,22 @@
     },
     {
       "id": "seamlessores:biomeswevegone_dacite_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_primalmagick_quartz_ore",
       "required": false
     },
     {
@@ -4064,6 +4648,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_white_dacite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_red_rock_iron_ore",
       "required": false
     },
@@ -4101,6 +4701,14 @@
     },
     {
       "id": "seamlessores:biomeswevegone_red_rock_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_red_rock_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_red_rock_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -4144,6 +4752,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_pink_salt_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_rose_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -4184,6 +4800,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:galosphere_rose_pink_salt_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pastel_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -4221,6 +4845,14 @@
     },
     {
       "id": "seamlessores:galosphere_pastel_pink_salt_survival_instinct_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -4276,6 +4908,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_arid_sandstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_iron_ore",
       "required": false
     },
@@ -4325,6 +4973,22 @@
     },
     {
       "id": "seamlessores:atmospheric_red_arid_sandstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_primalmagick_rock_salt_ore",
       "required": false
     },
     {
@@ -4408,6 +5072,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_growthcraft_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_peach_travertine_iron_ore",
       "required": false
     },
@@ -4485,6 +5165,22 @@
     },
     {
       "id": "seamlessores:atmospheric_peach_travertine_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_growthcraft_salt_ore",
       "required": false
     },
     {
@@ -4568,6 +5264,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_growthcraft_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_saffron_travertine_iron_ore",
       "required": false
     },
@@ -4645,6 +5357,22 @@
     },
     {
       "id": "seamlessores:atmospheric_saffron_travertine_createloveandwar_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_growthcraft_salt_ore",
       "required": false
     },
     {
@@ -4744,6 +5472,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_iron_ore",
       "required": false
     },
@@ -4828,6 +5584,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_iron_ore",
       "required": false
     },
@@ -4904,6 +5672,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_iron_ore",
       "required": false
     },
@@ -4972,6 +5752,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_growthcraft_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_densemekanism_dense_lead_ore",
       "required": false
     },
@@ -5029,6 +5825,22 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -5148,6 +5960,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_iron_ore",
       "required": false
     },
@@ -5256,6 +6088,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_primalmagick_rock_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_iron_ore",
       "required": false
     },
@@ -5301,6 +6153,22 @@
     },
     {
       "id": "seamlessores:natures_spirit_pink_sandstone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_primalmagick_rock_salt_ore",
       "required": false
     },
     {

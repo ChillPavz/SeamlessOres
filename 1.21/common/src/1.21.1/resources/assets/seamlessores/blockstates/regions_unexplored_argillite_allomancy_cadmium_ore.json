@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_allomancy_cadmium_ore"
+      },
+      {
+        "model": "seamlessores:block/regions_unexplored_argillite_allomancy_cadmium_ore_mirrored"
+      }
+    ]
+  }
+}

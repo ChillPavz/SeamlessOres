@@ -9,11 +9,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_create_zinc_ore",
       "required": false
     },
     {
       "id": "seamlessores:diorite_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -25,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_create_zinc_ore",
       "required": false
     },
@@ -33,11 +45,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_create_zinc_ore",
       "required": false
     },
     {
       "id": "seamlessores:dripstone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -85,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_create_zinc_ore",
       "required": false
     },
@@ -93,7 +117,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -105,6 +137,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_create_zinc_ore",
       "required": false
     },
@@ -113,7 +149,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_chert_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_zinc_ore",
       "required": false
     },
     {
@@ -121,7 +165,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_zinc_ore",
       "required": false
     }
   ]

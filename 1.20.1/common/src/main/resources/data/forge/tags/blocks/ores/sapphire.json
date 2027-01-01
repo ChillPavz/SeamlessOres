@@ -61,7 +61,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_bluepower_sapphire_ore",
       "required": false
     },
     {
@@ -69,11 +77,23 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_schist_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_basalt_projectred_exploration_sapphire_ore",
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_basalt_bluepower_sapphire_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_slate_projectred_exploration_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_bluepower_sapphire_ore",
       "required": false
     },
     {

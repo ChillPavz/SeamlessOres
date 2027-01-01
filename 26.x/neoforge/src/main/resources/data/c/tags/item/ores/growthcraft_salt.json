@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:dripstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_growthcraft_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_growthcraft_salt_ore",
+      "required": false
+    }
+  ]
+}

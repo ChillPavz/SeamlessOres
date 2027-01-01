@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_mysticalagriculture_prosperity_ore",
       "required": false
     },
@@ -170,6 +174,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_primalmagick_quartz_ore",
       "required": false
     },
     {

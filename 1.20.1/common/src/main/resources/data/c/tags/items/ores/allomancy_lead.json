@@ -1,0 +1,120 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_lead_ore",
+      "required": false
+    }
+  ]
+}

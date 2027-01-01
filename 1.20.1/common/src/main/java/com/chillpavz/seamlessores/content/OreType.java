@@ -2305,6 +2305,13 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 3.0F);
 
+    // --- Salt (mod id salt, MIT): rock salt, placed from code ---
+    public static final OreType SLT_ROCK_SALT = ore(
+            "salt_rock_salt", "salt_rock_salt", null, "salt",
+            of("salt", "rock_salt_ore"), of("salt", "deepslate_rock_salt_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(2.5F, 2.5F, 2.5F, 2.5F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2412,7 +2419,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     DNC_SILVER, DNC_TITANIUM, DNC_EBONY, DNC_IGNEOUS,
                     PSG_POTASSIUM, PSG_SULPHUR, PSG_N_SULPHUR,
                     COV_AZURITE, COV_CELESTITE, COV_CITRINE, COV_HELIODOR, COV_MALACHITE, COV_ONYX, COV_PERIDOTITE, COV_RHODOCHROSITE, COV_SAPPHIRE,
-                    AOA_LIMONITE, AOA_JADE, AOA_RUNIUM, AOA_BONE, AOA_N_RUNIUM, AOA_EMBERSTONE);
+                    AOA_LIMONITE, AOA_JADE, AOA_RUNIUM, AOA_BONE, AOA_N_RUNIUM, AOA_EMBERSTONE,
+                    SLT_ROCK_SALT);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

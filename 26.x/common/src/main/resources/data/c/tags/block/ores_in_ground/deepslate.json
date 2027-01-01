@@ -273,6 +273,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_iron_ore",
       "required": false
     },
@@ -470,6 +490,18 @@
     },
     {
       "id": "seamlessores:blackstone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_silver_ore",
       "required": false
     },
     {
@@ -690,6 +722,18 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_electrodynamics_vanadium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_allomancy_chromium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_allomancy_silver_ore",
       "required": false
     }
   ]

@@ -37,7 +37,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_bluepower_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_bluepower_tungsten_ore",
       "required": false
     },
     {
@@ -45,7 +53,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_bluepower_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:twigs_schist_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_bluepower_tungsten_ore",
       "required": false
     },
     {
@@ -65,7 +81,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_bluepower_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_bluepower_tungsten_ore",
       "required": false
     },
     {

@@ -252,6 +252,14 @@
       "id": "seamlessores:granite_valoria_amber_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:granite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_witcher_rpg_silver_ore",
+      "required": false
+    },
     "seamlessores:diorite_gold_ore",
     "seamlessores:diorite_diamond_ore",
     "seamlessores:diorite_emerald_ore",
@@ -456,6 +464,18 @@
       "id": "seamlessores:diorite_valoria_amber_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:diorite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_witcher_rpg_silver_ore",
+      "required": false
+    },
     "seamlessores:andesite_gold_ore",
     "seamlessores:andesite_diamond_ore",
     "seamlessores:andesite_emerald_ore",
@@ -630,6 +650,10 @@
     },
     {
       "id": "seamlessores:andesite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_witcher_rpg_silver_ore",
       "required": false
     },
     "seamlessores:tuff_gold_ore",
@@ -850,6 +874,10 @@
     },
     {
       "id": "seamlessores:tuff_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_witcher_rpg_silver_ore",
       "required": false
     },
     "seamlessores:dripstone_gold_ore",
@@ -1300,6 +1328,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_gold_ore",
       "required": false
     },
@@ -1428,6 +1460,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_marble_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_bluestone_gold_ore",
       "required": false
     },
@@ -1484,6 +1520,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:blockus_bluestone_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_viridite_gold_ore",
       "required": false
     },
@@ -1517,6 +1561,10 @@
     },
     {
       "id": "seamlessores:blockus_viridite_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_viridite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -1697,6 +1745,10 @@
     },
     {
       "id": "seamlessores:create_limestone_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -1980,6 +2032,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_veridium_cobblemon_leaf_stone_ore",
       "required": false
     },
@@ -2113,6 +2169,10 @@
     },
     {
       "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -2328,6 +2388,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_gold_ore",
       "required": false
     },
@@ -2385,6 +2449,10 @@
     },
     {
       "id": "seamlessores:tfmg_bauxite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -2489,6 +2557,10 @@
     },
     {
       "id": "seamlessores:tfmg_galena_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_galena_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -2597,6 +2669,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -2797,6 +2873,14 @@
     },
     {
       "id": "seamlessores:twigs_rhyolite_jeg_brimstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -3073,6 +3157,18 @@
     },
     {
       "id": "seamlessores:twigs_schist_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -3417,6 +3513,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_valoria_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -4516,6 +4616,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
@@ -4808,6 +4912,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_soulsweapons_verglas_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_gold_ore",
       "required": false
     },
@@ -4945,6 +5053,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -5252,6 +5364,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_gold_ore",
       "required": false
     },
@@ -5413,6 +5529,14 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_witcher_rpg_silver_ore",
       "required": false
     },
     {
@@ -5980,6 +6104,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_gold_ore",
       "required": false
     },
@@ -6128,6 +6256,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_gold_ore",
       "required": false
     },
@@ -6248,6 +6380,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_grimestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_gold_ore",
       "required": false
     },
@@ -6349,6 +6485,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_aridrock_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_witcher_rpg_silver_ore",
       "required": false
     },
     {

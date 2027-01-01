@@ -69,6 +69,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_energizedpower_tin_ore",
       "required": false
     },
@@ -94,6 +98,10 @@
     },
     {
       "id": "seamlessores:create_limestone_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_allomancy_tin_ore",
       "required": false
     },
     {
@@ -129,6 +137,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_marble_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_gneiss_energizedpower_tin_ore",
       "required": false
     },
@@ -146,6 +158,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_tin_ore",
       "required": false
     },
     {
@@ -169,6 +185,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_energizedpower_tin_ore",
       "required": false
     },
@@ -185,6 +205,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_energizedpower_tin_ore",
       "required": false
     },
@@ -198,6 +222,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_chalk_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_tin_ore",
       "required": false
     },
     {
@@ -221,6 +249,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_energizedpower_tin_ore",
       "required": false
     },
@@ -241,6 +273,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_energizedpower_tin_ore",
       "required": false
     },
@@ -254,6 +290,10 @@
     },
     {
       "id": "seamlessores:biomeswevegone_dacite_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_allomancy_tin_ore",
       "required": false
     },
     {
@@ -273,6 +313,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_white_dacite_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_ivory_travertine_energizedpower_tin_ore",
       "required": false
     },
@@ -286,6 +330,10 @@
     },
     {
       "id": "seamlessores:atmospheric_ivory_travertine_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_allomancy_tin_ore",
       "required": false
     },
     {
@@ -305,6 +353,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_peach_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_persimmon_travertine_energizedpower_tin_ore",
       "required": false
     },
@@ -318,6 +370,10 @@
     },
     {
       "id": "seamlessores:atmospheric_persimmon_travertine_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_allomancy_tin_ore",
       "required": false
     },
     {
@@ -337,6 +393,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_saffron_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_energizedpower_tin_ore",
       "required": false
     },
@@ -353,6 +413,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_white_chalk_energizedpower_tin_ore",
       "required": false
     },
@@ -366,6 +430,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_white_chalk_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_tin_ore",
       "required": false
     }
   ]

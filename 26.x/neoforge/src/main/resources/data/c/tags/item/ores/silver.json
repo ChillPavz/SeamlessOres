@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_mythicmetals_silver_ore",
       "required": false
     },
@@ -70,6 +74,10 @@
     },
     {
       "id": "seamlessores:diorite_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_silver_ore",
       "required": false
     },
     {
@@ -109,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_silentgems_silver_ore",
       "required": false
     },
@@ -138,6 +150,10 @@
     },
     {
       "id": "seamlessores:tuff_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_allomancy_silver_ore",
       "required": false
     },
     {
@@ -186,6 +202,10 @@
     },
     {
       "id": "seamlessores:blackstone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_allomancy_silver_ore",
       "required": false
     },
     {
@@ -341,6 +361,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_argillite_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_chalk_occultism_silver_ore",
       "required": false
     },
@@ -369,6 +393,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_mythicmetals_silver_ore",
       "required": false
     },
@@ -389,6 +417,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:wilderwild_gabbro_mythicmetals_silver_ore",
       "required": false
     },
@@ -406,6 +438,10 @@
     },
     {
       "id": "seamlessores:wilderwild_gabbro_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_allomancy_silver_ore",
       "required": false
     },
     {
@@ -445,6 +481,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_mythicmetals_silver_ore",
       "required": false
     },
@@ -478,6 +518,10 @@
     },
     {
       "id": "seamlessores:natures_spirit_chert_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_allomancy_silver_ore",
       "required": false
     },
     {

@@ -166,6 +166,14 @@
       "id": "seamlessores:basalt_terramity_daemonium_ore",
       "required": false
     },
+    {
+      "id": "seamlessores:basalt_growthcraft_salt_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
     "seamlessores:blackstone_nether_gold_ore",
     "seamlessores:blackstone_nether_quartz_ore",
     {
@@ -333,6 +341,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_growthcraft_salt_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_nether_gold_ore",
       "required": false
     },
@@ -493,6 +509,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_nether_gold_ore",
       "required": false
     },
@@ -649,6 +669,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:smooth_basalt_nether_gold_ore",
       "required": false
     },
@@ -802,6 +826,10 @@
     },
     {
       "id": "seamlessores:smooth_basalt_terramity_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_witcher_rpg_nether_dark_iron_ore",
       "required": false
     },
     {
@@ -966,6 +994,10 @@
     },
     {
       "id": "seamlessores:twigs_bloodstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_witcher_rpg_nether_dark_iron_ore",
       "required": false
     },
     {

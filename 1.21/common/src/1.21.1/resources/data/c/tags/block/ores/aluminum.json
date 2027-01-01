@@ -9,11 +9,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:granite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:diorite_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:diorite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -25,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -33,11 +45,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tuff_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:dripstone_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:dripstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -57,6 +77,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scorchia_bno_nether_aluminum_ore",
       "required": false
     },
@@ -73,11 +97,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scoria_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:calcite_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:calcite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -93,11 +125,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:tfmg_bauxite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_bauxite_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -109,11 +149,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:tfmg_galena_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_lignite_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:tfmg_lignite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -126,6 +174,10 @@
     },
     {
       "id": "seamlessores:twigs_schist_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -145,7 +197,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_slate_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_marble_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -157,7 +217,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_gneiss_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:embellishcraft_jade_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_jade_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -169,11 +237,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:embellishcraft_larvikite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_limestone_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:quark_limestone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -185,6 +261,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_jasper_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:quark_shale_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -193,11 +273,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:nomansland_siltstone_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:nomansland_siltstone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:nomansland_siltstone_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -225,7 +313,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:meadow_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -237,11 +333,19 @@
       "required": false
     },
     {
+      "id": "seamlessores:regions_unexplored_chalk_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_asphalt_immersiveengineering_aluminum_ore",
       "required": false
     },
     {
       "id": "seamlessores:promenade_asphalt_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -253,6 +357,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_blunite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -261,7 +369,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:spawn_reefstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -269,7 +385,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:biomeswevegone_white_dacite_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_red_rock_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_red_rock_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -277,7 +401,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_arid_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_red_arid_sandstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_red_arid_sandstone_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -285,7 +417,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_ivory_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_peach_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -293,7 +433,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:atmospheric_persimmon_travertine_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:atmospheric_saffron_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -305,6 +453,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_chert_immersiveengineering_aluminum_ore",
       "required": false
     },
@@ -313,7 +465,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_chert_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_travertine_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_allomancy_aluminum_ore",
       "required": false
     },
     {
@@ -321,7 +481,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:natures_spirit_white_chalk_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:natures_spirit_pink_sandstone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_pink_sandstone_allomancy_aluminum_ore",
       "required": false
     },
     {

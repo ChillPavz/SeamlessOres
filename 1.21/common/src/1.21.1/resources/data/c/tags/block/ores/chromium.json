@@ -3,6 +3,10 @@
     {
       "id": "seamlessores:promenade_blunite_electrodynamics_chromium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_allomancy_chromium_ore",
+      "required": false
     }
   ]
 }

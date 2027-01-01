@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:andesite_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tuff_things_gleaming_ore",
       "required": false
     },
@@ -114,6 +118,10 @@
     },
     {
       "id": "seamlessores:tuff_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -157,6 +165,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:basalt_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blackstone_silentgems_carnelian_nether_ore",
       "required": false
     },
@@ -190,6 +202,10 @@
     },
     {
       "id": "seamlessores:blackstone_terramity_daemonium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_witcher_rpg_nether_dark_iron_ore",
       "required": false
     },
     {
@@ -229,6 +245,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:blackstone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:blockus_limestone_createnuclear_uranium_ore",
       "required": false
     },
@@ -242,6 +262,10 @@
     },
     {
       "id": "seamlessores:blockus_bluestone_techreborn_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -321,6 +345,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:create_scorchia_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:create_scoria_silentgems_alexandrite_nether_ore",
       "required": false
     },
@@ -394,6 +422,14 @@
     },
     {
       "id": "seamlessores:create_scoria_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_witcher_rpg_nether_dark_iron_ore",
       "required": false
     },
     {
@@ -493,6 +529,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:smooth_basalt_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:tfmg_bauxite_the_deep_void_bismuth_ore",
       "required": false
     },
@@ -522,6 +566,10 @@
     },
     {
       "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -641,6 +689,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:twigs_bloodstone_witcher_rpg_nether_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_the_deep_void_bismuth_ore",
       "required": false
     },
@@ -650,6 +702,10 @@
     },
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -678,6 +734,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_basalt_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -765,6 +825,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:quark_shale_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_electrodynamics_uranium_ore",
       "required": false
     },
@@ -778,6 +842,10 @@
     },
     {
       "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -809,6 +877,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oresabovediamonds_amethyst_ore",
       "required": false
     },
@@ -837,7 +909,15 @@
       "required": false
     },
     {
+      "id": "seamlessores:promenade_asphalt_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_techreborn_iridium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {
@@ -913,6 +993,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:darkerdepths_darkslate_witcher_rpg_dark_iron_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_grimestone_electrodynamics_uranium_ore",
       "required": false
     },
@@ -926,6 +1010,10 @@
     },
     {
       "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_witcher_rpg_dark_iron_ore",
       "required": false
     },
     {

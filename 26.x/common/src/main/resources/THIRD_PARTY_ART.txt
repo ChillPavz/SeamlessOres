@@ -5,6 +5,15 @@ textures listed below are derived from other mods' own ore textures. Each stays 
 licence of the mod it comes from, shown with it; that notice does not apply to them.
 The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.
 
+Allomancy by legobmw99, GPL-3.0: https://modrinth.com/mod/allomancy
+  assets/seamlessores/textures/block/allomancy_aluminum_overlay.png
+  assets/seamlessores/textures/block/allomancy_cadmium_overlay.png
+  assets/seamlessores/textures/block/allomancy_chromium_overlay.png
+  assets/seamlessores/textures/block/allomancy_lead_overlay.png
+  assets/seamlessores/textures/block/allomancy_silver_overlay.png
+  assets/seamlessores/textures/block/allomancy_tin_overlay.png
+  assets/seamlessores/textures/block/allomancy_zinc_overlay.png
+
 BetterNether by quiqueck, paulevs, MIT:
   assets/seamlessores/textures/block/betternether_cincinnasite_overlay.png
   assets/seamlessores/textures/block/betternether_nether_ruby_overlay.png
@@ -83,6 +92,9 @@ Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_sapphire_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_topaz_overlay.png
 
+Growthcraft Community Edition by Alatyami and the Growthcraft team, MPL-2.0, art CC BY-SA 4.0: https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition
+  assets/seamlessores/textures/block/growthcraft_salt_overlay.png
+
 Ice and Fire by Alexthe666, the Community Edition by IAFEnvoy, LGPL-3.0:
   assets/seamlessores/textures/block/iceandfire_deepslate_silver_overlay.png
   assets/seamlessores/textures/block/iceandfire_sapphire_overlay.png
@@ -148,6 +160,10 @@ Powah by owmii, Technici4n, shartte, LGPL-3.0:
   assets/seamlessores/textures/block/uraninite_dense_overlay.png
   assets/seamlessores/textures/block/uraninite_overlay.png
   assets/seamlessores/textures/block/uraninite_poor_overlay.png
+
+Primal Magick by daedalus4096, MIT: https://modrinth.com/mod/primal-magick
+  assets/seamlessores/textures/block/primalmagick_quartz_overlay.png
+  assets/seamlessores/textures/block/primalmagick_rock_salt_overlay.png
 
 Railcraft Reborn by Sm0keySa1m0n, Edivad99, Railcraft Reborn License:
   https://github.com/railcraft-reborn/railcraft

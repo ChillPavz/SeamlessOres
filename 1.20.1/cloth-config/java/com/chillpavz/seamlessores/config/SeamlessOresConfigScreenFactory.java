@@ -165,6 +165,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("psg", "psg");
         MOD_CATEGORIES.put("crystals_overhauled", "crystals_overhauled");
         MOD_CATEGORIES.put("aoa3", "aoa3");
+        MOD_CATEGORIES.put("salt", "salt");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

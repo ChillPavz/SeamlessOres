@@ -1,0 +1,28 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "seamlessores:promenade_asphalt_allomancy_lead_ore"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "promenade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allomancy"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "experience": 0.4,
+  "group": "lead_ingot",
+  "ingredient": "seamlessores:promenade_asphalt_allomancy_lead_ore",
+  "result": {
+    "id": "allomancy:lead_ingot"
+  }
+}

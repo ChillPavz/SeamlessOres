@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:create_scoria_bluepower_green_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_bluepower_green_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_bluepower_green_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_bluepower_green_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_bluepower_green_sapphire_ore",
+      "required": false
+    }
+  ]
+}

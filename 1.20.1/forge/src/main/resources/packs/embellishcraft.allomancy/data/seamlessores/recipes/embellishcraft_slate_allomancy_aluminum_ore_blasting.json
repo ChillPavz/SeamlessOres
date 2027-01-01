@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.6,
+  "ingredient": {
+    "item": "seamlessores:embellishcraft_slate_allomancy_aluminum_ore"
+  },
+  "result": "allomancy:aluminum_ingot"
+}

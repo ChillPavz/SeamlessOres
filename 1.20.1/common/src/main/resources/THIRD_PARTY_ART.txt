@@ -5,6 +5,14 @@ textures listed below are derived from other mods' own ore textures. Each stays 
 licence of the mod it comes from, shown with it; that notice does not apply to them.
 The overlays of the game's own ores are derived from Minecraft's textures and remain Mojang's.
 
+Allomancy by legobmw99, GPL-3.0: https://modrinth.com/mod/allomancy
+  assets/seamlessores/textures/block/allomancy_aluminum_overlay.png
+  assets/seamlessores/textures/block/allomancy_cadmium_overlay.png
+  assets/seamlessores/textures/block/allomancy_lead_overlay.png
+  assets/seamlessores/textures/block/allomancy_silver_overlay.png
+  assets/seamlessores/textures/block/allomancy_tin_overlay.png
+  assets/seamlessores/textures/block/allomancy_zinc_overlay.png
+
 Armageddon by choup, Academic Free License 3.0, used with permission: https://modrinth.com/mod/armageddon
   assets/seamlessores/textures/block/armageddon_voiderite_overlay.png
 
@@ -16,6 +24,16 @@ Basic Nether Ores by cScotPlay, MIT:
 
 Bigger Reactors by RogueLogix, gizmocodes, Ridanisaurus, LGPL-2.1:
   assets/seamlessores/textures/block/biggerreactors_uranium_overlay.png
+
+Blue Power by the Blue Power team, GPL-3.0: https://www.curseforge.com/minecraft/mc-mods/blue-power
+  assets/seamlessores/textures/block/bluepower_amethyst_overlay.png
+  assets/seamlessores/textures/block/bluepower_green_sapphire_overlay.png
+  assets/seamlessores/textures/block/bluepower_ruby_overlay.png
+  assets/seamlessores/textures/block/bluepower_sapphire_overlay.png
+  assets/seamlessores/textures/block/bluepower_silver_overlay.png
+  assets/seamlessores/textures/block/bluepower_teslatite_overlay.png
+  assets/seamlessores/textures/block/bluepower_tungsten_overlay.png
+  assets/seamlessores/textures/block/bluepower_zinc_overlay.png
 
 Bronze by Khazoda, GPL-3.0:
   assets/seamlessores/textures/block/bronze_tin_overlay.png
@@ -354,6 +372,9 @@ Gems and Crystals by Coliwogg, MIT:
   assets/seamlessores/textures/block/gemsandcrystals_sapphire_overlay.png
   assets/seamlessores/textures/block/gemsandcrystals_topaz_overlay.png
 
+Growthcraft Community Edition by Alatyami and the Growthcraft team, MPL-2.0, art CC BY-SA 4.0: https://www.curseforge.com/minecraft/mc-mods/growthcraft-community-edition
+  assets/seamlessores/textures/block/growthcraft_salt_overlay.png
+
 Ice and Fire by Alexthe666, the Community Edition by IAFEnvoy, LGPL-3.0:
   assets/seamlessores/textures/block/iceandfire_deepslate_silver_overlay.png
   assets/seamlessores/textures/block/iceandfire_sapphire_overlay.png
@@ -365,6 +386,9 @@ Immersive Engineering by BluSunrize, Damien A.W. Hazard, Blu's License of Common
   assets/seamlessores/textures/block/ie_nickel_overlay.png
   assets/seamlessores/textures/block/ie_silver_overlay.png
   assets/seamlessores/textures/block/ie_uranium_overlay.png
+
+Iron's Spells 'n Spellbooks by iron431, All Rights Reserved, used with permission: https://modrinth.com/mod/irons-spells-n-spellbooks
+  assets/seamlessores/textures/block/irons_spellbooks_mithril_overlay.png
 
 Iter RPG by BaronFonShish, RayRindou, GPL-3.0:
   assets/seamlessores/textures/block/iter_rpg_magmanum_overlay.png
@@ -380,6 +404,10 @@ Malum by Sammy Semicolon, All Rights Reserved, used with permission: https://mod
   assets/seamlessores/textures/block/brilliant_overlay.png
   assets/seamlessores/textures/block/natural_quartz_overlay.png
   assets/seamlessores/textures/block/soulstone_overlay.png
+
+Marium's Soulslike Weaponry by mariumbacchus, CC0-1.0: https://modrinth.com/mod/mariums-soulslike-weaponry
+  assets/seamlessores/textures/block/soulsweapons_moonstone_overlay.png
+  assets/seamlessores/textures/block/soulsweapons_verglas_overlay.png
 
 Mekanism by Aidan C. Brady, MIT: https://modrinth.com/mod/mekanism
   assets/seamlessores/textures/block/mek_fluorite_overlay.png
@@ -474,6 +502,10 @@ Powah by owmii, Technici4n, shartte, LGPL-3.0:
   assets/seamlessores/textures/block/uraninite_overlay.png
   assets/seamlessores/textures/block/uraninite_poor_overlay.png
 
+Primal Magick by daedalus4096, MIT: https://modrinth.com/mod/primal-magick
+  assets/seamlessores/textures/block/primalmagick_quartz_overlay.png
+  assets/seamlessores/textures/block/primalmagick_rock_salt_overlay.png
+
 Project Red Exploration by MrTJP, Chicken Bones, covers1624, MIT:
   assets/seamlessores/textures/block/projectred_exploration_electrotine_overlay.png
   assets/seamlessores/textures/block/projectred_exploration_peridot_overlay.png
@@ -493,6 +525,9 @@ Railcraft Reborn by Sm0keySa1m0n, Edivad99, Railcraft Reborn License:
 
 RFTools Base by McJty, MIT:
   assets/seamlessores/textures/block/dimensional_shard_overlay.png
+
+Roundabout: The JoJo Mod by hydraheads42, its own licence: free to use, credited: https://modrinth.com/mod/roundabout_the_jojo_mod
+  assets/seamlessores/textures/block/roundabout_aja_overlay.png
 
 Rubinated Nether by Artienia, Juniper, Darksonic300, Serine, CC-BY-SA-4.0:
   assets/seamlessores/textures/block/rubinated_nether_nether_ruby_overlay.png
@@ -634,3 +669,9 @@ Valoria by IriDark, Code GPL-3.0, assets CC BY-NC 4.0, used with permission: htt
 Werewolves: Become a Beast by Cheaterpaul, Maxanier, RebelT, LGPL-3.0:
   assets/seamlessores/textures/block/werewolves_silver_deepslate_overlay.png
   assets/seamlessores/textures/block/werewolves_silver_overlay.png
+
+Witcher (RPG Series Plus) by Fichte, All Rights Reserved, used with permission: https://modrinth.com/mod/witcher-rpg-class
+  assets/seamlessores/textures/block/witcher_rpg_dark_iron_overlay.png
+  assets/seamlessores/textures/block/witcher_rpg_nether_dark_iron_overlay.png
+  assets/seamlessores/textures/block/witcher_rpg_silver_deepslate_overlay.png
+  assets/seamlessores/textures/block/witcher_rpg_silver_overlay.png
