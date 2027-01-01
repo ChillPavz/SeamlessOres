@@ -405,6 +405,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_allomancy_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },

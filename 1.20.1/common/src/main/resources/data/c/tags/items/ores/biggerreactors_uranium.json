@@ -69,6 +69,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_biggerreactors_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_biggerreactors_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_biggerreactors_uranium_ore",
       "required": false
     },

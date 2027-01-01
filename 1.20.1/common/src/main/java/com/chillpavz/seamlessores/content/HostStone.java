@@ -225,6 +225,17 @@ public final class HostStone {
             OreTier.STONE, MapColor.QUARTZ,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Valoria (Forge at 1.20.1, NeoForge at 1.21.1), all AFTER the game's ores, which stay inside: limestone is a
+    // minecraft:ore blob on stone_ore_replaceables, every Overworld biome; ancient stone is the core of its
+    // ephemarite balls, laid over plain stone in about one chunk in seven. Hardness as stone, map colours read from
+    // BlockRegistry.
+    public static final HostStone VALORIA_LIMESTONE = placed("valoria", "limestone",
+            OreTier.STONE, MapColor.TERRACOTTA_WHITE,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+    public static final HostStone VALORIA_ANCIENT_STONE = placed("valoria", "ancient_stone",
+            OreTier.STONE, MapColor.TERRACOTTA_BROWN,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -423,6 +434,7 @@ public final class HostStone {
             REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,
             BLUEPOWER_MARBLE,
             PRIMALMAGICK_MARBLE_RAW,
+            VALORIA_LIMESTONE, VALORIA_ANCIENT_STONE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, PROMENADE_ASPHALT, PROMENADE_BLUNITE, SPAWN_REEFSTONE,

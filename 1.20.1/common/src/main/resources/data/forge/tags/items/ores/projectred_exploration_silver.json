@@ -93,6 +93,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_projectred_exploration_silver_ore",
       "required": false
     },

@@ -51,6 +51,14 @@
     {
       "id": "seamlessores:embellishcraft_basalt_geolosys_limonite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_limonite_ore",
+      "required": false
     }
   ]
 }

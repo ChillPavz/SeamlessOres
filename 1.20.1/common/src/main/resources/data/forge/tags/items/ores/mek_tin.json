@@ -41,6 +41,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mekanism_tin_ore",
       "required": false
     },

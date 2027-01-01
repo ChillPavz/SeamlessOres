@@ -558,6 +558,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

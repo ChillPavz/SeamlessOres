@@ -77,6 +77,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_geolosys_hematite_ore",
       "required": false
     },

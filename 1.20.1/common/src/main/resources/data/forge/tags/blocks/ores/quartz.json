@@ -55,6 +55,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_primalmagick_quartz_ore",
       "required": false
     },

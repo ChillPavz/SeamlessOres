@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_the_deep_void_onyx_ore",
       "required": false
     },

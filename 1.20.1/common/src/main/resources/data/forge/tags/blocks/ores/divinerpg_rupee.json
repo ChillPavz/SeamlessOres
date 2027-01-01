@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_divinerpg_rupee_ore",
       "required": false
     }

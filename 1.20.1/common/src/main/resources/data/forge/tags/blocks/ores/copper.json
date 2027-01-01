@@ -126,6 +126,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },
@@ -527,6 +535,30 @@
     },
     {
       "id": "seamlessores:primalmagick_marble_raw_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_malachite_ore",
       "required": false
     },
     {

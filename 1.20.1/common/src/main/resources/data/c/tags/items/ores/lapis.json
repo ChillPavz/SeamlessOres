@@ -36,6 +36,10 @@
     {
       "id": "seamlessores:primalmagick_marble_raw_lapis_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_lapis_ore",
+      "required": false
     }
   ]
 }

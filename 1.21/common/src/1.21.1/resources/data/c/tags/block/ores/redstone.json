@@ -190,6 +190,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_redstone_ore",
       "required": false
     },

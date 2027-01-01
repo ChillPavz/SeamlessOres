@@ -25,6 +25,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_forestry_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_forestry_tin_ore",
       "required": false
     },

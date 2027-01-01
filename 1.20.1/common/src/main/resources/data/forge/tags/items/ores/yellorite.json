@@ -69,6 +69,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

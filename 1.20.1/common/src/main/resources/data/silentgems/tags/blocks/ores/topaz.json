@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_silentgems_topaz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:outer_end_violite_silentgems_topaz_end_ore",
       "required": false
     },

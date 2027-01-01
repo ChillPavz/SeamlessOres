@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_miningmaster_spider_kunzite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_miningmaster_spider_kunzite_ore",
       "required": false
     },

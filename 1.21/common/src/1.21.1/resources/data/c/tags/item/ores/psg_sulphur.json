@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_psg_sulphur_ore",
       "required": false
     },

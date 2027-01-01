@@ -43,6 +43,10 @@
     {
       "id": "seamlessores:embellishcraft_gneiss_bluepower_teslatite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_bluepower_teslatite_ore",
+      "required": false
     }
   ]
 }

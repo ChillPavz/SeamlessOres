@@ -764,6 +764,82 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_theleadage_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_mekanism_osmium_ore",
       "required": false
     },

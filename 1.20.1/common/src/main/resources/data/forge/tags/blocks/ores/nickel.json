@@ -65,6 +65,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

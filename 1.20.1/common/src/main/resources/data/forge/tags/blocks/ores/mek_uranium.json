@@ -61,6 +61,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mekanism_uranium_ore",
       "required": false
     },

@@ -47,6 +47,10 @@
     {
       "id": "seamlessores:primalmagick_marble_raw_sgjourney_trinium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_sgjourney_trinium_ore",
+      "required": false
     }
   ]
 }

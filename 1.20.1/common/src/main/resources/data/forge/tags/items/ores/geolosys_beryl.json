@@ -3,6 +3,10 @@
     {
       "id": "seamlessores:granite_geolosys_beryl_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_beryl_ore",
+      "required": false
     }
   ]
 }

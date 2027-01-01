@@ -1989,6 +1989,42 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_the_deep_void_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_iter_rpg_sanguarnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

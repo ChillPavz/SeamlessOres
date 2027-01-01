@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_roundabout_aja_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_roundabout_aja_ore",
       "required": false
     },

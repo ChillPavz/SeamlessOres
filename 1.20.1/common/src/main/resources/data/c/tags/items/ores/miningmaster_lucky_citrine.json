@@ -85,6 +85,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_miningmaster_lucky_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_miningmaster_lucky_citrine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_miningmaster_lucky_citrine_ore",
       "required": false
     },

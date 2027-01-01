@@ -73,6 +73,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_witcher_rpg_silver_ore",
       "required": false
     },

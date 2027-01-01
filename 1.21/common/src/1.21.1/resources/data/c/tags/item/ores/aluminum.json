@@ -409,6 +409,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_allomancy_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_aluminum_ore",
       "required": false
     },

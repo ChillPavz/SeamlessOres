@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:born_in_chaos_v1_black_argillite_geolosys_bituminous_coal_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_bituminous_coal_ore",
+      "required": false
     }
   ]
 }

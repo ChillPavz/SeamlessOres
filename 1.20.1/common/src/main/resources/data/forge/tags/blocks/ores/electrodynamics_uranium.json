@@ -45,6 +45,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
       "required": false
     },

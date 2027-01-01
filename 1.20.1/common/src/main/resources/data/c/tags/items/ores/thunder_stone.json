@@ -39,6 +39,10 @@
     {
       "id": "seamlessores:regions_unexplored_mossy_stone_cobblemon_thunder_stone_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_thunder_stone_ore",
+      "required": false
     }
   ]
 }

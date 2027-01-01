@@ -2221,6 +2221,190 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_mysticalagriculture_inferium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_cobblemon_leaf_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_cobblemon_water_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mysticalagriculture_prosperity_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_moon_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_shiny_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_thunder_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

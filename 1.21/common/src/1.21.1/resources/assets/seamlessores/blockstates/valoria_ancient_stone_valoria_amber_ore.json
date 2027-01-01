@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/valoria_ancient_stone_valoria_amber_ore"
+      },
+      {
+        "model": "seamlessores:block/valoria_ancient_stone_valoria_amber_ore_alt1"
+      }
+    ]
+  }
+}

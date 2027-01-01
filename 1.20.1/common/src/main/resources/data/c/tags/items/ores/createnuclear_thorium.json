@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:embellishcraft_gneiss_createnuclear_thorium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_createnuclear_thorium_ore",
+      "required": false
     }
   ]
 }

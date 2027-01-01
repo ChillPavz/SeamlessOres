@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_psg_potassium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_psg_potassium_ore",
       "required": false
     },

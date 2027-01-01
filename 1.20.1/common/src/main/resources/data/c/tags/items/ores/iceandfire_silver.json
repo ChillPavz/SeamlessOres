@@ -133,6 +133,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_iceandfire_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_iceandfire_silver_ore",
       "required": false
     },

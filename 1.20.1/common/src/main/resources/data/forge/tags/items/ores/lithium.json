@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_tfmg_lithium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -50,6 +54,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_lithium_ore",
       "required": false
     },
     {

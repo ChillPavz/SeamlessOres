@@ -121,6 +121,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_occultism_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_occultism_silver_ore",
       "required": false
     },

@@ -27,6 +27,10 @@
     {
       "id": "seamlessores:primalmagick_marble_raw_rftoolsbase_dimensionalshard_overworld_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
     }
   ]
 }

@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_rftoolsbase_dimensionalshard_overworld_ore",
       "required": false
     }

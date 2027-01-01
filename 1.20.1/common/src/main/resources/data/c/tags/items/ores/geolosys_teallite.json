@@ -7,6 +7,14 @@
     {
       "id": "seamlessores:twigs_rhyolite_geolosys_teallite_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_teallite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_teallite_ore",
+      "required": false
     }
   ]
 }

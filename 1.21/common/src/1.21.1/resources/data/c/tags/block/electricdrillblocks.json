@@ -661,6 +661,86 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_niter_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_sylvite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_molybdenum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_monazite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_electrodynamics_silver_ore",
       "required": false
     },

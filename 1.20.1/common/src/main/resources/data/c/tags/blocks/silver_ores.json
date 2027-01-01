@@ -341,6 +341,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_thesilverage_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },

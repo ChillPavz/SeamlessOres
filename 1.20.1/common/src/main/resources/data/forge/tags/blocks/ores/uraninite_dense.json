@@ -57,6 +57,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_powah_uraninite_dense_ore",
       "required": false
     },

@@ -49,6 +49,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_mekanism_fluorite_ore",
       "required": false
     }

@@ -43,6 +43,10 @@
     {
       "id": "seamlessores:primalmagick_marble_raw_boh_spinel_ore_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_boh_spinel_ore_ore",
+      "required": false
     }
   ]
 }

@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_cobblemon_dawn_stone_ore",
       "required": false
     },

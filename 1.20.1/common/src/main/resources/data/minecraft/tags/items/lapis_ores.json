@@ -38,6 +38,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_lapis_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:betterend_flavolite_beo_end_lapis_ore",
       "required": false
     },

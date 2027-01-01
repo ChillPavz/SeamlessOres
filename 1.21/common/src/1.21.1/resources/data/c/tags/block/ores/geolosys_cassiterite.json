@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_geolosys_cassiterite_ore",
       "required": false
     }

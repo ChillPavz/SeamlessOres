@@ -126,6 +126,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },

@@ -49,6 +49,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_uranium_ore",
       "required": false
     },

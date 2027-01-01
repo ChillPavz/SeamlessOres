@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_electrodynamics_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_electrodynamics_salt_ore",
       "required": false
     },

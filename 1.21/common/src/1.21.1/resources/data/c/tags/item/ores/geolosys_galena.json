@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_geolosys_galena_ore",
       "required": false
     }

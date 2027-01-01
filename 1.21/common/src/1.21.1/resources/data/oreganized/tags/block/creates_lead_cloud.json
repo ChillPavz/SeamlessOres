@@ -109,6 +109,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_oreganized_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_oreganized_lead_ore",
       "required": false
     },

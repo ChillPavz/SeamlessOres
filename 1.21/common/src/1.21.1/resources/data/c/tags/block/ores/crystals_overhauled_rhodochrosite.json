@@ -73,6 +73,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },

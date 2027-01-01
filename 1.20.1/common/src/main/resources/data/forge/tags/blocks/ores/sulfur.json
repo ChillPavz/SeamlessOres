@@ -293,6 +293,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_scguns_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_the_deep_void_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_psg_sulphur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_scguns_sulfur_ore",
       "required": false
     },

@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_growthcraft_salt_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_growthcraft_salt_ore",
       "required": false
     },

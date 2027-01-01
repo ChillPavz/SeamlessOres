@@ -43,6 +43,10 @@
     {
       "id": "seamlessores:primalmagick_marble_raw_cobblemon_shiny_stone_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_cobblemon_shiny_stone_ore",
+      "required": false
     }
   ]
 }

@@ -7,6 +7,10 @@
     {
       "id": "seamlessores:twigs_schist_miningmaster_divine_beryl_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_miningmaster_divine_beryl_ore",
+      "required": false
     }
   ]
 }

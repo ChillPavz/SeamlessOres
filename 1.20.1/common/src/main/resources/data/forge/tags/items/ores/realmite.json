@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_divinerpg_realmite_ore",
       "required": false
     }

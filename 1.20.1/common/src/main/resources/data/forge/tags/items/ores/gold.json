@@ -148,6 +148,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
       "required": false
     },
@@ -389,6 +397,14 @@
     },
     {
       "id": "seamlessores:primalmagick_marble_raw_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_gold_ore",
       "required": false
     },
     {

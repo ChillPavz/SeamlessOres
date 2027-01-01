@@ -69,6 +69,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_embers_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_embers_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_embers_silver_ore",
       "required": false
     },

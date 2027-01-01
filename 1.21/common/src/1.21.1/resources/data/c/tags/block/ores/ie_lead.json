@@ -125,6 +125,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_immersiveengineering_lead_ore",
       "required": false
     },

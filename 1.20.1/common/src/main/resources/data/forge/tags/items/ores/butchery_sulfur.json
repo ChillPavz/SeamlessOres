@@ -41,6 +41,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_butchery_sulfur_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_butchery_sulfur_ore",
       "required": false
     },

@@ -58,6 +58,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_lapis_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_lapis_ore",
       "required": false
     },

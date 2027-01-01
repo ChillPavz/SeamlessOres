@@ -402,6 +402,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

@@ -73,6 +73,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_geolosys_gold_ore",
       "required": false
     }

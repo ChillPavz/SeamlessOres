@@ -78,6 +78,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_denseores_dense_coal_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_coal_ore",
       "required": false
     },

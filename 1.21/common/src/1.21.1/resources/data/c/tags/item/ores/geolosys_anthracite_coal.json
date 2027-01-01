@@ -3,6 +3,10 @@
     {
       "id": "seamlessores:tuff_geolosys_anthracite_coal_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_anthracite_coal_ore",
+      "required": false
     }
   ]
 }

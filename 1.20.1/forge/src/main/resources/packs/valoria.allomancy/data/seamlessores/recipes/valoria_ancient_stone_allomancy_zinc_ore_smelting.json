@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.6,
+  "ingredient": {
+    "item": "seamlessores:valoria_ancient_stone_allomancy_zinc_ore"
+  },
+  "result": "allomancy:zinc_ingot"
+}

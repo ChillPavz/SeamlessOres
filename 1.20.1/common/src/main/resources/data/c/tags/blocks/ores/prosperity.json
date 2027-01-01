@@ -27,6 +27,10 @@
     {
       "id": "seamlessores:embellishcraft_gneiss_mysticalagriculture_prosperity_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mysticalagriculture_prosperity_ore",
+      "required": false
     }
   ]
 }

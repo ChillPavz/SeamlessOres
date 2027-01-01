@@ -125,6 +125,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_simpleores_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_tin_ore",
       "required": false
     },

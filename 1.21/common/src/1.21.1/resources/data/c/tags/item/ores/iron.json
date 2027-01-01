@@ -406,6 +406,38 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_hematite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

@@ -341,6 +341,74 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_geolosys_teallite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_allomancy_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_cassiterite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_geolosys_teallite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_energizedpower_tin_ore",
       "required": false
     },

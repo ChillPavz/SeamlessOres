@@ -137,6 +137,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_limestone_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_emerald_ore",
       "required": false
     },

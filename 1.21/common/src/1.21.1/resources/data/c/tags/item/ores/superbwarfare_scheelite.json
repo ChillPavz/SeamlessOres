@@ -37,6 +37,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_limestone_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_superbwarfare_scheelite_ore",
       "required": false
     },

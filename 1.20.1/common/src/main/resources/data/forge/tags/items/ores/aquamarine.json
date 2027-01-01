@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:valoria_ancient_stone_mythicupgrades_aquamarine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_peridot_schist_mythicupgrades_aquamarine_ore",
       "required": false
     },
@@ -30,6 +34,10 @@
     },
     {
       "id": "seamlessores:embellishcraft_gneiss_samurai_dynasty_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:valoria_ancient_stone_samurai_dynasty_aquamarine_ore",
       "required": false
     }
   ]
