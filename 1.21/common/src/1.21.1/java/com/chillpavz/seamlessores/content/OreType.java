@@ -1847,57 +1847,57 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "nuclearcraft_uranium", "nuclearcraft_uranium", "nuclearcraft_uranium_deepslate", "nuclearcraft",
             of("nuclearcraft", "uranium_ore"), of("nuclearcraft", "uranium_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F, 4.0F, 4.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
     public static final OreType NCN_THORIUM = ore(
             "nuclearcraft_thorium", "nuclearcraft_thorium", null, "nuclearcraft",
             of("nuclearcraft", "thorium_ore"), of("nuclearcraft", "thorium_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F, 4.0F, 4.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
     public static final OreType NCN_BORON = ore(
             "nuclearcraft_boron", "nuclearcraft_boron", null, "nuclearcraft",
             of("nuclearcraft", "boron_ore"), of("nuclearcraft", "boron_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F, 4.0F, 4.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
     public static final OreType NCN_SILVER = ore(
             "nuclearcraft_silver", "nuclearcraft_silver", null, "nuclearcraft",
             of("nuclearcraft", "silver_ore"), of("nuclearcraft", "silver_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F, 4.0F, 4.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
     public static final OreType NCN_COBALT = ore(
             "nuclearcraft_cobalt", "nuclearcraft_cobalt", null, "nuclearcraft",
             of("nuclearcraft", "cobalt_ore"), of("nuclearcraft", "cobalt_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F, 4.0F, 4.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
     public static final OreType NCN_MAGNESIUM = ore(
             "nuclearcraft_magnesium", "nuclearcraft_magnesium", null, "nuclearcraft",
             of("nuclearcraft", "magnesium_ore"), of("nuclearcraft", "magnesium_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F, 4.0F, 4.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
     public static final OreType NCN_LEAD = ore(
             "nuclearcraft_lead", "nuclearcraft_lead", null, "nuclearcraft",
             of("nuclearcraft", "lead_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F);
+            .withStrength(3.0F, 3.0F);
     public static final OreType NCN_TIN = ore(
             "nuclearcraft_tin", "nuclearcraft_tin", null, "nuclearcraft",
             of("nuclearcraft", "tin_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F);
+            .withStrength(3.0F, 3.0F);
     public static final OreType NCN_ZINC = ore(
             "nuclearcraft_zinc", "nuclearcraft_zinc", null, "nuclearcraft",
             of("nuclearcraft", "zinc_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F);
+            .withStrength(3.0F, 3.0F);
     public static final OreType NCN_LITHIUM = ore(
             "nuclearcraft_lithium", "nuclearcraft_lithium", null, "nuclearcraft",
             of("nuclearcraft", "lithium_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(2.0F, 2.0F);
+            .withStrength(3.0F, 3.0F);
     public static final OreType NCN_PLATINUM = ore(
             "nuclearcraft_platinum", "nuclearcraft_platinum", null, "nuclearcraft",
             null, of("nuclearcraft", "platinum_deepslate_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(4.0F, 4.0F);
+            .withStrength(4.5F, 3.0F);
 
     // --- Pixelmon (mod id pixelmon, All Rights Reserved, used with permission): metals, gems and, from 1.21.1, evolution stones in stone and deepslate ---
     public static final OreType PXM_BAUXITE = ore(
