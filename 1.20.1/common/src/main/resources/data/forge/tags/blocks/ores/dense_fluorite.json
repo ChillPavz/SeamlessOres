@@ -53,6 +53,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_densemekanism_dense_fluorite_ore",
       "required": false
     },

@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_electrodynamics_silver_ore",
       "required": false
     },

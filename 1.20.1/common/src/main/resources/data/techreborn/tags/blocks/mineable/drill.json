@@ -425,6 +425,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_techreborn_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_tin_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_techreborn_bauxite_ore",
       "required": false
     },

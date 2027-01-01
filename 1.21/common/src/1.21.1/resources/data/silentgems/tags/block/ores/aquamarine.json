@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_silentgems_aquamarine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:legendary_monsters_enderstone_silentgems_end_aquamarine_ore",
       "required": false
     },

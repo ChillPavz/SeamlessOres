@@ -277,6 +277,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_powah_uraninite_ore",
       "required": false
     },

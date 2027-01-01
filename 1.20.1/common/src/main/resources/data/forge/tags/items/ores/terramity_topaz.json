@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_terramity_topaz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_dacite_terramity_topaz_ore",
       "required": false
     },

@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_projectred_exploration_electrotine_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_darkslate_projectred_exploration_electrotine_ore",
       "required": false
     }

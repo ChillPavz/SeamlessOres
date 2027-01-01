@@ -2597,6 +2597,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_iter_rpg_sanguarnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

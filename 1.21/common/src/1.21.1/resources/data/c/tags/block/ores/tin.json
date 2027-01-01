@@ -481,6 +481,50 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_teallite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_tin_ore",
       "required": false
     },

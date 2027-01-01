@@ -149,6 +149,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_simpleores_mythril_ore",
       "required": false
     },

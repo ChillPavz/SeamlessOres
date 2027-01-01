@@ -483,7 +483,8 @@ public final class OreGeology {
     private static final Map<String, String> ROCK_AS = Map.ofEntries(
             Map.entry("embellishcraft_gneiss", "granite"),
             Map.entry("embellishcraft_larvikite", "diorite"),
-            Map.entry("valoria_ancient_stone", "granite"));
+            Map.entry("valoria_ancient_stone", "granite"),
+            Map.entry("createnuclear_autunite", "granite"));
 
     private static boolean rockRefuses(String host, String ore) {
         if ("dripstone".equals(host) && !FICTION.contains(ore)) {

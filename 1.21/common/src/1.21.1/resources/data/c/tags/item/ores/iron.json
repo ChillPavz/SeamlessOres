@@ -454,6 +454,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_iron_ore",
       "required": false
     },

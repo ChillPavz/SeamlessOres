@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_densemekanism_dense_fluorite_ore",
       "required": false
     }

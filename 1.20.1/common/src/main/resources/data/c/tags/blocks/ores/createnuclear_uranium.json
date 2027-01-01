@@ -85,6 +85,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_createnuclear_uranium_ore",
       "required": false
     },

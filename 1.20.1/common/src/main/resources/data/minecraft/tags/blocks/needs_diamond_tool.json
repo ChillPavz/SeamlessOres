@@ -1125,6 +1125,46 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_create_tank_defenses_titanium_ore",
       "required": false
     },

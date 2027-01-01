@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_create_new_age_thorium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:granite_electrodynamics_thorium_ore",
       "required": false
     },
@@ -74,6 +78,14 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_thorium_ore",
       "required": false
     }
   ]

@@ -121,6 +121,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_silentcompat_voidmetal_ore",
       "required": false
     },

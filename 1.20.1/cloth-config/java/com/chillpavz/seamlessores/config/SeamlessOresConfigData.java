@@ -301,6 +301,10 @@ public class SeamlessOresConfigData implements ConfigData {
 
     @ConfigEntry.Category("modded_stones")
     @ConfigEntry.Gui.Tooltip
+    public boolean createnuclearAutunite = true;
+
+    @ConfigEntry.Category("modded_stones")
+    @ConfigEntry.Gui.Tooltip
     public boolean forbiddenArcanusDarkstone = true;
 
     @ConfigEntry.Category("modded_stones")
@@ -1231,6 +1235,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.hosts.put("samurai_dynasty_spirit_stone_base", samuraiDynastySpiritStoneBase);
         values.hosts.put("scguns_phosphorite", scgunsPhosphorite);
         values.hosts.put("railcraft_quarried_stone", railcraftQuarriedStone);
+        values.hosts.put("createnuclear_autunite", createnuclearAutunite);
         values.hosts.put("forbidden_arcanus_darkstone", forbiddenArcanusDarkstone);
         values.hosts.put("meadow_limestone", meadowLimestone);
         values.hosts.put("mythicupgrades_aquamarine_schist", mythicupgradesAquamarineSchist);

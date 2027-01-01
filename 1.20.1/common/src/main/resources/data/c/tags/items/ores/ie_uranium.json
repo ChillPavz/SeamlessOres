@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:yungscavebiomes_ancient_sandstone_immersiveengineering_uranium_ore",
       "required": false
     },

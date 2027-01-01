@@ -501,6 +501,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_carmot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_quadrillum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_mythicmetals_prometheum_ore",
       "required": false
     },

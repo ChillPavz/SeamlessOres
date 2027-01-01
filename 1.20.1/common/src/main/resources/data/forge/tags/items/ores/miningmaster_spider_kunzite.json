@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_spider_kunzite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_miningmaster_spider_kunzite_ore",
       "required": false
     },

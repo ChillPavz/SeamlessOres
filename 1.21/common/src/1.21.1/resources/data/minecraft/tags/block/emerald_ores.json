@@ -153,6 +153,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_denseores_dense_emerald_ore",
       "required": false
     },

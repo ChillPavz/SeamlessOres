@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_techreborn_galena_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_techreborn_galena_ore",
       "required": false
     },

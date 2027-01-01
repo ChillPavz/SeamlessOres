@@ -465,6 +465,26 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_thesilverage_silver_ore",
       "required": false
     },

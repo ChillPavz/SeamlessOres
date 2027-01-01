@@ -218,6 +218,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_redstone_ore",
       "required": false
     },

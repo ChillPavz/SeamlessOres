@@ -141,6 +141,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_iceandfire_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_iceandfire_silver_ore",
       "required": false
     },

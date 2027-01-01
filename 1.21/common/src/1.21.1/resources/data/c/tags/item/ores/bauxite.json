@@ -165,6 +165,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_modern_industrialization_bauxite_ore",
       "required": false
     },

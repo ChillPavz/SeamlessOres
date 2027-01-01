@@ -113,6 +113,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_projectred_exploration_silver_ore",
       "required": false
     },

@@ -145,6 +145,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_create_zinc_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_create_zinc_ore",
       "required": false
     },
@@ -654,6 +658,14 @@
     },
     {
       "id": "seamlessores:railcraft_quarried_stone_geolosys_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_zinc_ore",
       "required": false
     },
     {

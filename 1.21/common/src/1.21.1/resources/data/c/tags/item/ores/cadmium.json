@@ -81,6 +81,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_argillite_allomancy_cadmium_ore",
       "required": false
     },

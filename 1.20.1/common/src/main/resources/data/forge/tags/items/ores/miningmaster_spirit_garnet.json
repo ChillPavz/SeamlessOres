@@ -23,6 +23,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_miningmaster_spirit_garnet_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_spirit_garnet_ore",
+      "required": false
     }
   ]
 }

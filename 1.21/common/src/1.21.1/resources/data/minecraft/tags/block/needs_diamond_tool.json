@@ -769,6 +769,30 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_overworld_netherite_ore_ancient_debris_ore",
       "required": false
     },

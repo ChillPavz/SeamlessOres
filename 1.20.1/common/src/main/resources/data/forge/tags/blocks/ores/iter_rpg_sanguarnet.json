@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_iter_rpg_sanguarnet_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_iter_rpg_sanguarnet_ore",
+      "required": false
     }
   ]
 }

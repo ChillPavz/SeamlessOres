@@ -6401,6 +6401,642 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_allomancy_cadmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_allomancy_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_allomancy_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_biggerreactors_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_teslatite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_boh_spinel_ore_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bronze_tin_block_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_buddycards_luminis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_cgs_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_clutter_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_cobblemon_dawn_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_cobblemon_moon_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_cobblemon_shiny_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_cobblemon_thunder_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_create_new_age_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_create_tank_defenses_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_create_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_deepresonance_resonating_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_divinerpg_arlemite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_divinerpg_realmite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_divinerpg_rupee_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_dungeons_and_combat_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_monazite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_embers_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_energizedpower_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_epicpaladins_arclight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_forestry_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_fossil_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_azurite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_beryl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_limonite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_teallite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_iceandfire_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_irons_spellbooks_mithril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_iter_rpg_sanguarnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_malum_soulstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_dive_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_divine_beryl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_lucky_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_spider_kunzite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_miningmaster_spirit_garnet_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_antimony_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_monazite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mysticalagriculture_prosperity_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_carmot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_quadrillum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicupgrades_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicupgrades_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicupgrades_necoium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mythicupgrades_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_occultism_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_oresabovediamonds_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_overworld_netherite_ore_ancient_debris_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_powah_uraninite_dense_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_powah_uraninite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_powah_uraninite_poor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_projectred_exploration_electrotine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_projectred_exploration_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_projectred_exploration_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_rftoolsbase_dimensionalshard_overworld_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_roundabout_aja_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_samurai_dynasty_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_samurai_dynasty_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_sgjourney_naquadah_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_sgjourney_trinium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_silentgems_heliodor_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_silentgems_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_silentgems_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_simpleores_adamantium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_simpleores_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_simpleores_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_soulsweapons_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_superbwarfare_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_superbwarfare_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_survival_instinct_steellium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_bauxite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_galena_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_techreborn_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_terramity_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_tfmg_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_tfmg_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_the_deep_void_bismuth_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_thesilverage_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_treasure2_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_valoria_amber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_witcher_rpg_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:darkerdepths_aridrock_allomancy_cadmium_ore",
       "required": false
     },

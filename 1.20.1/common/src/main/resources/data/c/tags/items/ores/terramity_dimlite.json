@@ -29,6 +29,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_terramity_dimlite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_terramity_dimlite_ore",
       "required": false
     }

@@ -167,6 +167,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_malum_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_malum_quartz_ore",
       "required": false
     },

@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_roundabout_aja_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:biomeswevegone_white_dacite_roundabout_aja_ore",
       "required": false
     },

@@ -61,6 +61,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_clutter_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_clutter_silver_ore",
       "required": false
     },

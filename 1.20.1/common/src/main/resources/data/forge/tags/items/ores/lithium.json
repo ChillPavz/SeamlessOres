@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_tfmg_lithium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_tfmg_lithium_ore",
       "required": false
     },
@@ -66,6 +70,10 @@
     },
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_lithium_ore",
       "required": false
     },
     {

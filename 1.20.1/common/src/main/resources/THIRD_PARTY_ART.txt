@@ -53,6 +53,10 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/dawn_stone_biomeswevegone_white_dacite_overlay.png
   assets/seamlessores/textures/block/dawn_stone_blockus_marble_overlay.png
   assets/seamlessores/textures/block/dawn_stone_bluepower_marble_overlay.png
+  assets/seamlessores/textures/block/dawn_stone_createnuclear_autunite_0_overlay.png
+  assets/seamlessores/textures/block/dawn_stone_createnuclear_autunite_1_overlay.png
+  assets/seamlessores/textures/block/dawn_stone_createnuclear_autunite_2_overlay.png
+  assets/seamlessores/textures/block/dawn_stone_createnuclear_autunite_3_overlay.png
   assets/seamlessores/textures/block/dawn_stone_dripstone_overlay.png
   assets/seamlessores/textures/block/dawn_stone_embellishcraft_gneiss_overlay.png
   assets/seamlessores/textures/block/dawn_stone_embellishcraft_marble_overlay.png
@@ -175,6 +179,10 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/moon_stone_biomeswevegone_dacite_overlay.png
   assets/seamlessores/textures/block/moon_stone_biomeswevegone_white_dacite_overlay.png
   assets/seamlessores/textures/block/moon_stone_blockus_bluestone_overlay.png
+  assets/seamlessores/textures/block/moon_stone_createnuclear_autunite_0_overlay.png
+  assets/seamlessores/textures/block/moon_stone_createnuclear_autunite_1_overlay.png
+  assets/seamlessores/textures/block/moon_stone_createnuclear_autunite_2_overlay.png
+  assets/seamlessores/textures/block/moon_stone_createnuclear_autunite_3_overlay.png
   assets/seamlessores/textures/block/moon_stone_diorite_overlay.png
   assets/seamlessores/textures/block/moon_stone_embellishcraft_gneiss_overlay.png
   assets/seamlessores/textures/block/moon_stone_embellishcraft_larvikite_overlay.png
@@ -190,6 +198,10 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/moon_stone_valoria_ancient_stone_overlay.png
   assets/seamlessores/textures/block/shiny_stone_blockus_marble_overlay.png
   assets/seamlessores/textures/block/shiny_stone_bluepower_marble_overlay.png
+  assets/seamlessores/textures/block/shiny_stone_createnuclear_autunite_0_overlay.png
+  assets/seamlessores/textures/block/shiny_stone_createnuclear_autunite_1_overlay.png
+  assets/seamlessores/textures/block/shiny_stone_createnuclear_autunite_2_overlay.png
+  assets/seamlessores/textures/block/shiny_stone_createnuclear_autunite_3_overlay.png
   assets/seamlessores/textures/block/shiny_stone_dripstone_overlay.png
   assets/seamlessores/textures/block/shiny_stone_embellishcraft_gneiss_overlay.png
   assets/seamlessores/textures/block/shiny_stone_embellishcraft_marble_overlay.png
@@ -225,6 +237,10 @@ Cobblemon by The Cobblemon Team, MPL-2.0:
   assets/seamlessores/textures/block/thunder_stone_create_ochrum_1_overlay.png
   assets/seamlessores/textures/block/thunder_stone_create_ochrum_2_overlay.png
   assets/seamlessores/textures/block/thunder_stone_create_ochrum_3_overlay.png
+  assets/seamlessores/textures/block/thunder_stone_createnuclear_autunite_0_overlay.png
+  assets/seamlessores/textures/block/thunder_stone_createnuclear_autunite_1_overlay.png
+  assets/seamlessores/textures/block/thunder_stone_createnuclear_autunite_2_overlay.png
+  assets/seamlessores/textures/block/thunder_stone_createnuclear_autunite_3_overlay.png
   assets/seamlessores/textures/block/thunder_stone_diorite_overlay.png
   assets/seamlessores/textures/block/thunder_stone_embellishcraft_gneiss_overlay.png
   assets/seamlessores/textures/block/thunder_stone_embellishcraft_larvikite_overlay.png

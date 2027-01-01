@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_0"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_1"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_2"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_3"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_0_alt1"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_1_alt1"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_2_alt1"
+      },
+      {
+        "model": "seamlessores:block/createnuclear_autunite_valoria_amber_ore_3_alt1"
+      }
+    ]
+  }
+}

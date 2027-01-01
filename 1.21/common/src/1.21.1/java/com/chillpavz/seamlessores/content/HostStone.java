@@ -267,6 +267,13 @@ public final class HostStone {
             OreTier.DEEPSLATE, MapColor.STONE,
             COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
 
+    // Create Nuclear (Fabric and Forge at 1.20.1, NeoForge at 1.21.1): autunite is a layer of its Create strata, one
+    // body in 64 chunks, y -63 to 16, at underground_ores over stone and deepslate, AFTER the game's ores, which stay
+    // inside. Four textures, as Create's stones. Hardness 1.25 and map colour read from CNPaletteStoneTypes.
+    public static final HostStone CREATENUCLEAR_AUTUNITE = placed("createnuclear", "autunite",
+            OreTier.STONE, MapColor.COLOR_GREEN,
+            COAL, IRON, COPPER, GOLD, REDSTONE, EMERALD, LAPIS, DIAMOND, ZINC);
+
     // Forbidden and Arcanus: the bottom 13 blocks of the overworld. Darkstone copies stone at
     // hardness 4.5 (ModBlocks), so it takes the deepslate ore's form.
     public static final HostStone FORBIDDEN_ARCANUS_DARKSTONE = placed("forbidden_arcanus", "darkstone",
@@ -470,6 +477,7 @@ public final class HostStone {
             SPELUNKERS_CHARM_DUNESTONE, SPELUNKERS_CHARM_PERMAFROST,
             VALORIA_LIMESTONE, VALORIA_ANCIENT_STONE,
             SAMURAI_DYNASTY_SPIRIT_STONE,
+            CREATENUCLEAR_AUTUNITE,
             FORBIDDEN_ARCANUS_DARKSTONE, MEADOW_LIMESTONE, MYTHICUPGRADES_AQUAMARINE_SCHIST,
             MYTHICUPGRADES_CITRINE_SCHIST, MYTHICUPGRADES_PERIDOT_SCHIST, MYTHICUPGRADES_TOPAZ_SCHIST,
             MYTHICUPGRADES_SAPPHIRE_SCHIST, MYTHICUPGRADES_JADE_SCHIST, REGIONS_UNEXPLORED_MOSSY_STONE, REGIONS_UNEXPLORED_ARGILLITE, REGIONS_UNEXPLORED_CHALK,

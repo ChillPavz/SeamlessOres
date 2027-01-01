@@ -97,6 +97,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_rhodochrosite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_crystals_overhauled_rhodochrosite_ore",
       "required": false
     },

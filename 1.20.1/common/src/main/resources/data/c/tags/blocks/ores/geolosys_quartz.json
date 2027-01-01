@@ -19,6 +19,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_geolosys_quartz_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_quartz_ore",
+      "required": false
     }
   ]
 }

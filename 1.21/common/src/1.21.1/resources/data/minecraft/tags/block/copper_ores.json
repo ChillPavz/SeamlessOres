@@ -302,6 +302,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_denseores_dense_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_copper_ore",
       "required": false
     },

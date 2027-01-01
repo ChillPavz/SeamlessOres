@@ -432,7 +432,8 @@ GEMS |= {a for a, base in ALIASES.items() if base in GEMS}
 # Stones other mods place that are judged exactly as one of the game's rocks (owner, 21 Oct 2026). A refusal
 # is fixed here, vanilla ore included, as for every stone another mod places.
 ROCK_AS = {"embellishcraft_gneiss": "granite", "embellishcraft_larvikite": "diorite",
-           "valoria_ancient_stone": "granite"}
+           "valoria_ancient_stone": "granite",
+           "createnuclear_autunite": "granite"}
 
 
 # INVENTED ORES BY LORE (owner, 22 Oct 2026; the table and each mod's own words are in so-fiction-lore-rule).

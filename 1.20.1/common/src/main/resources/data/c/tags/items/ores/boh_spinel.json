@@ -55,6 +55,10 @@
     {
       "id": "seamlessores:railcraft_quarried_stone_boh_spinel_ore_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_boh_spinel_ore_ore",
+      "required": false
     }
   ]
 }

@@ -582,6 +582,22 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

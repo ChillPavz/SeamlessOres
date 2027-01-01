@@ -57,6 +57,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_mekanism_fluorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:spawn_reefstone_mekanism_fluorite_ore",
       "required": false
     }

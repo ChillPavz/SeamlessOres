@@ -73,6 +73,18 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_create_new_age_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_thorium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:regions_unexplored_mossy_stone_create_new_age_thorium_ore",
       "required": false
     }

@@ -23,6 +23,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_createnuclear_thorium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_thorium_ore",
+      "required": false
     }
   ]
 }

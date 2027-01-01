@@ -193,6 +193,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_embers_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_embers_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_embers_silver_ore",
       "required": false
     },

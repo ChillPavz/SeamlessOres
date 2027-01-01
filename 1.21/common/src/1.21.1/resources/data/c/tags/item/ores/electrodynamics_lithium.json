@@ -33,6 +33,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_lithium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:galosphere_pink_salt_electrodynamics_lithium_ore",
       "required": false
     },

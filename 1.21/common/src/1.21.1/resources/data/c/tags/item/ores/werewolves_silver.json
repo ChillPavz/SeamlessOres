@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_werewolves_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_werewolves_silver_ore",
       "required": false
     },

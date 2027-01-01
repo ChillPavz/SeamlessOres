@@ -1813,6 +1813,70 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_mysticalagriculture_prosperity_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_oreganized_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_oreganized_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_werewolves_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_railcraft_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_theleadage_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_primalmagick_quartz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_immersiveengineering_nickel_ore",
       "required": false
     },

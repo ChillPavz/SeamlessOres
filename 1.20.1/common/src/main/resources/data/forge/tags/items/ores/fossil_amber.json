@@ -65,6 +65,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_fossil_amber_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_fossil_amber_ore",
       "required": false
     },

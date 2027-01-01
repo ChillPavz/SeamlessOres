@@ -309,6 +309,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_crystals_overhauled_malachite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_crystals_overhauled_celestite_ore",
       "required": false
     },

@@ -589,6 +589,34 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

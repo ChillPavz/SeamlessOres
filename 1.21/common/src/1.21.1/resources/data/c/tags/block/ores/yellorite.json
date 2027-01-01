@@ -105,6 +105,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
       "required": false
     },

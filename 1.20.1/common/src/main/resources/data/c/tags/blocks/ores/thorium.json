@@ -27,6 +27,10 @@
     {
       "id": "seamlessores:samurai_dynasty_spirit_stone_base_create_new_age_thorium_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_create_new_age_thorium_ore",
+      "required": false
     }
   ]
 }

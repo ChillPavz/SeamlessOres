@@ -25,6 +25,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_tungsten_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_modern_industrialization_tungsten_ore",
       "required": false
     },
@@ -162,6 +166,18 @@
     },
     {
       "id": "seamlessores:railcraft_quarried_stone_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_superbwarfare_scheelite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_createloveandwar_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_bluepower_tungsten_ore",
       "required": false
     },
     {

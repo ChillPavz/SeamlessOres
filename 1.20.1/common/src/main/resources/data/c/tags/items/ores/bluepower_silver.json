@@ -101,6 +101,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_bluepower_silver_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_bluepower_silver_ore",
       "required": false
     },

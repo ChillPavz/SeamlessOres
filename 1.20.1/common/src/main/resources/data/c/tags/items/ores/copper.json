@@ -146,6 +146,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_copper_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:mythicupgrades_aquamarine_schist_copper_ore",
       "required": false
     },

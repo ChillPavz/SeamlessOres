@@ -17,6 +17,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_silentgems_topaz_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:outer_end_violite_silentgems_topaz_end_ore",
       "required": false
     },

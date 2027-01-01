@@ -15,6 +15,10 @@
     {
       "id": "seamlessores:valoria_ancient_stone_silentgems_topaz_ore",
       "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_silentgems_topaz_ore",
+      "required": false
     }
   ]
 }

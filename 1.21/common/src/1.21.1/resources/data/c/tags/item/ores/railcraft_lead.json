@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_railcraft_lead_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_railcraft_lead_ore",
       "required": false
     },

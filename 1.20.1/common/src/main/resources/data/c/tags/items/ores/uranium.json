@@ -49,6 +49,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:meadow_limestone_modern_industrialization_uranium_ore",
       "required": false
     },

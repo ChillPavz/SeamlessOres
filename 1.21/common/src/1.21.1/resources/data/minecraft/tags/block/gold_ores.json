@@ -328,6 +328,14 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:createnuclear_autunite_geolosys_gold_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:forbidden_arcanus_darkstone_gold_ore",
       "required": false
     },

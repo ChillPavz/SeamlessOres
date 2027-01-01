@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "seamlessores:createnuclear_autunite_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
       "id": "seamlessores:promenade_blunite_mythicmetals_runite_ore",
       "required": false
     }
