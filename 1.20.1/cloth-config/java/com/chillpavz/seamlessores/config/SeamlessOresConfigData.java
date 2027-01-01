@@ -1125,6 +1125,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean saltMod = true;
 
+    // --- Geolosys ------------------------------------------------------------------------------------
+
+    @ConfigEntry.Category("geolosys")
+    @ConfigEntry.Gui.Tooltip
+    public boolean geolosys = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1367,6 +1373,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.crystalsOverhauled = crystalsOverhauled;
         values.aoa3 = aoa3;
         values.saltMod = saltMod;
+        values.geolosys = geolosys;
 
         SeamlessOresConfig.apply(values);
     }

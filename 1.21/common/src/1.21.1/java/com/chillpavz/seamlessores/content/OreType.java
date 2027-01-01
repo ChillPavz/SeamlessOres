@@ -2049,6 +2049,123 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of())
             .withStrength(3.0F, 3.0F);
 
+    // --- Geolosys (mod id geolosys, GPL-3.0): twenty-one minerals in stone and deepslate, gold and ancient debris in the Nether ---
+    public static final OreType GEO_ANTHRACITE_COAL = ore(
+            "geolosys_anthracite_coal", "geolosys_anthracite_coal", null, "geolosys",
+            of("geolosys", "anthracite_coal_ore"), of("geolosys", "deepslate_anthracite_coal_ore"), null,
+            ConstantInt.of(2), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_AUTUNITE = ore(
+            "geolosys_autunite", "geolosys_autunite", null, "geolosys",
+            of("geolosys", "autunite_ore"), of("geolosys", "deepslate_autunite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_AZURITE = ore(
+            "geolosys_azurite", "geolosys_azurite", null, "geolosys",
+            of("geolosys", "azurite_ore"), of("geolosys", "deepslate_azurite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_BAUXITE = ore(
+            "geolosys_bauxite", "geolosys_bauxite", null, "geolosys",
+            of("geolosys", "bauxite_ore"), of("geolosys", "deepslate_bauxite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_BITUMINOUS_COAL = ore(
+            "geolosys_bituminous_coal", "geolosys_bituminous_coal", null, "geolosys",
+            of("geolosys", "bituminous_coal_ore"), of("geolosys", "deepslate_bituminous_coal_ore"), null,
+            ConstantInt.of(2), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_CASSITERITE = ore(
+            "geolosys_cassiterite", "geolosys_cassiterite", null, "geolosys",
+            of("geolosys", "cassiterite_ore"), of("geolosys", "deepslate_cassiterite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_CINNABAR = ore(
+            "geolosys_cinnabar", "geolosys_cinnabar", null, "geolosys",
+            of("geolosys", "cinnabar_ore"), of("geolosys", "deepslate_cinnabar_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_COAL = ore(
+            "geolosys_coal", "geolosys_coal", null, "geolosys",
+            of("geolosys", "coal_ore"), of("geolosys", "deepslate_coal_ore"), null,
+            ConstantInt.of(2), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_GALENA = ore(
+            "geolosys_galena", "geolosys_galena", null, "geolosys",
+            of("geolosys", "galena_ore"), of("geolosys", "deepslate_galena_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_HEMATITE = ore(
+            "geolosys_hematite", "geolosys_hematite", null, "geolosys",
+            of("geolosys", "hematite_ore"), of("geolosys", "deepslate_hematite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_KIMBERLITE = ore(
+            "geolosys_kimberlite", "geolosys_kimberlite", null, "geolosys",
+            of("geolosys", "kimberlite_ore"), of("geolosys", "deepslate_kimberlite_ore"), null,
+            ConstantInt.of(7), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_LAPIS = ore(
+            "geolosys_lapis", "geolosys_lapis", null, "geolosys",
+            of("geolosys", "lapis_ore"), of("geolosys", "deepslate_lapis_ore"), null,
+            ConstantInt.of(5), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_LIGNITE = ore(
+            "geolosys_lignite", "geolosys_lignite", null, "geolosys",
+            of("geolosys", "lignite_ore"), of("geolosys", "deepslate_lignite_ore"), null,
+            ConstantInt.of(2), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_MALACHITE = ore(
+            "geolosys_malachite", "geolosys_malachite", null, "geolosys",
+            of("geolosys", "malachite_ore"), of("geolosys", "deepslate_malachite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_QUARTZ = ore(
+            "geolosys_quartz", "geolosys_quartz", null, "geolosys",
+            of("geolosys", "quartz_ore"), of("geolosys", "deepslate_quartz_ore"), null,
+            ConstantInt.of(5), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_SPHALERITE = ore(
+            "geolosys_sphalerite", "geolosys_sphalerite", null, "geolosys",
+            of("geolosys", "sphalerite_ore"), of("geolosys", "deepslate_sphalerite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_TEALLITE = ore(
+            "geolosys_teallite", "geolosys_teallite", null, "geolosys",
+            of("geolosys", "teallite_ore"), of("geolosys", "deepslate_teallite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_BERYL = ore(
+            "geolosys_beryl", "geolosys_beryl", "geolosys_beryl_deepslate", "geolosys",
+            of("geolosys", "beryl_ore"), of("geolosys", "deepslate_beryl_ore"), null,
+            ConstantInt.of(7), null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_GOLD = ore(
+            "geolosys_gold", "geolosys_gold", "geolosys_gold_deepslate", "geolosys",
+            of("geolosys", "gold_ore"), of("geolosys", "deepslate_gold_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_LIMONITE = ore(
+            "geolosys_limonite", "geolosys_limonite", "geolosys_limonite_deepslate", "geolosys",
+            of("geolosys", "limonite_ore"), of("geolosys", "deepslate_limonite_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_PLATINUM = ore(
+            "geolosys_platinum", "geolosys_platinum", "geolosys_platinum_deepslate", "geolosys",
+            of("geolosys", "platinum_ore"), of("geolosys", "deepslate_platinum_ore"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 10.0F, 7.5F, 10.0F);
+    public static final OreType GEO_N_GOLD = ore(
+            "geolosys_nether_gold", "geolosys_nether_gold", null, "geolosys",
+            null, null, of("geolosys", "nether_gold_ore"),
+            ConstantInt.of(1), null, false, Set.of())
+            .withStrength(7.5F, 10.0F);
+    public static final OreType GEO_N_DEBRIS = ore(
+            "geolosys_ancient_debris", "geolosys_ancient_debris", null, "geolosys",
+            null, null, of("geolosys", "ancient_debris_ore"),
+            NONE, null, false, Set.of())
+            .withStrength(7.5F, 10.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -2141,7 +2258,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     PXM_BAUXITE, PXM_PLATINUM, PXM_RUBY, PXM_SAPPHIRE, PXM_SILVER, PXM_DAWN_STONE, PXM_DUSK_STONE, PXM_FIRE_STONE, PXM_LEAF_STONE, PXM_MOON_STONE, PXM_SHINY_STONE, PXM_THUNDER_STONE, PXM_WATER_STONE,
                     PSG_POTASSIUM, PSG_SULPHUR, PSG_N_SULPHUR,
                     COV_AZURITE, COV_CELESTITE, COV_CITRINE, COV_HELIODOR, COV_MALACHITE, COV_ONYX, COV_PERIDOTITE, COV_RHODOCHROSITE, COV_SAPPHIRE,
-                    AOA_LIMONITE, AOA_JADE, AOA_RUNIUM, AOA_BONE, AOA_N_RUNIUM, AOA_EMBERSTONE);
+                    AOA_LIMONITE, AOA_JADE, AOA_RUNIUM, AOA_BONE, AOA_N_RUNIUM, AOA_EMBERSTONE,
+                    GEO_ANTHRACITE_COAL, GEO_AUTUNITE, GEO_AZURITE, GEO_BAUXITE, GEO_BITUMINOUS_COAL, GEO_CASSITERITE, GEO_CINNABAR, GEO_COAL, GEO_GALENA, GEO_HEMATITE, GEO_KIMBERLITE, GEO_LAPIS, GEO_LIGNITE, GEO_MALACHITE, GEO_QUARTZ, GEO_SPHALERITE, GEO_TEALLITE, GEO_BERYL, GEO_GOLD, GEO_LIMONITE, GEO_PLATINUM, GEO_N_GOLD, GEO_N_DEBRIS);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

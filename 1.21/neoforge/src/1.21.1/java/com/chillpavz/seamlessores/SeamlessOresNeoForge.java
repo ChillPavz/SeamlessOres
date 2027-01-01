@@ -12,6 +12,7 @@ import net.neoforged.neoforge.event.level.ChunkEvent;
 import com.chillpavz.seamlessores.worldgen.BastionSafeOreFeature;
 import com.chillpavz.seamlessores.worldgen.CinnabarOreFeature;
 import com.chillpavz.seamlessores.worldgen.NetherGemFeature;
+import com.chillpavz.seamlessores.worldgen.GeolosysDeposits;
 import com.chillpavz.seamlessores.worldgen.Worldgen;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.CreativeModeTab;
@@ -23,6 +24,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
+import net.neoforged.neoforge.event.OnDatapackSyncEvent;
 import net.neoforged.neoforge.event.server.ServerAboutToStartEvent;
 import net.neoforged.neoforge.registries.RegisterEvent;
 
@@ -53,6 +55,12 @@ public class SeamlessOresNeoForge {
         // registries are datapack-loaded per world, so this is the point where they exist and no
         // chunk has been generated yet.
         NeoForge.EVENT_BUS.addListener(this::onServerAboutToStart);
+        // Fired without a player after a data reload, where Geolosys reads its deposits anew.
+        NeoForge.EVENT_BUS.addListener((OnDatapackSyncEvent event) -> {
+            if (event.getPlayer() == null) {
+                GeolosysDeposits.apply();
+            }
+        });
         // A loaded chunk's retired placeholders become their stone, on the server thread after the load.
         NeoForge.EVENT_BUS.addListener((ChunkEvent.Load event) -> {
             if (event.getLevel() instanceof ServerLevel level) {

@@ -1136,6 +1136,165 @@
     "gemsandcrystals:deepslate_topaz_ore"
    ]
   },
+  "geolosys_ancient_debris": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:ancient_debris_ore"
+   ]
+  },
+  "geolosys_anthracite_coal": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:anthracite_coal_ore",
+    "geolosys:deepslate_anthracite_coal_ore"
+   ]
+  },
+  "geolosys_autunite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:autunite_ore",
+    "geolosys:deepslate_autunite_ore"
+   ]
+  },
+  "geolosys_azurite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:azurite_ore",
+    "geolosys:deepslate_azurite_ore"
+   ]
+  },
+  "geolosys_bauxite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:bauxite_ore",
+    "geolosys:deepslate_bauxite_ore"
+   ]
+  },
+  "geolosys_beryl": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:beryl_ore",
+    "geolosys:deepslate_beryl_ore"
+   ]
+  },
+  "geolosys_bituminous_coal": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:bituminous_coal_ore",
+    "geolosys:deepslate_bituminous_coal_ore"
+   ]
+  },
+  "geolosys_cassiterite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:cassiterite_ore",
+    "geolosys:deepslate_cassiterite_ore"
+   ]
+  },
+  "geolosys_cinnabar": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:cinnabar_ore",
+    "geolosys:deepslate_cinnabar_ore"
+   ]
+  },
+  "geolosys_coal": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:coal_ore",
+    "geolosys:deepslate_coal_ore"
+   ]
+  },
+  "geolosys_galena": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:galena_ore",
+    "geolosys:deepslate_galena_ore"
+   ]
+  },
+  "geolosys_gold": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:gold_ore",
+    "geolosys:deepslate_gold_ore"
+   ]
+  },
+  "geolosys_hematite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:hematite_ore",
+    "geolosys:deepslate_hematite_ore"
+   ]
+  },
+  "geolosys_kimberlite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:kimberlite_ore",
+    "geolosys:deepslate_kimberlite_ore"
+   ]
+  },
+  "geolosys_lapis": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:lapis_ore",
+    "geolosys:deepslate_lapis_ore"
+   ]
+  },
+  "geolosys_lignite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:lignite_ore",
+    "geolosys:deepslate_lignite_ore"
+   ]
+  },
+  "geolosys_limonite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:limonite_ore",
+    "geolosys:deepslate_limonite_ore"
+   ]
+  },
+  "geolosys_malachite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:malachite_ore",
+    "geolosys:deepslate_malachite_ore"
+   ]
+  },
+  "geolosys_nether_gold": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:nether_gold_ore"
+   ]
+  },
+  "geolosys_platinum": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:platinum_ore",
+    "geolosys:deepslate_platinum_ore"
+   ]
+  },
+  "geolosys_quartz": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:quartz_ore",
+    "geolosys:deepslate_quartz_ore"
+   ]
+  },
+  "geolosys_sphalerite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:sphalerite_ore",
+    "geolosys:deepslate_sphalerite_ore"
+   ]
+  },
+  "geolosys_teallite": {
+   "mod": "geolosys",
+   "forms": [
+    "geolosys:teallite_ore",
+    "geolosys:deepslate_teallite_ore"
+   ]
+  },
   "gleaming": {
    "mod": "things",
    "forms": [
@@ -10179,6 +10338,72 @@
     ],
     "rate": 0.29
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.79
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.17
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.6
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.83
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.26
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.76
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.43
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.64
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -11554,6 +11779,108 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.57
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.73
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.81
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.27
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.49
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.74
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.12
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.69
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.03
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.48
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.22
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.79
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.77
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.67
    },
    "gold": {
     "where": [
@@ -12979,6 +13306,108 @@
     ],
     "rate": 2.01
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.49
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.03
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.18
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.95
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.44
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.17
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.82
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.12
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.85
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.54
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.86
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -14402,6 +14831,108 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.09
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.63
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.31
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.99
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.49
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.25
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.32
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.29
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.14
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.28
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.03
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.68
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.89
    },
    "gold": {
     "where": [
@@ -15827,6 +16358,102 @@
     ],
     "rate": 1.36
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.37
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.7
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.16
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.64
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.97
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.47
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.69
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.75
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.79
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.28
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.4
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.58
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -16909,6 +17536,12 @@
     ],
     "rate": 6.24
    },
+   "geolosys_nether_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.53
+   },
    "growthcraft_nether_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -17792,6 +18425,114 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.8
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.14
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.93
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.31
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.86
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.29
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.21
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.95
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.51
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.3
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.7
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.2
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.35
+   },
+   "geolosys_nether_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.55
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.18
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
    },
    "gold": {
     "where": [
@@ -19366,6 +20107,102 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.48
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.58
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.77
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.36
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.7
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.6
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.48
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.18
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.05
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.58
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.62
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.63
    },
    "gold": {
     "where": [
@@ -24613,6 +25450,90 @@
     ],
     "rate": 9.32
    },
+   "geolosys_anthracite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.6
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.03
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.7
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.17
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.96
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.68
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.27
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.26
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.4
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.92
+   },
+   "geolosys_teallite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.87
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -25869,6 +26790,60 @@
     ],
     "rate": 3.05
    },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.0
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.21
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.58
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.81
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.88
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.72
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.32
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
+   },
    "growthcraft_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -26729,6 +27704,18 @@
     ],
     "rate": 8.1
    },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.4
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -27222,6 +28209,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.02
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.5
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.48
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.81
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.68
    },
    "growthcraft_salt": {
     "where": [
@@ -27801,6 +28818,12 @@
     ],
     "rate": 9.8
    },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.37
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -28366,6 +29389,36 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.11
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.62
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.37
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.16
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.3
    },
    "growthcraft_salt": {
     "where": [
@@ -35562,6 +36615,18 @@
      "1.21.1 fabric"
     ],
     "rate": 0.93
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.4
    },
    "growthcraft_salt": {
     "where": [
@@ -50180,6 +51245,102 @@
     ],
     "rate": 9.44
    },
+   "geolosys_autunite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.35
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.58
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.95
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.91
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.49
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.72
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.93
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.69
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 92.74
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.16
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.61
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.66
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.1
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.13
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.18
+   },
    "growthcraft_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -51436,6 +52597,102 @@
     ],
     "rate": 27.54
    },
+   "geolosys_autunite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.03
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.35
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.19
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.01
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.56
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.34
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.1
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.73
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.5
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 270.49
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.96
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.77
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.16
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 99.46
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.72
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.03
+   },
    "growthcraft_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -52691,6 +53948,102 @@
      "1.21.1 neoforge"
     ],
     "rate": 15.74
+   },
+   "geolosys_autunite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.59
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.63
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.25
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.15
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.18
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.48
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.2
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.56
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.15
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 154.57
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.27
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.01
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.09
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.83
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.56
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.3
    },
    "growthcraft_salt": {
     "where": [
@@ -56270,6 +57623,84 @@
     ],
     "rate": 0.72
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.18
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.43
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.96
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.6
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.3
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.1
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.64
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.98
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.04
+   },
    "growthcraft_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -57561,6 +58992,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.43
+   },
+   "geolosys_anthracite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.19
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.72
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.42
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.73
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.32
+   },
+   "geolosys_teallite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
    },
    "gleaming": {
     "where": [
@@ -59067,6 +60576,78 @@
     ],
     "rate": 6.77
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.06
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.6
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.4
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.26
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.84
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.77
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.71
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.73
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.62
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.8
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.51
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -60505,6 +62086,78 @@
     ],
     "rate": 57.82
    },
+   "geolosys_anthracite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.95
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.92
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.76
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.59
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.11
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.4
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.93
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 332.45
+   },
+   "geolosys_teallite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.8
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -61886,6 +63539,54 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.39
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.11
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.44
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
    },
    "gleaming": {
     "where": [
@@ -63687,6 +65388,36 @@
     ],
     "rate": 0.76
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.51
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.47
+   },
    "gleaming": {
     "where": [
      "1.21.1 fabric"
@@ -65193,6 +66924,108 @@
     ],
     "rate": 1.94
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.0
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.08
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.92
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.39
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.1
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.41
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.79
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.99
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.69
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.43
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -66616,6 +68449,108 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.94
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.0
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.08
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.92
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.39
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.1
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.41
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.79
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.99
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.69
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.43
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
    },
    "gold": {
     "where": [
@@ -68041,6 +69976,108 @@
     ],
     "rate": 1.94
    },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "geolosys_bauxite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.0
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.33
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.08
+   },
+   "geolosys_cassiterite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.92
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.39
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.1
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.41
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.79
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.99
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.22
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.69
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.43
+   },
+   "geolosys_sphalerite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.83
+   },
    "gold": {
     "where": [
      "1.21.1 neoforge"
@@ -69163,6 +71200,18 @@
     ],
     "rate": 1.21
    },
+   "geolosys_ancient_debris": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.22
+   },
+   "geolosys_nether_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.0
+   },
    "growthcraft_nether_salt": {
     "where": [
      "1.21.1 neoforge"
@@ -69895,6 +71944,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 16.24
+   },
+   "geolosys_anthracite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.89
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.65
+   },
+   "geolosys_beryl": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.77
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "geolosys_galena": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.18
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.11
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.31
+   },
+   "geolosys_lapis": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.64
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.63
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.07
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.82
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 96.98
+   },
+   "geolosys_teallite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.13
    },
    "gleaming": {
     "where": [
@@ -71503,6 +73642,90 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.47
+   },
+   "geolosys_anthracite_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "geolosys_azurite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.52
+   },
+   "geolosys_bituminous_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.44
+   },
+   "geolosys_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
+   "geolosys_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.12
+   },
+   "geolosys_gold": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.34
+   },
+   "geolosys_hematite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.28
+   },
+   "geolosys_kimberlite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.31
+   },
+   "geolosys_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "geolosys_limonite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.15
+   },
+   "geolosys_malachite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.47
+   },
+   "geolosys_platinum": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "geolosys_quartz": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.66
+   },
+   "geolosys_teallite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.1
    },
    "gleaming": {
     "where": [

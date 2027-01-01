@@ -25,6 +25,7 @@ public final class Worldgen {
         // Vanilla Backport's Sulfur Caves first: the ore side asks whether they are on.
         run("Sulfur Caves", () -> SulfurCaves.prepare(registries));
         run(OreSideInjector.NAME, () -> OreSideInjector.inject(registries, ERA));
+        run(GeolosysDeposits.NAME, GeolosysDeposits::apply);
         run(StoneSideInjector.NAME, () -> StoneSideInjector.inject(registries, ERA));
         // Copper is thinned separately. It edits placement COUNTS by rebinding a placed feature to a new
         // instance, which has to happen before ChunkGenerator builds its feature-order table or chunk

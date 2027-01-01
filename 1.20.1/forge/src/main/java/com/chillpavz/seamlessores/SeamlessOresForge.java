@@ -18,6 +18,7 @@ import net.minecraftforge.event.level.ChunkEvent;
 import com.chillpavz.seamlessores.worldgen.BastionSafeOreFeature;
 import com.chillpavz.seamlessores.worldgen.CinnabarOreFeature;
 import com.chillpavz.seamlessores.worldgen.NetherGemFeature;
+import com.chillpavz.seamlessores.worldgen.GeolosysDeposits;
 import com.chillpavz.seamlessores.worldgen.Worldgen;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.CreativeModeTab;
@@ -25,6 +26,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
+import net.minecraftforge.event.OnDatapackSyncEvent;
 import net.minecraftforge.event.server.ServerAboutToStartEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
@@ -67,6 +69,12 @@ public class SeamlessOresForge {
         // Game bus: worldgen registries are datapack-loaded per world, so this is the point where
         // they exist and no chunk has been generated yet.
         MinecraftForge.EVENT_BUS.addListener(SeamlessOresForge::onServerAboutToStart);
+        // Fired without a player after a data reload, where Geolosys reads its deposits anew.
+        MinecraftForge.EVENT_BUS.addListener((OnDatapackSyncEvent event) -> {
+            if (event.getPlayer() == null) {
+                GeolosysDeposits.apply();
+            }
+        });
         // Game bus: a world saved before 6.0.0 that Forge still reports ids missing from (the aliases resolve them).
         MinecraftForge.EVENT_BUS.addListener(SeamlessOresForge::onMissingMappings);
         // A loaded chunk's retired placeholders become their stone, on the server thread after the load.

@@ -26,6 +26,7 @@ public final class Worldgen {
         run("Sulfur Caves", () -> SulfurCaves.prepare(registries));
         run(OreSideInjector.NAME, () -> OreSideInjector.inject(registries, ERA));
         run(SaltDeposits.NAME, () -> SaltDeposits.inject(registries, ERA));
+        run(GeolosysDeposits.NAME, GeolosysDeposits::apply);
         run(StoneSideInjector.NAME, () -> StoneSideInjector.inject(registries, ERA));
         // Copper is thinned separately: it edits placement COUNTS on placed features rather than
         // what a feature places, so it is about amounts rather than appearance.

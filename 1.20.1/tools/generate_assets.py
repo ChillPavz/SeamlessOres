@@ -251,7 +251,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.20.1", "forge"),
             "psg": pick("psg", "1.20.1", "forge"),
             "crystals_overhauled": pick("crystals_overhauled", "1.20.1", "forge"),
             "aoa3": pick("aoa3", "1.20.1", "forge"),
-            "legendary_monsters": pick("legendary_monsters", "1.20.1", "forge")}
+            "legendary_monsters": pick("legendary_monsters", "1.20.1", "forge"),
+            "geolosys": pick("geolosys", "1.20.1", "forge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -716,6 +717,9 @@ MODS = {
     "legendary_monsters": {"display": "Legendary Monsters", "category": "legendary_monsters",
                        "licence": "All Rights Reserved, used with permission", "author": "Miauczel",
                        "link": "https://modrinth.com/mod/legendary-monsters"},
+    "geolosys": {"display": "Geolosys", "category": "geolosys",
+                       "licence": "GPL-3.0", "author": "oitsjustjose",
+                       "link": "https://modrinth.com/mod/geolosys"},
 }
 
 ORE_DEFS = [
@@ -2242,6 +2246,76 @@ ORE_DEFS = [
     {"name": "legendary_monsters_enderitium", "overlay": "legendary_monsters_enderitium", "source": "enderitium_ore", "base": "end_stone",
      "mod": "legendary_monsters",
      "tiers": {"end": "enderitium_ore"}},
+    # --- Geolosys (mod id geolosys, GPL-3.0): twenty-one minerals in stone and deepslate, gold and ancient debris in the Nether ---
+    {"name": "geolosys_anthracite_coal", "overlay": "geolosys_anthracite_coal", "source": "anthracite_coal_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "anthracite_coal_ore", "deepslate": "deepslate_anthracite_coal_ore"}},
+    {"name": "geolosys_autunite", "overlay": "geolosys_autunite", "source": "autunite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "autunite_ore", "deepslate": "deepslate_autunite_ore"}},
+    {"name": "geolosys_azurite", "overlay": "geolosys_azurite", "source": "azurite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "azurite_ore", "deepslate": "deepslate_azurite_ore"}},
+    {"name": "geolosys_bauxite", "overlay": "geolosys_bauxite", "source": "bauxite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "bauxite_ore", "deepslate": "deepslate_bauxite_ore"}},
+    {"name": "geolosys_bituminous_coal", "overlay": "geolosys_bituminous_coal", "source": "bituminous_coal_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "bituminous_coal_ore", "deepslate": "deepslate_bituminous_coal_ore"}},
+    {"name": "geolosys_cassiterite", "overlay": "geolosys_cassiterite", "source": "cassiterite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "cassiterite_ore", "deepslate": "deepslate_cassiterite_ore"}},
+    {"name": "geolosys_cinnabar", "overlay": "geolosys_cinnabar", "source": "cinnabar_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "cinnabar_ore", "deepslate": "deepslate_cinnabar_ore"}},
+    {"name": "geolosys_coal", "overlay": "geolosys_coal", "source": "coal_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "coal_ore", "deepslate": "deepslate_coal_ore"}},
+    {"name": "geolosys_galena", "overlay": "geolosys_galena", "source": "galena_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "galena_ore", "deepslate": "deepslate_galena_ore"}},
+    {"name": "geolosys_hematite", "overlay": "geolosys_hematite", "source": "hematite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "hematite_ore", "deepslate": "deepslate_hematite_ore"}},
+    {"name": "geolosys_kimberlite", "overlay": "geolosys_kimberlite", "source": "kimberlite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "kimberlite_ore", "deepslate": "deepslate_kimberlite_ore"}},
+    {"name": "geolosys_lapis", "overlay": "geolosys_lapis", "source": "lapis_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "lapis_ore", "deepslate": "deepslate_lapis_ore"}},
+    {"name": "geolosys_lignite", "overlay": "geolosys_lignite", "source": "lignite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "lignite_ore", "deepslate": "deepslate_lignite_ore"}},
+    {"name": "geolosys_malachite", "overlay": "geolosys_malachite", "source": "malachite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "malachite_ore", "deepslate": "deepslate_malachite_ore"}},
+    {"name": "geolosys_quartz", "overlay": "geolosys_quartz", "source": "quartz_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "quartz_ore", "deepslate": "deepslate_quartz_ore"}},
+    {"name": "geolosys_sphalerite", "overlay": "geolosys_sphalerite", "source": "sphalerite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "sphalerite_ore", "deepslate": "deepslate_sphalerite_ore"}},
+    {"name": "geolosys_teallite", "overlay": "geolosys_teallite", "source": "teallite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "teallite_ore", "deepslate": "deepslate_teallite_ore"}},
+    {"name": "geolosys_beryl", "overlay": "geolosys_beryl", "deepslate_overlay": "geolosys_beryl_deepslate", "source": "beryl_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "beryl_ore", "deepslate": "deepslate_beryl_ore"}},
+    {"name": "geolosys_gold", "overlay": "geolosys_gold", "deepslate_overlay": "geolosys_gold_deepslate", "source": "gold_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "gold_ore", "deepslate": "deepslate_gold_ore"}},
+    {"name": "geolosys_limonite", "overlay": "geolosys_limonite", "deepslate_overlay": "geolosys_limonite_deepslate", "source": "limonite_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "limonite_ore", "deepslate": "deepslate_limonite_ore"}},
+    {"name": "geolosys_platinum", "overlay": "geolosys_platinum", "deepslate_overlay": "geolosys_platinum_deepslate", "source": "platinum_ore", "base": "stone",
+     "mod": "geolosys",
+     "tiers": {"stone": "platinum_ore", "deepslate": "deepslate_platinum_ore"}},
+    {"name": "geolosys_nether_gold", "overlay": "geolosys_nether_gold", "source": "nether_gold_ore", "base": "netherrack",
+     "mod": "geolosys",
+     "tiers": {"nether": "nether_gold_ore"}},
+    {"name": "geolosys_ancient_debris", "overlay": "geolosys_ancient_debris", "source": "ancient_debris_ore", "base": "netherrack",
+     "mod": "geolosys",
+     "tiers": {"nether": "ancient_debris_ore"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -2462,6 +2536,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "psg": ('forge',),
     "crystals_overhauled": ('fabric', 'forge'),
     "aoa3": ('forge',),
+    "geolosys": ('forge',),
 }
 
 # Mods whose Forge-side data ships as a BUILT-IN DATAPACK rather than as ordinary resources.
@@ -2605,6 +2680,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.geolosys": "Geolosys",
         f"text.autoconfig.{MOD_ID}.category.legendary_monsters": "Legendary Monsters",
         f"text.autoconfig.{MOD_ID}.category.aoa3": "Advent of Ascension",
         f"text.autoconfig.{MOD_ID}.category.crystals_overhauled": "Crystals Overhauled",
@@ -2707,6 +2783,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.geolosys": "Geolosys: variants",
+        f"text.autoconfig.{MOD_ID}.option.geolosys.@Tooltip":
+            "Generate host-matched mineral ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.legendaryMonsters": "Legendary Monsters: variants",
         f"text.autoconfig.{MOD_ID}.option.legendaryMonsters.@Tooltip":

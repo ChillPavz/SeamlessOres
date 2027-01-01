@@ -2,6 +2,7 @@
   "copy": {
     "*:*_ores": "a mod's own grouping of its ores (the skip list, checked first, keeps out placement lists)",
     "*:mineable/*": "any mod's own tools mine it at full speed, as they mine the ore",
+    "aoa3:extraction_trainable": "Advent of Ascension: blocks that train its Extraction skill; a variant trains it as its ore does",
     "betternether:obsidian_breaker_mineable": "BetterNether: what its obsidian breaker can mine",
     "c:amethyst_ore": "Ores Above Diamonds on 1.21.11: its recipes read these item tags",
     "c:black_opal_ore": "as c:amethyst_ore",
@@ -71,6 +72,7 @@
     "pixelmon:hammerable": "Pixelmon: what its hammers mine",
     "pixelmon:ores": "Pixelmon: its own group of its ores",
     "pixelmon:ores/*": "Pixelmon's groups by metal and gem",
+    "pixelmon:rock_smashable_blocks": "Pixelmon: blocks the Rock Smash move breaks; a variant breaks as its ore does",
     "pixelmon:spawning/*": "Pixelmon: blocks its spawning treats alike, the Nether's gold ore among them",
     "railcraft:tunnel_bore_mineable_blocks": "",
     "rubinated_nether:rubies": "",
@@ -99,13 +101,14 @@
     "wunder:ores/nether": "WorldWeaver under its 26.3 name (BetterNether): its list of Nether ores"
   },
   "skip": {
-    "valoria:incorrect_for_*_tool": "names only the tier tags (needs_iron_tool and the like), which the variant joins by itself",
-    "fossil:filter_*": "Fossils and Archeology's creative tab filters, listing its own items: not an ore property",
     "cobblemon:habitat_mimics": "the blocks a disguising Pokemon can imitate (building blocks of every kind): not an ore property",
+    "fossil:filter_*": "Fossils and Archeology's creative tab filters, listing its own items: not an ore property",
     "iceandfire:*dragon_cave*": "Ice and Fire PLACES blocks from these lists in dragon caves: our variants would appear there",
+    "minecraft:stone_ore_replaceables": "Advent of Ascension lists its limonite ore, so that other ores may overwrite it; a variant stands in its own stone and stays",
     "occultism:drop_from/*": "a mob's drop list: the possessed blaze would drop our variant",
+    "railcraft:quarried_replaceable_blocks": "a placement list: what Railcraft's quarried stone may overwrite",
+    "valoria:incorrect_for_*_tool": "names only the tier tags (needs_iron_tool and the like), which the variant joins by itself",
     "wover:surfaces/nether/*": "WorldWeaver (BetterNether) worldgen treats these as the Nether's surface rock: a placement list",
-    "wunder:surfaces/nether/*": "WorldWeaver under its 26.3 name (BetterNether) worldgen treats these as the Nether's surface rock: a placement list",
-    "railcraft:quarried_replaceable_blocks": "a placement list: what Railcraft's quarried stone may overwrite"
+    "wunder:surfaces/nether/*": "WorldWeaver under its 26.3 name (BetterNether) worldgen treats these as the Nether's surface rock: a placement list"
   }
 }

@@ -246,7 +246,7 @@ MOD_PREFIXES = ("end_", "beo_", "bno_", "silents_", "techreborn_", "energized_",
                 # the January 2027 batch
                 "hbm_", "irons_spellbooks_", "deepresonance_", "soulsweapons_", "feywild_", "allomancy_", "forestry_",
                 "evolvedmekanism_", "pixelmon_", "mna_", "sgjourney_", "dungeons_and_combat_", "witcher_rpg_", "psg_",
-                "crystals_overhauled_", "aoa3_", "nuclearcraft_", "bluepower_", "spectrum_", "salt_", "growthcraft_",
+                "crystals_overhauled_", "aoa3_", "nuclearcraft_", "bluepower_", "spectrum_", "salt_", "geolosys_", "growthcraft_",
                 "roundabout_", "primalmagick_", "legendary_monsters_")
 # A prefix that becomes words of the name instead of vanishing, first match only: Dense Ores names its ores
 # "Dense Copper Ore", but its netherite one "Ancient Nether Ore" (its own lang file).
@@ -592,16 +592,20 @@ def silk_touch_to(table, source, our_id, name, where):
     The guard sits on the entry in vanilla's tables (an alternatives child) and on the whole pool in Tech
     Reborn's. Exactly one such drop is expected. An ore that always drops itself (Tech Reborn 6.0.5's
     bauxite) has none: our variant then drops that mod's own ore, the item every recipe for it expects.
+    Geolosys' ores that stand in for the game's hand out the game's ore there; so do our variants of them.
     Anything else is a table shape nobody has checked, and stops the run. `where` names the run in
     that message (the Minecraft version being read).
     """
     if not table.get("pools"):
         return  # the ore drops nothing at all (Born in Chaos' infected diamond): neither does the variant
     swapped = 0
+    handed = []
 
     def visit(entry, guarded):
         nonlocal swapped
         guarded = guarded or is_silk_touch_branch(entry)
+        if guarded and entry.get("name"):
+            handed.append(entry["name"])
         if guarded and entry.get("name") == source:
             entry["name"] = our_id
             swapped += 1
@@ -614,6 +618,8 @@ def silk_touch_to(table, source, our_id, name, where):
     # Two sets of drops of which a setting of the mod picks one (HBM's "raw ores"): each pool has its own condition and
     # its own silk touch branch, and both drop our block.
     if swapped > 1 and swapped == len(table["pools"]) and all(pool.get("conditions") or pool.get("condition") for pool in table["pools"]):
+        return
+    if source.startswith("geolosys:") and len(handed) == 1 and re.fullmatch(r"minecraft:(\w+_ore|ancient_debris)", handed[0]):
         return
     # None at all is fine where the source has no silk touch branch (Treasure2's ores always drop the gem).
     if swapped != 1 and not (swapped == 0 and (f'"name": "{source}"' in json.dumps(table) or "silk_touch" not in json.dumps(table))):

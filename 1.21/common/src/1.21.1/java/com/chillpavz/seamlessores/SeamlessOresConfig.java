@@ -384,6 +384,9 @@ public final class SeamlessOresConfig {
     /** Whether Advent of Ascension variants generate. Pure restyle. */
     public static boolean aoa3 = true;
 
+    /** Whether Geolosys variants generate. Pure restyle. */
+    public static boolean geolosys = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -483,6 +486,7 @@ public final class SeamlessOresConfig {
             case "psg" -> psg;
             case "crystals_overhauled" -> crystalsOverhauled;
             case "aoa3" -> aoa3;
+            case "geolosys" -> geolosys;
             default -> true;
         };
     }
@@ -736,6 +740,7 @@ public final class SeamlessOresConfig {
         public boolean psg = true;
         public boolean crystalsOverhauled = true;
         public boolean aoa3 = true;
+        public boolean geolosys = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -857,6 +862,7 @@ public final class SeamlessOresConfig {
         psg = values.psg;
         crystalsOverhauled = values.crystalsOverhauled;
         aoa3 = values.aoa3;
+        geolosys = values.geolosys;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

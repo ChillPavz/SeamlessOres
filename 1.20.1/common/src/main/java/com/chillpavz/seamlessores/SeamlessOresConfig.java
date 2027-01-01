@@ -442,6 +442,9 @@ public final class SeamlessOresConfig {
     /** Whether Salt variants generate. Pure restyle. */
     public static boolean saltMod = true;
 
+    /** Whether Geolosys variants generate. Pure restyle. */
+    public static boolean geolosys = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -560,6 +563,7 @@ public final class SeamlessOresConfig {
             case "crystals_overhauled" -> crystalsOverhauled;
             case "aoa3" -> aoa3;
             case "salt" -> saltMod;
+            case "geolosys" -> geolosys;
             default -> true;
         };
     }
@@ -832,6 +836,7 @@ public final class SeamlessOresConfig {
         public boolean crystalsOverhauled = true;
         public boolean aoa3 = true;
         public boolean saltMod = true;
+        public boolean geolosys = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -972,6 +977,7 @@ public final class SeamlessOresConfig {
         crystalsOverhauled = values.crystalsOverhauled;
         aoa3 = values.aoa3;
         saltMod = values.saltMod;
+        geolosys = values.geolosys;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "
