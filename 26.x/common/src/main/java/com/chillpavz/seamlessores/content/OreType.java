@@ -1194,46 +1194,46 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "crystals_overhauled_azurite", "crystals_overhauled_azurite", null, "crystals_overhauled",
             null, null, of("crystals_overhauled", "azurite_ore"),
             NONE, null, false, Set.of())
-            .withStrength(0.7F, 0.7F);
+            .withStrength(0.65F, 0.65F);
     public static final OreType COV_CELESTITE = ore(
             "crystals_overhauled_celestite", "crystals_overhauled_celestite", null, "crystals_overhauled",
             of("crystals_overhauled", "celestite_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(4.2F, 6.5F);
+            .withStrength(4.2F, 6.5444393F);
     public static final OreType COV_CITRINE = ore(
             "crystals_overhauled_citrine", "crystals_overhauled_citrine", null, "crystals_overhauled",
             of("crystals_overhauled", "citrine_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(3.3F, 5.4F);
+            .withStrength(3.3F, 5.3961515F);
     public static final OreType COV_HELIODOR = ore(
             "crystals_overhauled_heliodor", "crystals_overhauled_heliodor", null, "crystals_overhauled",
             of("crystals_overhauled", "heliodor_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(4.5F, 6.9F);
+            .withStrength(4.5F, 6.915809F);
     public static final OreType COV_MALACHITE = ore(
             "crystals_overhauled_malachite", "crystals_overhauled_malachite", null, "crystals_overhauled",
             of("crystals_overhauled", "malachite_ore"), null, null,
             NONE, null, false, Set.of())
-            .withStrength(3.6F, 5.8F);
+            .withStrength(3.6F, 5.785155F);
     public static final OreType COV_ONYX = new OreType(
             "crystals_overhauled_onyx", "crystals_overhauled_onyx", "crystals_overhauled_onyx", null, "crystals_overhauled", null, null, null,
             NONE, null, false, Set.of(), null, of("crystals_overhauled", "onyx_ore"))
-            .withStrength(5.4F, 8.0F);
+            .withStrength(5.4F, 8.001806F);
     public static final OreType COV_PERIDOTITE = ore(
             "crystals_overhauled_peridotite", "crystals_overhauled_peridotite", null, "crystals_overhauled",
             null, of("crystals_overhauled", "peridotite_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(6.3F, 9.1F);
+            .withStrength(6.3F, 9.052019F);
     public static final OreType COV_RHODOCHROSITE = ore(
             "crystals_overhauled_rhodochrosite", "crystals_overhauled_rhodochrosite", null, "crystals_overhauled",
             null, of("crystals_overhauled", "rhodochrosite_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(6.9F, 9.7F);
+            .withStrength(6.9F, 9.735366F);
     public static final OreType COV_SAPPHIRE = ore(
             "crystals_overhauled_sapphire", "crystals_overhauled_sapphire", null, "crystals_overhauled",
             null, of("crystals_overhauled", "saphire_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(4.5F, 6.9F);
+            .withStrength(4.5F, 6.915809F);
 
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
