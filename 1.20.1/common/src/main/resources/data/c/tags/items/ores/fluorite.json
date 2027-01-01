@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_hbm_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_hbm_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_hbm_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_hbm_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_fluorite_ore",
+      "required": false
+    }
+  ]
+}

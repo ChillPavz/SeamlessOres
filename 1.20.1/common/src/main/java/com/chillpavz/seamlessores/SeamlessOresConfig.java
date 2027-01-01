@@ -373,6 +373,9 @@ public final class SeamlessOresConfig {
     /** Whether Overworld Netherite Ore Fabric variants generate. Pure restyle. */
     public static boolean overworldNetheriteFabric = true;
 
+    /** Whether HBM's Nuclear Tech: Continuum variants generate. Pure restyle. */
+    public static boolean hbm = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -468,6 +471,7 @@ public final class SeamlessOresConfig {
             case "armageddon_mod" -> armageddon;
             case "hazennstuff" -> hazenNStuff;
             case "overworldnetheriteoremodfabric" -> overworldNetheriteFabric;
+            case "hbm" -> hbm;
             default -> true;
         };
     }
@@ -717,6 +721,7 @@ public final class SeamlessOresConfig {
         public boolean armageddon = true;
         public boolean hazenNStuff = true;
         public boolean overworldNetheriteFabric = true;
+        public boolean hbm = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -834,6 +839,7 @@ public final class SeamlessOresConfig {
         armageddon = values.armageddon;
         hazenNStuff = values.hazenNStuff;
         overworldNetheriteFabric = values.overworldNetheriteFabric;
+        hbm = values.hbm;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

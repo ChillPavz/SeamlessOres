@@ -858,6 +858,181 @@
     "minecraft:deepslate_gold_ore"
    ]
   },
+  "hbm_aluminium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_aluminium",
+    "hbm:ore_aluminium_deepslate"
+   ]
+  },
+  "hbm_aluminium_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_aluminium",
+    "hbm:cluster_aluminium"
+   ]
+  },
+  "hbm_asbestos": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_asbestos",
+    "hbm:ore_asbestos_deepslate"
+   ]
+  },
+  "hbm_beryllium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_beryllium",
+    "hbm:ore_beryllium_deepslate"
+   ]
+  },
+  "hbm_cinnabar": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_cinnabar",
+    "hbm:ore_cinnabar_deepslate"
+   ]
+  },
+  "hbm_cobalt": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_cobalt",
+    "hbm:ore_cobalt_deepslate"
+   ]
+  },
+  "hbm_copper_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_copper",
+    "hbm:cluster_copper"
+   ]
+  },
+  "hbm_fluorite": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_fluorite",
+    "hbm:ore_fluorite_deepslate"
+   ]
+  },
+  "hbm_iron_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_iron",
+    "hbm:cluster_iron"
+   ]
+  },
+  "hbm_lead": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_lead",
+    "hbm:ore_lead_deepslate"
+   ]
+  },
+  "hbm_lignite": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_lignite",
+    "hbm:ore_lignite_deepslate"
+   ]
+  },
+  "hbm_nether_coal": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_coal"
+   ]
+  },
+  "hbm_nether_cobalt": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_cobalt"
+   ]
+  },
+  "hbm_nether_phosphorus": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_fire"
+   ]
+  },
+  "hbm_nether_plutonium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_plutonium"
+   ]
+  },
+  "hbm_nether_sulfur": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_sulfur"
+   ]
+  },
+  "hbm_nether_tungsten": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_tungsten"
+   ]
+  },
+  "hbm_nether_uranium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_uranium"
+   ]
+  },
+  "hbm_niter": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_niter",
+    "hbm:ore_niter_deepslate"
+   ]
+  },
+  "hbm_rare_earth": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_rare",
+    "hbm:ore_rare_deepslate"
+   ]
+  },
+  "hbm_sulfur": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_sulfur",
+    "hbm:ore_sulfur_deepslate"
+   ]
+  },
+  "hbm_thorium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_thorium",
+    "hbm:ore_thorium_deepslate"
+   ]
+  },
+  "hbm_titanium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_titanium",
+    "hbm:ore_titanium_deepslate"
+   ]
+  },
+  "hbm_titanium_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_titanium",
+    "hbm:cluster_titanium"
+   ]
+  },
+  "hbm_tungsten": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_tungsten",
+    "hbm:ore_tungsten_deepslate"
+   ]
+  },
+  "hbm_uranium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_uranium",
+    "hbm:ore_uranium_deepslate"
+   ]
+  },
   "heliodor": {
    "mod": "silentgems",
    "forms": [
@@ -2195,6 +2370,18 @@
     ],
     "rate": 4.11
    },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.0
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.4
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -3378,6 +3565,18 @@
      "1.20.1 forge"
     ],
     "rate": 1.37
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.33
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.8
    },
    "ice_stone": {
     "where": [
@@ -5924,6 +6123,96 @@
     ],
     "rate": 4.63
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 97.95
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 18.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 56.02
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 9.31
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 19.04
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.96
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 126.03
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 111.69
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 84.02
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 70.13
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 93.36
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 81.74
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 112.03
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 186.72
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 81.81
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric"
@@ -6333,6 +6622,120 @@
      "1.20.1 fabric"
     ],
     "rate": 10.81
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 97.73
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 41.88
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 18.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 9.31
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 18.4
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.86
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 125.65
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 112.13
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 83.77
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 69.81
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 93.08
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 81.44
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 111.69
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 27.92
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 186.15
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 81.44
    },
    "ice_stone": {
     "where": [
@@ -6816,6 +7219,120 @@
     ],
     "rate": 10.81
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 97.73
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 41.88
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 18.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 9.31
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 18.4
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 125.65
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 112.1
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 83.77
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 69.81
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 93.08
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 81.44
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 111.69
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 27.92
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 186.15
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 81.44
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric"
@@ -7279,6 +7796,96 @@
      "1.20.1 fabric"
     ],
     "rate": 1.33
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 35.98
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 6.85
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 20.56
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.43
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 6.85
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 19.91
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 46.25
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.02
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 30.84
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 25.7
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 34.26
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 29.98
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 41.12
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 68.53
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 29.98
    },
    "ice_stone": {
     "where": [
@@ -7917,6 +8524,120 @@
      "1.20.1 forge"
     ],
     "rate": 1.51
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 37.33
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.22
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.73
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 28.44
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.84
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.88
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.84
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.34
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.38
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 63.99
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.26
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 42.66
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 53.33
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.4
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 49.77
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 56.88
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.28
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 94.8
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 62.21
    },
    "ice_stone": {
     "where": [
@@ -9031,6 +9752,139 @@
      "1.20.1 forge"
     ],
     "rate": 1.25
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.76
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.38
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.28
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 24.48
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.67
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.28
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.84
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.6
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.82
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 55.09
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 82.66
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 36.73
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.62
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 40.81
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.68
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.97
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.92
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 81.62
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 32.23
    },
    "heliodor": {
     "where": [
@@ -10393,6 +11247,139 @@
     ],
     "rate": 1.6
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 62.34
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.94
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.59
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.69
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.31
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.92
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 37.84
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.89
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 70.44
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 105.69
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 46.96
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 35.32
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 52.18
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 43.06
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 62.61
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.96
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 104.35
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 41.2
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -11753,6 +12740,139 @@
      "1.20.1 forge"
     ],
     "rate": 1.67
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 64.78
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.76
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.0
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 32.53
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.87
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.67
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 39.32
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.98
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 73.19
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 109.82
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.79
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 36.7
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 54.22
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 44.74
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 65.06
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 14.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 108.43
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.81
    },
    "heliodor": {
     "where": [
@@ -13115,6 +14235,139 @@
     ],
     "rate": 1.09
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.26
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 14.19
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.18
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.22
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.18
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.31
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.92
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 25.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.91
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 47.75
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 71.64
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.83
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.94
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 35.37
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.19
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.44
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.46
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 70.73
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.93
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -14099,6 +15352,55 @@
     ],
     "rate": 6.24
    },
+   "hbm_nether_coal": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1211.85
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.99
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 515.28
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 114.51
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1116.43
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 357.83
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 171.76
+   },
    "iter_rpg_magmanum": {
     "where": [
      "1.20.1 forge"
@@ -14941,6 +16243,188 @@
      "1.20.1 forge"
     ],
     "rate": 1.44
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 55.99
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.8
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.51
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.11
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.21
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.36
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 25.07
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.99
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 25.05
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 63.26
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 94.91
+   },
+   "hbm_nether_coal": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 796.39
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.65
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 338.62
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 75.25
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 733.68
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 235.15
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 112.87
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.17
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.72
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 46.86
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 38.67
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 56.23
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 12.54
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 93.71
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 37.0
    },
    "heliodor": {
     "where": [
@@ -16468,6 +17952,139 @@
     ],
     "rate": 1.19
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 46.1
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 15.48
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.83
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.15
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.47
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.88
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.64
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.98
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.63
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 52.09
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 78.15
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 34.72
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.12
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 38.58
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.84
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 46.3
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.32
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 77.16
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 30.47
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -17707,6 +19324,96 @@
     ],
     "rate": 0.27
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.68
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.08
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.25
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1.08
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.25
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.3
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.49
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.87
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.06
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 5.41
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.73
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.49
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.82
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.73
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -18734,6 +20441,96 @@
      "1.20.1 forge"
     ],
     "rate": 16.5
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 346.5
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.0
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 198.0
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.0
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 66.0
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 198.0
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 445.5
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 396.0
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 297.0
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 247.5
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 330.0
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 288.75
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 396.0
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 660.0
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 288.75
    },
    "heliodor": {
     "where": [
@@ -19768,6 +21565,96 @@
      "1.20.1 forge"
     ],
     "rate": 1.08
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 22.72
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.33
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.98
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 2.16
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.33
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 12.98
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 29.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.97
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 19.48
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.23
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.64
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.93
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 25.97
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 43.28
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 18.93
    },
    "heliodor": {
     "where": [
@@ -20815,6 +22702,96 @@
     ],
     "rate": 10.18
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 218.54
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 40.72
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 125.78
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 21.07
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.25
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 124.58
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 283.01
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 244.33
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 188.67
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 159.49
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 209.64
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 184.49
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 251.57
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 419.28
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 186.07
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -21771,6 +23748,114 @@
     ],
     "rate": 19.56
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 47.0
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.65
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 11.69
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.46
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.09
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.4
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.99
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.86
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 52.78
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 74.08
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 35.19
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.84
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.1
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.25
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 46.92
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 17.64
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 78.2
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 24.31
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -22687,6 +24772,30 @@
     ],
     "rate": 2.32
    },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.68
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.71
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 3.63
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.07
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -23584,6 +25693,96 @@
      "1.20.1 forge"
     ],
     "rate": 16.55
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 23.94
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.24
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.97
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.37
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.55
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 16.84
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 26.2
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.82
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 83.83
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 6.55
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 7.28
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 0.82
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 8.73
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.12
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 14.55
    },
    "ice_stone": {
     "where": [
@@ -24823,6 +27022,84 @@
     ],
     "rate": 269.61
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 446.66
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 340.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 70.9
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 378.13
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 226.88
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 765.7
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 510.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 638.09
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 567.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 595.55
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 680.62
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1134.38
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 744.43
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -25774,6 +28051,139 @@
      "1.20.1 forge"
     ],
     "rate": 0.58
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.26
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.67
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.32
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.34
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.54
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.96
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.35
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.98
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.21
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 44.39
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.91
    },
    "heliodor": {
     "where": [
@@ -27142,6 +29552,139 @@
     ],
     "rate": 0.58
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.26
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.67
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.32
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.34
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.54
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.96
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.35
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.98
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.21
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 44.39
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.91
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -28508,6 +31051,139 @@
      "1.20.1 forge"
     ],
     "rate": 0.58
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.26
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.67
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.32
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.34
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.54
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.96
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.35
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.98
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.21
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 26.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 44.39
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.91
    },
    "heliodor": {
     "where": [
@@ -30003,6 +32679,139 @@
     ],
     "rate": 3.69
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 14.3
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.36
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.07
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.18
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.28
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.07
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.07
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.07
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.9
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 38.27
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.6
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.84
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.78
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.81
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 38.14
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.53
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 63.56
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.81
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -31291,6 +34100,139 @@
      "1.20.1 forge"
     ],
     "rate": 0.11
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.8
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.49
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.47
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.43
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.15
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.07
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.51
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.55
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.55
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.7
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.19
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.11
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.72
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.93
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.38
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.22
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.72
    },
    "heliodor": {
     "where": [
@@ -32640,6 +35582,139 @@
      "1.20.1 forge"
     ],
     "rate": 0.73
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.56
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.59
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.85
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 14.34
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.15
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.26
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 12.79
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 17.34
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 12.78
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 32.27
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.42
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.51
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.18
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.9
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.73
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.68
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.39
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 47.8
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 18.87
    },
    "heliodor": {
     "where": [
@@ -34001,6 +37076,139 @@
      "1.20.1 forge"
     ],
     "rate": 1.24
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.29
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.22
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.2
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 24.25
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.63
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.21
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.63
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.32
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.61
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 54.57
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 81.87
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 36.38
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.36
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 40.42
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.36
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.5
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.81
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 80.84
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.92
    },
    "heliodor": {
     "where": [
@@ -35479,6 +38687,188 @@
     ],
     "rate": 1.16
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 45.0
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 15.11
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.64
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.6
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.38
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 6.72
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.15
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.32
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.13
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 50.85
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 76.29
+   },
+   "hbm_nether_coal": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 356.37
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 151.53
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.67
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 328.31
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 105.23
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 50.51
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.9
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 25.49
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 37.66
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.08
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 45.2
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.08
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 75.33
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 29.74
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -36932,6 +40322,111 @@
      "1.20.1 fabric"
     ],
     "rate": 32.77
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 35.84
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.95
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.97
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.48
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.76
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.86
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 30.72
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 81.93
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 20.48
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 22.76
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.95
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.31
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.66
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 45.52
    },
    "ice_stone": {
     "where": [
@@ -39948,6 +43443,120 @@
     ],
     "rate": 4.5
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 40.68
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 17.43
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 7.75
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.25
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.87
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 7.75
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.25
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.25
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.14
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 52.3
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 46.12
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 34.87
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 29.06
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 38.74
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 33.9
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 46.49
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 11.62
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 77.48
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 33.9
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric"
@@ -40417,6 +44026,120 @@
      "1.20.1 fabric"
     ],
     "rate": 4.5
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 40.68
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 17.43
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 7.75
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.25
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 3.87
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 7.75
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.25
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.25
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 23.14
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 52.3
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 46.12
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 34.87
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 29.06
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 38.74
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 33.9
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 46.49
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 11.62
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 77.48
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric"
+    ],
+    "rate": 33.9
    },
    "ice_stone": {
     "where": [
@@ -41091,6 +44814,120 @@
      "1.20.1 forge"
     ],
     "rate": 9.44
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 343.15
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 150.84
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 67.04
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 194.41
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.52
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.28
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 201.11
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 196.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 201.11
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 437.42
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 402.23
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 291.62
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 238.82
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 324.02
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 281.56
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 388.82
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 100.56
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 648.04
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 278.63
    },
    "ice_stone": {
     "where": [
@@ -42012,6 +45849,120 @@
     ],
     "rate": 27.54
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1000.86
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 439.94
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 195.53
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 567.03
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 97.76
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 146.65
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 586.58
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 573.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 586.58
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1275.82
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1173.17
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 850.55
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 696.57
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 945.05
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 821.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1134.06
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 293.29
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 1890.1
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 812.66
+   },
    "ice_stone": {
     "where": [
      "1.20.1 forge"
@@ -42925,6 +46876,120 @@
      "1.20.1 forge"
     ],
     "rate": 9.44
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 343.15
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 150.84
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 67.04
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 194.41
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 33.52
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.28
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 201.11
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 196.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 201.11
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 437.42
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 402.23
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 291.62
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 238.82
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 324.02
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 281.56
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 388.82
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 100.56
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 648.04
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 278.63
    },
    "ice_stone": {
     "where": [
@@ -43918,6 +47983,125 @@
      "1.20.1 fabric"
     ],
     "rate": 0.11
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.85
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.16
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.19
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.49
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.29
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.46
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.17
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.11
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.72
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.74
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.56
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.82
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.69
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.99
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.13
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.64
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.66
    },
    "ice_stone": {
     "where": [
@@ -45744,6 +49928,139 @@
     ],
     "rate": 2.45
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 51.79
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 25.37
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.27
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 28.18
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 4.88
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.02
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.82
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 30.06
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 33.82
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 63.41
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 67.64
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.28
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.71
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 46.97
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 39.46
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 56.37
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 16.91
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 93.95
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 36.99
+   },
    "ice_stone": {
     "where": [
      "1.20.1 fabric",
@@ -46896,6 +51213,120 @@
     ],
     "rate": 1.55
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.28
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.25
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.03
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.01
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 102.34
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.2
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.7
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.52
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.9
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -47965,6 +52396,120 @@
      "1.20.1 forge"
     ],
     "rate": 1.55
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.28
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.25
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.03
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.01
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 102.34
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.2
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.7
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.52
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.9
    },
    "heliodor": {
     "where": [
@@ -49036,6 +53581,120 @@
     ],
     "rate": 1.55
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 20.28
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 10.25
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 30.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 4.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 9.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.03
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 36.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 27.01
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 68.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 102.34
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 45.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 34.2
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 50.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 41.7
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 60.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 13.52
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 101.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 forge"
+    ],
+    "rate": 39.9
+   },
    "heliodor": {
     "where": [
      "1.20.1 forge"
@@ -49809,6 +54468,55 @@
     ],
     "rate": 1.21
    },
+   "hbm_nether_coal": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 73.75
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.46
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 39.85
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.86
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 86.35
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 27.68
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.28
+   },
    "iter_rpg_magmanum": {
     "where": [
      "1.20.1 forge"
@@ -50457,6 +55165,139 @@
      "1.20.1 forge"
     ],
     "rate": 2.63
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 71.69
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.45
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.44
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 44.11
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.21
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 21.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 3.38
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 39.91
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.5
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 99.26
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 63.02
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 66.17
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 63.02
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 73.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 68.01
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 88.23
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.13
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 147.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 73.52
    },
    "heliodor": {
     "where": [
@@ -51781,6 +56622,139 @@
      "1.20.1 forge"
     ],
     "rate": 0.24
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.16
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.18
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.94
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.81
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 0.97
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.93
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.9
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.81
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 2.85
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 13.07
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.41
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.71
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 7.26
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 9.68
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.47
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 11.62
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 1.45
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 19.36
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 8.47
    },
    "heliodor": {
     "where": [
@@ -54094,6 +59068,139 @@
      "1.20.1 forge"
     ],
     "rate": 2.46
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 83.71
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 23.52
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 15.68
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 42.87
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 5.23
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 10.46
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.37
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 49.49
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 31.37
+   },
+   "hbm_lead": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 96.45
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 125.47
+   },
+   "hbm_niter": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 64.3
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 41.17
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 71.45
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 56.72
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 85.73
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 15.68
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 142.89
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.20.1 fabric",
+     "1.20.1 forge"
+    ],
+    "rate": 48.03
    },
    "heliodor": {
     "where": [

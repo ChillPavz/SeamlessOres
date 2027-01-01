@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:tuff_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_hbm_lignite_ore",
+      "required": false
+    }
+  ]
+}

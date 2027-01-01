@@ -670,6 +670,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // stone and deepslate, and the nether fire stone sets 10 directly. A variant that did not match
     // would go dark the moment it replaced Cobblemon's ore.
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("hbm_nether_coal", 10),
             Map.entry("dawn_stone", 7), Map.entry("fire_stone", 10), Map.entry("shiny_stone", 12),
             Map.entry("sun_stone", 2), Map.entry("thunder_stone", 6), Map.entry("blazing_quartz", 6),
             Map.entry("dimensional_shard", 7), Map.entry("nether_dimensional_shard", 7), Map.entry("armageddon_voiderite", 5));
@@ -1517,6 +1518,138 @@ public record OreType(String name, String key, String overlay, String deepslateO
             NONE, null, false, Set.of(), null, of("beo", "end_zinc_ore"))
             .withStrength(3.0F, 9.0F);
 
+    // --- HBM's Nuclear Tech: Continuum (mod id hbm, GPL-3.0): asked for in issue 10; the game's rock and the largest mods' stones only. Uranium leaks radon and asbestos its dust, clusters and two Nether ores pay their drops from code ---
+    public static final OreType HBM_URANIUM = ore(
+            "hbm_uranium", "hbm_uranium", null, "hbm",
+            of("hbm", "ore_uranium"), of("hbm", "ore_uranium_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 6.0F);
+    public static final OreType HBM_THORIUM = ore(
+            "hbm_thorium", "hbm_thorium", null, "hbm",
+            of("hbm", "ore_thorium"), of("hbm", "ore_thorium_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_TITANIUM = ore(
+            "hbm_titanium", "hbm_titanium", null, "hbm",
+            of("hbm", "ore_titanium"), of("hbm", "ore_titanium_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_SULFUR = ore(
+            "hbm_sulfur", "hbm_sulfur", null, "hbm",
+            of("hbm", "ore_sulfur"), of("hbm", "ore_sulfur_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_ALUMINIUM = ore(
+            "hbm_aluminium", "hbm_aluminium", null, "hbm",
+            of("hbm", "ore_aluminium"), of("hbm", "ore_aluminium_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_FLUORITE = ore(
+            "hbm_fluorite", "hbm_fluorite", null, "hbm",
+            of("hbm", "ore_fluorite"), of("hbm", "ore_fluorite_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_NITER = ore(
+            "hbm_niter", "hbm_niter", null, "hbm",
+            of("hbm", "ore_niter"), of("hbm", "ore_niter_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_TUNGSTEN = ore(
+            "hbm_tungsten", "hbm_tungsten", null, "hbm",
+            of("hbm", "ore_tungsten"), of("hbm", "ore_tungsten_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_LEAD = ore(
+            "hbm_lead", "hbm_lead", null, "hbm",
+            of("hbm", "ore_lead"), of("hbm", "ore_lead_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_BERYLLIUM = ore(
+            "hbm_beryllium", "hbm_beryllium", null, "hbm",
+            of("hbm", "ore_beryllium"), of("hbm", "ore_beryllium_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 7.5F, 15.0F);
+    public static final OreType HBM_RARE_EARTH = ore(
+            "hbm_rare_earth", "hbm_rare_earth", null, "hbm",
+            of("hbm", "ore_rare"), of("hbm", "ore_rare_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_LIGNITE = ore(
+            "hbm_lignite", "hbm_lignite", null, "hbm",
+            of("hbm", "ore_lignite"), of("hbm", "ore_lignite_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 7.5F, 15.0F);
+    public static final OreType HBM_ASBESTOS = ore(
+            "hbm_asbestos", "hbm_asbestos", null, "hbm",
+            of("hbm", "ore_asbestos"), of("hbm", "ore_asbestos_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 7.5F, 15.0F);
+    public static final OreType HBM_CINNABAR = ore(
+            "hbm_cinnabar", "hbm_cinnabar", null, "hbm",
+            of("hbm", "ore_cinnabar"), of("hbm", "ore_cinnabar_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_COBALT = ore(
+            "hbm_cobalt", "hbm_cobalt", null, "hbm",
+            of("hbm", "ore_cobalt"), of("hbm", "ore_cobalt_deepslate"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 6.0F, 7.5F, 10.0F);
+    public static final OreType HBM_IRON_CLUSTER = ore(
+            "hbm_iron_cluster", "hbm_iron_cluster", null, "hbm",
+            of("hbm", "cluster_iron"), of("hbm", "cluster_iron"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 5.0F, 9.0F);
+    public static final OreType HBM_TITANIUM_CLUSTER = ore(
+            "hbm_titanium_cluster", "hbm_titanium_cluster", null, "hbm",
+            of("hbm", "cluster_titanium"), of("hbm", "cluster_titanium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 5.0F, 9.0F);
+    public static final OreType HBM_ALUMINIUM_CLUSTER = ore(
+            "hbm_aluminium_cluster", "hbm_aluminium_cluster", null, "hbm",
+            of("hbm", "cluster_aluminium"), of("hbm", "cluster_aluminium"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 5.0F, 9.0F);
+    public static final OreType HBM_COPPER_CLUSTER = ore(
+            "hbm_copper_cluster", "hbm_copper_cluster", null, "hbm",
+            of("hbm", "cluster_copper"), of("hbm", "cluster_copper"), null,
+            NONE, null, false, Set.of())
+            .withStrength(5.0F, 9.0F, 5.0F, 9.0F);
+    public static final OreType HBM_N_URANIUM = ore(
+            "hbm_nether_uranium", "hbm_nether_uranium", null, "hbm",
+            null, null, of("hbm", "ore_nether_uranium"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+    public static final OreType HBM_N_TUNGSTEN = ore(
+            "hbm_nether_tungsten", "hbm_nether_tungsten", null, "hbm",
+            null, null, of("hbm", "ore_nether_tungsten"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+    public static final OreType HBM_N_SULFUR = ore(
+            "hbm_nether_sulfur", "hbm_nether_sulfur", null, "hbm",
+            null, null, of("hbm", "ore_nether_sulfur"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+    public static final OreType HBM_N_PHOSPHORUS = ore(
+            "hbm_nether_phosphorus", "hbm_nether_phosphorus", null, "hbm",
+            null, null, of("hbm", "ore_nether_fire"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+    public static final OreType HBM_N_COAL = ore(
+            "hbm_nether_coal", "hbm_nether_coal", null, "hbm",
+            null, null, of("hbm", "ore_nether_coal"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+    public static final OreType HBM_N_COBALT = ore(
+            "hbm_nether_cobalt", "hbm_nether_cobalt", null, "hbm",
+            null, null, of("hbm", "ore_nether_cobalt"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+    public static final OreType HBM_N_PLUTONIUM = ore(
+            "hbm_nether_plutonium", "hbm_nether_plutonium", null, "hbm",
+            null, null, of("hbm", "ore_nether_plutonium"),
+            NONE, null, false, Set.of("basalt", "blackstone"))
+            .withStrength(0.4F, 6.0F);
+
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
             List.of(COAL, IRON, COPPER, GOLD, LAPIS, DIAMOND, EMERALD, REDSTONE, NETHER_GOLD, QUARTZ,
@@ -1590,7 +1723,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
                     ARM_VOIDERITE,
                     JEG_BRIMSTONE, JEG_SCRAP,
                     VAL_AMBER, VAL_COBALT, VAL_RUBY, VAL_SAPPHIRE,
-                    BEO_COAL, BEO_COPPER, BEO_DIAMOND, BEO_EMERALD, BEO_IRON, BEO_LAPIS, BEO_REDSTONE, BEO_ALUMINUM, BEO_LEAD, BEO_NICKEL, BEO_OSMIUM, BEO_SILVER, BEO_TIN, BEO_URANIUM, BEO_ZINC);
+                    BEO_COAL, BEO_COPPER, BEO_DIAMOND, BEO_EMERALD, BEO_IRON, BEO_LAPIS, BEO_REDSTONE, BEO_ALUMINUM, BEO_LEAD, BEO_NICKEL, BEO_OSMIUM, BEO_SILVER, BEO_TIN, BEO_URANIUM, BEO_ZINC,
+                    HBM_URANIUM, HBM_THORIUM, HBM_TITANIUM, HBM_SULFUR, HBM_ALUMINIUM, HBM_FLUORITE, HBM_NITER, HBM_TUNGSTEN, HBM_LEAD, HBM_BERYLLIUM, HBM_RARE_EARTH, HBM_LIGNITE, HBM_ASBESTOS, HBM_CINNABAR, HBM_COBALT, HBM_IRON_CLUSTER, HBM_TITANIUM_CLUSTER, HBM_ALUMINIUM_CLUSTER, HBM_COPPER_CLUSTER, HBM_N_URANIUM, HBM_N_TUNGSTEN, HBM_N_SULFUR, HBM_N_PHOSPHORUS, HBM_N_COAL, HBM_N_COBALT, HBM_N_PLUTONIUM);
 
     /** The ores this build ships, in table order: see {@link VariantIds#ships}. */
     public static final List<OreType> ALL = TABLE.stream().filter(ore -> VariantIds.ships(ore.key())).toList();

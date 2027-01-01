@@ -987,6 +987,12 @@ public class SeamlessOresConfigData implements ConfigData {
     @ConfigEntry.Gui.Tooltip
     public boolean overworldNetheriteFabric = true;
 
+    // --- HBM's Nuclear Tech: Continuum ---------------------------------------------------------------
+
+    @ConfigEntry.Category("hbm")
+    @ConfigEntry.Gui.Tooltip
+    public boolean hbm = true;
+
 
     /** Registers the config and wires it to the common holder. Safe on client and dedicated server. */
     public static void register() {
@@ -1206,6 +1212,7 @@ public class SeamlessOresConfigData implements ConfigData {
         values.armageddon = armageddon;
         values.hazenNStuff = hazenNStuff;
         values.overworldNetheriteFabric = overworldNetheriteFabric;
+        values.hbm = hbm;
 
         SeamlessOresConfig.apply(values);
     }

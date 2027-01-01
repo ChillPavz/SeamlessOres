@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:diorite_hbm_asbestos_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_asbestos_ore",
+      "required": false
+    }
+  ]
+}

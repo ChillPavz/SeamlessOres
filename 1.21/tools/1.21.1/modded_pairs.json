@@ -949,6 +949,181 @@
     "minecraft:deepslate_gold_ore"
    ]
   },
+  "hbm_aluminium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_aluminium",
+    "hbm:ore_aluminium_deepslate"
+   ]
+  },
+  "hbm_aluminium_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_aluminium",
+    "hbm:cluster_aluminium"
+   ]
+  },
+  "hbm_asbestos": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_asbestos",
+    "hbm:ore_asbestos_deepslate"
+   ]
+  },
+  "hbm_beryllium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_beryllium",
+    "hbm:ore_beryllium_deepslate"
+   ]
+  },
+  "hbm_cinnabar": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_cinnabar",
+    "hbm:ore_cinnabar_deepslate"
+   ]
+  },
+  "hbm_cobalt": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_cobalt",
+    "hbm:ore_cobalt_deepslate"
+   ]
+  },
+  "hbm_copper_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_copper",
+    "hbm:cluster_copper"
+   ]
+  },
+  "hbm_fluorite": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_fluorite",
+    "hbm:ore_fluorite_deepslate"
+   ]
+  },
+  "hbm_iron_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_iron",
+    "hbm:cluster_iron"
+   ]
+  },
+  "hbm_lead": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_lead",
+    "hbm:ore_lead_deepslate"
+   ]
+  },
+  "hbm_lignite": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_lignite",
+    "hbm:ore_lignite_deepslate"
+   ]
+  },
+  "hbm_nether_coal": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_coal"
+   ]
+  },
+  "hbm_nether_cobalt": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_cobalt"
+   ]
+  },
+  "hbm_nether_phosphorus": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_fire"
+   ]
+  },
+  "hbm_nether_plutonium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_plutonium"
+   ]
+  },
+  "hbm_nether_sulfur": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_sulfur"
+   ]
+  },
+  "hbm_nether_tungsten": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_tungsten"
+   ]
+  },
+  "hbm_nether_uranium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_nether_uranium"
+   ]
+  },
+  "hbm_niter": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_niter",
+    "hbm:ore_niter_deepslate"
+   ]
+  },
+  "hbm_rare_earth": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_rare",
+    "hbm:ore_rare_deepslate"
+   ]
+  },
+  "hbm_sulfur": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_sulfur",
+    "hbm:ore_sulfur_deepslate"
+   ]
+  },
+  "hbm_thorium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_thorium",
+    "hbm:ore_thorium_deepslate"
+   ]
+  },
+  "hbm_titanium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_titanium",
+    "hbm:ore_titanium_deepslate"
+   ]
+  },
+  "hbm_titanium_cluster": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:cluster_titanium",
+    "hbm:cluster_titanium"
+   ]
+  },
+  "hbm_tungsten": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_tungsten",
+    "hbm:ore_tungsten_deepslate"
+   ]
+  },
+  "hbm_uranium": {
+   "mod": "hbm",
+   "forms": [
+    "hbm:ore_uranium",
+    "hbm:ore_uranium_deepslate"
+   ]
+  },
   "heliodor": {
    "mod": "silentgems",
    "forms": [
@@ -2066,6 +2241,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 27.67
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.0
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.4
    },
    "ice_stone": {
     "where": [
@@ -3250,6 +3437,18 @@
      "1.21.1 neoforge"
     ],
     "rate": 9.22
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.33
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.8
    },
    "ice_stone": {
     "where": [
@@ -6056,6 +6255,96 @@
     ],
     "rate": 10.81
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 97.95
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 18.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 56.02
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 9.31
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.04
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.96
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 126.03
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 111.69
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 84.02
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 70.13
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 93.36
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 81.74
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 112.03
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 186.72
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 81.81
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric"
@@ -6321,6 +6610,120 @@
      "1.21.1 fabric"
     ],
     "rate": 10.81
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 97.73
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 41.88
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 18.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 9.31
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 18.4
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.86
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 125.65
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 112.13
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 83.77
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 69.81
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 93.08
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 81.44
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 111.69
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.92
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 186.15
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 81.44
    },
    "ice_stone": {
     "where": [
@@ -6659,6 +7062,120 @@
      "1.21.1 fabric"
     ],
     "rate": 10.81
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 97.73
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 41.88
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 18.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 9.31
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 18.4
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 55.85
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 125.65
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 112.1
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 83.77
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 69.81
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 93.08
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 81.44
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 111.69
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 27.92
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 186.15
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 81.44
    },
    "ice_stone": {
     "where": [
@@ -7003,6 +7520,96 @@
      "1.21.1 fabric"
     ],
     "rate": 0.21
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 35.98
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.85
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 20.56
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 3.43
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.85
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 19.91
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 46.25
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 23.02
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 30.84
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 25.7
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 34.26
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 29.98
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 41.12
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 68.53
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 29.98
    },
    "ice_stone": {
     "where": [
@@ -7539,6 +8146,120 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.75
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.33
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.22
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.73
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.44
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.84
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.88
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.84
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.34
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.38
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.99
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.26
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.66
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 53.33
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.4
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.77
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.88
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.28
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 94.8
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.21
    },
    "ice_stone": {
     "where": [
@@ -8471,6 +9192,120 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.63
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.76
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.38
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.28
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.48
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.67
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.28
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.84
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.6
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.82
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.09
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 82.66
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.73
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.62
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.81
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.68
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.97
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.92
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.62
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.23
    },
    "heliodor": {
     "where": [
@@ -9440,6 +10275,120 @@
     ],
     "rate": 0.8
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.34
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.94
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.59
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.69
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.31
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.92
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.84
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.89
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.44
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.69
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.96
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.32
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.18
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.06
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 62.61
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.96
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 104.35
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.2
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -10407,6 +11356,120 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.83
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 64.78
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.76
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.0
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.53
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.87
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.67
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.32
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.98
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.19
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 109.82
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.79
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.7
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.22
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.74
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.06
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 108.43
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.81
    },
    "heliodor": {
     "where": [
@@ -11376,6 +12439,120 @@
     ],
     "rate": 0.54
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.26
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.19
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.18
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.22
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.18
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.31
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.92
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.91
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.75
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.64
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.83
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.94
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.37
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.19
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.44
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.46
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.73
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.93
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -12080,6 +13257,48 @@
     ],
     "rate": 6.24
    },
+   "hbm_nether_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1211.85
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.99
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 515.28
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 114.51
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1116.43
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 357.83
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 171.76
+   },
    "moonlight": {
     "where": [
      "1.21.1 neoforge"
@@ -12723,6 +13942,162 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.72
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.99
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.8
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.51
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.11
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.21
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.36
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.07
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.99
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.05
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.26
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 94.91
+   },
+   "hbm_nether_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 796.39
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.65
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 338.62
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.25
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 733.68
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 235.15
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 112.87
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.17
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.72
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.86
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.67
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.23
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.54
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.71
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.0
    },
    "heliodor": {
     "where": [
@@ -13776,6 +15151,120 @@
     ],
     "rate": 0.59
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.1
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.48
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.83
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.15
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.47
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.88
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.64
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.98
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.63
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 52.09
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.15
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.72
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.12
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 38.58
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.84
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.3
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.32
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 77.16
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.47
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -14708,6 +16197,96 @@
     ],
     "rate": 0.14
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.68
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.25
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.08
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.25
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.3
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.49
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.87
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.06
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.41
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.73
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.49
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.82
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.73
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -15628,6 +17207,96 @@
     ],
     "rate": 8.25
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 346.5
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.0
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 198.0
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.0
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.0
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 198.0
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 445.5
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 396.0
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 297.0
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 247.5
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 330.0
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 288.75
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 396.0
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 660.0
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 288.75
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -16547,6 +18216,96 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.54
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.72
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.33
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.98
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.16
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.33
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.98
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.97
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.48
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.23
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.64
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.93
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.97
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.28
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.93
    },
    "heliodor": {
     "where": [
@@ -17480,6 +19239,96 @@
     ],
     "rate": 1.02
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.71
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.14
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.16
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.21
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.05
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.92
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.6
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.87
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.73
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.9
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.93
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.9
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.31
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.86
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.21
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -18327,6 +20176,114 @@
      "1.21.1 neoforge"
     ],
     "rate": 3.05
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.25
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.84
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.62
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.59
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.32
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.47
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.99
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.75
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.59
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.56
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.39
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.63
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.32
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.69
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.19
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.12
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.65
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.23
    },
    "ice_stone": {
     "where": [
@@ -19202,6 +21159,30 @@
     ],
     "rate": 3.8
    },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.68
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.71
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.63
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.07
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -19950,6 +21931,96 @@
     ],
     "rate": 0.11
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.8
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.23
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.02
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.53
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.95
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.14
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.3
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.64
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.53
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.7
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.05
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.14
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.41
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -20545,6 +22616,84 @@
      "1.21.1 neoforge"
     ],
     "rate": 269.61
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 446.66
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 340.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 70.9
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 378.13
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 226.88
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 765.7
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 510.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 638.09
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 567.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 595.55
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 680.62
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1134.38
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 744.43
    },
    "heliodor": {
     "where": [
@@ -21436,6 +23585,139 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.29
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.26
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.67
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.32
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.34
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.96
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.35
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.98
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.21
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.39
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.91
    },
    "heliodor": {
     "where": [
@@ -22604,6 +24886,139 @@
     ],
     "rate": 0.29
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.26
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.67
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.32
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.34
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.96
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.35
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.98
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.21
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.39
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.91
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -23770,6 +26185,139 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.29
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.61
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.26
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.67
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.32
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.34
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.01
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.54
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.96
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.35
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.98
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.21
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.19
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 26.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.5
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.39
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.91
    },
    "heliodor": {
     "where": [
@@ -25043,6 +27591,125 @@
     ],
     "rate": 0.93
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.94
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.54
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.24
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.47
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.7
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.06
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.48
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.7
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.42
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.78
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.61
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.94
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.36
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.57
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric",
@@ -25985,6 +28652,139 @@
      "1.21.1 fabric"
     ],
     "rate": 0.48
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.8
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.47
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.43
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.15
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.07
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.51
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.55
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.55
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.7
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.19
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.11
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.72
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.93
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.38
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.22
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.72
    },
    "heliodor": {
     "where": [
@@ -27080,6 +29880,120 @@
     ],
     "rate": 0.37
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.56
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.59
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.85
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.34
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.15
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.26
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.79
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.34
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.78
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.27
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.42
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.51
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.18
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.9
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.73
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.68
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.39
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 47.8
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 18.87
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -28047,6 +30961,120 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.62
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.29
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.22
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.2
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.25
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.63
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.21
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.63
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.32
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.61
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 54.57
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.87
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.38
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.36
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.42
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.36
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.5
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.81
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 80.84
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.92
    },
    "heliodor": {
     "where": [
@@ -29160,6 +32188,162 @@
     ],
     "rate": 0.58
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.0
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.11
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.64
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.6
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.72
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.15
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.32
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.13
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.85
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 76.29
+   },
+   "hbm_nether_coal": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 356.37
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.29
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 151.53
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.67
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 328.31
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 105.23
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.51
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.9
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.49
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 37.66
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.08
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.2
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.08
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 75.33
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 29.74
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -30185,6 +33369,111 @@
      "1.21.1 neoforge"
     ],
     "rate": 2.12
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 35.84
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.95
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.97
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.66
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.48
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.76
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.86
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.72
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 81.93
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.48
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.76
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.95
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.31
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.66
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.52
    },
    "ice_stone": {
     "where": [
@@ -32199,6 +35488,120 @@
     ],
     "rate": 11.83
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1178.1
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 594.0
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 264.0
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 633.6
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 107.25
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.0
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 792.0
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 686.4
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 792.0
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1425.6
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1584.0
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 950.4
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 693.0
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1056.0
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 877.8
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1267.2
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 396.0
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 2112.0
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 808.5
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -33073,6 +36476,139 @@
      "1.21.1 fabric"
     ],
     "rate": 8.64
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.1
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.47
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.88
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.63
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.44
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.88
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.63
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.63
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.97
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.42
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 86.88
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.95
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.79
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.39
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.09
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.26
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.32
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.77
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.09
    },
    "ice_stone": {
     "where": [
@@ -34153,6 +37689,139 @@
     ],
     "rate": 8.64
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 78.1
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.47
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.88
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.63
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.44
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.88
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.63
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.63
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 43.97
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.42
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 86.88
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.95
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.79
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 74.39
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.09
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 89.26
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.32
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 148.77
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 65.09
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric",
@@ -35169,6 +38838,120 @@
     ],
     "rate": 9.44
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 343.15
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 150.84
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.04
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 194.41
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.52
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.28
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 201.11
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 196.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 201.11
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 437.42
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 402.23
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 291.62
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 238.82
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 324.02
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 281.56
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 388.82
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 100.56
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 648.04
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 278.63
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -36005,6 +39788,120 @@
     ],
     "rate": 27.54
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1000.86
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 439.94
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 195.53
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 567.03
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 97.76
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 146.65
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 586.58
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 573.55
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 586.58
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1275.82
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1173.17
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 850.55
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 696.57
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 945.05
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 821.22
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1134.06
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 293.29
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1890.1
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 812.66
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -36840,6 +40737,120 @@
      "1.21.1 neoforge"
     ],
     "rate": 15.74
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 571.92
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 251.39
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 111.73
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 324.02
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 55.87
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.8
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 335.19
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 327.74
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 335.19
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 729.04
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 670.38
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 486.03
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 398.04
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 540.03
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 469.27
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 648.04
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 167.6
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 1080.06
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 464.38
    },
    "ice_stone": {
     "where": [
@@ -37722,6 +41733,125 @@
      "1.21.1 fabric"
     ],
     "rate": 0.11
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.85
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.16
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.19
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.29
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.46
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.17
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.11
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.72
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.74
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.56
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.82
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.69
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.99
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.13
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.64
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.66
    },
    "ice_stone": {
     "where": [
@@ -39302,6 +43432,120 @@
     ],
     "rate": 0.72
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 51.79
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 25.37
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.27
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 28.18
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.88
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.02
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.82
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.06
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 33.82
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.41
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.64
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.28
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.71
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 46.97
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.46
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.37
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.91
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 93.95
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.99
+   },
    "ice_stone": {
     "where": [
      "1.21.1 neoforge"
@@ -40197,6 +44441,111 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.29
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.52
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.33
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.21
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.22
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.51
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.14
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 16.23
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.96
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.82
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.16
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 12.02
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.59
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 14.43
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 24.04
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.69
    },
    "heliodor": {
     "where": [
@@ -41254,6 +45603,139 @@
     ],
     "rate": 9.76
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.36
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.47
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.44
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.33
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 6.72
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.44
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 40.33
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 32.27
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.3
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 90.75
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.76
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.5
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.42
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 67.22
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.82
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 80.67
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 17.42
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 134.44
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 58.82
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric",
@@ -42264,6 +46746,111 @@
     ],
     "rate": 2.9
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 208.74
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.71
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 132.22
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 22.36
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.92
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 106.03
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 297.49
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 64.38
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 198.32
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 164.07
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 220.36
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 192.26
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 264.43
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 440.72
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 191.42
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -43232,6 +47819,139 @@
      "1.21.1 fabric"
     ],
     "rate": 0.57
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.11
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.76
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.78
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.35
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.39
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.78
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.35
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.35
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.35
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.28
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.85
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.52
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.93
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.91
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.42
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.69
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.17
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.82
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.42
    },
    "ice_stone": {
     "where": [
@@ -44473,6 +49193,111 @@
     ],
     "rate": 0.15
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.62
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.5
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.25
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.49
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.61
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.25
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.88
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.5
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.19
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.0
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.0
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.19
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -45530,6 +50355,120 @@
     ],
     "rate": 0.78
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.25
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.03
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.01
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 102.34
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.2
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.7
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.52
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 101.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.9
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -46497,6 +51436,120 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.78
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.25
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.03
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.01
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 102.34
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.2
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.7
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.52
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 101.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.9
    },
    "heliodor": {
     "where": [
@@ -47466,6 +52519,120 @@
     ],
     "rate": 0.78
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.37
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 20.28
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.25
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 30.31
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 4.54
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.03
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 36.65
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.01
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.21
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 102.34
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 45.47
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 34.2
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 50.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.7
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 60.63
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.52
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 101.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.9
+   },
    "heliodor": {
     "where": [
      "1.21.1 neoforge"
@@ -48210,6 +53377,55 @@
     ],
     "rate": 1.21
    },
+   "hbm_nether_coal": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.75
+   },
+   "hbm_nether_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.46
+   },
+   "hbm_nether_phosphorus": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.85
+   },
+   "hbm_nether_plutonium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.86
+   },
+   "hbm_nether_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 86.35
+   },
+   "hbm_nether_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 27.68
+   },
+   "hbm_nether_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.28
+   },
    "midas_gold": {
     "where": [
      "1.21.1 fabric"
@@ -48778,6 +53994,139 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.31
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.69
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.45
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.44
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 44.11
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.21
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 21.01
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 3.38
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 39.91
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.5
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 99.26
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.02
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 66.17
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 63.02
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.52
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 68.01
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 88.23
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.13
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 147.05
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 73.52
    },
    "heliodor": {
     "where": [
@@ -49897,6 +55246,139 @@
      "1.21.1 neoforge"
     ],
     "rate": 0.12
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.16
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.18
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.94
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.81
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 0.97
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.93
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.9
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.81
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 2.85
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 13.07
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.41
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.71
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 7.26
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 9.68
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.47
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 11.62
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 1.45
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 19.36
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 8.47
    },
    "heliodor": {
     "where": [
@@ -52070,6 +57552,120 @@
     ],
     "rate": 0.92
    },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 8.01
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.83
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.63
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 4.47
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 0.75
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.07
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.44
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 4.61
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 2.44
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 10.07
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 9.76
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.71
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 5.34
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 7.46
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.41
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 8.95
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 1.22
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 14.91
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric"
+    ],
+    "rate": 6.23
+   },
    "ice_stone": {
     "where": [
      "1.21.1 fabric"
@@ -52768,6 +58364,139 @@
      "1.21.1 neoforge"
     ],
     "rate": 1.23
+   },
+   "hbm_aluminium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 83.71
+   },
+   "hbm_aluminium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 23.52
+   },
+   "hbm_asbestos": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.68
+   },
+   "hbm_beryllium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 42.87
+   },
+   "hbm_cinnabar": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 5.23
+   },
+   "hbm_cobalt": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 10.46
+   },
+   "hbm_copper_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.37
+   },
+   "hbm_fluorite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 49.49
+   },
+   "hbm_iron_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 31.37
+   },
+   "hbm_lead": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 96.45
+   },
+   "hbm_lignite": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 125.47
+   },
+   "hbm_niter": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 64.3
+   },
+   "hbm_rare_earth": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 41.17
+   },
+   "hbm_sulfur": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 71.45
+   },
+   "hbm_thorium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 56.72
+   },
+   "hbm_titanium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 85.73
+   },
+   "hbm_titanium_cluster": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 15.68
+   },
+   "hbm_tungsten": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 142.89
+   },
+   "hbm_uranium": {
+    "where": [
+     "1.21.1 fabric",
+     "1.21.1 neoforge"
+    ],
+    "rate": 48.03
    },
    "heliodor": {
     "where": [

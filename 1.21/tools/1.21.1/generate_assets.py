@@ -180,7 +180,8 @@ MOD_JARS = {"born_in_chaos_v1": pick("born_in_chaos_v1", "1.21.1", "neoforge"),
             "armageddon_mod": pick("armageddon_mod", "1.21.1", "neoforge"),
             "jeg": pick("just-enough-guns", "1.21.1", "neoforge"),
             "valoria": pick("valoria", "1.21.1", "neoforge"),
-            "beo": pick("beo", "1.21", "neoforge")}
+            "beo": pick("beo", "1.21", "neoforge"),
+            "hbm": pick("hbm", "1.21.1", "neoforge")}
 
 # How each host stone is drawn, which only this script needs: the host table itself (which stones,
 # which tier, which ores) is READ from HostStone.java (shared/tools/placed.py), so the blocks that
@@ -538,6 +539,9 @@ MODS = {
                        "link": "https://modrinth.com/mod/valoria", "author": "IriDark"},
     "beo": {"display": "Basic End Ores", "category": "basic_end_ores",
                        "licence": "MIT", "author": "cScotPlay"},
+    "hbm": {"display": "HBM's Nuclear Tech: Continuum", "category": "hbm",
+                       "licence": "GPL-3.0", "author": "HbMinecraft, TheOriginalGolem and contributors",
+                       "link": "https://www.curseforge.com/minecraft/mc-mods/ntm-continuum"},
 }
 
 ORE_DEFS = [
@@ -1587,6 +1591,85 @@ ORE_DEFS = [
     {"name": "beo_zinc", "overlay": "beo_zinc", "source": "end_zinc_ore", "base": "end_stone",
      "mod": "beo",
      "tiers": {"end": "end_zinc_ore"}},
+    # --- HBM's Nuclear Tech: Continuum (mod id hbm, GPL-3.0): asked for in issue 10; the game's rock and the largest mods' stones only. Uranium leaks radon and asbestos its dust, clusters and two Nether ores pay their drops from code ---
+    {"name": "hbm_uranium", "overlay": "hbm_uranium", "source": "ore_uranium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_uranium", "deepslate": "ore_uranium_deepslate"}},
+    {"name": "hbm_thorium", "overlay": "hbm_thorium", "source": "ore_thorium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_thorium", "deepslate": "ore_thorium_deepslate"}},
+    {"name": "hbm_titanium", "overlay": "hbm_titanium", "source": "ore_titanium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_titanium", "deepslate": "ore_titanium_deepslate"}},
+    {"name": "hbm_sulfur", "overlay": "hbm_sulfur", "source": "ore_sulfur", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_sulfur", "deepslate": "ore_sulfur_deepslate"}},
+    {"name": "hbm_aluminium", "overlay": "hbm_aluminium", "source": "ore_aluminium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_aluminium", "deepslate": "ore_aluminium_deepslate"}},
+    {"name": "hbm_fluorite", "overlay": "hbm_fluorite", "source": "ore_fluorite", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_fluorite", "deepslate": "ore_fluorite_deepslate"}},
+    {"name": "hbm_niter", "overlay": "hbm_niter", "source": "ore_niter", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_niter", "deepslate": "ore_niter_deepslate"}},
+    {"name": "hbm_tungsten", "overlay": "hbm_tungsten", "source": "ore_tungsten", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_tungsten", "deepslate": "ore_tungsten_deepslate"}},
+    {"name": "hbm_lead", "overlay": "hbm_lead", "source": "ore_lead", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_lead", "deepslate": "ore_lead_deepslate"}},
+    {"name": "hbm_beryllium", "overlay": "hbm_beryllium", "source": "ore_beryllium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_beryllium", "deepslate": "ore_beryllium_deepslate"}},
+    {"name": "hbm_rare_earth", "overlay": "hbm_rare_earth", "source": "ore_rare", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_rare", "deepslate": "ore_rare_deepslate"}},
+    {"name": "hbm_lignite", "overlay": "hbm_lignite", "source": "ore_lignite", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_lignite", "deepslate": "ore_lignite_deepslate"}},
+    {"name": "hbm_asbestos", "overlay": "hbm_asbestos", "source": "ore_asbestos", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_asbestos", "deepslate": "ore_asbestos_deepslate"}},
+    {"name": "hbm_cinnabar", "overlay": "hbm_cinnabar", "source": "ore_cinnabar", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_cinnabar", "deepslate": "ore_cinnabar_deepslate"}},
+    {"name": "hbm_cobalt", "overlay": "hbm_cobalt", "source": "ore_cobalt", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "ore_cobalt", "deepslate": "ore_cobalt_deepslate"}},
+    {"name": "hbm_iron_cluster", "overlay": "hbm_iron_cluster", "own_loot": "none", "source": "cluster_iron", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "cluster_iron", "deepslate": "cluster_iron"}},
+    {"name": "hbm_titanium_cluster", "overlay": "hbm_titanium_cluster", "own_loot": "none", "source": "cluster_titanium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "cluster_titanium", "deepslate": "cluster_titanium"}},
+    {"name": "hbm_aluminium_cluster", "overlay": "hbm_aluminium_cluster", "own_loot": "none", "source": "cluster_aluminium", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "cluster_aluminium", "deepslate": "cluster_aluminium"}},
+    {"name": "hbm_copper_cluster", "overlay": "hbm_copper_cluster", "own_loot": "none", "source": "cluster_copper", "base": "stone",
+     "mod": "hbm",
+     "tiers": {"stone": "cluster_copper", "deepslate": "cluster_copper"}},
+    {"name": "hbm_nether_uranium", "overlay": "hbm_nether_uranium", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_uranium", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_uranium"}},
+    {"name": "hbm_nether_tungsten", "overlay": "hbm_nether_tungsten", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_tungsten", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_tungsten"}},
+    {"name": "hbm_nether_sulfur", "overlay": "hbm_nether_sulfur", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_sulfur", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_sulfur"}},
+    {"name": "hbm_nether_phosphorus", "overlay": "hbm_nether_phosphorus", "own_loot": "none", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_fire", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_fire"}},
+    {"name": "hbm_nether_coal", "overlay": "hbm_nether_coal", "own_loot": "none", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_coal", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_coal"}},
+    {"name": "hbm_nether_cobalt", "overlay": "hbm_nether_cobalt", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_cobalt", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_cobalt"}},
+    {"name": "hbm_nether_plutonium", "overlay": "hbm_nether_plutonium", "skip_hosts": ["basalt", "blackstone"], "source": "ore_nether_plutonium", "base": "netherrack",
+     "mod": "hbm",
+     "tiers": {"nether": "ore_nether_plutonium"}},
 ]
 # Only the ores whose art is finished (shared/tools/approved.py).
 ORE_DEFS = approved.shipping(ORE_DEFS)
@@ -1755,6 +1838,7 @@ CONDITIONAL_LOOT_MODULES_BY_MOD = {
     "jeg": ('neoforge',),
     "valoria": ('neoforge',),
     "beo": ('fabric', 'neoforge'),
+    "hbm": ('fabric', 'neoforge'),
 }
 DEFAULT_CONDITIONAL_LOOT_MODULES = ("fabric", "neoforge")
 
@@ -1863,6 +1947,7 @@ def generate_json():
 
         # Category tabs. Split by dimension first, then by mod, so a Create or Mythic Upgrades
         # player finds everything about that mod in one place.
+        f"text.autoconfig.{MOD_ID}.category.hbm": "HBM's Nuclear Tech: Continuum",
         f"text.autoconfig.{MOD_ID}.category.basic_end_ores": "Basic End Ores",
         f"text.autoconfig.{MOD_ID}.category.valoria": "Valoria",
         f"text.autoconfig.{MOD_ID}.category.justenoughguns": "Just Enough Guns",
@@ -1927,6 +2012,10 @@ def generate_json():
         f"text.autoconfig.{MOD_ID}.category.malum": "Malum",
         f"text.autoconfig.{MOD_ID}.category.mekanism": "Mekanism",
         f"text.autoconfig.{MOD_ID}.category.cobblemon": "Cobblemon",
+
+        f"text.autoconfig.{MOD_ID}.option.hbm": "HBM's Nuclear Tech: Continuum: variants",
+        f"text.autoconfig.{MOD_ID}.option.hbm.@Tooltip":
+            "Generate host-matched nuclear, metal and mineral ore. Does nothing unless the mod is installed.",
 
         f"text.autoconfig.{MOD_ID}.option.basicEndOres": "Basic End Ores: variants",
         f"text.autoconfig.{MOD_ID}.option.basicEndOres.@Tooltip":

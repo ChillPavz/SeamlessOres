@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_tungsten_ore",
+      "required": false
+    }
+  ]
+}

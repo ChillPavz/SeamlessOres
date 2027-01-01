@@ -327,6 +327,9 @@ public final class SeamlessOresConfig {
     /** Whether Basic End Ores variants generate. Pure restyle. */
     public static boolean basicEndOres = true;
 
+    /** Whether HBM's Nuclear Tech: Continuum variants generate. Pure restyle. */
+    public static boolean hbm = true;
+
     /**
      * Whether a third-party ore's variants may be injected into worldgen.
      *
@@ -407,6 +410,7 @@ public final class SeamlessOresConfig {
             case "jeg" -> justEnoughGuns;
             case "valoria" -> valoria;
             case "beo" -> basicEndOres;
+            case "hbm" -> hbm;
             default -> true;
         };
     }
@@ -641,6 +645,7 @@ public final class SeamlessOresConfig {
         public boolean justEnoughGuns = true;
         public boolean valoria = true;
         public boolean basicEndOres = true;
+        public boolean hbm = true;
     }
 
     /** Called by each loader's config layer whenever the config loads or is saved. */
@@ -743,6 +748,7 @@ public final class SeamlessOresConfig {
         justEnoughGuns = values.justEnoughGuns;
         valoria = values.valoria;
         basicEndOres = values.basicEndOres;
+        hbm = values.hbm;
 
         Constants.LOG.debug("Config applied: disabled hosts={}, oreVeins={}, createZinc={}, "
                         + "zincVeinSize={}, bastionSafeNether={}, mythicUpgrades={}, mythicMetals={}, "

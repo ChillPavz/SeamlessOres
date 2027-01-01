@@ -1,0 +1,268 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_thorium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_beryllium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_rare_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_asbestos_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_asbestos_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_hbm_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_hbm_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_hbm_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_tungsten_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_jasper_hbm_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_hbm_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_hbm_aluminium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_hbm_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_hbm_lignite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_hbm_cinnabar_ore",
+      "required": false
+    }
+  ]
+}

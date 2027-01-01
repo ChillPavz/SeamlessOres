@@ -104,6 +104,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("mekanism", "mekanism");
         MOD_CATEGORIES.put("rftoolsbase", "rftools_base");
         MOD_CATEGORIES.put("werewolves", "werewolves");
+        MOD_CATEGORIES.put("hbm", "hbm");
     }
 
     /** The config screen to open, given whatever screen the player came from. */

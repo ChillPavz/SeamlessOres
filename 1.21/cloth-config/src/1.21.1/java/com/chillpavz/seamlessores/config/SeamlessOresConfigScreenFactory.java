@@ -128,6 +128,7 @@ public final class SeamlessOresConfigScreenFactory {
         MOD_CATEGORIES.put("jeg", "justenoughguns");
         MOD_CATEGORIES.put("valoria", "valoria");
         MOD_CATEGORIES.put("beo", "basic_end_ores");
+        MOD_CATEGORIES.put("hbm", "hbm");
     }
 
     /** The config screen to open, given whatever screen the player came from. */
