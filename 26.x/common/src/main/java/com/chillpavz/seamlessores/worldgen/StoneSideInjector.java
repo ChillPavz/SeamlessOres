@@ -12,6 +12,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.Block;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.IdentityHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
@@ -58,6 +59,13 @@ public final class StoneSideInjector {
                 hostOf.put(stone, host);
             }
         }
+        // An ore's own feature is none of this injector's. Where the geology rule refuses an ore in a stone, the ore
+        // side gives that feature the rule "this stone stays this stone", which looks like a stone being placed. Taken
+        // for the stone's feature (up to 6.3.0), every ore such a vein met in ordinary rock came out in that stone.
+        final Set<Block> ores = Collections.newSetFromMap(new IdentityHashMap<>());
+        for (OreType ore : OreType.ALL) {
+            ore.forms().forEach(id -> BuiltInRegistries.BLOCK.getOptional(id).ifPresent(ores::add));
+        }
         if (hostOf.isEmpty()) {
             Constants.LOG.info("{}: no stone that swallows ore is installed and switched on, nothing to do", NAME);
             return;
@@ -73,7 +81,8 @@ public final class StoneSideInjector {
                     hosts.add(host);
                 }
             }
-            if (hosts.isEmpty() || !site.rebuildable(NAME)) {
+            if (hosts.isEmpty() || site.targets().stream().anyMatch(target -> ores.contains(target.state().getBlock()))
+                    || !site.rebuildable(NAME)) {
                 continue;
             }
             if (OreSideInjector.placesOurs(site)) {
