@@ -15,7 +15,7 @@ up).
 
 | | |
 |---|---|
-| Minecraft | 26.1, 26.1.1, 26.1.2, 26.2 and 26.3, one jar per loader |
+| Minecraft | 26.1, 26.1.1, 26.1.2, 26.2 and 26.3 in one jar per loader, 26.4 and 26.4.1 in another |
 | Loaders | Fabric, NeoForge, Quilt (untested) |
 | Wiki | https://chillpavz.com/seamless-ores |
 | Licence | All Rights Reserved, see `LICENSE` |
