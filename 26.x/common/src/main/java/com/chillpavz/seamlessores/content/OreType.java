@@ -711,12 +711,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "gemsandcrystals_amethyst", "gemsandcrystals_amethyst", null, "gemsandcrystals",
             of("gemsandcrystals", "amethyst_ore"), of("gemsandcrystals", "deepslate_amethyst_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 4.5F);
     public static final OreType GAC_QUARTZ = ore(
             "gemsandcrystals_quartz", "gemsandcrystals_quartz", null, "gemsandcrystals",
             of("gemsandcrystals", "quartz_ore"), of("gemsandcrystals", "deepslate_quartz_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 4.5F);
     public static final OreType GAC_RUBY = ore(
             "gemsandcrystals_ruby", "gemsandcrystals_ruby", null, "gemsandcrystals",
             of("gemsandcrystals", "ruby_ore"), of("gemsandcrystals", "deepslate_ruby_ore"), null,
@@ -738,7 +738,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "stellaris_titanium", "stellaris_titanium", null, "stellaris",
             of("stellaris", "titanium_ore"), of("stellaris", "deepslate_titanium_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 4.5F, 3.0F);
 
     // --- SimpleOres (mod id simpleores; SimpleOres2 is LGPL-3.0, its Recontinued line CC0 with the same block ids, so shipped as LGPL-3.0, the stricter): onyx is a Nether ore, its basalt form its own. Forge (SimpleOres2) and Fabric at 1.20.1, Fabric and NeoForge from 1.21.1 ---
     public static final OreType SMO_TIN = ore(
@@ -1240,7 +1240,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "samurai_dynasty_jade", "samurai_dynasty_jade", null, "samurai_dynasty",
             of("samurai_dynasty", "jade_ore"), of("samurai_dynasty", "deepslate_jade_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
 
     /** Every ore this mod knows, in table order. */
     private static final List<OreType> TABLE =
@@ -1379,6 +1379,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             case "unobtainium" -> host.tier() == OreTier.DEEPSLATE ? 1 : 0;
             case "dimensional_shard", "nether_dimensional_shard" -> 7;     // RFTools Base's own ore blocks
             case "hbm_nether_coal" -> 10;
+            case "darkblades_dark" -> 15;
             case "crystals_overhauled_azurite",
                  "crystals_overhauled_celestite",
                  "crystals_overhauled_citrine",

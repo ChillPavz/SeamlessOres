@@ -546,7 +546,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
             .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     /** Extreme Reactors registers yellorite with an xp range of 0, 0. Its overlay animates. */
-    public static final OreType YELLORITE = modded("yellorite", "bigreactors", "bigreactors", "yellorite", NONE);
+    public static final OreType YELLORITE = modded("yellorite", "bigreactors", "bigreactors", "yellorite", NONE)
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     /** Mystical Agriculture: Cucumber's BaseOreBlock with 2-5 on both tiers (read at 1.20.1). */
     public static final OreType INFERIUM =
@@ -869,7 +870,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType EC_DARK = ore(
             "dark", "dark", null, "evilcraft",
             of("evilcraft", "dark_ore"), of("evilcraft", "dark_ore_deepslate"), null,
-            UniformInt.of(1, 5), null, true, Set.of());
+            UniformInt.of(1, 5), null, true, Set.of())
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     // --- Iter RPG (mod id iter_rpg; GPL-3.0): magmanum in netherrack, sanguarnet in deepslate ---
     public static final OreType IR_MAGMANUM = ore(
@@ -1242,19 +1244,23 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType T2_ONYX = ore(
             "treasure2_onyx", "treasure2_onyx", null, "treasure2",
             of("treasure2", "onyx_ore"), of("treasure2", "deepslate_onyx_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_RUBY = ore(
             "treasure2_ruby", "treasure2_ruby", null, "treasure2",
             of("treasure2", "ruby_ore"), of("treasure2", "deepslate_ruby_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_SAPPHIRE = ore(
             "treasure2_sapphire", "treasure2_sapphire", null, "treasure2",
             of("treasure2", "sapphire_ore"), of("treasure2", "deepslate_sapphire_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_TOPAZ = ore(
             "treasure2_topaz", "treasure2_topaz", null, "treasure2",
             of("treasure2", "topaz_ore"), of("treasure2", "deepslate_topaz_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
 
     // --- Tinkers Construct (mod id tconstruct, MIT): cobalt, netherrack only, strength 10.0. Forge at 1.20.1 ---
     public static final OreType TC_COBALT = ore(
@@ -1267,7 +1273,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType RN_NETHER_RUBY = ore(
             "rubinated_nether_nether_ruby", "rubinated_nether_nether_ruby", null, "rubinated_nether",
             null, null, of("rubinated_nether", "nether_ruby_ore"),
-            UniformInt.of(3, 6), null, false, Set.of());
+            UniformInt.of(3, 6), null, false, Set.of())
+            .withStrength(2.0F, 2.0F, 4.5F, 3.0F);
 
     // --- Railcraft Reborn (mod id railcraft, its own licence: art may be used alongside it with attribution and a link): firestone and saltpeter are disks, so no variants. Forge at 1.20.1, NeoForge at 1.21.1 and 26.1 ---
     public static final OreType RC_LEAD = ore(
@@ -1284,7 +1291,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "railcraft_silver", "railcraft_silver", null, "railcraft",
             of("railcraft", "silver_ore"), of("railcraft", "deepslate_silver_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(5.0F, 6.0F, 4.5F, 3.0F);
     public static final OreType RC_SULFUR = ore(
             "railcraft_sulfur", "railcraft_sulfur", null, "railcraft",
             of("railcraft", "sulfur_ore"), of("railcraft", "deepslate_sulfur_ore"), null,
@@ -1343,7 +1350,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "jeg_scrap", "jeg_scrap", "jeg_scrap_deepslate", "jeg",
             of("jeg", "scrap_ore"), of("jeg", "deepslate_scrap_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(3.0F, 3.0F, 4.5F, 4.5F);
 
     // --- Create: Gunsmithing (mod id cgs, GPL-3.0): lead, and sulfur in netherrack at strength 0.4. Forge at 1.20.1, NeoForge at 1.21.1 ---
     public static final OreType CGS_LEAD = ore(
@@ -1361,7 +1368,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType BRZ_TIN = ore(
             "bronze_tin", "bronze_tin", "bronze_tin_deepslate", "bronze",
             of("bronze", "tin_ore_block"), of("bronze", "deepslate_tin_ore_block"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(2.5F, 2.5F, 4.5F, 3.0F);
 
     // --- Mining Master (mod id miningmaster, Apache-2.0): 5 to 10 XP, placed by its own gem feature (ForeignOreTargets); air malachite falls in meteorites, so no variants. Forge at 1.20.1 ---
     public static final OreType MIM_DIVE_AQUAMARINE = ore(
@@ -1508,7 +1516,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "the_deep_void_lavendite", "the_deep_void_lavendite", null, "the_deep_void",
             null, of("the_deep_void", "lavendite_ore"), null,
             UniformInt.of(4, 6), null, false, Set.of())
-            .withStrength(4.0F, 4.0F);
+            .withStrength(2.0F, 4.0F);
     public static final OreType TDV_ONYX = ore(
             "the_deep_void_onyx", "the_deep_void_onyx", null, "the_deep_void",
             null, of("the_deep_void", "onyx_ore"), null,
@@ -1530,7 +1538,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "valoria_amber", "valoria_amber", null, "valoria",
             of("valoria", "amber_ore"), of("valoria", "deepslate_amber_ore"), null,
             UniformInt.of(0, 2), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 6.0F);
     public static final OreType VAL_COBALT = ore(
             "valoria_cobalt", "valoria_cobalt", null, "valoria",
             of("valoria", "cobalt_ore"), of("valoria", "deepslate_cobalt_ore"), null,
@@ -1540,12 +1548,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "valoria_ruby", "valoria_ruby", null, "valoria",
             of("valoria", "ruby_ore"), of("valoria", "deepslate_ruby_ore"), null,
             UniformInt.of(0, 2), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 6.0F);
     public static final OreType VAL_SAPPHIRE = ore(
             "valoria_sapphire", "valoria_sapphire", null, "valoria",
             of("valoria", "sapphire_ore"), of("valoria", "deepslate_sapphire_ore"), null,
             UniformInt.of(0, 2), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 6.0F);
 
     // --- Sky's Overworld Netherite (mod id overworld_netherite_ore, CC BY-NC 3.0, its author's yes, 25 Nov 2026): ancient debris ore in stone and in deepslate and tuff, strength 5 (6 in deepslate). Forge at 1.20.1, NeoForge at 1.21.1 ---
     public static final OreType SON_ANCIENT_DEBRIS = ore(
@@ -1566,24 +1574,24 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "butchery_sulfur", "butchery_sulfur", null, "butchery",
             of("butchery", "sulfur_ore"), of("butchery", "deepslate_sulfur_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.0F, 3.0F, 1.0F, 4.5F);
 
     // --- Create: Love and War (mod id createloveandwar, All Rights Reserved, used with permission, 25 Nov 2026): sulphur in stone and deepslate (drawn apart) and in netherrack (its own art), tungsten in deepslate only. Forge at 1.20.1 ---
     public static final OreType CLW_SULPHUR = ore(
             "createloveandwar_sulphur", "createloveandwar_sulphur", "createloveandwar_sulphur_deepslate", "createloveandwar",
             of("createloveandwar", "sulphur_ore"), of("createloveandwar", "deepslate_sulphur_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(2.0F, 2.0F, 3.0F, 3.0F);
     public static final OreType CLW_NETHER_SULPHUR = ore(
             "createloveandwar_nether_sulphur", "createloveandwar_nether_sulphur", null, "createloveandwar",
             null, null, of("createloveandwar", "nether_sulphur_ore"),
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F);
+            .withStrength(1.0F, 1.0F);
     public static final OreType CLW_TUNGSTEN = ore(
             "createloveandwar_tungsten", "createloveandwar_tungsten", null, "createloveandwar",
             null, of("createloveandwar", "deepslate_tungsten_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(4.5F, 3.0F);
+            .withStrength(3.0F, 3.0F);
 
     // --- Create Nuclear (mod id createnuclear, All Rights Reserved, used with permission, 19 Nov 2026): lead, nitrate, thorium and uranium. Fabric and Forge at 1.20.1, NeoForge at 1.21.1 ---
     public static final OreType CNU_LEAD = ore(
@@ -1600,7 +1608,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "createnuclear_thorium", "createnuclear_thorium", null, "createnuclear",
             of("createnuclear", "thorium_ore"), of("createnuclear", "deepslate_thorium_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(1.5F, 6.0F, 2.0F, 5.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 3.0F);
     public static final OreType CNU_URANIUM = ore(
             "createnuclear_uranium", "createnuclear_uranium", null, "createnuclear",
             of("createnuclear", "uranium_ore"), of("createnuclear", "deepslate_uranium_ore"), null,
@@ -1653,27 +1661,27 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "samurai_dynasty_jade", "samurai_dynasty_jade", null, "samurai_dynasty",
             of("samurai_dynasty", "jade_ore"), of("samurai_dynasty", "deepslate_jade_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
     public static final OreType SMD_AQUAMARINE = ore(
             "samurai_dynasty_aquamarine", "samurai_dynasty_aquamarine", null, "samurai_dynasty",
             of("samurai_dynasty", "aquamarine_ore"), of("samurai_dynasty", "deepslate_aquamarine_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
     public static final OreType SMD_ONYX = ore(
             "samurai_dynasty_onyx", "samurai_dynasty_onyx", null, "samurai_dynasty",
             of("samurai_dynasty", "onyx_ore"), of("samurai_dynasty", "deepslate_onyx_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
     public static final OreType SMD_RUBY = ore(
             "samurai_dynasty_ruby", "samurai_dynasty_ruby", null, "samurai_dynasty",
             of("samurai_dynasty", "ruby_ore"), of("samurai_dynasty", "deepslate_ruby_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
     public static final OreType SMD_SILVER = ore(
             "samurai_dynasty_silver", "samurai_dynasty_silver", null, "samurai_dynasty",
             of("samurai_dynasty", "silver_ore"), of("samurai_dynasty", "deepslate_silver_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
 
     // --- Survival Instinct (mod id survival_instinct, AFL-3.0, its author's yes, 22 Nov 2026): sulfur (its deepslate block too is placed in stone) and steellium. Forge at 1.20.1 ---
     public static final OreType SVI_SULFUR = ore(
@@ -2636,6 +2644,10 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // Armageddon's voiderite (5). Cobblemon 1.5.2's ores
     // emit none at this version (its evolutionStoneOre helper takes no light level here).
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("gleaming", 5),
+            Map.entry("jeg_brimstone", 3),
+            Map.entry("darkblades_dark", 15),
+            Map.entry("buddycards_luminis", 3),
             Map.entry("crystals_overhauled_azurite", 2),
             Map.entry("crystals_overhauled_celestite", 2),
             Map.entry("crystals_overhauled_citrine", 2),

@@ -531,7 +531,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
             .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     /** Extreme Reactors registers yellorite with an xp range of 0, 0. Its overlay animates. */
-    public static final OreType YELLORITE = modded("yellorite", "bigreactors", "bigreactors", "yellorite", NONE);
+    public static final OreType YELLORITE = modded("yellorite", "bigreactors", "bigreactors", "yellorite", NONE)
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     /** Mystical Agriculture: Cucumber's BaseOreBlock with 2-5 on both tiers. */
     public static final OreType INFERIUM =
@@ -670,6 +671,9 @@ public record OreType(String name, String key, String overlay, String deepslateO
     // stone and deepslate, and the nether fire stone sets 10 directly. A variant that did not match
     // would go dark the moment it replaced Cobblemon's ore.
     private static final Map<String, Integer> LIGHT = Map.ofEntries(
+            Map.entry("gleaming", 5),
+            Map.entry("darkblades_dark", 15),
+            Map.entry("buddycards_luminis", 3),
             Map.entry("crystals_overhauled_azurite", 2),
             Map.entry("crystals_overhauled_celestite", 2),
             Map.entry("crystals_overhauled_citrine", 2),
@@ -819,7 +823,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType EC_DARK = ore(
             "dark", "dark", null, "evilcraft",
             of("evilcraft", "dark_ore"), of("evilcraft", "dark_ore_deepslate"), null,
-            UniformInt.of(1, 5), null, true, Set.of());
+            UniformInt.of(1, 5), null, true, Set.of())
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
 
     // --- Electrodynamics (mod id electrodynamics; its art may be redistributed with credit to its author and a link to its page): 17 minerals, placed by its own rule test ---
     public static final OreType EDY_ALUMINUM = ore(
@@ -954,7 +959,8 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType DO_REDSTONE = ore(
             "denseores_redstone", "denseores_redstone", null, "denseores",
             of("denseores", "dense_redstone_ore"), of("denseores", "dense_deepslate_redstone_ore"), null,
-            UniformInt.of(1, 5), null, true, Set.of());
+            UniformInt.of(1, 5), null, true, Set.of())
+            .withStrength(3.0F, 3.0F, 3.0F, 3.0F);
     public static final OreType DO_DIAMOND = ore(
             "denseores_diamond", "denseores_diamond", null, "denseores",
             of("denseores", "dense_diamond_ore"), of("denseores", "dense_deepslate_diamond_ore"), null,
@@ -1148,19 +1154,23 @@ public record OreType(String name, String key, String overlay, String deepslateO
     public static final OreType T2_ONYX = ore(
             "treasure2_onyx", "treasure2_onyx", null, "treasure2",
             of("treasure2", "onyx_ore"), of("treasure2", "deepslate_onyx_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_RUBY = ore(
             "treasure2_ruby", "treasure2_ruby", null, "treasure2",
             of("treasure2", "ruby_ore"), of("treasure2", "deepslate_ruby_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_SAPPHIRE = ore(
             "treasure2_sapphire", "treasure2_sapphire", null, "treasure2",
             of("treasure2", "sapphire_ore"), of("treasure2", "deepslate_sapphire_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
     public static final OreType T2_TOPAZ = ore(
             "treasure2_topaz", "treasure2_topaz", null, "treasure2",
             of("treasure2", "topaz_ore"), of("treasure2", "deepslate_topaz_ore"), null,
-            NONE, null, false, Set.of());
+            NONE, null, false, Set.of())
+            .withStrength(3.0F, 5.0F, 3.0F, 6.0F);
 
     // --- Sulfur and Potassium (mod id sulfurpotassiummod, CC0): sulfur lives in deepslate and in netherrack, potassium in stone. Fabric at 1.21.1 ---
     public static final OreType SP_POTASSIUM = ore(
@@ -1195,7 +1205,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "railcraft_silver", "railcraft_silver", null, "railcraft",
             of("railcraft", "silver_ore"), of("railcraft", "deepslate_silver_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(5.0F, 6.0F, 4.5F, 3.0F);
     public static final OreType RC_SULFUR = ore(
             "railcraft_sulfur", "railcraft_sulfur", null, "railcraft",
             of("railcraft", "sulfur_ore"), of("railcraft", "deepslate_sulfur_ore"), null,
@@ -1380,7 +1390,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "createnuclear_thorium", "createnuclear_thorium", null, "createnuclear",
             of("createnuclear", "thorium_ore"), of("createnuclear", "deepslate_thorium_ore"), null,
             NONE, null, false, Set.of())
-            .withStrength(1.5F, 6.0F, 2.0F, 5.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 3.0F);
     public static final OreType CNU_URANIUM = ore(
             "createnuclear_uranium", "createnuclear_uranium", null, "createnuclear",
             of("createnuclear", "uranium_ore"), of("createnuclear", "deepslate_uranium_ore"), null,
@@ -1426,7 +1436,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "samurai_dynasty_jade", "samurai_dynasty_jade", null, "samurai_dynasty",
             of("samurai_dynasty", "jade_ore"), of("samurai_dynasty", "deepslate_jade_ore"), null,
             UniformInt.of(3, 7), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(4.0F, 4.0F, 4.0F, 4.0F);
 
     // --- Armageddon (mod id armageddon_mod, AFL-3.0, its author's yes, 25 Nov 2026): voiderite in end stone. Its elvenite and blooderite match deepslate alone: no variants. Forge at 1.20.1, NeoForge at 1.21.1 ---
     public static final OreType ARM_VOIDERITE = new OreType(
@@ -1451,7 +1461,7 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "valoria_amber", "valoria_amber", null, "valoria",
             of("valoria", "amber_ore"), of("valoria", "deepslate_amber_ore"), null,
             UniformInt.of(0, 2), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 6.0F);
     public static final OreType VAL_COBALT = ore(
             "valoria_cobalt", "valoria_cobalt", null, "valoria",
             of("valoria", "cobalt_ore"), of("valoria", "deepslate_cobalt_ore"), null,
@@ -1461,12 +1471,12 @@ public record OreType(String name, String key, String overlay, String deepslateO
             "valoria_ruby", "valoria_ruby", null, "valoria",
             of("valoria", "ruby_ore"), of("valoria", "deepslate_ruby_ore"), null,
             UniformInt.of(0, 2), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 6.0F);
     public static final OreType VAL_SAPPHIRE = ore(
             "valoria_sapphire", "valoria_sapphire", null, "valoria",
             of("valoria", "sapphire_ore"), of("valoria", "deepslate_sapphire_ore"), null,
             UniformInt.of(0, 2), null, false, Set.of())
-            .withStrength(3.0F, 3.0F, 4.5F, 3.0F);
+            .withStrength(1.5F, 6.0F, 3.0F, 6.0F);
 
     // --- Basic End Ores (mod id beo, MIT, cScotPlay): End ores only, all 3.0 hardness and 9.0 resistance (BEOBlocks); emerald and diamond 3 to 7 experience, lapis 2 to 5, coal 0 to 2, the rest none; its End gold has no loot table at 1.20.1, so no variant. Its 1.21 build asks for 1.21 exactly, so not on the 1.21.1 band. The game's ores take our own overlays (owner) ---
     public static final OreType BEO_COAL = new OreType(
