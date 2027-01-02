@@ -11,6 +11,7 @@
     "DripstoneUtilsMixin",
     "NoiseBasedChunkGeneratorMixin",
     "OreFeatureMixin",
+    "RecipeMapMixin",
     "SpeleothemUtilsMixin",
     "WorldGenRegionMixin"
   ],

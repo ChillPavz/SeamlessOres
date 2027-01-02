@@ -6,6 +6,7 @@
   "mixins": [
     "ChunkGeneratorMixin",
     "ChunkSweepMixin",
+    "CrushingRecipesMixin",
     "DripstoneUtilsMixin",
     "SulfurNoiseFillMixin",
     "SulfurOreFeatureMixin",
